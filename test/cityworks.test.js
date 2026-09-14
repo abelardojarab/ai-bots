@@ -1,0 +1,52 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { CityWorks, LONDON } = require("../lib/cityworks");
+const { TownContext } = require("../lib/context");
+
+test("CityWorks - project lifecycle and query matching", () => {
+  const mockCtx = new TownContext({
+    team: { addWork: () => {}, work: { entries: [] } },
+    behaviors: { signposts: {}, stationNames: {} },
+    routes: { setCost: () => {}, saveGrid: () => {} },
+    labels: { data: { labels: [] }, save: () => {} },
+  });
+
+  const works = new CityWorks(mockCtx);
+  // Reset in-memory test data
+  works.data = { nextId: 100, projects: [] };
+
+  const p1 = works.create("Laguna", "path", "path from farm to castle", { street: "Cavendish Square" });
+  assert.equal(p1.id, 100);
+  assert.equal(p1.kind, "path");
+  assert.equal(p1.status, "done");
+
+  const p2 = works.create("Qwen", "building", "cozy library");
+  assert.equal(p2.id, 101);
+
+  // Retrieve by ID
+  assert.equal(works.get(100).label, "path from farm to castle");
+  assert.equal(works.get(101).label, "cozy library");
+  assert.equal(works.get(999), null);
+
+  // Query search
+  const hit1 = works.find("castle", "Laguna");
+  assert.equal(hit1.id, 100);
+
+  const hit2 = works.find("Cavendish Square", "Laguna");
+  assert.equal(hit2.id, 100);
+
+  const hitLibrary = works.find("library", "Qwen");
+  assert.equal(hitLibrary.id, 101);
+
+  // Fallback to latest by NPC
+  const latestLaguna = works.find("", "Laguna");
+  assert.equal(latestLaguna.id, 100);
+});
+
+test("LONDON street pool - contains expected Sherlock Holmes / historic London streets", () => {
+  assert.ok(LONDON.includes("Pall Mall"));
+  assert.ok(LONDON.includes("Savile Row"));
+  assert.ok(LONDON.includes("Baker Street") === false, "Baker Street is reserved for the north station");
+  assert.ok(LONDON.includes("Montague Street"));
+  assert.ok(LONDON.length >= 40);
+});

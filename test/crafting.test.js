@@ -1,0 +1,43 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const crafting = require("../lib/crafting");
+
+test("crafting.resolveItem - resolves item names from natural text", () => {
+  const mockRegistry = {
+    diamond_sword: { id: 1, name: "diamond_sword" },
+    fishing_rod: { id: 2, name: "fishing_rod" },
+    oak_planks: { id: 3, name: "oak_planks" },
+    bread: { id: 4, name: "bread" },
+    iron_pickaxe: { id: 5, name: "iron_pickaxe" },
+  };
+
+  assert.equal(crafting.resolveItem("can you make me a diamond sword please", mockRegistry), "diamond_sword");
+  assert.equal(crafting.resolveItem("bring me a fishing rod", mockRegistry), "fishing_rod");
+  assert.equal(crafting.resolveItem("craft some bread", mockRegistry), "bread");
+  assert.equal(crafting.resolveItem("give me an iron pickaxe", mockRegistry), "iron_pickaxe");
+});
+
+test("crafting.RECIPES - defines expected ingredients for core tools and items", () => {
+  assert.ok(crafting.RECIPES.fishing_rod, "fishing_rod recipe must exist");
+  assert.deepEqual(crafting.RECIPES.fishing_rod, { stick: 3, string: 2 });
+
+  assert.ok(crafting.RECIPES.diamond_sword, "diamond_sword recipe must exist");
+  assert.deepEqual(crafting.RECIPES.diamond_sword, { diamond: 2, stick: 1 });
+
+  assert.ok(crafting.RECIPES.bow, "bow recipe must exist");
+  assert.deepEqual(crafting.RECIPES.bow, { stick: 3, string: 3 });
+});
+
+test("crafting.chooseEnchantments - applies level caps and respects conflicts", () => {
+  // Sword enchantments
+  const ench = crafting.chooseEnchantments("diamond_sword", ["sharpness", "unbreaking", "looting"]);
+  assert.ok(ench.sharpness <= 5, "sharpness cap is 5");
+  assert.ok(ench.unbreaking <= 3, "unbreaking cap is 3");
+  assert.ok(ench.looting <= 3, "looting cap is 3");
+
+  // Conflicts: sharpness and smite are mutually exclusive
+  const conflictEnch = crafting.chooseEnchantments("diamond_sword", ["sharpness", "smite"]);
+  const hasSharpness = "sharpness" in conflictEnch;
+  const hasSmite = "smite" in conflictEnch;
+  assert.ok(!(hasSharpness && hasSmite), "sharpness and smite must not be chosen together");
+});

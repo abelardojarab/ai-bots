@@ -1,0 +1,30 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { Skills } = require("../lib/skills");
+
+test("Skills - indexing and keyword relevance lookup", () => {
+  const builtins = {
+    "titanic ship": "RMS Titanic model notes: black hull, white superstructure, four buff funnels.",
+    "freeform design": "Procedural volume design using vanilla Minecraft blocks.",
+    "building a lighthouse": "Coastal beacon tower with red and white rings.",
+  };
+
+  const skills = new Skills(builtins, {});
+
+  // 1. Exact or slug retrieval
+  const titanic = skills.get("titanic ship");
+  assert.ok(titanic, "should retrieve titanic skill");
+  assert.equal(titanic.name, "titanic ship");
+
+  // 2. Keyword relevance lookup
+  const rel1 = skills.relevant("we want to build a grand titanic liner");
+  assert.ok(rel1.includes("titanic ship"), "should find relevant titanic skill for liner query");
+
+  const rel2 = skills.relevant("how to make a coastal lighthouse");
+  assert.ok(rel2.includes("building a lighthouse"), "should find relevant lighthouse skill");
+
+  // 3. Summary formatting
+  const summary = skills.summary(5);
+  assert.ok(summary.includes("titanic ship"));
+  assert.ok(summary.includes("freeform design"));
+});
