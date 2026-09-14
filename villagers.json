@@ -15,17 +15,23 @@
         "y": 69,
         "z": 23
       },
-      "house": "gazette lectern",
+      "house": "aldric house",
       "workplace": "gazette lectern (8 69 23)",
       "last": {
-        "x": 8,
-        "y": 70,
-        "z": 23
+        "x": 19,
+        "y": 69,
+        "z": -6
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.441Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.200Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "aldric house",
+      "assignedBed": {
+        "x": 4,
+        "y": 69,
+        "z": 23
+      }
     },
     "70c9b1b8-b46d-45ca-8506-42f6958a4b37": {
       "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37",
@@ -38,21 +44,27 @@
         "z": 43
       },
       "home": {
-        "x": 37,
-        "y": 75,
-        "z": 53
+        "x": 20,
+        "y": 69,
+        "z": 23
       },
-      "house": "laguna house",
+      "house": "bertha house",
       "workplace": "laguna house (36 69 43)",
       "last": {
         "x": 37,
-        "y": 69,
-        "z": 42
+        "y": 79,
+        "z": 46
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.445Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.203Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "bertha house",
+      "assignedBed": {
+        "x": 20,
+        "y": 69,
+        "z": 23
+      }
     },
     "c9f49d40-5284-490c-aac8-6d8c26ea2c41": {
       "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41",
@@ -65,11 +77,11 @@
         "z": 13
       },
       "home": {
-        "x": 37,
-        "y": 70,
-        "z": 53
+        "x": 20,
+        "y": 69,
+        "z": 13
       },
-      "house": "laguna house",
+      "house": "cedric house",
       "workplace": "villager quarter (24 69 13)",
       "last": {
         "x": 31,
@@ -79,7 +91,13 @@
       "level": 2,
       "status": "gone",
       "checkedAt": "2026-09-14T01:57:18.017Z",
-      "checkedBy": "Qwen"
+      "checkedBy": "Qwen",
+      "assignedHouse": "cedric house",
+      "assignedBed": {
+        "x": 20,
+        "y": 69,
+        "z": 13
+      }
     },
     "d75eebc6-6859-4bc1-bb98-17708dc53d54": {
       "uuid": "d75eebc6-6859-4bc1-bb98-17708dc53d54",
@@ -96,17 +114,23 @@
         "y": 69,
         "z": 13
       },
-      "house": "villager quarter",
+      "house": "jocelyn house",
       "workplace": "villager quarter (32 69 13)",
       "last": {
-        "x": 32,
+        "x": 40,
         "y": 69,
-        "z": 12
+        "z": 18
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.460Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.213Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "jocelyn house",
+      "assignedBed": {
+        "x": 28,
+        "y": 69,
+        "z": 13
+      }
     },
     "909f833e-993c-44ff-89a2-8381e32e2f35": {
       "uuid": "909f833e-993c-44ff-89a2-8381e32e2f35",
@@ -123,17 +147,23 @@
         "y": 69,
         "z": 13
       },
-      "house": "farmer market stall",
+      "house": "dora house",
       "workplace": "farmer market stall (8 69 13)",
       "last": {
-        "x": 6,
+        "x": 8,
         "y": 69,
-        "z": 10
+        "z": 13
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.454Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.210Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "dora house",
+      "assignedBed": {
+        "x": 4,
+        "y": 69,
+        "z": 13
+      }
     },
     "5bdf7e86-80f5-41d0-a946-4ec772833bfa": {
       "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa",
@@ -150,17 +180,23 @@
         "y": 69,
         "z": 13
       },
-      "house": "villager quarter",
+      "house": "edmund house",
       "workplace": "villager quarter (16 69 13)",
       "last": {
-        "x": 16,
+        "x": 21,
         "y": 69,
-        "z": 12
+        "z": -6
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.453Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.208Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "edmund house",
+      "assignedBed": {
+        "x": 12,
+        "y": 69,
+        "z": 13
+      }
     },
     "ba6af62d-f2dd-4104-b43d-779424c35fba": {
       "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba",
@@ -177,17 +213,23 @@
         "y": 69,
         "z": -4
       },
-      "house": "northeast beacon",
+      "house": "freya house",
       "workplace": "northeast beacon (40 69 -4)",
       "last": {
-        "x": 40,
+        "x": 22,
         "y": 69,
-        "z": -3
+        "z": -6
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.455Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.210Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "freya house",
+      "assignedBed": {
+        "x": 36,
+        "y": 69,
+        "z": -4
+      }
     },
     "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a": {
       "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a",
@@ -200,21 +242,27 @@
         "z": 13
       },
       "home": {
-        "x": 38,
-        "y": 70,
-        "z": 54
+        "x": 36,
+        "y": 69,
+        "z": 13
       },
-      "house": "laguna house",
+      "house": "godfrey house",
       "workplace": "east gate (40 69 13)",
       "last": {
-        "x": 40,
+        "x": 41,
         "y": 69,
-        "z": 12
+        "z": 17
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.457Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.211Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "godfrey house",
+      "assignedBed": {
+        "x": 36,
+        "y": 69,
+        "z": 13
+      }
     },
     "8940ea9e-d6c2-471f-a735-f423c1f77488": {
       "uuid": "8940ea9e-d6c2-471f-a735-f423c1f77488",
@@ -231,17 +279,23 @@
         "y": 69,
         "z": -4
       },
-      "house": "villager quarter",
+      "house": "hilda house",
       "workplace": "villager quarter (24 69 -4)",
       "last": {
-        "x": 22,
+        "x": 21,
         "y": 69,
-        "z": -2
+        "z": -4
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.462Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.214Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "hilda house",
+      "assignedBed": {
+        "x": 20,
+        "y": 69,
+        "z": -4
+      }
     },
     "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5": {
       "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5",
@@ -258,17 +312,23 @@
         "y": 69,
         "z": -4
       },
-      "house": "villager quarter",
+      "house": "ivo house",
       "workplace": "northeast beacon (32 69 -4)",
       "last": {
-        "x": 32,
+        "x": 40,
         "y": 69,
-        "z": -3
+        "z": 20
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.464Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.215Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "ivo house",
+      "assignedBed": {
+        "x": 28,
+        "y": 69,
+        "z": -4
+      }
     },
     "13468115-b20f-4850-875f-846954dc0de4": {
       "uuid": "13468115-b20f-4850-875f-846954dc0de4",
@@ -285,17 +345,23 @@
         "y": 69,
         "z": -4
       },
-      "house": "villager quarter",
+      "house": "juliana house",
       "workplace": "villager quarter (16 69 -4)",
       "last": {
-        "x": 16,
-        "y": 69,
-        "z": -3
+        "x": 6,
+        "y": 68,
+        "z": 4
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.450Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.207Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "juliana house",
+      "assignedBed": {
+        "x": 12,
+        "y": 69,
+        "z": -4
+      }
     },
     "b36b6d96-13c7-4585-892c-10ed80bd0712": {
       "uuid": "b36b6d96-13c7-4585-892c-10ed80bd0712",
@@ -310,31 +376,31 @@
       "house": "west gate",
       "workplace": "west gate (-138 69 164)",
       "last": {
-        "x": -138,
+        "x": -117,
         "y": 69,
-        "z": 163
+        "z": 168
       },
       "level": 3,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.490Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.218Z",
+      "checkedBy": "Qwen"
     },
     "333f9bd7-2e2a-4c86-b142-046fec945b53": {
       "uuid": "333f9bd7-2e2a-4c86-b142-046fec945b53",
       "name": "Lettice",
       "profession": "leatherworker",
       "joined": "2026-09-13T17:44:26.699Z",
-      "house": "west gate",
+      "house": "aiden house",
       "workplace": null,
       "last": {
-        "x": -121,
-        "y": 70,
-        "z": 167
+        "x": -117,
+        "y": 69,
+        "z": 169
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-14T02:57:18.446Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.204Z",
+      "checkedBy": "Qwen"
     },
     "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c": {
       "uuid": "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c",
@@ -360,8 +426,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.447Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.205Z",
+      "checkedBy": "Qwen"
     },
     "cff49e1c-408c-4294-b73a-cc525d2a75cd": {
       "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd",
@@ -387,8 +453,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.449Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.206Z",
+      "checkedBy": "Qwen"
     },
     "406f78be-aa08-4dd1-adde-d0c69d6b514a": {
       "uuid": "406f78be-aa08-4dd1-adde-d0c69d6b514a",
@@ -404,8 +470,8 @@
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-14T02:57:18.458Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.212Z",
+      "checkedBy": "Qwen"
     },
     "d8682a0d-c68f-4bf3-a327-28a1a829b49a": {
       "uuid": "d8682a0d-c68f-4bf3-a327-28a1a829b49a",
@@ -421,8 +487,8 @@
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-14T02:57:18.470Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.238Z",
+      "checkedBy": "Qwen"
     },
     "f8c33ac2-11fd-4f70-968e-296398fdf6b3": {
       "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3",
@@ -439,17 +505,23 @@
         "y": 69,
         "z": -4
       },
-      "house": "mason market stall",
+      "house": "quentin house",
       "workplace": "mason market stall (8 69 -4)",
       "last": {
-        "x": 8,
+        "x": 6,
         "y": 69,
-        "z": -3
+        "z": 2
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.451Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.208Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "quentin house",
+      "assignedBed": {
+        "x": 4,
+        "y": 69,
+        "z": -4
+      }
     },
     "16d67bc6-6189-4040-bcc6-b9ce4c2fd071": {
       "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071",
@@ -466,17 +538,23 @@
         "y": 69,
         "z": 23
       },
-      "house": "gazette lectern",
+      "house": "rowena house",
       "workplace": "plaza (16 69 23)",
       "last": {
-        "x": 18,
-        "y": 69,
-        "z": 24
+        "x": 5,
+        "y": 70,
+        "z": 2
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.443Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.202Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "rowena house",
+      "assignedBed": {
+        "x": 12,
+        "y": 69,
+        "z": 23
+      }
     },
     "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2": {
       "uuid": "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2",
@@ -491,14 +569,14 @@
       "house": "west gate",
       "workplace": "west gate (-122 69 146)",
       "last": {
-        "x": -121,
+        "x": -108,
         "y": 69,
-        "z": 148
+        "z": 137
       },
       "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.487Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.242Z",
+      "checkedBy": "Qwen"
     },
     "7784cae7-5137-454f-853d-0ae20946f196": {
       "uuid": "7784cae7-5137-454f-853d-0ae20946f196",
@@ -524,8 +602,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.467Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.220Z",
+      "checkedBy": "Qwen"
     },
     "8abf91e9-40ba-4ed3-866b-b85e7065984d": {
       "uuid": "8abf91e9-40ba-4ed3-866b-b85e7065984d",
@@ -546,8 +624,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.465Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.219Z",
+      "checkedBy": "Qwen"
     },
     "209bb22b-94a8-4847-a065-3d10e572faab": {
       "uuid": "209bb22b-94a8-4847-a065-3d10e572faab",
@@ -567,14 +645,14 @@
       "house": "abe house",
       "workplace": "gemini house (-24 69 15)",
       "last": {
-        "x": -24,
-        "y": 70,
-        "z": 16
+        "x": -21,
+        "y": 79,
+        "z": 20
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.469Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.237Z",
+      "checkedBy": "Qwen"
     },
     "303c9811-0b21-4fef-841e-f1e1d8678b66": {
       "uuid": "303c9811-0b21-4fef-841e-f1e1d8678b66",
@@ -584,14 +662,14 @@
       "house": "aiden house",
       "workplace": null,
       "last": {
-        "x": -109,
+        "x": -116,
         "y": 88,
         "z": 157
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-14T02:57:18.479Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.241Z",
+      "checkedBy": "Qwen"
     },
     "10f3c037-2e71-4abf-bdac-6bdf587ba286": {
       "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286",
@@ -608,34 +686,40 @@
         "y": 69,
         "z": 150
       },
-      "house": "stadium village",
+      "house": "yvaine house",
       "workplace": "stadium village (-43 69 147)",
       "last": {
-        "x": -45,
+        "x": -27,
         "y": 69,
-        "z": 147
+        "z": 142
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.483Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.239Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "yvaine house",
+      "assignedBed": {
+        "x": -43,
+        "y": 69,
+        "z": 150
+      }
     },
     "c0ef5263-523f-474c-8a5b-323bdbbd8c05": {
       "uuid": "c0ef5263-523f-474c-8a5b-323bdbbd8c05",
       "name": "Alaric",
       "profession": "librarian",
       "joined": "2026-09-13T17:44:26.713Z",
-      "house": "west gate",
+      "house": "aiden house front",
       "workplace": null,
       "last": {
-        "x": -118,
+        "x": -108,
         "y": 94,
-        "z": 149
+        "z": 137
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-14T02:57:18.482Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.243Z",
+      "checkedBy": "Qwen"
     },
     "226d3181-c329-4ad3-9410-cd81d0be57e4": {
       "uuid": "226d3181-c329-4ad3-9410-cd81d0be57e4",
@@ -652,17 +736,23 @@
         "y": 69,
         "z": 150
       },
-      "house": "stadium village",
+      "house": "brigid house",
       "workplace": "stadium village (-66 69 147)",
       "last": {
-        "x": -65,
+        "x": -62,
         "y": 69,
-        "z": 147
+        "z": 148
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.484Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.240Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "brigid house",
+      "assignedBed": {
+        "x": -66,
+        "y": 69,
+        "z": 150
+      }
     },
     "ce20df66-f109-4bd6-b59b-4f8155d4df32": {
       "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32",
@@ -679,17 +769,23 @@
         "y": 69,
         "z": 172
       },
-      "house": "stadium",
+      "house": "conrad house",
       "workplace": "stadium (-43 69 169)",
       "last": {
-        "x": -47,
+        "x": -52,
         "y": 69,
-        "z": 169
+        "z": 179
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.489Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.248Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "conrad house",
+      "assignedBed": {
+        "x": -43,
+        "y": 69,
+        "z": 172
+      }
     },
     "0fbeb255-30d5-4f3a-9fb4-582c77a273a6": {
       "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6",
@@ -704,19 +800,25 @@
       "home": {
         "x": -66,
         "y": 69,
-        "z": 178
+        "z": 164
       },
-      "house": "stadium village",
+      "house": "elsbeth house",
       "workplace": "stadium village (-66 69 161)",
       "last": {
-        "x": -66,
+        "x": -58,
         "y": 69,
-        "z": 160
+        "z": 174
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.492Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.244Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "elsbeth house",
+      "assignedBed": {
+        "x": -66,
+        "y": 69,
+        "z": 164
+      }
     },
     "a4ccd0ac-6467-4612-a22d-43ae68342400": {
       "uuid": "a4ccd0ac-6467-4612-a22d-43ae68342400",
@@ -731,14 +833,14 @@
       "house": "aiden house",
       "workplace": "aiden house (-109 69 151)",
       "last": {
-        "x": -109,
-        "y": 70,
-        "z": 151
+        "x": -110,
+        "y": 69,
+        "z": 137
       },
       "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.486Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.241Z",
+      "checkedBy": "Qwen"
     },
     "f2449365-c759-47c2-8547-9e28e5956db2": {
       "uuid": "f2449365-c759-47c2-8547-9e28e5956db2",
@@ -755,17 +857,23 @@
         "y": 69,
         "z": 184
       },
-      "house": "stadium",
+      "house": "gisela house",
       "workplace": "stadium (-43 69 181)",
       "last": {
-        "x": -44,
-        "y": 69,
-        "z": 181
+        "x": -28,
+        "y": 71,
+        "z": 156
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.495Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.247Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "gisela house",
+      "assignedBed": {
+        "x": -43,
+        "y": 69,
+        "z": 184
+      }
     },
     "a3b38aa1-fa80-4b64-8507-1de208a02940": {
       "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940",
@@ -780,19 +888,25 @@
       "home": {
         "x": -66,
         "y": 69,
-        "z": 164
+        "z": 178
       },
-      "house": "stadium village",
+      "house": "hamond house",
       "workplace": "stadium village (-66 69 175)",
       "last": {
-        "x": -65,
+        "x": -61,
         "y": 69,
-        "z": 175
+        "z": 149
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.493Z",
-      "checkedBy": "Laguna"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T03:57:32.245Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "hamond house",
+      "assignedBed": {
+        "x": -66,
+        "y": 69,
+        "z": 178
+      }
     },
     "d9a66fa1-49f9-4e94-807b-d4abebc51768": {
       "uuid": "d9a66fa1-49f9-4e94-807b-d4abebc51768",
@@ -807,14 +921,14 @@
       "house": "mason market stall",
       "workplace": "mason market stall (-10 69 0)",
       "last": {
-        "x": -11,
+        "x": -10,
         "y": 69,
-        "z": -1
+        "z": 0
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T02:57:18.468Z",
-      "checkedBy": "Laguna"
+      "checkedAt": "2026-09-14T03:57:32.221Z",
+      "checkedBy": "Qwen"
     }
   },
   "checks": [
@@ -1096,6 +1210,42 @@
       "newcomers": 0,
       "jobsRestored": 0,
       "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T03:39:57.611Z",
+      "by": "Gemini",
+      "total": 32,
+      "working": 27,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T03:57:32.248Z",
+      "by": "Qwen",
+      "total": 32,
+      "working": 21,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 6,
       "gone": 0,
       "idle": 0,
       "problems": [

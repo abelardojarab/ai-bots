@@ -454,6 +454,8 @@ const ACTIONS = [
   "ACTION: signposts - refresh street names, street signs and the direction signposts at intersections",
   "ACTION: todo <add X | list | work on | X done | cancel X> - the shared to-do list",
   "ACTION: news [write | give] - Villager News: tell the latest Wolf Ridge Gazette headlines and give the player a copy (write = publish a fresh issue)",
+  "ACTION: recoverbed - reclaim your house bed from squatting villagers and ensure it is reserved for you",
+  "ACTION: recoverbees - repopulate the storehouse apiary beehives with active bees so honey is produced",
   "ACTION: home | guide | stop",
 ];
 

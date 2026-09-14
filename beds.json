@@ -4,6 +4,7 @@
       "x": 4,
       "y": 69,
       "z": 23,
+      "house": "aldric house",
       "owner": {
         "kind": "villager",
         "name": "Aldric",
@@ -14,6 +15,7 @@
       "x": 20,
       "y": 69,
       "z": 23,
+      "house": "bertha house",
       "owner": {
         "kind": "villager",
         "name": "Bertha",
@@ -24,6 +26,7 @@
       "x": 20,
       "y": 69,
       "z": 13,
+      "house": "cedric house",
       "owner": {
         "kind": "villager",
         "name": "Cedric",
@@ -34,6 +37,7 @@
       "x": 28,
       "y": 69,
       "z": 13,
+      "house": "jocelyn house",
       "owner": {
         "kind": "villager",
         "name": "Jocelyn",
@@ -44,6 +48,7 @@
       "x": 4,
       "y": 69,
       "z": 13,
+      "house": "dora house",
       "owner": {
         "kind": "villager",
         "name": "Dora",
@@ -54,6 +59,7 @@
       "x": 12,
       "y": 69,
       "z": 13,
+      "house": "edmund house",
       "owner": {
         "kind": "villager",
         "name": "Edmund",
@@ -64,6 +70,7 @@
       "x": 36,
       "y": 69,
       "z": -4,
+      "house": "freya house",
       "owner": {
         "kind": "villager",
         "name": "Freya",
@@ -74,6 +81,7 @@
       "x": 36,
       "y": 69,
       "z": 13,
+      "house": "godfrey house",
       "owner": {
         "kind": "villager",
         "name": "Godfrey",
@@ -84,6 +92,7 @@
       "x": 20,
       "y": 69,
       "z": -4,
+      "house": "hilda house",
       "owner": {
         "kind": "villager",
         "name": "Hilda",
@@ -94,6 +103,7 @@
       "x": 28,
       "y": 69,
       "z": -4,
+      "house": "ivo house",
       "owner": {
         "kind": "villager",
         "name": "Ivo",
@@ -104,6 +114,7 @@
       "x": 12,
       "y": 69,
       "z": -4,
+      "house": "juliana house",
       "owner": {
         "kind": "villager",
         "name": "Juliana",
@@ -134,6 +145,7 @@
       "x": 4,
       "y": 69,
       "z": -4,
+      "house": "quentin house",
       "owner": {
         "kind": "villager",
         "name": "Quentin",
@@ -144,6 +156,7 @@
       "x": 12,
       "y": 69,
       "z": 23,
+      "house": "rowena house",
       "owner": {
         "kind": "villager",
         "name": "Rowena",
@@ -174,6 +187,7 @@
       "x": -43,
       "y": 69,
       "z": 150,
+      "house": "yvaine house",
       "owner": {
         "kind": "villager",
         "name": "Yvaine",
@@ -184,6 +198,7 @@
       "x": -66,
       "y": 69,
       "z": 150,
+      "house": "brigid house",
       "owner": {
         "kind": "villager",
         "name": "Brigid",
@@ -194,6 +209,7 @@
       "x": -43,
       "y": 69,
       "z": 172,
+      "house": "conrad house",
       "owner": {
         "kind": "villager",
         "name": "Conrad",
@@ -204,16 +220,18 @@
       "x": -66,
       "y": 69,
       "z": 164,
+      "house": "elsbeth house",
       "owner": {
         "kind": "villager",
-        "name": "Hamond",
-        "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940"
+        "name": "Elsbeth",
+        "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6"
       }
     },
     "-43,69,184": {
       "x": -43,
       "y": 69,
       "z": 184,
+      "house": "gisela house",
       "owner": {
         "kind": "villager",
         "name": "Gisela",
@@ -224,10 +242,11 @@
       "x": -66,
       "y": 69,
       "z": 178,
+      "house": "hamond house",
       "owner": {
         "kind": "villager",
-        "name": "Elsbeth",
-        "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6"
+        "name": "Hamond",
+        "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940"
       }
     },
     "-24,70,26": {
@@ -375,18 +394,16 @@
       "owner": {
         "kind": "npc",
         "name": "Laguna"
-      }
+      },
+      "house": "laguna house"
     },
     "37,75,53": {
       "x": 37,
       "y": 75,
       "z": 53,
       "color": "red",
-      "owner": {
-        "kind": "villager",
-        "name": "Bertha",
-        "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37"
-      }
+      "owner": null,
+      "house": "laguna house"
     },
     "-53,69,2": {
       "x": -53,
@@ -403,11 +420,8 @@
       "y": 70,
       "z": 54,
       "color": "lime",
-      "owner": {
-        "kind": "villager",
-        "name": "Godfrey",
-        "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a"
-      }
+      "owner": null,
+      "house": "laguna house"
     },
     "-56,69,17": {
       "x": -56,
