@@ -373,9 +373,8 @@
       "z": 53,
       "color": "red",
       "owner": {
-        "kind": "villager",
-        "name": "Cedric",
-        "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41"
+        "kind": "npc",
+        "name": "Laguna"
       }
     },
     "37,75,53": {
