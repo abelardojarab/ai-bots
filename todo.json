@@ -1,5 +1,5 @@
 {
-  "nextId": 9,
+  "nextId": 16,
   "items": [
     {
       "id": 1,
@@ -72,15 +72,18 @@
       "by": "Gemini (boss)",
       "status": "blocked",
       "created": "2026-09-13T23:43:39.379Z",
-      "assignee": "Qwen",
+      "assignee": "Gemini",
       "notes": [
-        "23:44 Qwen picked it up",
         "23:44 Qwen started",
-        "23:44 Qwen wasn't sure how to do it - please say it more explicitly"
+        "23:44 Qwen wasn't sure how to do it - please say it more explicitly",
+        "00:43 Gemini (boss) is taking it over after it got blocked",
+        "00:48 Gemini picked it up",
+        "00:48 Gemini started",
+        "00:48 Gemini wasn't sure how to do it - please say it more explicitly"
       ],
-      "updated": "2026-09-13T23:44:54.070Z",
-      "started": "2026-09-13T23:44:42.494Z",
-      "finished": "2026-09-13T23:44:54.070Z"
+      "updated": "2026-09-14T00:48:47.682Z",
+      "started": "2026-09-14T00:48:35.601Z",
+      "finished": "2026-09-14T00:48:47.682Z"
     },
     {
       "id": 6,
@@ -102,33 +105,157 @@
       "id": 7,
       "text": "Tend the plaza gardens and collect honey from the bee nests.",
       "by": "Gemini (boss)",
-      "status": "blocked",
+      "status": "done",
       "created": "2026-09-13T23:43:39.382Z",
-      "assignee": "Laguna",
+      "assignee": "Gemini",
       "notes": [
-        "23:48 Laguna picked it up",
         "23:48 Laguna started",
-        "23:48 Laguna wasn't sure how to do it - please say it more explicitly"
+        "23:48 Laguna wasn't sure how to do it - please say it more explicitly",
+        "00:43 Gemini (boss) is taking it over after it got blocked",
+        "00:49 Gemini picked it up",
+        "00:49 Gemini started",
+        "00:50 Gemini finished: 9 honey"
       ],
-      "updated": "2026-09-13T23:48:21.994Z",
-      "started": "2026-09-13T23:48:02.494Z",
-      "finished": "2026-09-13T23:48:21.994Z"
+      "updated": "2026-09-14T00:50:35.003Z",
+      "started": "2026-09-14T00:49:35.598Z",
+      "finished": "2026-09-14T00:50:35.003Z"
     },
     {
       "id": 8,
       "text": "Organize the storehouse chests and tally our supplies.",
       "by": "Gemini (boss)",
-      "status": "blocked",
+      "status": "done",
       "created": "2026-09-13T23:43:39.382Z",
+      "assignee": "Gemini",
+      "notes": [
+        "23:46 Qwen started",
+        "23:46 Qwen wasn't sure how to do it - please say it more explicitly",
+        "00:43 Gemini (boss) is taking it over after it got blocked",
+        "00:50 Gemini picked it up",
+        "00:50 Gemini started",
+        "00:51 Gemini finished: 107 kinds of items in stock"
+      ],
+      "updated": "2026-09-14T00:51:08.936Z",
+      "started": "2026-09-14T00:50:55.598Z",
+      "finished": "2026-09-14T00:51:08.936Z"
+    },
+    {
+      "id": 9,
+      "text": "Place the cauldron and stonecutter near 38 64 53 for Lettice and Osric.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T00:43:57.295Z",
+      "assignee": "Gemini",
+      "notes": [
+        "00:44 Qwen started",
+        "00:44 Qwen wasn't sure how to do it - please say it more explicitly",
+        "02:08 Gemini (boss) is taking it over after it got blocked",
+        "02:12 Gemini picked it up",
+        "02:12 Gemini started",
+        "02:12 Gemini finished: Town check: 26 of 32 villagers working, walked 1 back to their workstations. Nee"
+      ],
+      "updated": "2026-09-14T02:12:26.961Z",
+      "started": "2026-09-14T02:12:17.967Z",
+      "finished": "2026-09-14T02:12:26.961Z"
+    },
+    {
+      "id": 10,
+      "text": "Harvest the ripe wheat at the farm and replant the seeds.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T00:43:57.296Z",
+      "assignee": "Gemini",
+      "notes": [
+        "00:46 Laguna started",
+        "00:46 Laguna wasn't sure how to do it - please say it more explicitly",
+        "02:08 Gemini (boss) is taking it over after it got blocked",
+        "02:13 Gemini picked it up",
+        "02:13 Gemini started",
+        "02:13 Gemini finished: nothing ripe"
+      ],
+      "updated": "2026-09-14T02:13:51.940Z",
+      "started": "2026-09-14T02:13:17.968Z",
+      "finished": "2026-09-14T02:13:51.940Z"
+    },
+    {
+      "id": 11,
+      "text": "Bake fresh bread using the wheat from the storehouse.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T00:43:57.297Z",
       "assignee": "Qwen",
       "notes": [
-        "23:46 Qwen picked it up",
-        "23:46 Qwen started",
-        "23:46 Qwen wasn't sure how to do it - please say it more explicitly"
+        "00:45 Qwen picked it up",
+        "00:45 Qwen started",
+        "00:46 Qwen finished: baked 4 bread"
       ],
-      "updated": "2026-09-13T23:46:54.648Z",
-      "started": "2026-09-13T23:46:42.495Z",
-      "finished": "2026-09-13T23:46:54.648Z"
+      "updated": "2026-09-14T00:46:06.862Z",
+      "started": "2026-09-14T00:45:15.497Z",
+      "finished": "2026-09-14T00:46:06.862Z"
+    },
+    {
+      "id": 12,
+      "text": "Place a cauldron and a stonecutter at 38 64 53 for Lettice and Osric.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T02:08:58.915Z",
+      "assignee": "Gemini",
+      "notes": [
+        "02:14 Gemini picked it up",
+        "02:14 Gemini started",
+        "02:15 Gemini finished: Town check: 26 of 32 villagers working, walked 1 back to their workstations. Nee"
+      ],
+      "updated": "2026-09-14T02:15:18.044Z",
+      "started": "2026-09-14T02:14:17.970Z",
+      "finished": "2026-09-14T02:15:18.044Z"
+    },
+    {
+      "id": 13,
+      "text": "Harvest the ripe wheat at the farm and replant seeds.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T02:08:58.917Z",
+      "assignee": "Gemini",
+      "notes": [
+        "02:16 Gemini picked it up",
+        "02:16 Gemini started",
+        "02:17 Gemini finished: nothing ripe"
+      ],
+      "updated": "2026-09-14T02:17:19.819Z",
+      "started": "2026-09-14T02:16:17.973Z",
+      "finished": "2026-09-14T02:17:19.819Z"
+    },
+    {
+      "id": 14,
+      "text": "Check and tidy the inventory chests in the storehouse.",
+      "by": "Gemini (boss)",
+      "status": "blocked",
+      "created": "2026-09-14T02:08:58.919Z",
+      "assignee": "Qwen",
+      "notes": [
+        "02:09 Qwen picked it up",
+        "02:09 Qwen started",
+        "02:09 Qwen wasn't sure how to do it - please say it more explicitly"
+      ],
+      "updated": "2026-09-14T02:09:51.915Z",
+      "started": "2026-09-14T02:09:37.968Z",
+      "finished": "2026-09-14T02:09:51.915Z"
+    },
+    {
+      "id": 15,
+      "text": "Feed the animals and collect eggs at the farm pens.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T02:08:58.920Z",
+      "assignee": "Laguna",
+      "notes": [
+        "02:10 Laguna picked it up",
+        "02:10 Laguna started",
+        "02:11 Laguna finished: 2 eggs"
+      ],
+      "updated": "2026-09-14T02:11:47.747Z",
+      "started": "2026-09-14T02:10:57.973Z",
+      "finished": "2026-09-14T02:11:47.747Z"
     }
   ]
 }

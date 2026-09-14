@@ -18,14 +18,14 @@
       "house": "gazette lectern",
       "workplace": "gazette lectern (8 69 23)",
       "last": {
-        "x": 8,
-        "y": 70,
+        "x": 7,
+        "y": 69,
         "z": 23
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.351Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.237Z",
+      "checkedBy": "Gemini"
     },
     "70c9b1b8-b46d-45ca-8506-42f6958a4b37": {
       "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37",
@@ -45,14 +45,14 @@
       "house": "laguna house",
       "workplace": "laguna house (36 69 43)",
       "last": {
-        "x": 37,
+        "x": 36,
         "y": 69,
-        "z": 43
+        "z": 42
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.354Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.245Z",
+      "checkedBy": "Gemini"
     },
     "c9f49d40-5284-490c-aac8-6d8c26ea2c41": {
       "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41",
@@ -65,20 +65,20 @@
         "z": 13
       },
       "home": {
-        "x": 20,
-        "y": 69,
-        "z": 13
+        "x": 37,
+        "y": 70,
+        "z": 53
       },
-      "house": "villager quarter",
+      "house": "laguna house",
       "workplace": "villager quarter (24 69 13)",
       "last": {
-        "x": 24,
-        "y": 69,
-        "z": 12
+        "x": 31,
+        "y": 72,
+        "z": 48
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.387Z",
+      "status": "gone",
+      "checkedAt": "2026-09-14T01:57:18.017Z",
       "checkedBy": "Qwen"
     },
     "d75eebc6-6859-4bc1-bb98-17708dc53d54": {
@@ -99,14 +99,14 @@
       "house": "villager quarter",
       "workplace": "villager quarter (32 69 13)",
       "last": {
-        "x": 32,
-        "y": 70,
-        "z": 13
+        "x": 31,
+        "y": 69,
+        "z": 12
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.385Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.261Z",
+      "checkedBy": "Gemini"
     },
     "909f833e-993c-44ff-89a2-8381e32e2f35": {
       "uuid": "909f833e-993c-44ff-89a2-8381e32e2f35",
@@ -126,14 +126,14 @@
       "house": "farmer market stall",
       "workplace": "farmer market stall (8 69 13)",
       "last": {
-        "x": 8,
+        "x": 6,
         "y": 69,
-        "z": 12
+        "z": 10
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.365Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.255Z",
+      "checkedBy": "Gemini"
     },
     "5bdf7e86-80f5-41d0-a946-4ec772833bfa": {
       "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa",
@@ -153,14 +153,14 @@
       "house": "villager quarter",
       "workplace": "villager quarter (16 69 13)",
       "last": {
-        "x": 16,
+        "x": 14,
         "y": 69,
-        "z": 12
+        "z": 7
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.364Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.254Z",
+      "checkedBy": "Gemini"
     },
     "ba6af62d-f2dd-4104-b43d-779424c35fba": {
       "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba",
@@ -180,14 +180,14 @@
       "house": "northeast beacon",
       "workplace": "northeast beacon (40 69 -4)",
       "last": {
-        "x": 40,
+        "x": 38,
         "y": 69,
-        "z": -3
+        "z": 0
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.367Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.257Z",
+      "checkedBy": "Gemini"
     },
     "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a": {
       "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a",
@@ -200,11 +200,11 @@
         "z": 13
       },
       "home": {
-        "x": 36,
-        "y": 69,
-        "z": 13
+        "x": 38,
+        "y": 70,
+        "z": 54
       },
-      "house": "science tower",
+      "house": "laguna house",
       "workplace": "east gate (40 69 13)",
       "last": {
         "x": 40,
@@ -213,8 +213,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.370Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.259Z",
+      "checkedBy": "Gemini"
     },
     "8940ea9e-d6c2-471f-a735-f423c1f77488": {
       "uuid": "8940ea9e-d6c2-471f-a735-f423c1f77488",
@@ -236,12 +236,12 @@
       "last": {
         "x": 24,
         "y": 70,
-        "z": -3
+        "z": -4
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.388Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.262Z",
+      "checkedBy": "Gemini"
     },
     "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5": {
       "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5",
@@ -261,14 +261,14 @@
       "house": "villager quarter",
       "workplace": "northeast beacon (32 69 -4)",
       "last": {
-        "x": 32,
+        "x": 31,
         "y": 69,
-        "z": -3
+        "z": -4
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.389Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.263Z",
+      "checkedBy": "Gemini"
     },
     "13468115-b20f-4850-875f-846954dc0de4": {
       "uuid": "13468115-b20f-4850-875f-846954dc0de4",
@@ -288,14 +288,14 @@
       "house": "villager quarter",
       "workplace": "villager quarter (16 69 -4)",
       "last": {
-        "x": 16,
+        "x": 15,
         "y": 69,
-        "z": -3
+        "z": -1
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.360Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.251Z",
+      "checkedBy": "Gemini"
     },
     "b36b6d96-13c7-4585-892c-10ed80bd0712": {
       "uuid": "b36b6d96-13c7-4585-892c-10ed80bd0712",
@@ -310,14 +310,14 @@
       "house": "west gate",
       "workplace": "west gate (-138 69 164)",
       "last": {
-        "x": -138,
+        "x": -117,
         "y": 69,
-        "z": 163
+        "z": 170
       },
       "level": 3,
-      "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.409Z",
-      "checkedBy": "Qwen"
+      "status": "brought back to work",
+      "checkedAt": "2026-09-14T02:14:21.268Z",
+      "checkedBy": "Gemini"
     },
     "333f9bd7-2e2a-4c86-b142-046fec945b53": {
       "uuid": "333f9bd7-2e2a-4c86-b142-046fec945b53",
@@ -327,14 +327,14 @@
       "house": "aiden house",
       "workplace": null,
       "last": {
-        "x": -116,
-        "y": 71,
-        "z": 167
+        "x": -117,
+        "y": 70,
+        "z": 171
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-13T23:56:57.356Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.247Z",
+      "checkedBy": "Gemini"
     },
     "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c": {
       "uuid": "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c",
@@ -355,13 +355,13 @@
       "workplace": "fletcher market stall (-40 69 37)",
       "last": {
         "x": -40,
-        "y": 70,
-        "z": 37
+        "y": 69,
+        "z": 38
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.357Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.248Z",
+      "checkedBy": "Gemini"
     },
     "cff49e1c-408c-4294-b73a-cc525d2a75cd": {
       "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd",
@@ -387,8 +387,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.359Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.250Z",
+      "checkedBy": "Gemini"
     },
     "406f78be-aa08-4dd1-adde-d0c69d6b514a": {
       "uuid": "406f78be-aa08-4dd1-adde-d0c69d6b514a",
@@ -404,8 +404,8 @@
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-13T23:56:57.383Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.260Z",
+      "checkedBy": "Gemini"
     },
     "d8682a0d-c68f-4bf3-a327-28a1a829b49a": {
       "uuid": "d8682a0d-c68f-4bf3-a327-28a1a829b49a",
@@ -421,8 +421,8 @@
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-13T23:56:57.403Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.301Z",
+      "checkedBy": "Gemini"
     },
     "f8c33ac2-11fd-4f70-968e-296398fdf6b3": {
       "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3",
@@ -442,14 +442,14 @@
       "house": "mason market stall",
       "workplace": "mason market stall (8 69 -4)",
       "last": {
-        "x": 7,
+        "x": 6,
         "y": 69,
         "z": -3
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.362Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.252Z",
+      "checkedBy": "Gemini"
     },
     "16d67bc6-6189-4040-bcc6-b9ce4c2fd071": {
       "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071",
@@ -469,14 +469,14 @@
       "house": "gazette lectern",
       "workplace": "plaza (16 69 23)",
       "last": {
-        "x": 16,
+        "x": 15,
         "y": 69,
-        "z": 22
+        "z": 23
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.353Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.243Z",
+      "checkedBy": "Gemini"
     },
     "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2": {
       "uuid": "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2",
@@ -491,14 +491,14 @@
       "house": "west gate",
       "workplace": "west gate (-122 69 146)",
       "last": {
-        "x": -122,
+        "x": -120,
         "y": 69,
-        "z": 147
+        "z": 145
       },
       "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.404Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.310Z",
+      "checkedBy": "Gemini"
     },
     "7784cae7-5137-454f-853d-0ae20946f196": {
       "uuid": "7784cae7-5137-454f-853d-0ae20946f196",
@@ -519,13 +519,13 @@
       "workplace": "farmer market stall (-4 69 15)",
       "last": {
         "x": -4,
-        "y": 70,
-        "z": 15
+        "y": 69,
+        "z": 14
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.393Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.297Z",
+      "checkedBy": "Gemini"
     },
     "8abf91e9-40ba-4ed3-866b-b85e7065984d": {
       "uuid": "8abf91e9-40ba-4ed3-866b-b85e7065984d",
@@ -546,8 +546,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.397Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.270Z",
+      "checkedBy": "Gemini"
     },
     "209bb22b-94a8-4847-a065-3d10e572faab": {
       "uuid": "209bb22b-94a8-4847-a065-3d10e572faab",
@@ -555,43 +555,43 @@
       "profession": "fisherman",
       "joined": "2026-09-13T17:44:26.710Z",
       "jobSite": {
-        "x": -28,
+        "x": -24,
         "y": 69,
-        "z": 37
+        "z": 15
       },
       "home": {
-        "x": -27,
-        "y": 75,
-        "z": 47
-      },
-      "house": "qwen house",
-      "workplace": "qwen house (-28 69 37)",
-      "last": {
-        "x": -28,
+        "x": -23,
         "y": 70,
-        "z": 37
+        "z": 25
+      },
+      "house": "gemini house",
+      "workplace": "gemini house (-24 69 15)",
+      "last": {
+        "x": -26,
+        "y": 68,
+        "z": 15
       },
       "level": 1,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.391Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.264Z",
+      "checkedBy": "Gemini"
     },
     "303c9811-0b21-4fef-841e-f1e1d8678b66": {
       "uuid": "303c9811-0b21-4fef-841e-f1e1d8678b66",
       "name": "Wystan",
       "profession": "fletcher",
       "joined": "2026-09-13T17:44:26.711Z",
-      "house": "aiden house",
+      "house": "west gate",
       "workplace": null,
       "last": {
-        "x": -103,
+        "x": -132,
         "y": 88,
-        "z": 170
+        "z": 158
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-13T23:56:57.402Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.312Z",
+      "checkedBy": "Gemini"
     },
     "10f3c037-2e71-4abf-bdac-6bdf587ba286": {
       "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286",
@@ -611,31 +611,31 @@
       "house": "stadium village",
       "workplace": "stadium village (-43 69 147)",
       "last": {
-        "x": -44,
+        "x": -47,
         "y": 69,
-        "z": 147
+        "z": 148
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.399Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.304Z",
+      "checkedBy": "Gemini"
     },
     "c0ef5263-523f-474c-8a5b-323bdbbd8c05": {
       "uuid": "c0ef5263-523f-474c-8a5b-323bdbbd8c05",
       "name": "Alaric",
       "profession": "librarian",
       "joined": "2026-09-13T17:44:26.713Z",
-      "house": "aiden house front",
+      "house": "west gate",
       "workplace": null,
       "last": {
-        "x": -112,
-        "y": 94,
-        "z": 136
+        "x": -117,
+        "y": 95,
+        "z": 149
       },
       "level": 3,
       "status": "no workstation",
-      "checkedAt": "2026-09-13T23:56:57.405Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.302Z",
+      "checkedBy": "Gemini"
     },
     "226d3181-c329-4ad3-9410-cd81d0be57e4": {
       "uuid": "226d3181-c329-4ad3-9410-cd81d0be57e4",
@@ -661,8 +661,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.401Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.306Z",
+      "checkedBy": "Gemini"
     },
     "ce20df66-f109-4bd6-b59b-4f8155d4df32": {
       "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32",
@@ -688,8 +688,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.407Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.314Z",
+      "checkedBy": "Gemini"
     },
     "0fbeb255-30d5-4f3a-9fb4-582c77a273a6": {
       "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6",
@@ -715,8 +715,8 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.398Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.315Z",
+      "checkedBy": "Gemini"
     },
     "a4ccd0ac-6467-4612-a22d-43ae68342400": {
       "uuid": "a4ccd0ac-6467-4612-a22d-43ae68342400",
@@ -731,14 +731,14 @@
       "house": "aiden house",
       "workplace": "aiden house (-109 69 151)",
       "last": {
-        "x": -109,
-        "y": 70,
+        "x": -108,
+        "y": 69,
         "z": 151
       },
       "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.408Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.308Z",
+      "checkedBy": "Gemini"
     },
     "f2449365-c759-47c2-8547-9e28e5956db2": {
       "uuid": "f2449365-c759-47c2-8547-9e28e5956db2",
@@ -758,14 +758,14 @@
       "house": "stadium",
       "workplace": "stadium (-43 69 181)",
       "last": {
-        "x": -43,
+        "x": -44,
         "y": 69,
-        "z": 180
+        "z": 181
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.410Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.318Z",
+      "checkedBy": "Gemini"
     },
     "a3b38aa1-fa80-4b64-8507-1de208a02940": {
       "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940",
@@ -785,14 +785,14 @@
       "house": "stadium village",
       "workplace": "stadium village (-66 69 175)",
       "last": {
-        "x": -65,
+        "x": -62,
         "y": 69,
-        "z": 175
+        "z": 173
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.412Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.317Z",
+      "checkedBy": "Gemini"
     },
     "d9a66fa1-49f9-4e94-807b-d4abebc51768": {
       "uuid": "d9a66fa1-49f9-4e94-807b-d4abebc51768",
@@ -807,14 +807,14 @@
       "house": "mason market stall",
       "workplace": "mason market stall (-10 69 0)",
       "last": {
-        "x": -9,
+        "x": -11,
         "y": 69,
         "z": 0
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-13T23:56:57.395Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-14T02:14:21.300Z",
+      "checkedBy": "Gemini"
     }
   },
   "checks": [
@@ -996,6 +996,78 @@
         "Wystan the fletcher has no workstation",
         "Petra the armorer has no workstation",
         "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T00:57:15.670Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T01:57:18.054Z",
+      "by": "Qwen",
+      "total": 33,
+      "working": 18,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 10,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation",
+        "Wystan the fletcher has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T02:12:25.369Z",
+      "by": "Gemini",
+      "total": 32,
+      "working": 26,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 1,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation",
+        "Wystan the fletcher has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-14T02:14:21.318Z",
+      "by": "Gemini",
+      "total": 32,
+      "working": 26,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation",
+        "Wystan the fletcher has no workstation"
       ]
     }
   ]

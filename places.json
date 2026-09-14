@@ -1421,8 +1421,8 @@
   "qwen's house  gemini's home": {
     "x": -38,
     "y": 71,
-    "z": 93,
-    "desc": "sign: ↓ Qwen's House / ↓ Gemini's Home / ↓ Farm / ↓ Baker St Stn",
+    "z": 62,
+    "desc": "sign: ↙ Qwen's House / ↙ Gemini's Home / ↙ Farm / ↙ Baker St Stn",
     "source": "sign"
   },
   "stadium  aiden's house": {
@@ -1435,8 +1435,8 @@
   "castle  plaza": {
     "x": -37,
     "y": 71,
-    "z": 94,
-    "desc": "sign: → Castle / → Plaza / → Abe's House / ↓ Water Park",
+    "z": 63,
+    "desc": "sign: ↘ Castle / ↘ Plaza / ↘ Abe's House / ↘ Science Tower",
     "source": "sign"
   },
   "laguna's home  titanic": {
@@ -1482,21 +1482,21 @@
     "source": "sign"
   },
   "plaza  science tower": {
-    "x": 19,
+    "x": 29,
     "y": 71,
     "z": 2,
     "desc": "sign: → Plaza / → Science Tower / → Gemini's Home / → Qwen's House",
     "source": "sign"
   },
   "storehouse  stadium": {
-    "x": -39,
+    "x": 28,
     "y": 71,
-    "z": 94,
-    "desc": "sign: → Storehouse / → Stadium / → Aiden's House / → Victoria Stn",
+    "z": 3,
+    "desc": "sign: ↓ Storehouse / ↓ Stadium / ↓ Aiden's House / ↓ Victoria Stn",
     "source": "sign"
   },
   "baker st stn  castle": {
-    "x": 20,
+    "x": 30,
     "y": 71,
     "z": 3,
     "desc": "sign: ↑ Baker St Stn / ↑ Castle / ↑ Laguna's Home / ↑ Farm",
@@ -1633,7 +1633,7 @@
     "source": "sign"
   },
   "titanic  abe's house": {
-    "x": 19,
+    "x": 29,
     "y": 71,
     "z": 4,
     "desc": "sign: ← Titanic / ← Abe's House / ← Aquarium / ← Water Park",

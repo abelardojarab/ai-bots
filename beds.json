@@ -245,7 +245,10 @@
       "y": 70,
       "z": 26,
       "color": "purple",
-      "owner": null
+      "owner": {
+        "kind": "npc",
+        "name": "Qwen"
+      }
     },
     "-23,75,25": {
       "x": -23,
@@ -285,8 +288,9 @@
       "z": 32,
       "color": "white",
       "owner": {
-        "kind": "npc",
-        "name": "Qwen"
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
       }
     },
     "-44,69,19": {
@@ -361,8 +365,9 @@
       "z": 53,
       "color": "red",
       "owner": {
-        "kind": "other",
-        "name": "someone"
+        "kind": "villager",
+        "name": "Cedric",
+        "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41"
       }
     },
     "37,75,53": {
@@ -392,9 +397,24 @@
       "z": 54,
       "color": "lime",
       "owner": {
-        "kind": "npc",
-        "name": "Laguna"
+        "kind": "villager",
+        "name": "Godfrey",
+        "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a"
       }
+    },
+    "-56,69,17": {
+      "x": -56,
+      "y": 69,
+      "z": 17,
+      "color": "yellow",
+      "owner": null
+    },
+    "-51,69,10": {
+      "x": -51,
+      "y": 69,
+      "z": 10,
+      "color": "yellow",
+      "owner": null
     }
   },
   "events": []

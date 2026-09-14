@@ -1,7 +1,7 @@
 {
   "items": {
     "bread": {
-      "count": 61,
+      "count": 65,
       "where": "Food"
     },
     "cooked_beef": {
@@ -16,10 +16,6 @@
       "count": 32,
       "where": "Food"
     },
-    "cookie": {
-      "count": 2,
-      "where": "Food"
-    },
     "pumpkin_pie": {
       "count": 16,
       "where": "Food"
@@ -29,15 +25,15 @@
       "where": "Food"
     },
     "carrot": {
-      "count": 32,
+      "count": 28,
       "where": "Food"
     },
     "wheat": {
-      "count": 80,
+      "count": 50,
       "where": "Crops & Seeds"
     },
     "wheat_seeds": {
-      "count": 64,
+      "count": 63,
       "where": "Crops & Seeds"
     },
     "potato": {
@@ -73,7 +69,7 @@
       "where": "Honey & Milk"
     },
     "milk_bucket": {
-      "count": 10,
+      "count": 14,
       "where": "Honey & Milk"
     },
     "honeycomb": {
@@ -81,7 +77,7 @@
       "where": "Honey & Milk"
     },
     "white_wool": {
-      "count": 77,
+      "count": 85,
       "where": "Animal Goods"
     },
     "leather": {
@@ -430,5 +426,5 @@
     }
   },
   "special": [],
-  "updated": "2026-09-14T00:37:16.065Z"
+  "updated": "2026-09-14T02:34:00.961Z"
 }
