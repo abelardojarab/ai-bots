@@ -28,3 +28,33 @@ test("Skills - indexing and keyword relevance lookup", () => {
   assert.ok(summary.includes("titanic ship"));
   assert.ok(summary.includes("freeform design"));
 });
+
+test("Skills - enforces 4-hour rate limit on boss autonomous writes", () => {
+  const skills = new Skills({ "test-skill": "basic note" }, {}, "mock");
+
+  // Initial state: boss has not written yet -> allowed
+  assert.equal(skills.canBossWriteSkill(), true);
+
+  // Boss writes a skill
+  skills.recordBossWrite();
+
+  // Immediately after: cooldown is active -> NOT allowed
+  assert.equal(skills.canBossWriteSkill(), false);
+
+  // Simulate 4.5 hours passing
+  const idx = skills.index();
+  idx.lastBossWriteAt = new Date(Date.now() - 4.5 * 3600000).toISOString();
+  assert.equal(skills.canBossWriteSkill(), true);
+});
+
+test("Skills - curates summary to MAX_ACTIVE_PROMPT_SKILLS", () => {
+  const builtins = {};
+  for (let i = 1; i <= 15; i++) {
+    builtins[`skill-${i}`] = `Description note for skill number ${i}`;
+  }
+  const skills = new Skills(builtins, {}, "mock");
+
+  const summary = skills.summary(8);
+  const entries = summary.split(" | ");
+  assert.ok(entries.length <= 8, `summary should contain at most 8 active skills, got ${entries.length}`);
+});

@@ -127,3 +127,42 @@ test("Todo.sweepBlocked - expires deadlocked tasks and prevents infinite blocked
   assert.equal(todo.get(t2.id).status, "abandoned", "task 2 must be abandoned after 2h timeout");
   assert.equal(todo.get(t3.id).status, "open", "task 3 must be reopened for auto-retry");
 });
+
+test("Todo.nextFor - applies role suitability bidding", () => {
+  const todo = new Todo("mock");
+  todo.data = { nextId: 1, items: [] };
+
+  const tFarm = todo.add("harvest ripe wheat and feed animals", "DaddyAbe79");
+  const tCraft = todo.add("bake bread and craft items in workshop", "DaddyAbe79");
+
+  // Laguna should win the farming task due to role match
+  const lagunaTask = todo.nextFor("Laguna");
+  assert.equal(lagunaTask.id, tFarm.id);
+
+  // Qwen should win the crafting task due to role match
+  const qwenTask = todo.nextFor("Qwen");
+  assert.equal(qwenTask.id, tCraft.id);
+});
+
+test("Todo.nextFor - applies proximity bidding to closest bot", () => {
+  const todo = new Todo("mock");
+  todo.data = { nextId: 1, items: [] };
+
+  // Task located near stadium (z=160)
+  const tStadium = todo.add("walk around the stadium field", "DaddyAbe79");
+  // Task located near north gate (z=-8)
+  const tNorth = todo.add("inspect north gate entrance", "DaddyAbe79");
+
+  const places = {
+    stadium: { x: 0, z: 160 },
+    "north gate": { x: -36, z: -8 },
+  };
+
+  // Bot A is at z=155 (near stadium)
+  const botANext = todo.nextFor("Laguna", { pos: { x: 0, z: 155 }, allPlaces: places });
+  assert.equal(botANext.id, tStadium.id, "Bot near stadium should bid higher on stadium task");
+
+  // Bot B is at z=-5 (near north gate)
+  const botBNext = todo.nextFor("Qwen", { pos: { x: -30, z: -5 }, allPlaces: places });
+  assert.equal(botBNext.id, tNorth.id, "Bot near north gate should bid higher on north gate task");
+});

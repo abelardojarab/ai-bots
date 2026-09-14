@@ -4,6 +4,9 @@ const fs = require("fs");
 const path = require("path");
 const mineflayer = require("mineflayer");
 const { pathfinder, Movements, goals } = require("mineflayer-pathfinder");
+let pvpPlugin = null, collectBlockPlugin = null;
+try { pvpPlugin = require("mineflayer-pvp").plugin; } catch (e) { log("main", "mineflayer-pvp unavailable:", e.message); }
+try { collectBlockPlugin = require("mineflayer-collectblock").plugin; } catch (e) { log("main", "mineflayer-collectblock unavailable:", e.message); }
 const { Vec3 } = require("vec3");
 
 const core = require("./lib/core");
@@ -79,6 +82,8 @@ class AiBot {
     });
     this.bot = bot;
     bot.loadPlugin(pathfinder);
+    if (pvpPlugin) { try { bot.loadPlugin(pvpPlugin); } catch (e) { log(this.name, "pvp load failed:", e.message); } }
+    if (collectBlockPlugin) { try { bot.loadPlugin(collectBlockPlugin); } catch (e) { log(this.name, "collectblock load failed:", e.message); } }
     bot.once("spawn", () => this.onSpawn().catch((e) => log(this.name, "spawn setup failed:", e.message)));
     bot.on("chat", (username, message) => this.onChat(username, message));
     bot.on("kicked", (reason) => log(this.name, "kicked:", JSON.stringify(reason)));
@@ -263,6 +268,19 @@ class AiBot {
     try { this.ctx?.works?.recordJob(this, this.job); } catch (e) { log(this.name, "project record failed:", e.message); }
     try { fs.writeFileSync(path.join(UNDO_DIR, `undo_${this.name}.json`), JSON.stringify(this.job)); } catch {}
     this.job = null;
+  }
+
+  async attackTarget(targetEntity) {
+    if (!this.bot?.pvp || !targetEntity) return false;
+    await rcon(`item replace entity ${this.name} weapon.mainhand with minecraft:iron_sword`);
+    this.bot.pvp.attack(targetEntity);
+    return true;
+  }
+
+  stopAttack() {
+    if (this.bot?.pvp) {
+      try { this.bot.pvp.stop(); } catch {}
+    }
   }
 
   async undoLast() {
@@ -476,6 +494,15 @@ const townContext = new TownContext({
   tools,
 });
 
+const { Reflections } = require("./lib/reflections");
+const reflections = new Reflections();
+townContext.register("reflections", reflections);
+
+const { Milestones } = require("./lib/milestones");
+const milestones = new Milestones();
+townContext.register("milestones", milestones);
+
+townContext.register("skills", skills);
 townContext.register("carts", new Carts(townContext));
 townContext.register("works", new CityWorks(townContext));
 townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((v) => typeof v === "string")));
@@ -534,12 +561,20 @@ setInterval(async () => {
     if (!busyBuilding(hero)) {
       await rcon(`execute at ${player} run tp ${hero.name} ~1.5 ~ ~1.5`);
       await rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:iron_sword`);
-      for (let i = 0; i < 3; i++) {
-        hero.bot.swingArm();
-        await rcon(`execute at ${player} as @e[type=${found[0]},distance=..14,sort=nearest,limit=1] at @s run particle minecraft:sweep_attack ~ ~1 ~ 0.3 0.3 0.3 0 1`);
-        await sleep(250);
+      const hostile = hero.bot.nearestEntity ? hero.bot.nearestEntity((e) => e.type === "mob" && (e.name?.includes("zombie") || e.name?.includes("skeleton") || e.name?.includes("spider") || e.name?.includes("creeper"))) : null;
+      if (hostile && hero.bot?.pvp) {
+        hero.attackTarget(hostile);
+      } else {
+        for (let i = 0; i < 3; i++) {
+          hero.bot.swingArm();
+          await rcon(`execute at ${player} as @e[type=${found[0]},distance=..14,sort=nearest,limit=1] at @s run particle minecraft:sweep_attack ~ ~1 ~ 0.3 0.3 0.3 0 1`);
+          await sleep(250);
+        }
       }
-      setTimeout(() => rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:air`).catch(() => {}), 4000);
+      setTimeout(() => {
+        hero.stopAttack();
+        rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:air`).catch(() => {});
+      }, 4000);
     }
     for (const g of found) log("guard", "kill", g, (await rcon(`execute at ${player} run kill @e[type=${g},distance=..14]`)) ?? "(no reply)");
     await rcon(`execute at ${player} run playsound minecraft:entity.player.attack.sweep player @a ~ ~ ~ 1 1`);
