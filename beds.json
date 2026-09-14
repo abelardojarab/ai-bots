@@ -266,7 +266,11 @@
       "y": 69,
       "z": 23,
       "color": "purple",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
     },
     "-15,70,7": {
       "x": -15,
@@ -350,7 +354,11 @@
       "y": 76,
       "z": 43,
       "color": "green",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
     },
     "-18,73,53": {
       "x": -18,

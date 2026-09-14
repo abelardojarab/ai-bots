@@ -1,5 +1,5 @@
 {
-  "nextId": 16,
+  "nextId": 22,
   "items": [
     {
       "id": 1,
@@ -70,21 +70,22 @@
       "id": 5,
       "text": "Place a cauldron and a stonecutter near 38 53 for Lettice and Osric.",
       "by": "Gemini (boss)",
-      "status": "open",
+      "status": "done",
       "created": "2026-09-13T23:43:39.379Z",
       "assignee": "Gemini",
       "notes": [
-        "23:44 Qwen started",
-        "23:44 Qwen wasn't sure how to do it - please say it more explicitly",
         "00:43 Gemini (boss) is taking it over after it got blocked",
         "00:48 Gemini picked it up",
         "00:48 Gemini started",
         "00:48 Gemini wasn't sure how to do it - please say it more explicitly",
-        "02:43 auto-retrying (attempt 1/3)"
+        "02:43 auto-retrying (attempt 1/3)",
+        "02:45 Gemini picked it up",
+        "02:45 Gemini started",
+        "02:46 Gemini finished: Town check: 25 of 32 villagers working, walked 2 back to their workstations, gav"
       ],
-      "updated": "2026-09-14T02:43:25.841Z",
-      "started": "2026-09-14T00:48:35.601Z",
-      "finished": "2026-09-14T00:48:47.682Z",
+      "updated": "2026-09-14T02:46:46.902Z",
+      "started": "2026-09-14T02:45:47.601Z",
+      "finished": "2026-09-14T02:46:46.901Z",
       "blockedAt": null
     },
     {
@@ -231,19 +232,24 @@
       "id": 14,
       "text": "Check and tidy the inventory chests in the storehouse.",
       "by": "Gemini (boss)",
-      "status": "open",
+      "status": "done",
       "created": "2026-09-14T02:08:58.919Z",
-      "assignee": "Qwen",
+      "assignee": "Gemini",
       "notes": [
-        "02:09 Qwen picked it up",
-        "02:09 Qwen started",
-        "02:09 Qwen wasn't sure how to do it - please say it more explicitly",
-        "02:43 auto-retrying (attempt 1/3)"
+        "02:43 auto-retrying (attempt 1/3)",
+        "02:44 Qwen picked it up",
+        "02:44 Qwen started",
+        "02:45 Qwen wasn't sure how to do it - please say it more explicitly",
+        "02:57 Gemini (boss) is taking it over after it got blocked",
+        "03:02 Gemini picked it up",
+        "03:02 Gemini started",
+        "03:02 Gemini finished: 106 kinds of items in stock"
       ],
-      "updated": "2026-09-14T02:43:25.842Z",
-      "started": "2026-09-14T02:09:37.968Z",
-      "finished": "2026-09-14T02:09:51.915Z",
-      "blockedAt": null
+      "updated": "2026-09-14T03:02:27.015Z",
+      "started": "2026-09-14T03:02:18.411Z",
+      "finished": "2026-09-14T03:02:27.015Z",
+      "blockedAt": null,
+      "retries": 1
     },
     {
       "id": 15,
@@ -260,6 +266,104 @@
       "updated": "2026-09-14T02:11:47.747Z",
       "started": "2026-09-14T02:10:57.973Z",
       "finished": "2026-09-14T02:11:47.747Z"
+    },
+    {
+      "id": 16,
+      "text": "Sort and organize the items in the storehouse chests.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T02:57:17.701Z",
+      "assignee": "Qwen",
+      "dependsOn": [],
+      "retries": 0,
+      "blockedAt": null,
+      "notes": [
+        "02:58 Qwen picked it up",
+        "02:58 Qwen started",
+        "02:59 Qwen finished: 106 kinds of items in stock"
+      ],
+      "updated": "2026-09-14T02:59:24.544Z",
+      "started": "2026-09-14T02:58:38.414Z",
+      "finished": "2026-09-14T02:59:24.544Z"
+    },
+    {
+      "id": 17,
+      "text": "Check on Lettice the leatherworker and make sure her cauldron workstation is accessible.",
+      "by": "Gemini (boss)",
+      "status": "open",
+      "created": "2026-09-14T02:57:17.702Z",
+      "assignee": "Gemini",
+      "dependsOn": [],
+      "retries": 2,
+      "blockedAt": null,
+      "notes": [
+        "03:01 Laguna picked it up",
+        "03:01 Laguna started",
+        "03:02 Laguna wasn't sure how to do it - please say it more explicitly",
+        "03:23 auto-retrying (attempt 2/3)",
+        "03:23 Laguna picked it up",
+        "03:23 Laguna started",
+        "03:23 Laguna wasn't sure how to do it - please say it more explicitly",
+        "03:36 Gemini (boss) is taking it over after it got blocked"
+      ],
+      "updated": "2026-09-14T03:36:11.541Z",
+      "started": "2026-09-14T03:23:32.136Z",
+      "finished": "2026-09-14T03:23:47.045Z"
+    },
+    {
+      "id": 18,
+      "text": "Check the bakery chests and restock fresh bread.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-14T02:57:17.705Z",
+      "assignee": "Qwen",
+      "dependsOn": [],
+      "retries": 0,
+      "blockedAt": null,
+      "notes": [
+        "02:59 Qwen picked it up",
+        "02:59 Qwen started",
+        "03:00 Qwen finished: 106 kinds of items in stock"
+      ],
+      "updated": "2026-09-14T03:00:53.196Z",
+      "started": "2026-09-14T02:59:58.413Z",
+      "finished": "2026-09-14T03:00:53.195Z"
+    },
+    {
+      "id": 19,
+      "text": "Clear access to and place a cauldron workstation for Lettice the leatherworker at her workshop.",
+      "by": "Gemini (boss)",
+      "status": "open",
+      "created": "2026-09-14T03:36:11.540Z",
+      "assignee": "Qwen",
+      "dependsOn": [],
+      "retries": 0,
+      "blockedAt": null,
+      "notes": []
+    },
+    {
+      "id": 20,
+      "text": "Write Gazette edition #9 covering today's horse taming, honey harvests, and town chores.",
+      "by": "Gemini (boss)",
+      "status": "open",
+      "created": "2026-09-14T03:36:11.541Z",
+      "assignee": "Qwen",
+      "dependsOn": [],
+      "retries": 0,
+      "blockedAt": null,
+      "notes": []
+    },
+    {
+      "id": 21,
+      "text": "Collect eggs from the chicken coop at -57 2 before heading in for the night.",
+      "by": "Gemini (boss)",
+      "status": "open",
+      "created": "2026-09-14T03:36:11.541Z",
+      "assignee": "Laguna",
+      "dependsOn": [],
+      "retries": 0,
+      "blockedAt": null,
+      "notes": []
     }
   ]
 }

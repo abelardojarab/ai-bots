@@ -1,15 +1,15 @@
 {
   "schedule": {
-    "villagerCheck": 1789351037960,
-    "mayorReport": 1789351717970,
-    "garden": 1789353217983,
-    "animals": 1789353237984,
-    "inventory": 1789352917978,
-    "friend:Laguna:Qwen": 1789351717974,
-    "auto:Qwen": 1789352857982,
-    "auto:Laguna": 1789351757965,
+    "villagerCheck": 1789354638407,
+    "mayorReport": 1789356952136,
+    "garden": 1789356852135,
+    "animals": 1789356872134,
+    "inventory": 1789356572134,
+    "friend:Laguna:Qwen": 1789355332127,
+    "auto:Qwen": 1789356472133,
+    "auto:Laguna": 1789355372129,
     "auto:Gemini": 1789322242675,
-    "pets": 1789352917977,
+    "pets": 1789356572133,
     "remap:last": "Laguna",
     "remap": 1789334391668,
     "lastStock": {
@@ -18,53 +18,54 @@
       "iron_ingot": 65,
       "gold_ingot": 32,
       "bread": 65,
-      "wheat": 56,
+      "wheat": 38,
       "honey_bottle": 32,
-      "milk_bucket": 13,
+      "milk_bucket": 14,
       "oak_log": 129,
       "bricks": 128,
       "redstone": 65
     },
-    "villagerCheck:last": "Qwen",
-    "maintenance:last": "Laguna",
-    "maintenance": 1789351037964,
+    "villagerCheck:last": "Laguna",
+    "maintenance:last": "Qwen",
+    "maintenance": 1789354638410,
     "makelabels": 1789321850658,
     "friend:Laguna:Qwen:bturn": true,
-    "kind:Laguna->Qwen": 11,
-    "kind:Qwen->Laguna": 13,
-    "animalCensus": 1789351697965,
-    "bedSync": 1789352917981,
+    "kind:Laguna->Qwen": 13,
+    "kind:Qwen->Laguna": 15,
+    "animalCensus": 1789355312132,
+    "bedSync": 1789356572135,
     "carts": 1789353417987,
     "carts:last": "Qwen",
-    "todoPick": 1789353397977,
-    "news": 1789351737965,
-    "gazetteLectern": 1789353417982,
-    "gazetteSign": 1789353077980,
+    "todoPick": 1789356932137,
+    "news": 1789356972138,
+    "gazetteLectern": 1789356972137,
+    "gazetteSign": 1789356832135,
     "advice": 1789323375587,
     "lastSocial": 1789341977793,
-    "review": 1789351717972
+    "review": 1789356952139,
+    "todoSweep": 1789356852171
   },
   "snapshot": {
     "npcs": {
       "Qwen": {
-        "x": -22.5,
-        "y": 70.5625,
-        "z": 26.5,
-        "yaw": -90,
+        "x": -52.5,
+        "y": 68.9375,
+        "z": 123.5,
+        "yaw": 45,
         "pitch": 0,
         "busy": null,
         "queued": 0,
-        "at": 1789353417817
+        "at": 1789356988715
       },
       "Laguna": {
         "x": -60.5,
-        "y": 69,
+        "y": 68.9375,
         "z": 3.5,
-        "yaw": 90,
+        "yaw": 89.99999,
         "pitch": 0,
         "busy": null,
         "queued": 0,
-        "at": 1789353417817
+        "at": 1789356988715
       },
       "Gemini": {
         "x": -24.5,
@@ -74,10 +75,19 @@
         "pitch": 0,
         "busy": null,
         "queued": 0,
-        "at": 1789353417817
+        "at": 1789356988715
       }
     },
-    "players": {}
+    "players": {
+      "Tester": {
+        "x": 13.5,
+        "y": 69,
+        "z": 22.5,
+        "yaw": -180,
+        "pitch": 0,
+        "at": 1789356988715
+      }
+    }
   },
-  "savedAt": "2026-09-14T02:36:58.114Z"
+  "savedAt": "2026-09-14T03:36:32.133Z"
 }

@@ -29,7 +29,7 @@
       "where": "Food"
     },
     "wheat": {
-      "count": 50,
+      "count": 38,
       "where": "Crops & Seeds"
     },
     "wheat_seeds": {
@@ -77,7 +77,7 @@
       "where": "Honey & Milk"
     },
     "white_wool": {
-      "count": 85,
+      "count": 89,
       "where": "Animal Goods"
     },
     "leather": {
@@ -426,5 +426,5 @@
     }
   },
   "special": [],
-  "updated": "2026-09-14T02:34:00.961Z"
+  "updated": "2026-09-14T03:35:52.161Z"
 }
