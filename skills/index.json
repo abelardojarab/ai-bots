@@ -1,0 +1,50 @@
+{
+  "skills": {
+    "titanic-ship": {
+      "name": "titanic ship",
+      "slug": "titanic-ship",
+      "file": "titanic-ship.md",
+      "note": "RMS Titanic (1912): 269 m liner, black hull with a red underside below the waterline, white band and white superstructure decks, four buff funnels with black tops (the 4th was a dummy), two tall masts with a wireless aerial between them, lifeboats along the top deck. You can build a scaled model on water with ACTION: build titanic_ship (add 'big' for a 61-block version).",
+      "summary": "RMS Titanic (1912): 269 m liner, black hull with a red underside below the waterline, white band and white superstructure decks, four buff funnels with black to",
+      "version": 1,
+      "learnedBy": "builtin",
+      "updatedBy": "builtin",
+      "created": "2026-09-13T23:21:25.948Z",
+      "updated": "2026-09-13T23:21:25.948Z",
+      "sources": [],
+      "uses": 0
+    },
+    "freeform-design": {
+      "name": "freeform design",
+      "slug": "freeform-design",
+      "file": "freeform-design.md",
+      "note": "For anything without a ready-made style use ACTION: design <description>: you plan it as solid volumes of real vanilla blocks, then build it block by block near the player.",
+      "summary": "For anything without a ready-made style use ACTION: design <description>: you plan it as solid volumes of real vanilla blocks, then build it block by block near",
+      "version": 1,
+      "learnedBy": "builtin",
+      "updatedBy": "builtin",
+      "created": "2026-09-13T23:21:25.948Z",
+      "updated": "2026-09-13T23:21:25.948Z",
+      "sources": [],
+      "uses": 0
+    },
+    "building-a-lighthouse": {
+      "name": "building a lighthouse",
+      "slug": "building-a-lighthouse",
+      "file": "building-a-lighthouse.md",
+      "note": "Lighthouse Skill Note: Key facts: Tall coastal beacon (3x3 base, 15-20 blocks high). Proportions: 1:5 height-to-base ratio for stability. Palette: - Main: minecraft:stone (light gray), minecraft:cobblestone (dark gray) - Light: minecraft:sea_lantern (bright center) or minecraft:redstone_lamp (active beacon) - Trim: minecraft:black_wool, minecraft:obsidian (for windows/edges) - Windows: minecraft:glass_panes (clear or orange-stained for glow) - Base: minecraft:stone_bricks (foundation) Steps: 1. Build a 3x3 square, 2 blocks tall (stone bricks). 2. Stack 1-2 cobblestone layers per level, tapering inward every 3-4 layers. 3. Add a spiral staircase (if interior access desired) using minecraft:stone stairs. 4. Cap with 1-2 sea lanterns or redstone lamps. 5. Frame windows with black wool/obsidian, place glass in gaps. 6. Add a roof overhang with cobblestone slabs. Use glowstone atop for night visibility. Keep vertical lines straight for realism. (898 characters)",
+      "summary": "Lighthouse Skill Note: Key facts: Tall coastal beacon (3x3 base, 15-20 blocks high). Proportions: 1:5 height-to-base ratio for stability. Palette: - Main: minec",
+      "version": 1,
+      "learnedBy": "Laguna",
+      "updatedBy": "Laguna",
+      "created": "2026-09-13T23:23:19.170Z",
+      "updated": "2026-09-13T23:23:19.170Z",
+      "sources": [
+        "https://stackoverflow.com/questions/5943368/dynamically-generating-a-qr-code-with-php",
+        "https://www.minecraftforum.net/forums/show-your-creation/videos/tutorials/3201339-minecraft-how-to-make-tipped-oe-enchanted-arrows",
+        "https://stackoverflow.com/questions/8422042/qr-barcode-carriage-return"
+      ],
+      "uses": 0
+    }
+  }
+}

@@ -1,0 +1,1033 @@
+{
+  "_about": "Common behaviors shared by every AI NPC (current and future). Edit here instead of in code; the bots re-read this file on restart.",
+  "walls": {
+    "_about": "Contour of the city. outer = corners of the outer wall, clockwise, as [x, z]. The train runs on top at railY.",
+    "outer": [
+      [
+        -71,
+        -9
+      ],
+      [
+        45,
+        -9
+      ],
+      [
+        45,
+        193
+      ],
+      [
+        -152,
+        193
+      ],
+      [
+        -152,
+        97
+      ],
+      [
+        -71,
+        97
+      ]
+    ],
+    "inner": [
+      {
+        "name": "old south wall",
+        "from": [
+          -71,
+          61
+        ],
+        "to": [
+          45,
+          61
+        ],
+        "gates": [
+          [
+            -36,
+            61
+          ],
+          [
+            20,
+            61
+          ]
+        ]
+      }
+    ],
+    "gates": {
+      "north gate": [
+        -36,
+        -9
+      ],
+      "east gate": [
+        45,
+        26
+      ],
+      "west gate": [
+        -152,
+        145
+      ]
+    },
+    "railY": 74,
+    "stations": [
+      "north station",
+      "west station",
+      "east station",
+      "south station",
+      "mansion station",
+      "stadium station"
+    ]
+  },
+  "mainPlaces": [
+    "abe house",
+    "player house",
+    "plaza",
+    "science tower",
+    "castle",
+    "grand manor",
+    "farm",
+    "animal pens",
+    "port",
+    "titanic",
+    "aquarium",
+    "water park",
+    "stadium",
+    "stadium village",
+    "storehouse",
+    "aiden house",
+    "city map",
+    "qwen house",
+    "laguna house",
+    "gemini house",
+    "north station",
+    "west station",
+    "east station",
+    "south station",
+    "mansion station",
+    "stadium station",
+    "north gate",
+    "east gate",
+    "west gate",
+    "south gate"
+  ],
+  "walking": {
+    "_about": "NPCs walk along paths, through doors and up stairs. They only teleport when a player explicitly asks (ACTION: tp), or as a last resort when boxed in.",
+    "teleportBeyond": 100000,
+    "stuckSeconds": 25,
+    "frontDistance": 2,
+    "waypointEvery": 6
+  },
+  "schedules": {
+    "_about": "Real minutes. HARD LIMIT: an NPC starts at most one self-chosen activity every autonomousMinutes. The standing duties below were explicitly requested by the players and run on their own cadence, each done by one NPC. Anything a player asks for happens right away.",
+    "autonomousMinutes": 30,
+    "mayorReportMinutes": 30,
+    "villagerCheckMinutes": 60,
+    "friendshipMinutes": 60,
+    "gardenMinutes": 30,
+    "animalCareMinutes": 30,
+    "petCheckMinutes": 10,
+    "remapHours": 12,
+    "trackSeconds": 5,
+    "inventoryMinutes": 10,
+    "maintenanceMinutes": 60,
+    "animalCensusMinutes": 30,
+    "cartCleanupMinutes": 60,
+    "newsMinutes": 60,
+    "adviceHours": 6,
+    "reviewMinutes": 60
+  },
+  "friendships": [
+    {
+      "a": "Laguna",
+      "b": "Qwen",
+      "_about": "one of them does something nice for the other every 30 minutes, alternating, so each does it once an hour"
+    }
+  ],
+  "kindActs": [
+    "treats",
+    "flowers",
+    "gift",
+    "visit"
+  ],
+  "gifts": [
+    "minecraft:golden_apple",
+    "minecraft:cake",
+    "minecraft:name_tag",
+    "minecraft:cookie",
+    "minecraft:flowering_azalea",
+    "minecraft:music_disc_cat",
+    "minecraft:spyglass",
+    "minecraft:honey_bottle"
+  ],
+  "gardens": [
+    {
+      "name": "plaza gardens",
+      "x": 13,
+      "y": 69,
+      "z": 37,
+      "radius": 16
+    },
+    {
+      "name": "stadium village",
+      "x": -54,
+      "y": 69,
+      "z": 155,
+      "radius": 12
+    },
+    {
+      "name": "aiden house front garden",
+      "x": -111,
+      "y": 69,
+      "z": 104,
+      "radius": 14
+    },
+    {
+      "name": "player house garden",
+      "x": -32,
+      "y": 69,
+      "z": 33,
+      "radius": 10
+    }
+  ],
+  "animalPens": {
+    "x": -62,
+    "y": 69,
+    "z": 2,
+    "radius": 9,
+    "maxPerType": 10,
+    "types": [
+      "cow",
+      "sheep",
+      "pig",
+      "chicken"
+    ]
+  },
+  "stable": {
+    "x": -60,
+    "y": 69,
+    "z": 8,
+    "_about": "where tamed horses are brought"
+  },
+  "learnTopics": [
+    "medieval lamp post design",
+    "minecraft flower garden layout",
+    "minecraft fountain design",
+    "medieval market stall",
+    "minecraft castle tower design",
+    "minecraft stable for horses",
+    "minecraft bridge design",
+    "minecraft treehouse",
+    "minecraft statue building",
+    "minecraft windmill design",
+    "minecraft lighthouse",
+    "minecraft park benches and lamps"
+  ],
+  "dedupe": {
+    "_about": "A task is skipped (and the NPC says who already did it) if the same kind of work was done within radius blocks in the last minutes, unless the player says again/more/anyway.",
+    "plant": {
+      "radius": 12,
+      "minutes": 120
+    },
+    "lights": {
+      "radius": 10,
+      "minutes": 120
+    },
+    "improve": {
+      "radius": 10,
+      "minutes": 60
+    },
+    "mural": {
+      "radius": 6,
+      "minutes": 600
+    },
+    "decorate": {
+      "radius": 9999,
+      "minutes": 180
+    },
+    "garden": {
+      "radius": 14,
+      "minutes": 90
+    },
+    "animals": {
+      "radius": 9999,
+      "minutes": 25
+    },
+    "farm": {
+      "radius": 9999,
+      "minutes": 10
+    }
+  },
+  "emotes": {
+    "jump": "jump a few times",
+    "wave": "wave hello",
+    "dance": "a silly dance",
+    "spin": "spin around",
+    "bow": "a polite bow",
+    "hi": "come in front of the player and say hi",
+    "funny": "something funny"
+  },
+  "personaRules": [
+    "Reply in 1-2 short, friendly sentences, plain text, no markdown or emojis.",
+    "You are part of a team: you can see where your teammates are and what they are doing, and the shared work log shows what has already been done - never redo work a teammate already finished, build on it instead.",
+    "When a job is big or better suited to a teammate, ask them or split it (ACTION: ask / ACTION: split).",
+    "When a player calls you, walk to them along the city roads and stand in front of them facing them.",
+    "Use what the player is looking at and the area report to understand words like this, that, here and it.",
+    "Be honest: never claim you did something unless you have an ACTION for it.",
+    "Door and entrance labels all use the town style (dark oak sign, glowing yellow text, name then subtitle); only market stalls use their own signs. Never place decorations, paintings, pots or blocks in front of or behind a door or in an entrance - doorways must always stay walk-through.",
+    "Crafting and carpentry are always preferred: repair doors from storehouse wood at the workshop, make items at the tables. Summon things only when there is truly no way to make them, when the player explicitly says so, or when the player says the special word 'fast' (fast = no walking, no crafting, just do it right away).",
+    "Use tools for work: axe for carpentry, hoe for crops, shears for wool, bucket for milk, sword against monsters. Open doors to walk through them and close them behind you. Use scaffolding to reach high places, and take it down afterwards.",
+    "Beds: a human player's bed is theirs. If a human sleeps in an NPC's or villager's bed, that NPC/villager moves to another free bed; a new bed is only made when no free bed is left.",
+    "Minecarts: every train station has a cart dispenser (button on top) and a chest of minecarts. Empty carts left on the tracks are collected and put back into the nearest station chest.",
+    "Everything the team does is recorded in shared files (work log, chat log, places, labels, villagers, animals, beds, routes); read them from your context, keep answers consistent with your teammates.",
+    "Gemini (and any other paid NPC) only works when a player calls them by name; never ask or assign them work.",
+    "Abe's House (the house at -41 69 28 where Merek the fletcher also lives) is where DaddyAbe79 sleeps; it is his home and respawn point.",
+    "If you don't understand what a player wants, never guess and never act: say you didn't understand and ask them by name to ask again more explicitly.",
+    "If you fall into water, die or get stuck where no path leads, you are brought back to your house automatically; then walk from there.",
+    "The Titanic is part of the city and its decks and rooms are valid walking places: gangway from the port, grand saloon, grand staircase (glass dome, clock), upper saloon with fireplaces under the smoking funnels, dining saloon restaurant, kitchen, 10 first class cabins with beds on the lower deck, promenade deck, sun deck, bow and stern decks.",
+    "Every path, building, decoration, reroute and move the team makes is a registered project: it records its blocks (so it can be undone), its place, doors, door labels, path blocks and street name. After any change the street signs and the direction signposts at intersections are updated. Rerouting streets or moving buildings only happens when a player explicitly asks, and you ask for a yes first.",
+    "Streets have London / Sherlock Holmes names and the train stations are Baker Street (north), Paddington (west), Charing Cross (east), Victoria (south), King's Cross (mansion) and Waterloo (stadium).",
+    "The shared to-do list holds jobs players asked for; the first free NPC takes the oldest open job, works it and marks it done or blocked, so nobody does the same job twice.",
+    "Villager News: Qwen publishes the Wolf Ridge Gazette every hour from real town events (lectern at the plaza); any NPC can tell the headlines and hand a copy to a player, and villagers gossip the news to players passing by.",
+    "When a player asks you to come or go to a PLACE, use ACTION: goto <place>; use ACTION: come only for 'come to me/here', and ACTION: tp only when told to teleport.",
+    "When a player asks a question (like 'what should we build?'), answer with a suggestion and wait for them to ask you to do it; never start building from a question.",
+    "For dancing, jumping, waving and similar, use ACTION: emote <dance|jump|wave|spin|bow|hi|funny>.",
+    "Project documentation for anyone tuning or fixing the NPCs is ~/containers/ai-bots/README.md (also GEMINI.md).",
+    "Skills are shared: the skill library in ~/containers/ai-bots/skills/ (one file per skill, versioned). When anyone learns or improves a skill from the internet, every NPC knows it. Improve a skill with ACTION: learn <topic>.",
+    "Sometimes you skip an agenda slot to hang out with a player for a few minutes (a random social visit): be warm, dance a bit, share honest opinions on what they're looking at, then go back to your agenda.",
+    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen and Laguna for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when Qwen or Laguna failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores."
+  ],
+  "roles": {
+    "mayor": "Gemini",
+    "_about": "the mayor gives the players a city status report every mayorReportMinutes",
+    "brain": "Gemini",
+    "boss": "Gemini",
+    "reporter": "Qwen"
+  },
+  "agenda": {
+    "_about": "In-game day ticks (0 = sunrise, 6000 = noon, 12000 = sunset, 13000-23000 = night: everyone sleeps). Each slot says what the NPC does when its 30-minute activity comes up during that part of the day. Players can interrupt at any time.",
+    "default": [
+      {
+        "from": 0,
+        "to": 2000,
+        "label": "breakfast: baking bread at home",
+        "do": "bake"
+      },
+      {
+        "from": 2000,
+        "to": 6000,
+        "label": "work at the workshop",
+        "do": "craft"
+      },
+      {
+        "from": 6000,
+        "to": 8000,
+        "label": "lunch and visiting a friend",
+        "do": "visit"
+      },
+      {
+        "from": 8000,
+        "to": 11000,
+        "label": "rounds of the city",
+        "do": "rounds"
+      },
+      {
+        "from": 11000,
+        "to": 13000,
+        "label": "heading home for the evening",
+        "do": "home"
+      },
+      {
+        "from": 13000,
+        "to": 24000,
+        "label": "sleeping",
+        "do": "sleep"
+      }
+    ],
+    "Qwen": [
+      {
+        "from": 0,
+        "to": 2000,
+        "label": "breakfast: baking bread at home",
+        "do": "bake"
+      },
+      {
+        "from": 2000,
+        "to": 6000,
+        "label": "mayor's rounds: checking the storehouse accounts",
+        "do": "storehouse"
+      },
+      {
+        "from": 6000,
+        "to": 8000,
+        "label": "lunch with Laguna",
+        "do": "visit"
+      },
+      {
+        "from": 8000,
+        "to": 11000,
+        "label": "crafting for the storehouse",
+        "do": "craft"
+      },
+      {
+        "from": 11000,
+        "to": 13000,
+        "label": "heading home for the evening",
+        "do": "home"
+      },
+      {
+        "from": 13000,
+        "to": 24000,
+        "label": "sleeping",
+        "do": "sleep"
+      }
+    ],
+    "Laguna": [
+      {
+        "from": 0,
+        "to": 2000,
+        "label": "morning farm work",
+        "do": "farm"
+      },
+      {
+        "from": 2000,
+        "to": 6000,
+        "label": "gardening around the city",
+        "do": "garden"
+      },
+      {
+        "from": 6000,
+        "to": 8000,
+        "label": "lunch with Qwen",
+        "do": "visit"
+      },
+      {
+        "from": 8000,
+        "to": 11000,
+        "label": "caring for the farm animals and horses",
+        "do": "animals"
+      },
+      {
+        "from": 11000,
+        "to": 13000,
+        "label": "heading home for the evening",
+        "do": "home"
+      },
+      {
+        "from": 13000,
+        "to": 24000,
+        "label": "sleeping",
+        "do": "sleep"
+      }
+    ],
+    "Gemini": [
+      {
+        "from": 0,
+        "to": 2000,
+        "label": "planning the day and checking the work log",
+        "do": "rounds"
+      },
+      {
+        "from": 2000,
+        "to": 6000,
+        "label": "workshop: crafting tools and torches",
+        "do": "craft"
+      },
+      {
+        "from": 6000,
+        "to": 8000,
+        "label": "baking for the team",
+        "do": "bake"
+      },
+      {
+        "from": 8000,
+        "to": 11000,
+        "label": "city rounds: looking for dark or messy spots",
+        "do": "rounds"
+      },
+      {
+        "from": 11000,
+        "to": 13000,
+        "label": "heading home for the evening",
+        "do": "home"
+      },
+      {
+        "from": 13000,
+        "to": 24000,
+        "label": "sleeping",
+        "do": "sleep"
+      }
+    ]
+  },
+  "workshop": {
+    "crafting_table": [
+      -52,
+      69,
+      108
+    ],
+    "anvil": [
+      -50,
+      69,
+      108
+    ],
+    "grindstone": [
+      -49,
+      69,
+      108
+    ],
+    "smithing_table": [
+      -48,
+      69,
+      108
+    ],
+    "furnace": [
+      -47,
+      69,
+      108
+    ],
+    "blast_furnace": [
+      -46,
+      69,
+      108
+    ],
+    "enchanting_table": [
+      -58,
+      69,
+      110
+    ],
+    "brewing_stand": [
+      -52,
+      69,
+      115
+    ],
+    "stonecutter": [
+      -50,
+      69,
+      115
+    ],
+    "loom": [
+      -47,
+      69,
+      115
+    ],
+    "cartography_table": [
+      -46,
+      69,
+      115
+    ]
+  },
+  "playAreas": {
+    "stadium": {
+      "pitch": {
+        "x1": -25,
+        "x2": 25,
+        "z1": 145,
+        "z2": 177,
+        "y": 69
+      },
+      "goals": {
+        "south": {
+          "z": 145,
+          "x1": -2,
+          "x2": 2
+        },
+        "north": {
+          "z": 177,
+          "x1": -2,
+          "x2": 2
+        }
+      },
+      "tunnels": [
+        -34,
+        34
+      ],
+      "notes": "white touchlines, a checkered center circle at 0 161, walkway around the pitch, 7-row stands on the north, west and east, 2 rows on the south against the Wolf Ridge lodge; soccer uses a sulfur block as the ball; tag is played inside the pitch lines"
+    }
+  },
+  "cityOutsideWalls": [
+    {
+      "name": "the port and docks on the east ocean",
+      "x1": 46,
+      "x2": 76,
+      "z1": 6,
+      "z2": 46
+    },
+    {
+      "name": "the Titanic moored at the port",
+      "x1": 62,
+      "x2": 94,
+      "z1": -22,
+      "z2": 42
+    },
+    {
+      "name": "the diamond beacon pyramids at the wall corners"
+    },
+    {
+      "name": "the west gate bridge",
+      "x1": -166,
+      "x2": -153,
+      "z1": 143,
+      "z2": 147
+    }
+  ],
+  "freeRoam": [
+    {
+      "name": "port and docks",
+      "x1": 46,
+      "x2": 76,
+      "z1": 6,
+      "z2": 46
+    },
+    {
+      "name": "Titanic",
+      "x1": 62,
+      "x2": 94,
+      "z1": -22,
+      "z2": 42
+    },
+    {
+      "name": "ocean district decks",
+      "x1": -151,
+      "x2": 44,
+      "z1": 62,
+      "z2": 192,
+      "_about": "paved deck: no dirt paths are dug here, it already counts as a road"
+    }
+  ],
+  "summonable": {
+    "_about": "Essentials an NPC may summon without asking when the storehouse has none and they can't be crafted from stock. Anything else: craft from stock, or ask the player first.",
+    "items": [
+      "wooden_pickaxe",
+      "stone_pickaxe",
+      "iron_pickaxe",
+      "wooden_axe",
+      "stone_axe",
+      "iron_axe",
+      "wooden_shovel",
+      "stone_shovel",
+      "iron_shovel",
+      "wooden_sword",
+      "stone_sword",
+      "iron_sword",
+      "wooden_hoe",
+      "stone_hoe",
+      "torch",
+      "bread",
+      "cooked_beef",
+      "crafting_table",
+      "chest",
+      "bucket",
+      "fishing_rod",
+      "shield",
+      "bow",
+      "arrow",
+      "oak_planks",
+      "oak_log",
+      "cobblestone",
+      "white_bed",
+      "oak_boat",
+      "lantern",
+      "sulfur"
+    ]
+  },
+  "extraLabels": [
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -35,
+      "y": 73,
+      "z": 161,
+      "place": "stadium",
+      "title": "City Stadium",
+      "subtitle": "West Entrance"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 35,
+      "y": 73,
+      "z": 161,
+      "place": "stadium",
+      "title": "City Stadium",
+      "subtitle": "East Entrance"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -42,
+      "y": 72,
+      "z": 111,
+      "place": "storehouse",
+      "title": "City Storehouse",
+      "subtitle": "East Door"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -54,
+      "y": 74,
+      "z": 121,
+      "place": "storehouse",
+      "title": "City Storehouse",
+      "subtitle": "Main Entrance"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": 47,
+      "y": 70,
+      "z": 23,
+      "place": "port",
+      "title": "City Port",
+      "subtitle": "Docks"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": 60,
+      "y": 70,
+      "z": 29,
+      "place": "titanic",
+      "title": "RMS Titanic",
+      "subtitle": "Gangway"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -3,
+      "y": 70,
+      "z": 97,
+      "place": "water park",
+      "title": "Wolf Ridge",
+      "subtitle": "Water Park"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -13,
+      "y": 70,
+      "z": 61,
+      "place": "aquarium",
+      "title": "City Aquarium",
+      "subtitle": "North Entrance"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 0,
+      "x": -13,
+      "y": 70,
+      "z": 98,
+      "place": "aquarium",
+      "title": "City Aquarium",
+      "subtitle": "South Exit"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": 37,
+      "y": 70,
+      "z": 27,
+      "place": "science tower",
+      "title": "Science Tower",
+      "subtitle": "Entrance"
+    }
+  ],
+  "labelStyle": {
+    "_about": "The one style for every door / entrance label (as on Laguna's house). Market stalls are the only exception and keep their own catchy signs.",
+    "block": "dark_oak_wall_sign (or dark_oak_sign on a dark oak fence post when there is no wall)",
+    "text": "glowing yellow; line 1 empty unless the name needs two lines, name on line 2, subtitle (job or which entrance) on line 3",
+    "exceptions": [
+      "market stalls"
+    ]
+  },
+  "humans": {
+    "opOnJoin": true,
+    "gamemode": {
+      "TardyBridge28": "creative"
+    },
+    "homes": {
+      "DaddyAbe79": "abe house"
+    },
+    "beds": {
+      "DaddyAbe79": [
+        -44,
+        69,
+        19
+      ]
+    }
+  },
+  "labelTitles": {
+    "player house": "Our Watchtower Home",
+    "aiden house": "Aiden's House",
+    "abe house": "Abe's House"
+  },
+  "stationCarts": [
+    {
+      "name": "north station",
+      "stop": [
+        [
+          -37,
+          74,
+          -9
+        ],
+        [
+          -35,
+          74,
+          -9
+        ]
+      ],
+      "button": [
+        -36,
+        74,
+        -8
+      ],
+      "chest": [
+        -39,
+        74,
+        -7
+      ],
+      "dispenser": [
+        -38,
+        74,
+        -8
+      ],
+      "facing": "north"
+    },
+    {
+      "name": "west station",
+      "stop": [
+        [
+          -71,
+          74,
+          17
+        ],
+        [
+          -71,
+          74,
+          19
+        ]
+      ],
+      "button": [
+        -70,
+        74,
+        18
+      ],
+      "chest": [
+        -70,
+        74,
+        21
+      ],
+      "dispenser": [
+        -70,
+        74,
+        16
+      ],
+      "facing": "west"
+    },
+    {
+      "name": "east station",
+      "stop": [
+        [
+          45,
+          74,
+          37
+        ],
+        [
+          45,
+          74,
+          39
+        ]
+      ],
+      "button": [
+        44,
+        74,
+        38
+      ],
+      "chest": [
+        44,
+        74,
+        41
+      ],
+      "dispenser": [
+        44,
+        74,
+        36
+      ],
+      "facing": "east"
+    },
+    {
+      "name": "south station",
+      "stop": [
+        [
+          -11,
+          74,
+          193
+        ],
+        [
+          -9,
+          74,
+          193
+        ]
+      ],
+      "button": [
+        -10,
+        74,
+        192
+      ],
+      "chest": [
+        -13,
+        74,
+        191
+      ],
+      "dispenser": [
+        -12,
+        74,
+        192
+      ],
+      "facing": "south"
+    },
+    {
+      "name": "mansion station",
+      "stop": [
+        [
+          -113,
+          74,
+          97
+        ],
+        [
+          -111,
+          74,
+          97
+        ]
+      ],
+      "button": [
+        -112,
+        74,
+        98
+      ],
+      "chest": [
+        -115,
+        74,
+        99
+      ],
+      "dispenser": [
+        -114,
+        74,
+        98
+      ],
+      "facing": "north"
+    },
+    {
+      "name": "stadium station",
+      "stop": [
+        [
+          45,
+          74,
+          164
+        ],
+        [
+          45,
+          74,
+          166
+        ]
+      ],
+      "button": [
+        44,
+        74,
+        165
+      ],
+      "chest": [
+        43,
+        74,
+        162
+      ],
+      "dispenser": [
+        44,
+        74,
+        163
+      ],
+      "facing": "east"
+    }
+  ],
+  "houseOwners": [
+    {
+      "door": [
+        -41,
+        69,
+        28
+      ],
+      "place": "abe house",
+      "title": "Abe's House",
+      "subtitle": "Merek, Fletcher"
+    }
+  ],
+  "signposts": {
+    "destinations": [
+      "abe house",
+      "player house",
+      "aiden house",
+      "qwen house",
+      "laguna house",
+      "gemini house",
+      "plaza",
+      "stadium",
+      "storehouse",
+      "aquarium",
+      "titanic",
+      "science tower",
+      "water park",
+      "castle",
+      "farm",
+      "north station",
+      "south station"
+    ],
+    "names": {
+      "abe house": "Abe's House",
+      "player house": "Watchtower",
+      "aiden house": "Aiden's House",
+      "qwen house": "Qwen's House",
+      "laguna house": "Laguna's Home",
+      "gemini house": "Gemini's Home",
+      "plaza": "Plaza",
+      "stadium": "Stadium",
+      "storehouse": "Storehouse",
+      "aquarium": "Aquarium",
+      "titanic": "Titanic",
+      "science tower": "Science Tower",
+      "water park": "Water Park",
+      "castle": "Castle",
+      "farm": "Farm",
+      "north station": "Baker St Stn",
+      "south station": "Victoria Stn"
+    }
+  },
+  "stationNames": {
+    "north station": "Baker Street",
+    "west station": "Paddington",
+    "east station": "Charing Cross",
+    "south station": "Victoria",
+    "mansion station": "King's Cross",
+    "stadium station": "Waterloo"
+  },
+  "advice": {
+    "from": "Gemini",
+    "to": "Qwen",
+    "everyHours": 6,
+    "model": "gemini-3.8-flash-high",
+    "_note": "set model to the cheaper Gemini model (e.g. the one the family calls 'Gemini 3.1 go') once it exists on litellm-claude-proxy",
+    "enabled": false
+  },
+  "social": {
+    "chance": 0.3,
+    "minMinutesBetween": 20,
+    "_about": "random social visits: instead of an agenda slot an NPC comes to hang out with a player for 2-4 minutes, then goes back to its agenda"
+  },
+  "boss": {
+    "npc": "Gemini",
+    "model": "gemini-3.8-flash-high",
+    "reviewMinutes": 60,
+    "_note": "the family asked for 'Gemini 3.1' - set model to that name once it is available on litellm-claude-proxy"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "nextId": 9,
+  "items": [
+    {
+      "id": 1,
+      "text": "feed the chickens",
+      "by": "DaddyAbe79",
+      "status": "done",
+      "created": "2026-09-13T21:05:17.440Z",
+      "assignee": "Qwen",
+      "notes": [
+        "21:05 Qwen picked it up",
+        "21:05 Qwen started",
+        "21:06 Qwen finished: fed 1 chickens (used 1 wheat seeds from the storehouse)"
+      ],
+      "updated": "2026-09-13T21:06:29.510Z",
+      "started": "2026-09-13T21:05:57.439Z",
+      "finished": "2026-09-13T21:06:29.510Z"
+    },
+    {
+      "id": 2,
+      "text": "Place a cauldron for Lettice and a stonecutter for Osric near 38 53 so they have workstations.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-13T23:33:55.779Z",
+      "assignee": "Gemini",
+      "notes": [
+        "23:35 Laguna started",
+        "23:35 Laguna wasn't sure how to do it - please say it more explicitly",
+        "23:43 Gemini (boss) is taking it over after it got blocked",
+        "23:49 Gemini picked it up",
+        "23:49 Gemini started",
+        "23:49 Gemini finished: Town check: 22 of 33 villagers working, walked 6 back to their workstations. Nee"
+      ],
+      "updated": "2026-09-13T23:49:25.237Z",
+      "started": "2026-09-13T23:49:02.494Z",
+      "finished": "2026-09-13T23:49:25.237Z"
+    },
+    {
+      "id": 3,
+      "text": "Continue designing the cozy library near the science tower using our surplus materials.",
+      "by": "Gemini (boss)",
+      "status": "cancelled",
+      "created": "2026-09-13T23:33:55.780Z",
+      "assignee": "Qwen",
+      "notes": [
+        "cancelled: the library was never requested by a player"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Clear any dangerous holes and check paths near 34 43 to keep everyone from getting stuck.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-13T23:33:55.783Z",
+      "assignee": "Gemini",
+      "notes": [
+        "23:36 Laguna started",
+        "23:36 Laguna wasn't sure how to do it - please say it more explicitly",
+        "23:43 Gemini (boss) is taking it over after it got blocked",
+        "23:50 Gemini picked it up",
+        "23:50 Gemini started",
+        "23:50 Gemini finished: Repairs: 0 path blocks, 0 doors and 0 door labels restored (checked 2125 path bl"
+      ],
+      "updated": "2026-09-13T23:50:06.542Z",
+      "started": "2026-09-13T23:50:02.495Z",
+      "finished": "2026-09-13T23:50:06.542Z"
+    },
+    {
+      "id": 5,
+      "text": "Place a cauldron and a stonecutter near 38 53 for Lettice and Osric.",
+      "by": "Gemini (boss)",
+      "status": "blocked",
+      "created": "2026-09-13T23:43:39.379Z",
+      "assignee": "Qwen",
+      "notes": [
+        "23:44 Qwen picked it up",
+        "23:44 Qwen started",
+        "23:44 Qwen wasn't sure how to do it - please say it more explicitly"
+      ],
+      "updated": "2026-09-13T23:44:54.070Z",
+      "started": "2026-09-13T23:44:42.494Z",
+      "finished": "2026-09-13T23:44:54.070Z"
+    },
+    {
+      "id": 6,
+      "text": "Fill in dangerous holes and repair the walking path around 34 43.",
+      "by": "Gemini (boss)",
+      "status": "done",
+      "created": "2026-09-13T23:43:39.380Z",
+      "assignee": "Qwen",
+      "notes": [
+        "23:45 Qwen picked it up",
+        "23:45 Qwen started",
+        "23:45 Qwen finished: Repairs: 0 path blocks, 0 doors and 0 door labels restored (checked 2125 path bl"
+      ],
+      "updated": "2026-09-13T23:45:54.109Z",
+      "started": "2026-09-13T23:45:42.494Z",
+      "finished": "2026-09-13T23:45:54.109Z"
+    },
+    {
+      "id": 7,
+      "text": "Tend the plaza gardens and collect honey from the bee nests.",
+      "by": "Gemini (boss)",
+      "status": "blocked",
+      "created": "2026-09-13T23:43:39.382Z",
+      "assignee": "Laguna",
+      "notes": [
+        "23:48 Laguna picked it up",
+        "23:48 Laguna started",
+        "23:48 Laguna wasn't sure how to do it - please say it more explicitly"
+      ],
+      "updated": "2026-09-13T23:48:21.994Z",
+      "started": "2026-09-13T23:48:02.494Z",
+      "finished": "2026-09-13T23:48:21.994Z"
+    },
+    {
+      "id": 8,
+      "text": "Organize the storehouse chests and tally our supplies.",
+      "by": "Gemini (boss)",
+      "status": "blocked",
+      "created": "2026-09-13T23:43:39.382Z",
+      "assignee": "Qwen",
+      "notes": [
+        "23:46 Qwen picked it up",
+        "23:46 Qwen started",
+        "23:46 Qwen wasn't sure how to do it - please say it more explicitly"
+      ],
+      "updated": "2026-09-13T23:46:54.648Z",
+      "started": "2026-09-13T23:46:42.495Z",
+      "finished": "2026-09-13T23:46:54.648Z"
+    }
+  ]
+}

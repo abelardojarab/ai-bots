@@ -1,0 +1,11 @@
+{
+  "name": "ai-bots",
+  "version": "1.0.0",
+  "private": true,
+  "main": "bots.js",
+  "dependencies": {
+    "mineflayer": "4.39.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  }
+}

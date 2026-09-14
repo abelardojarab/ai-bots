@@ -1,0 +1,220 @@
+{
+  "houses": {
+    "Gemini": {
+      "style": "medieval_house",
+      "x": -32,
+      "y": 69,
+      "z": 16,
+      "door": {
+        "x": -25,
+        "y": 70,
+        "z": 14
+      },
+      "inside": {
+        "x": -25,
+        "y": 70,
+        "z": 23
+      },
+      "workshop": {
+        "table": [
+          -30,
+          70,
+          24
+        ],
+        "furnace": [
+          -24,
+          70,
+          27
+        ],
+        "chest": [
+          -21,
+          70,
+          26
+        ]
+      }
+    },
+    "Qwen": {
+      "style": "medieval_house",
+      "x": -36,
+      "y": 69,
+      "z": 38,
+      "door": {
+        "x": -29,
+        "y": 70,
+        "z": 36
+      },
+      "inside": {
+        "x": -29,
+        "y": 70,
+        "z": 45
+      },
+      "workshop": {
+        "table": [
+          -34,
+          70,
+          46
+        ],
+        "furnace": [
+          -28,
+          70,
+          49
+        ],
+        "chest": [
+          -25,
+          70,
+          48
+        ]
+      }
+    },
+    "Laguna": {
+      "style": "medieval_house",
+      "x": 28,
+      "y": 69,
+      "z": 44,
+      "door": {
+        "x": 35,
+        "y": 70,
+        "z": 42
+      },
+      "inside": {
+        "x": 35,
+        "y": 70,
+        "z": 51
+      },
+      "workshop": {
+        "table": [
+          30,
+          70,
+          52
+        ],
+        "furnace": [
+          36,
+          70,
+          55
+        ],
+        "chest": [
+          39,
+          70,
+          54
+        ]
+      }
+    }
+  },
+  "claims": [
+    {
+      "by": "Gemini",
+      "style": "medieval_house",
+      "x1": -32,
+      "x2": -19,
+      "z1": 16,
+      "z2": 29,
+      "done": true,
+      "site": {
+        "x": -32,
+        "y": 69,
+        "z": 16
+      }
+    },
+    {
+      "by": "Qwen",
+      "style": "medieval_house",
+      "x1": -36,
+      "x2": -23,
+      "z1": 38,
+      "z2": 51,
+      "done": true,
+      "site": {
+        "x": -36,
+        "y": 69,
+        "z": 38
+      }
+    },
+    {
+      "by": "Qwen",
+      "style": "grand_manor",
+      "site": {
+        "x": -67,
+        "y": 69,
+        "z": 40
+      },
+      "x1": -68,
+      "x2": -43,
+      "z1": 39,
+      "z2": 58,
+      "done": true
+    },
+    {
+      "by": "city",
+      "style": "farm",
+      "done": true,
+      "x1": -67,
+      "x2": -54,
+      "z1": 22,
+      "z2": 37
+    },
+    {
+      "by": "city",
+      "style": "pens",
+      "done": true,
+      "x1": -68,
+      "x2": -57,
+      "z1": -6,
+      "z2": 10
+    },
+    {
+      "by": "city",
+      "style": "villager_quarter",
+      "done": true,
+      "x1": 2,
+      "x2": 43,
+      "z1": -7,
+      "z2": 24
+    },
+    {
+      "by": "Laguna",
+      "style": "medieval_house",
+      "site": {
+        "x": 28,
+        "y": 69,
+        "z": 44
+      },
+      "x1": 28,
+      "x2": 41,
+      "z1": 44,
+      "z2": 57,
+      "done": true
+    },
+    {
+      "by": "Gemini",
+      "style": "bridge_to_titanic",
+      "undoLabel": "bridge_to_titanic",
+      "site": {
+        "x": 70,
+        "y": 63,
+        "z": 39
+      },
+      "x1": 72,
+      "x2": 108,
+      "z1": 43,
+      "z2": 75
+    }
+  ],
+  "farmCenter": {
+    "x": -61,
+    "z": 29
+  },
+  "pendingTasks": {},
+  "manorDone": true,
+  "playerHome": {
+    "x": -33,
+    "y": 69,
+    "z": 33,
+    "label": "the converted pillager watchtower",
+    "approach": {
+      "x": -32,
+      "y": 69,
+      "z": 33
+    }
+  },
+  "skills": {}
+}

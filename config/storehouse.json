@@ -1,0 +1,288 @@
+{
+  "input": [
+    [
+      -60,
+      69,
+      117
+    ],
+    [
+      -57,
+      69,
+      117
+    ],
+    [
+      -51,
+      69,
+      117
+    ],
+    [
+      -48,
+      69,
+      117
+    ]
+  ],
+  "categories": {
+    "Food": {
+      "chests": [
+        [
+          -64,
+          69,
+          104
+        ],
+        [
+          -64,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:bread"
+    },
+    "Crops & Seeds": {
+      "chests": [
+        [
+          -62,
+          69,
+          104
+        ],
+        [
+          -62,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:wheat_seeds"
+    },
+    "Honey & Milk": {
+      "chests": [
+        [
+          -60,
+          69,
+          104
+        ],
+        [
+          -60,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:honey_bottle"
+    },
+    "Animal Goods": {
+      "chests": [
+        [
+          -58,
+          69,
+          104
+        ],
+        [
+          -58,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:white_wool"
+    },
+    "Wood": {
+      "chests": [
+        [
+          -56,
+          69,
+          104
+        ],
+        [
+          -56,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:oak_log"
+    },
+    "Stone & Bricks": {
+      "chests": [
+        [
+          -54,
+          69,
+          104
+        ],
+        [
+          -54,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:cobblestone"
+    },
+    "Ores & Ingots": {
+      "chests": [
+        [
+          -52,
+          69,
+          104
+        ],
+        [
+          -52,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:iron_ingot"
+    },
+    "Diamonds & Gems": {
+      "chests": [
+        [
+          -50,
+          69,
+          104
+        ],
+        [
+          -50,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:diamond"
+    },
+    "Redstone": {
+      "chests": [
+        [
+          -48,
+          69,
+          104
+        ],
+        [
+          -48,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:redstone"
+    },
+    "Tools": {
+      "chests": [
+        [
+          -46,
+          69,
+          104
+        ],
+        [
+          -46,
+          70,
+          104
+        ]
+      ],
+      "sample": "minecraft:iron_pickaxe"
+    },
+    "Weapons & Armor": {
+      "chests": [
+        [
+          -65,
+          69,
+          107
+        ],
+        [
+          -65,
+          70,
+          107
+        ]
+      ],
+      "sample": "minecraft:iron_sword"
+    },
+    "Potions": {
+      "chests": [
+        [
+          -65,
+          69,
+          110
+        ],
+        [
+          -65,
+          70,
+          110
+        ]
+      ],
+      "sample": "minecraft:glass_bottle"
+    },
+    "Books & Maps": {
+      "chests": [
+        [
+          -65,
+          69,
+          113
+        ],
+        [
+          -65,
+          70,
+          113
+        ]
+      ],
+      "sample": "minecraft:book"
+    },
+    "Flowers & Decor": {
+      "chests": [
+        [
+          -65,
+          69,
+          116
+        ],
+        [
+          -65,
+          70,
+          116
+        ]
+      ],
+      "sample": "minecraft:poppy"
+    },
+    "Fish": {
+      "chests": [
+        [
+          -44,
+          69,
+          107
+        ],
+        [
+          -44,
+          70,
+          107
+        ]
+      ],
+      "sample": "minecraft:cod"
+    },
+    "Misc": {
+      "chests": [
+        [
+          -44,
+          69,
+          116
+        ],
+        [
+          -44,
+          70,
+          116
+        ]
+      ],
+      "sample": "minecraft:string"
+    }
+  },
+  "hives": [
+    [
+      -63,
+      70,
+      101
+    ],
+    [
+      -57,
+      70,
+      101
+    ],
+    [
+      -51,
+      70,
+      101
+    ],
+    [
+      -45,
+      70,
+      101
+    ]
+  ]
+}

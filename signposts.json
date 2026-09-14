@@ -1,0 +1,1417 @@
+{
+  "at": "2026-09-13T21:35:40.893Z",
+  "posts": [
+    {
+      "x": -4,
+      "y": 69,
+      "z": 18,
+      "junction": [
+        1,
+        18
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -4,
+          "y": 71,
+          "z": 17,
+          "lines": [
+            "↑ Plaza",
+            "↑ Science Tower",
+            "↑ Laguna's Home",
+            "↑ Titanic"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,18"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -3,
+          "y": 71,
+          "z": 18,
+          "lines": [
+            "← Aquarium",
+            "← Water Park",
+            "↑ Gemini's Home",
+            "↑ Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,18"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -4,
+          "y": 71,
+          "z": 19,
+          "lines": [
+            "← Baker St Stn",
+            "← Castle",
+            "← Farm",
+            "← Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,18"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -5,
+          "y": 71,
+          "z": 18,
+          "lines": [
+            "↓ Storehouse",
+            "↓ Stadium",
+            "↓ Aiden's House",
+            "↓ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,18"
+        }
+      ]
+    },
+    {
+      "x": -56,
+      "y": 69,
+      "z": 152,
+      "junction": [
+        -54,
+        154
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -56,
+          "y": 71,
+          "z": 151,
+          "lines": [
+            "↓ Storehouse",
+            "↓ Water Park",
+            "↓ Qwen's House",
+            "↓ Gemini's Home"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,152"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -55,
+          "y": 71,
+          "z": 152,
+          "lines": [
+            "→ Laguna's Home",
+            "→ Farm",
+            "→ Aquarium",
+            "→ Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,152"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -56,
+          "y": 71,
+          "z": 153,
+          "lines": [
+            "↑ Castle",
+            "↑ Plaza",
+            "↑ Science Tower",
+            "↑ Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,152"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -57,
+          "y": 71,
+          "z": 152,
+          "lines": [
+            "← Titanic",
+            "↗ Stadium",
+            "↗ Victoria Stn",
+            "↓ Aiden's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,152"
+        }
+      ]
+    },
+    {
+      "x": -56,
+      "y": 69,
+      "z": 163,
+      "junction": [
+        -54,
+        164
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -56,
+          "y": 71,
+          "z": 162,
+          "lines": [
+            "↓ Aiden's House",
+            "↓ Storehouse",
+            "↓ Water Park",
+            "↓ Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,163"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -55,
+          "y": 71,
+          "z": 163,
+          "lines": [
+            "→ Gemini's Home",
+            "→ Laguna's Home",
+            "→ Farm",
+            "→ Aquarium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,163"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -56,
+          "y": 71,
+          "z": 164,
+          "lines": [
+            "↑ Baker St Stn",
+            "↑ Castle",
+            "↑ Plaza",
+            "↑ Science Tower"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,163"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -57,
+          "y": 71,
+          "z": 163,
+          "lines": [
+            "← Abe's House",
+            "← Titanic",
+            "↑ Stadium",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,163"
+        }
+      ]
+    },
+    {
+      "x": -59,
+      "y": 69,
+      "z": -2,
+      "junction": [
+        -56,
+        1
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -59,
+          "y": 71,
+          "z": -3,
+          "lines": [
+            "← Castle",
+            "← Baker St Stn",
+            "← Gemini's Home",
+            "← Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-59,-2"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -58,
+          "y": 71,
+          "z": -2,
+          "lines": [
+            "↓ Farm",
+            "↓ Plaza",
+            "↓ Science Tower",
+            "↓ Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-59,-2"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -59,
+          "y": 71,
+          "z": -1,
+          "lines": [
+            "→ Laguna's Home",
+            "→ Water Park",
+            "→ Titanic",
+            "→ Storehouse"
+          ],
+          "group": "signpost",
+          "place": "signpost:-59,-2"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -60,
+          "y": 71,
+          "z": -2,
+          "lines": [
+            "↑ Aquarium",
+            "↑ Stadium",
+            "↑ Aiden's House",
+            "↑ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-59,-2"
+        }
+      ]
+    },
+    {
+      "x": -47,
+      "y": 69,
+      "z": -3,
+      "junction": [
+        -45,
+        -1
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -47,
+          "y": 71,
+          "z": -4,
+          "lines": [
+            "← Baker St Stn",
+            "← Gemini's Home",
+            "← Qwen's House",
+            "← Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -46,
+          "y": 71,
+          "z": -3,
+          "lines": [
+            "↓ Plaza",
+            "↓ Science Tower",
+            "↓ Abe's House",
+            "↓ Laguna's Home"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -47,
+          "y": 71,
+          "z": -2,
+          "lines": [
+            "→ Water Park",
+            "→ Titanic",
+            "→ Storehouse",
+            "→ Aquarium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -48,
+          "y": 71,
+          "z": -3,
+          "lines": [
+            "↑ Stadium",
+            "↑ Aiden's House",
+            "↑ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,-3"
+        }
+      ]
+    },
+    {
+      "x": -47,
+      "y": 69,
+      "z": 36,
+      "junction": [
+        -45,
+        34
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -47,
+          "y": 71,
+          "z": 35,
+          "lines": [
+            "↙ Abe's House",
+            "← Qwen's House",
+            "← Gemini's Home",
+            "← Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,36"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -46,
+          "y": 71,
+          "z": 36,
+          "lines": [
+            "↓ Castle",
+            "↓ Plaza",
+            "↓ Science Tower",
+            "↓ Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,36"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -47,
+          "y": 71,
+          "z": 37,
+          "lines": [
+            "→ Storehouse",
+            "→ Laguna's Home",
+            "→ Titanic",
+            "→ Stadium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,36"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -48,
+          "y": 71,
+          "z": 36,
+          "lines": [
+            "↑ Aiden's House",
+            "↑ Aquarium",
+            "↑ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-47,36"
+        }
+      ]
+    },
+    {
+      "x": -38,
+      "y": 69,
+      "z": -5,
+      "junction": [
+        -36,
+        -3
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -38,
+          "y": 71,
+          "z": -6,
+          "lines": [
+            "← Baker St Stn",
+            "↖ Gemini's Home",
+            "↖ Qwen's House",
+            "↖ Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,-5"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -37,
+          "y": 71,
+          "z": -5,
+          "lines": [
+            "↙ Plaza",
+            "↙ Science Tower",
+            "↙ Abe's House",
+            "↙ Laguna's Home"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,-5"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -38,
+          "y": 71,
+          "z": -4,
+          "lines": [
+            "↘ Water Park",
+            "↘ Titanic",
+            "↘ Storehouse",
+            "↘ Aquarium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,-5"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -39,
+          "y": 71,
+          "z": -5,
+          "lines": [
+            "↗ Stadium",
+            "↗ Aiden's House",
+            "↗ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,-5"
+        }
+      ]
+    },
+    {
+      "x": -38,
+      "y": 69,
+      "z": 63,
+      "junction": [
+        -36,
+        61
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -38,
+          "y": 71,
+          "z": 62,
+          "lines": [
+            "↙ Qwen's House",
+            "↙ Gemini's Home",
+            "↙ Farm",
+            "↙ Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,63"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -37,
+          "y": 71,
+          "z": 63,
+          "lines": [
+            "↘ Castle",
+            "↘ Plaza",
+            "↘ Abe's House",
+            "↘ Science Tower"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,63"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -38,
+          "y": 71,
+          "z": 64,
+          "lines": [
+            "↗ Titanic",
+            "↓ Water Park",
+            "↓ Storehouse",
+            "↓ Stadium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,63"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -39,
+          "y": 71,
+          "z": 63,
+          "lines": [
+            "→ Aiden's House",
+            "→ Laguna's Home",
+            "→ Aquarium",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,63"
+        }
+      ]
+    },
+    {
+      "x": -29,
+      "y": 69,
+      "z": -3,
+      "junction": [
+        -27,
+        -1
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -29,
+          "y": 71,
+          "z": -4,
+          "lines": [
+            "↑ Gemini's Home",
+            "↑ Qwen's House",
+            "↑ Farm",
+            "↑ Plaza"
+          ],
+          "group": "signpost",
+          "place": "signpost:-29,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -28,
+          "y": 71,
+          "z": -3,
+          "lines": [
+            "← Science Tower",
+            "← Abe's House",
+            "← Laguna's Home",
+            "← Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:-29,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -29,
+          "y": 71,
+          "z": -2,
+          "lines": [
+            "↓ Titanic",
+            "↓ Storehouse",
+            "↓ Aquarium",
+            "↓ Stadium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-29,-3"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -30,
+          "y": 71,
+          "z": -3,
+          "lines": [
+            "→ Aiden's House",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-29,-3"
+        }
+      ]
+    },
+    {
+      "x": -22,
+      "y": 69,
+      "z": 50,
+      "junction": [
+        -21,
+        53
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -22,
+          "y": 71,
+          "z": 49,
+          "lines": [
+            "↓ Qwen's House",
+            "↓ Gemini's Home",
+            "↓ Farm",
+            "↓ Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-22,50"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -21,
+          "y": 71,
+          "z": 50,
+          "lines": [
+            "→ Castle",
+            "→ Plaza",
+            "→ Abe's House",
+            "→ Science Tower"
+          ],
+          "group": "signpost",
+          "place": "signpost:-22,50"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -22,
+          "y": 71,
+          "z": 51,
+          "lines": [
+            "↑ Laguna's Home",
+            "↑ Titanic",
+            "← Water Park",
+            "← Storehouse"
+          ],
+          "group": "signpost",
+          "place": "signpost:-22,50"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -23,
+          "y": 71,
+          "z": 50,
+          "lines": [
+            "↓ Stadium",
+            "↓ Aiden's House",
+            "↓ Aquarium",
+            "↓ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-22,50"
+        }
+      ]
+    },
+    {
+      "x": -21,
+      "y": 69,
+      "z": 34,
+      "junction": [
+        -19,
+        36
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -21,
+          "y": 71,
+          "z": 33,
+          "lines": [
+            "↓ Gemini's Home",
+            "↓ Baker St Stn",
+            "↓ Castle",
+            "↓ Plaza"
+          ],
+          "group": "signpost",
+          "place": "signpost:-21,34"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -20,
+          "y": 71,
+          "z": 34,
+          "lines": [
+            "→ Science Tower",
+            "→ Laguna's Home",
+            "→ Titanic",
+            "→ Aquarium"
+          ],
+          "group": "signpost",
+          "place": "signpost:-21,34"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -21,
+          "y": 71,
+          "z": 35,
+          "lines": [
+            "↓ Water Park",
+            "↓ Storehouse",
+            "↓ Stadium",
+            "↓ Aiden's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-21,34"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -22,
+          "y": 71,
+          "z": 34,
+          "lines": [
+            "→ Victoria Stn",
+            "↓ Farm",
+            "↓ Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-21,34"
+        }
+      ]
+    },
+    {
+      "x": -16,
+      "y": 69,
+      "z": 23,
+      "junction": [
+        -18,
+        21
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -16,
+          "y": 71,
+          "z": 22,
+          "lines": [
+            "← Plaza",
+            "← Science Tower",
+            "← Laguna's Home",
+            "← Titanic"
+          ],
+          "group": "signpost",
+          "place": "signpost:-16,23"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -15,
+          "y": 71,
+          "z": 23,
+          "lines": [
+            "↓ Aquarium",
+            "← Qwen's House",
+            "← Farm",
+            "← Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-16,23"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -16,
+          "y": 71,
+          "z": 24,
+          "lines": [
+            "↓ Water Park",
+            "↓ Storehouse",
+            "↓ Stadium",
+            "↓ Aiden's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-16,23"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -17,
+          "y": 71,
+          "z": 23,
+          "lines": [
+            "→ Victoria Stn",
+            "↙ Baker St Stn",
+            "↙ Castle"
+          ],
+          "group": "signpost",
+          "place": "signpost:-16,23"
+        }
+      ]
+    },
+    {
+      "x": -4,
+      "y": 69,
+      "z": 3,
+      "junction": [
+        -2,
+        5
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -4,
+          "y": 71,
+          "z": 2,
+          "lines": [
+            "↑ Plaza",
+            "↑ Science Tower",
+            "↑ Gemini's Home",
+            "↑ Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -3,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "← Baker St Stn",
+            "← Castle",
+            "← Laguna's Home",
+            "← Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -4,
+          "y": 71,
+          "z": 4,
+          "lines": [
+            "↓ Titanic",
+            "↓ Abe's House",
+            "↓ Aquarium",
+            "↓ Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -5,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "→ Storehouse",
+            "→ Stadium",
+            "→ Aiden's House",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-4,3"
+        }
+      ]
+    },
+    {
+      "x": -56,
+      "y": 69,
+      "z": 142,
+      "junction": [
+        -54,
+        144
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -56,
+          "y": 71,
+          "z": 141,
+          "lines": [
+            "↓ Storehouse",
+            "↓ Water Park",
+            "↓ Qwen's House",
+            "↓ Gemini's Home"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,142"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -55,
+          "y": 71,
+          "z": 142,
+          "lines": [
+            "→ Laguna's Home",
+            "→ Farm",
+            "→ Aquarium",
+            "→ Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,142"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -56,
+          "y": 71,
+          "z": 143,
+          "lines": [
+            "↑ Castle",
+            "↑ Plaza",
+            "↑ Science Tower",
+            "↑ Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,142"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -57,
+          "y": 71,
+          "z": 142,
+          "lines": [
+            "← Titanic",
+            "→ Stadium",
+            "→ Aiden's House",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,142"
+        }
+      ]
+    },
+    {
+      "x": -38,
+      "y": 69,
+      "z": 94,
+      "junction": [
+        -36,
+        96
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -38,
+          "y": 71,
+          "z": 93,
+          "lines": [
+            "↓ Qwen's House",
+            "↓ Gemini's Home",
+            "↓ Farm",
+            "↓ Baker St Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,94"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -37,
+          "y": 71,
+          "z": 94,
+          "lines": [
+            "→ Castle",
+            "→ Plaza",
+            "→ Abe's House",
+            "↓ Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,94"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -38,
+          "y": 71,
+          "z": 95,
+          "lines": [
+            "→ Laguna's Home",
+            "→ Aquarium",
+            "→ Science Tower",
+            "→ Titanic"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,94"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -39,
+          "y": 71,
+          "z": 94,
+          "lines": [
+            "→ Storehouse",
+            "→ Stadium",
+            "→ Aiden's House",
+            "→ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-38,94"
+        }
+      ]
+    },
+    {
+      "x": -56,
+      "y": 69,
+      "z": 173,
+      "junction": [
+        -54,
+        175
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -56,
+          "y": 71,
+          "z": 172,
+          "lines": [
+            "↓ Stadium",
+            "↓ Aiden's House",
+            "↓ Storehouse",
+            "↓ Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,173"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -55,
+          "y": 71,
+          "z": 173,
+          "lines": [
+            "→ Qwen's House",
+            "→ Gemini's Home",
+            "→ Laguna's Home",
+            "→ Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,173"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -56,
+          "y": 71,
+          "z": 174,
+          "lines": [
+            "↑ Aquarium",
+            "↑ Baker St Stn",
+            "↑ Castle",
+            "↑ Plaza"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,173"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -57,
+          "y": 71,
+          "z": 173,
+          "lines": [
+            "← Science Tower",
+            "← Abe's House",
+            "← Titanic",
+            "↑ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-56,173"
+        }
+      ]
+    },
+    {
+      "x": 19,
+      "y": 69,
+      "z": 3,
+      "junction": [
+        21,
+        5
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": 19,
+          "y": 71,
+          "z": 2,
+          "lines": [
+            "→ Plaza",
+            "→ Science Tower",
+            "→ Gemini's Home",
+            "→ Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:19,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": 20,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "↑ Baker St Stn",
+            "↑ Castle",
+            "↑ Laguna's Home",
+            "↑ Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:19,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": 19,
+          "y": 71,
+          "z": 4,
+          "lines": [
+            "← Titanic",
+            "← Abe's House",
+            "← Aquarium",
+            "← Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:19,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": 18,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "↓ Storehouse",
+            "↓ Stadium",
+            "↓ Aiden's House",
+            "↓ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:19,3"
+        }
+      ]
+    },
+    {
+      "x": 23,
+      "y": 69,
+      "z": 45,
+      "junction": [
+        25,
+        47
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": 23,
+          "y": 71,
+          "z": 44,
+          "lines": [
+            "↓ Science Tower",
+            "↓ Plaza",
+            "↓ Titanic",
+            "↓ Gemini's Home"
+          ],
+          "group": "signpost",
+          "place": "signpost:23,45"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": 24,
+          "y": 71,
+          "z": 45,
+          "lines": [
+            "→ Qwen's House",
+            "→ Baker St Stn",
+            "→ Castle",
+            "→ Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:23,45"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": 23,
+          "y": 71,
+          "z": 46,
+          "lines": [
+            "↑ Abe's House",
+            "↙ Aquarium",
+            "↙ Water Park",
+            "↙ Storehouse"
+          ],
+          "group": "signpost",
+          "place": "signpost:23,45"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": 22,
+          "y": 71,
+          "z": 45,
+          "lines": [
+            "↘ Stadium",
+            "↘ Aiden's House",
+            "↘ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:23,45"
+        }
+      ]
+    },
+    {
+      "x": 29,
+      "y": 69,
+      "z": 3,
+      "junction": [
+        31,
+        5
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": 29,
+          "y": 71,
+          "z": 2,
+          "lines": [
+            "→ Plaza",
+            "→ Science Tower",
+            "→ Gemini's Home",
+            "→ Qwen's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:29,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": 30,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "↑ Baker St Stn",
+            "↑ Castle",
+            "↑ Laguna's Home",
+            "↑ Farm"
+          ],
+          "group": "signpost",
+          "place": "signpost:29,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": 29,
+          "y": 71,
+          "z": 4,
+          "lines": [
+            "← Titanic",
+            "← Abe's House",
+            "← Aquarium",
+            "← Water Park"
+          ],
+          "group": "signpost",
+          "place": "signpost:29,3"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": 28,
+          "y": 71,
+          "z": 3,
+          "lines": [
+            "↓ Storehouse",
+            "↓ Stadium",
+            "↓ Aiden's House",
+            "↓ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:29,3"
+        }
+      ]
+    },
+    {
+      "x": -66,
+      "y": 69,
+      "z": 14,
+      "junction": [
+        -67,
+        16
+      ],
+      "signs": [
+        {
+          "kind": "wall",
+          "facing": "north",
+          "x": -66,
+          "y": 71,
+          "z": 13,
+          "lines": [
+            "↖ Farm",
+            "↖ Qwen's House",
+            "↖ Gemini's Home",
+            "↖ Abe's House"
+          ],
+          "group": "signpost",
+          "place": "signpost:-66,14"
+        },
+        {
+          "kind": "wall",
+          "facing": "east",
+          "x": -65,
+          "y": 71,
+          "z": 14,
+          "lines": [
+            "↙ Baker St Stn",
+            "↙ Castle",
+            "↙ Plaza",
+            "↙ Science Tower"
+          ],
+          "group": "signpost",
+          "place": "signpost:-66,14"
+        },
+        {
+          "kind": "wall",
+          "facing": "south",
+          "x": -66,
+          "y": 71,
+          "z": 15,
+          "lines": [
+            "↘ Water Park",
+            "↘ Storehouse",
+            "↘ Laguna's Home",
+            "↘ Titanic"
+          ],
+          "group": "signpost",
+          "place": "signpost:-66,14"
+        },
+        {
+          "kind": "wall",
+          "facing": "west",
+          "x": -67,
+          "y": 71,
+          "z": 14,
+          "lines": [
+            "↗ Stadium",
+            "↗ Aiden's House",
+            "↗ Aquarium",
+            "↗ Victoria Stn"
+          ],
+          "group": "signpost",
+          "place": "signpost:-66,14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "beds": {
+    "4,69,23": {
+      "x": 4,
+      "y": 69,
+      "z": 23,
+      "owner": {
+        "kind": "villager",
+        "name": "Aldric",
+        "uuid": "f204a576-57f1-4214-96ad-c1b532886ce2"
+      }
+    },
+    "20,69,23": {
+      "x": 20,
+      "y": 69,
+      "z": 23,
+      "owner": {
+        "kind": "villager",
+        "name": "Bertha",
+        "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37"
+      }
+    },
+    "20,69,13": {
+      "x": 20,
+      "y": 69,
+      "z": 13,
+      "owner": {
+        "kind": "villager",
+        "name": "Cedric",
+        "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41"
+      }
+    },
+    "28,69,13": {
+      "x": 28,
+      "y": 69,
+      "z": 13,
+      "owner": {
+        "kind": "villager",
+        "name": "Jocelyn",
+        "uuid": "d75eebc6-6859-4bc1-bb98-17708dc53d54"
+      }
+    },
+    "4,69,13": {
+      "x": 4,
+      "y": 69,
+      "z": 13,
+      "owner": {
+        "kind": "villager",
+        "name": "Dora",
+        "uuid": "909f833e-993c-44ff-89a2-8381e32e2f35"
+      }
+    },
+    "12,69,13": {
+      "x": 12,
+      "y": 69,
+      "z": 13,
+      "owner": {
+        "kind": "villager",
+        "name": "Edmund",
+        "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa"
+      }
+    },
+    "36,69,-4": {
+      "x": 36,
+      "y": 69,
+      "z": -4,
+      "owner": {
+        "kind": "villager",
+        "name": "Freya",
+        "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba"
+      }
+    },
+    "36,69,13": {
+      "x": 36,
+      "y": 69,
+      "z": 13,
+      "owner": {
+        "kind": "villager",
+        "name": "Godfrey",
+        "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a"
+      }
+    },
+    "20,69,-4": {
+      "x": 20,
+      "y": 69,
+      "z": -4,
+      "owner": {
+        "kind": "villager",
+        "name": "Hilda",
+        "uuid": "8940ea9e-d6c2-471f-a735-f423c1f77488"
+      }
+    },
+    "28,69,-4": {
+      "x": 28,
+      "y": 69,
+      "z": -4,
+      "owner": {
+        "kind": "villager",
+        "name": "Ivo",
+        "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5"
+      }
+    },
+    "12,69,-4": {
+      "x": 12,
+      "y": 69,
+      "z": -4,
+      "owner": {
+        "kind": "villager",
+        "name": "Juliana",
+        "uuid": "13468115-b20f-4850-875f-846954dc0de4"
+      }
+    },
+    "-37,69,25": {
+      "x": -37,
+      "y": 69,
+      "z": 25,
+      "owner": {
+        "kind": "villager",
+        "name": "Merek",
+        "uuid": "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c"
+      }
+    },
+    "-15,70,5": {
+      "x": -15,
+      "y": 70,
+      "z": 5,
+      "owner": {
+        "kind": "villager",
+        "name": "Nell",
+        "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd"
+      }
+    },
+    "4,69,-4": {
+      "x": 4,
+      "y": 69,
+      "z": -4,
+      "owner": {
+        "kind": "villager",
+        "name": "Quentin",
+        "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3"
+      }
+    },
+    "12,69,23": {
+      "x": 12,
+      "y": 69,
+      "z": 23,
+      "owner": {
+        "kind": "villager",
+        "name": "Rowena",
+        "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071"
+      }
+    },
+    "-6,69,9": {
+      "x": -6,
+      "y": 69,
+      "z": 9,
+      "owner": {
+        "kind": "villager",
+        "name": "Tilda",
+        "uuid": "7784cae7-5137-454f-853d-0ae20946f196"
+      }
+    },
+    "-23,70,25": {
+      "x": -23,
+      "y": 70,
+      "z": 25,
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
+    },
+    "-43,69,150": {
+      "x": -43,
+      "y": 69,
+      "z": 150,
+      "owner": {
+        "kind": "villager",
+        "name": "Yvaine",
+        "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286"
+      }
+    },
+    "-66,69,150": {
+      "x": -66,
+      "y": 69,
+      "z": 150,
+      "owner": {
+        "kind": "villager",
+        "name": "Brigid",
+        "uuid": "226d3181-c329-4ad3-9410-cd81d0be57e4"
+      }
+    },
+    "-43,69,172": {
+      "x": -43,
+      "y": 69,
+      "z": 172,
+      "owner": {
+        "kind": "villager",
+        "name": "Conrad",
+        "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32"
+      }
+    },
+    "-66,69,164": {
+      "x": -66,
+      "y": 69,
+      "z": 164,
+      "owner": {
+        "kind": "villager",
+        "name": "Hamond",
+        "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940"
+      }
+    },
+    "-43,69,184": {
+      "x": -43,
+      "y": 69,
+      "z": 184,
+      "owner": {
+        "kind": "villager",
+        "name": "Gisela",
+        "uuid": "f2449365-c759-47c2-8547-9e28e5956db2"
+      }
+    },
+    "-66,69,178": {
+      "x": -66,
+      "y": 69,
+      "z": 178,
+      "owner": {
+        "kind": "villager",
+        "name": "Elsbeth",
+        "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6"
+      }
+    },
+    "-24,70,26": {
+      "x": -24,
+      "y": 70,
+      "z": 26,
+      "color": "purple",
+      "owner": {
+        "kind": "npc",
+        "name": "Gemini"
+      }
+    },
+    "-22,70,26": {
+      "x": -22,
+      "y": 70,
+      "z": 26,
+      "color": "purple",
+      "owner": null
+    },
+    "-23,75,25": {
+      "x": -23,
+      "y": 75,
+      "z": 25,
+      "color": "red",
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
+    },
+    "-37,69,23": {
+      "x": -37,
+      "y": 69,
+      "z": 23,
+      "color": "purple",
+      "owner": null
+    },
+    "-15,70,7": {
+      "x": -15,
+      "y": 70,
+      "z": 7,
+      "color": "white",
+      "owner": null
+    },
+    "-37,69,24": {
+      "x": -37,
+      "y": 69,
+      "z": 24,
+      "color": "purple",
+      "owner": null
+    },
+    "-30,69,32": {
+      "x": -30,
+      "y": 69,
+      "z": 32,
+      "color": "white",
+      "owner": {
+        "kind": "npc",
+        "name": "Qwen"
+      }
+    },
+    "-44,69,19": {
+      "x": -44,
+      "y": 69,
+      "z": 19,
+      "owner": {
+        "kind": "human",
+        "name": "DaddyAbe79"
+      }
+    },
+    "-27,70,47": {
+      "x": -27,
+      "y": 70,
+      "z": 47,
+      "color": "red",
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
+    },
+    "-27,75,47": {
+      "x": -27,
+      "y": 75,
+      "z": 47,
+      "color": "red",
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "209bb22b-94a8-4847-a065-3d10e572faab"
+      }
+    },
+    "-18,73,47": {
+      "x": -18,
+      "y": 73,
+      "z": 47,
+      "color": "white",
+      "owner": null
+    },
+    "-16,69,47": {
+      "x": -16,
+      "y": 69,
+      "z": 47,
+      "color": "white",
+      "owner": null
+    },
+    "-18,69,53": {
+      "x": -18,
+      "y": 69,
+      "z": 53,
+      "color": "white",
+      "owner": null
+    },
+    "-48,76,43": {
+      "x": -48,
+      "y": 76,
+      "z": 43,
+      "color": "green",
+      "owner": null
+    },
+    "-18,73,53": {
+      "x": -18,
+      "y": 73,
+      "z": 53,
+      "color": "white",
+      "owner": null
+    },
+    "37,70,53": {
+      "x": 37,
+      "y": 70,
+      "z": 53,
+      "color": "red",
+      "owner": {
+        "kind": "other",
+        "name": "someone"
+      }
+    },
+    "37,75,53": {
+      "x": 37,
+      "y": 75,
+      "z": 53,
+      "color": "red",
+      "owner": {
+        "kind": "villager",
+        "name": "Bertha",
+        "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37"
+      }
+    },
+    "-53,69,2": {
+      "x": -53,
+      "y": 69,
+      "z": 2,
+      "owner": {
+        "kind": "villager",
+        "name": "Nell",
+        "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd"
+      }
+    },
+    "38,70,54": {
+      "x": 38,
+      "y": 70,
+      "z": 54,
+      "color": "lime",
+      "owner": {
+        "kind": "npc",
+        "name": "Laguna"
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,2127 @@
+{
+  "labels": [
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -84,
+      "y": 71,
+      "z": 153,
+      "place": "aiden house",
+      "title": "Aiden's House",
+      "subtitle": "",
+      "door": [
+        -83,
+        69,
+        153
+      ],
+      "out": "west"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": -57,
+      "y": 70,
+      "z": 19,
+      "place": "west station",
+      "title": "West Station",
+      "subtitle": "Paddington",
+      "door": [
+        -59,
+        69,
+        18
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -56,
+      "y": 72,
+      "z": 39,
+      "place": "grand manor",
+      "title": "Grand Manor",
+      "subtitle": "",
+      "door": [
+        -56,
+        70,
+        40
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": -52,
+      "y": 70,
+      "z": 7,
+      "place": "animal pens",
+      "title": "Animal Pens",
+      "subtitle": "",
+      "door": [
+        -54,
+        69,
+        6
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -43,
+      "y": 71,
+      "z": 8,
+      "place": "castle",
+      "title": "Castle",
+      "subtitle": "",
+      "door": [
+        -44,
+        69,
+        8
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -41,
+      "y": 71,
+      "z": 29,
+      "place": "abe house",
+      "title": "Abe's House",
+      "subtitle": "Merek, Fletcher",
+      "door": [
+        -41,
+        69,
+        28
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -34,
+      "y": 71,
+      "z": 33,
+      "place": "player house",
+      "title": "Our Watchtower Home",
+      "subtitle": "",
+      "door": [
+        -33,
+        69,
+        33
+      ],
+      "out": "west"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -30,
+      "y": 72,
+      "z": 38,
+      "place": "qwen house",
+      "title": "Qwen's House",
+      "subtitle": "",
+      "door": [
+        -30,
+        70,
+        39
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -26,
+      "y": 72,
+      "z": 16,
+      "place": "gemini house",
+      "title": "Gemini's House",
+      "subtitle": "",
+      "door": [
+        -26,
+        70,
+        17
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 6,
+      "y": 71,
+      "z": 0,
+      "place": "quentin house",
+      "title": "Quentin's House",
+      "subtitle": "Armorer",
+      "door": [
+        6,
+        69,
+        1
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 6,
+      "y": 71,
+      "z": 9,
+      "place": "dora house",
+      "title": "Dora's House",
+      "subtitle": "Librarian",
+      "door": [
+        6,
+        69,
+        8
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 6,
+      "y": 71,
+      "z": 19,
+      "place": "aldric house",
+      "title": "Aldric's House",
+      "subtitle": "Farmer",
+      "door": [
+        6,
+        69,
+        18
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 14,
+      "y": 71,
+      "z": 0,
+      "place": "juliana house",
+      "title": "Juliana's House",
+      "subtitle": "Toolsmith",
+      "door": [
+        14,
+        69,
+        1
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 14,
+      "y": 71,
+      "z": 9,
+      "place": "edmund house",
+      "title": "Edmund's House",
+      "subtitle": "Cartographer",
+      "door": [
+        14,
+        69,
+        8
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 14,
+      "y": 71,
+      "z": 19,
+      "place": "rowena house",
+      "title": "Rowena's House",
+      "subtitle": "Shepherd",
+      "door": [
+        14,
+        69,
+        18
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -58,
+      "y": 71,
+      "z": 147,
+      "place": "brigid house",
+      "title": "Brigid's House",
+      "subtitle": "Fisherman",
+      "door": [
+        -59,
+        69,
+        147
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -58,
+      "y": 71,
+      "z": 161,
+      "place": "elsbeth house",
+      "title": "Elsbeth's House",
+      "subtitle": "Cleric",
+      "door": [
+        -59,
+        69,
+        161
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -51,
+      "y": 71,
+      "z": 147,
+      "place": "yvaine house",
+      "title": "Yvaine's House",
+      "subtitle": "Butcher",
+      "door": [
+        -50,
+        69,
+        147
+      ],
+      "out": "west"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -60,
+      "y": 71,
+      "z": 175,
+      "place": "hamond house",
+      "title": "Hamond's House",
+      "subtitle": "Shepherd",
+      "door": [
+        -59,
+        69,
+        175
+      ],
+      "out": "west"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -51,
+      "y": 71,
+      "z": 169,
+      "place": "conrad house",
+      "title": "Conrad's House",
+      "subtitle": "Cartographer",
+      "door": [
+        -50,
+        69,
+        169
+      ],
+      "out": "west"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -49,
+      "y": 71,
+      "z": 181,
+      "place": "gisela house",
+      "title": "Gisela's House",
+      "subtitle": "Toolsmith",
+      "door": [
+        -50,
+        69,
+        181
+      ],
+      "out": "east"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 22,
+      "y": 71,
+      "z": 2,
+      "place": "hilda house",
+      "title": "Hilda's House",
+      "subtitle": "Weaponsmith",
+      "door": [
+        22,
+        69,
+        1
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 22,
+      "y": 71,
+      "z": 9,
+      "place": "cedric house",
+      "title": "Cedric's House",
+      "subtitle": "Fletcher",
+      "door": [
+        22,
+        69,
+        8
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 22,
+      "y": 71,
+      "z": 19,
+      "place": "bertha house",
+      "title": "Bertha's House",
+      "subtitle": "Fisherman",
+      "door": [
+        22,
+        69,
+        18
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 30,
+      "y": 71,
+      "z": 0,
+      "place": "ivo house",
+      "title": "Ivo's House",
+      "subtitle": "Mason",
+      "door": [
+        30,
+        69,
+        1
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 30,
+      "y": 71,
+      "z": 9,
+      "place": "jocelyn house",
+      "title": "Jocelyn's House",
+      "subtitle": "Butcher",
+      "door": [
+        30,
+        69,
+        8
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 34,
+      "y": 72,
+      "z": 44,
+      "place": "laguna house",
+      "title": "Laguna's House",
+      "subtitle": "",
+      "door": [
+        34,
+        70,
+        45
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 38,
+      "y": 71,
+      "z": 0,
+      "place": "freya house",
+      "title": "Freya's House",
+      "subtitle": "Cleric",
+      "door": [
+        38,
+        69,
+        1
+      ],
+      "out": "north"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 38,
+      "y": 71,
+      "z": 9,
+      "place": "godfrey house",
+      "title": "Godfrey's House",
+      "subtitle": "Leatherworker",
+      "door": [
+        38,
+        69,
+        8
+      ],
+      "out": "south"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -35,
+      "y": 73,
+      "z": 161,
+      "place": "stadium",
+      "title": "City Stadium",
+      "subtitle": "West Entrance"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 35,
+      "y": 73,
+      "z": 161,
+      "place": "stadium",
+      "title": "City Stadium",
+      "subtitle": "East Entrance"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -42,
+      "y": 72,
+      "z": 111,
+      "place": "storehouse",
+      "title": "City Storehouse",
+      "subtitle": "East Door"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -54,
+      "y": 74,
+      "z": 121,
+      "place": "storehouse",
+      "title": "City Storehouse",
+      "subtitle": "Main Entrance"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": 47,
+      "y": 70,
+      "z": 23,
+      "place": "port",
+      "title": "City Port",
+      "subtitle": "Docks"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 12,
+      "x": 60,
+      "y": 70,
+      "z": 29,
+      "place": "titanic",
+      "title": "RMS Titanic",
+      "subtitle": "Gangway"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -3,
+      "y": 70,
+      "z": 97,
+      "place": "water park",
+      "title": "Wolf Ridge",
+      "subtitle": "Water Park"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -13,
+      "y": 70,
+      "z": 61,
+      "place": "aquarium",
+      "title": "City Aquarium",
+      "subtitle": "North Entrance"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 0,
+      "x": -13,
+      "y": 70,
+      "z": 98,
+      "place": "aquarium",
+      "title": "City Aquarium",
+      "subtitle": "South Exit"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": 37,
+      "y": 70,
+      "z": 27,
+      "place": "science tower",
+      "title": "Science Tower",
+      "subtitle": "Entrance"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -147,
+      "y": 70,
+      "z": 143,
+      "place": "street:Montague Street",
+      "title": "Montague Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 2,
+      "x": -143,
+      "y": 70,
+      "z": 106,
+      "place": "street:Pall Mall",
+      "title": "Pall Mall",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -33,
+      "y": 70,
+      "z": 52,
+      "place": "street:Fleet Street",
+      "title": "Fleet Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -25,
+      "y": 70,
+      "z": 60,
+      "place": "street:Whitehall",
+      "title": "Whitehall",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -29,
+      "y": 70,
+      "z": 10,
+      "place": "street:Savile Row",
+      "title": "Savile Row",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 2,
+      "x": 4,
+      "y": 70,
+      "z": 20,
+      "place": "street:Bond Street",
+      "title": "Bond Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 3,
+      "x": 24,
+      "y": 70,
+      "z": 15,
+      "place": "street:Lauriston Gardens",
+      "title": "Lauriston Gardens",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": 38,
+      "y": 70,
+      "z": 24,
+      "place": "street:Brixton Road",
+      "title": "Brixton Road",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": 52,
+      "y": 70,
+      "z": 24,
+      "place": "street:Wigmore Street",
+      "title": "Wigmore Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "wall",
+      "x": 12,
+      "y": 70,
+      "z": 25,
+      "place": "gazette lectern",
+      "title": "Village Gazette",
+      "subtitle": "Read the news",
+      "group": "street",
+      "facing": "south"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -76,
+      "y": 70,
+      "z": 151,
+      "place": "street:Brook Street",
+      "title": "Brook Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 0,
+      "x": -68,
+      "y": 70,
+      "z": 34,
+      "place": "street:Oxford Street",
+      "title": "Oxford Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -53,
+      "y": 70,
+      "z": 31,
+      "place": "street:Cavendish Square",
+      "title": "Cavendish Square",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -49,
+      "y": 70,
+      "z": 37,
+      "place": "street:Lambeth Walk",
+      "title": "Lambeth Walk",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 10,
+      "x": -46,
+      "y": 70,
+      "z": 11,
+      "place": "street:Regent Street",
+      "title": "Regent Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 1,
+      "x": -31,
+      "y": 70,
+      "z": 34,
+      "place": "street:Waterloo Road",
+      "title": "Waterloo Road",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -38,
+      "y": 70,
+      "z": 78,
+      "place": "street:The Strand",
+      "title": "The Strand",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 13,
+      "x": -21,
+      "y": 70,
+      "z": 39,
+      "place": "street:Piccadilly",
+      "title": "Piccadilly",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 2,
+      "x": -17,
+      "y": 70,
+      "z": 25,
+      "place": "street:Covent Garden",
+      "title": "Covent Garden",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 4,
+      "x": -8,
+      "y": 70,
+      "z": 4,
+      "place": "street:Jermyn Street",
+      "title": "Jermyn Street",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": 15,
+      "y": 70,
+      "z": 5,
+      "place": "street:Marylebone Road",
+      "title": "Marylebone Road",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 8,
+      "x": -52,
+      "y": 70,
+      "z": 149,
+      "place": "street:Aldersgate",
+      "title": "Aldersgate",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -56,
+      "y": 70,
+      "z": 130,
+      "place": "street:Cheapside",
+      "title": "Cheapside",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -38,
+      "y": 70,
+      "z": 103,
+      "place": "street:Bishopsgate",
+      "title": "Bishopsgate",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": 18,
+      "y": 70,
+      "z": 56,
+      "place": "street:Holborn",
+      "title": "Holborn",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -43,
+      "y": 70,
+      "z": 159,
+      "place": "street:Euston Road",
+      "title": "Euston Road",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 4,
+      "x": -52,
+      "y": 70,
+      "z": 171,
+      "place": "street:Park Lane",
+      "title": "Park Lane",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 14,
+      "x": -56,
+      "y": 70,
+      "z": 184,
+      "place": "street:Grosvenor Square",
+      "title": "Grosvenor Square",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 0,
+      "x": 36,
+      "y": 70,
+      "z": 36,
+      "place": "street:Bloomsbury Way",
+      "title": "Bloomsbury Way",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 10,
+      "x": 37,
+      "y": 70,
+      "z": 3,
+      "place": "street:Russell Square",
+      "title": "Russell Square",
+      "subtitle": "",
+      "group": "street"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -4,
+      "y": 71,
+      "z": 17,
+      "lines": [
+        "\u2191 Plaza",
+        "\u2191 Science Tower",
+        "\u2191 Laguna's Home",
+        "\u2191 Titanic"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,18"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -3,
+      "y": 71,
+      "z": 18,
+      "lines": [
+        "\u2190 Aquarium",
+        "\u2190 Water Park",
+        "\u2191 Gemini's Home",
+        "\u2191 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,18"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -4,
+      "y": 71,
+      "z": 19,
+      "lines": [
+        "\u2190 Baker St Stn",
+        "\u2190 Castle",
+        "\u2190 Farm",
+        "\u2190 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,18"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -5,
+      "y": 71,
+      "z": 18,
+      "lines": [
+        "\u2193 Storehouse",
+        "\u2193 Stadium",
+        "\u2193 Aiden's House",
+        "\u2193 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,18"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -56,
+      "y": 71,
+      "z": 151,
+      "lines": [
+        "\u2193 Storehouse",
+        "\u2193 Water Park",
+        "\u2193 Qwen's House",
+        "\u2193 Gemini's Home"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,152"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -55,
+      "y": 71,
+      "z": 152,
+      "lines": [
+        "\u2192 Laguna's Home",
+        "\u2192 Farm",
+        "\u2192 Aquarium",
+        "\u2192 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,152"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -56,
+      "y": 71,
+      "z": 153,
+      "lines": [
+        "\u2191 Castle",
+        "\u2191 Plaza",
+        "\u2191 Science Tower",
+        "\u2191 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,152"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -57,
+      "y": 71,
+      "z": 152,
+      "lines": [
+        "\u2190 Titanic",
+        "\u2197 Stadium",
+        "\u2197 Victoria Stn",
+        "\u2193 Aiden's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,152"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -56,
+      "y": 71,
+      "z": 162,
+      "lines": [
+        "\u2193 Aiden's House",
+        "\u2193 Storehouse",
+        "\u2193 Water Park",
+        "\u2193 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,163"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -55,
+      "y": 71,
+      "z": 163,
+      "lines": [
+        "\u2192 Gemini's Home",
+        "\u2192 Laguna's Home",
+        "\u2192 Farm",
+        "\u2192 Aquarium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,163"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -56,
+      "y": 71,
+      "z": 164,
+      "lines": [
+        "\u2191 Baker St Stn",
+        "\u2191 Castle",
+        "\u2191 Plaza",
+        "\u2191 Science Tower"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,163"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -57,
+      "y": 71,
+      "z": 163,
+      "lines": [
+        "\u2190 Abe's House",
+        "\u2190 Titanic",
+        "\u2191 Stadium",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,163"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -59,
+      "y": 71,
+      "z": -3,
+      "lines": [
+        "\u2190 Castle",
+        "\u2190 Baker St Stn",
+        "\u2190 Gemini's Home",
+        "\u2190 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-59,-2"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -58,
+      "y": 71,
+      "z": -2,
+      "lines": [
+        "\u2193 Farm",
+        "\u2193 Plaza",
+        "\u2193 Science Tower",
+        "\u2193 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-59,-2"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -59,
+      "y": 71,
+      "z": -1,
+      "lines": [
+        "\u2192 Laguna's Home",
+        "\u2192 Water Park",
+        "\u2192 Titanic",
+        "\u2192 Storehouse"
+      ],
+      "group": "signpost",
+      "place": "signpost:-59,-2"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -60,
+      "y": 71,
+      "z": -2,
+      "lines": [
+        "\u2191 Aquarium",
+        "\u2191 Stadium",
+        "\u2191 Aiden's House",
+        "\u2191 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-59,-2"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -47,
+      "y": 71,
+      "z": -4,
+      "lines": [
+        "\u2190 Baker St Stn",
+        "\u2190 Gemini's Home",
+        "\u2190 Qwen's House",
+        "\u2190 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -46,
+      "y": 71,
+      "z": -3,
+      "lines": [
+        "\u2193 Plaza",
+        "\u2193 Science Tower",
+        "\u2193 Abe's House",
+        "\u2193 Laguna's Home"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -47,
+      "y": 71,
+      "z": -2,
+      "lines": [
+        "\u2192 Water Park",
+        "\u2192 Titanic",
+        "\u2192 Storehouse",
+        "\u2192 Aquarium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -48,
+      "y": 71,
+      "z": -3,
+      "lines": [
+        "\u2191 Stadium",
+        "\u2191 Aiden's House",
+        "\u2191 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -47,
+      "y": 71,
+      "z": 35,
+      "lines": [
+        "\u2199 Abe's House",
+        "\u2190 Qwen's House",
+        "\u2190 Gemini's Home",
+        "\u2190 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,36"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -46,
+      "y": 71,
+      "z": 36,
+      "lines": [
+        "\u2193 Castle",
+        "\u2193 Plaza",
+        "\u2193 Science Tower",
+        "\u2193 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,36"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -47,
+      "y": 71,
+      "z": 37,
+      "lines": [
+        "\u2192 Storehouse",
+        "\u2192 Laguna's Home",
+        "\u2192 Titanic",
+        "\u2192 Stadium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,36"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -48,
+      "y": 71,
+      "z": 36,
+      "lines": [
+        "\u2191 Aiden's House",
+        "\u2191 Aquarium",
+        "\u2191 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-47,36"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -38,
+      "y": 71,
+      "z": -6,
+      "lines": [
+        "\u2190 Baker St Stn",
+        "\u2196 Gemini's Home",
+        "\u2196 Qwen's House",
+        "\u2196 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,-5"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -37,
+      "y": 71,
+      "z": -5,
+      "lines": [
+        "\u2199 Plaza",
+        "\u2199 Science Tower",
+        "\u2199 Abe's House",
+        "\u2199 Laguna's Home"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,-5"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -38,
+      "y": 71,
+      "z": -4,
+      "lines": [
+        "\u2198 Water Park",
+        "\u2198 Titanic",
+        "\u2198 Storehouse",
+        "\u2198 Aquarium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,-5"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -39,
+      "y": 71,
+      "z": -5,
+      "lines": [
+        "\u2197 Stadium",
+        "\u2197 Aiden's House",
+        "\u2197 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,-5"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -38,
+      "y": 71,
+      "z": 62,
+      "lines": [
+        "\u2199 Qwen's House",
+        "\u2199 Gemini's Home",
+        "\u2199 Farm",
+        "\u2199 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,63"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -37,
+      "y": 71,
+      "z": 63,
+      "lines": [
+        "\u2198 Castle",
+        "\u2198 Plaza",
+        "\u2198 Abe's House",
+        "\u2198 Science Tower"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,63"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -38,
+      "y": 71,
+      "z": 64,
+      "lines": [
+        "\u2197 Titanic",
+        "\u2193 Water Park",
+        "\u2193 Storehouse",
+        "\u2193 Stadium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,63"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -39,
+      "y": 71,
+      "z": 63,
+      "lines": [
+        "\u2192 Aiden's House",
+        "\u2192 Laguna's Home",
+        "\u2192 Aquarium",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,63"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -29,
+      "y": 71,
+      "z": -4,
+      "lines": [
+        "\u2191 Gemini's Home",
+        "\u2191 Qwen's House",
+        "\u2191 Farm",
+        "\u2191 Plaza"
+      ],
+      "group": "signpost",
+      "place": "signpost:-29,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -28,
+      "y": 71,
+      "z": -3,
+      "lines": [
+        "\u2190 Science Tower",
+        "\u2190 Abe's House",
+        "\u2190 Laguna's Home",
+        "\u2190 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:-29,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -29,
+      "y": 71,
+      "z": -2,
+      "lines": [
+        "\u2193 Titanic",
+        "\u2193 Storehouse",
+        "\u2193 Aquarium",
+        "\u2193 Stadium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-29,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -30,
+      "y": 71,
+      "z": -3,
+      "lines": [
+        "\u2192 Aiden's House",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-29,-3"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -22,
+      "y": 71,
+      "z": 49,
+      "lines": [
+        "\u2193 Qwen's House",
+        "\u2193 Gemini's Home",
+        "\u2193 Farm",
+        "\u2193 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-22,50"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -21,
+      "y": 71,
+      "z": 50,
+      "lines": [
+        "\u2192 Castle",
+        "\u2192 Plaza",
+        "\u2192 Abe's House",
+        "\u2192 Science Tower"
+      ],
+      "group": "signpost",
+      "place": "signpost:-22,50"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -22,
+      "y": 71,
+      "z": 51,
+      "lines": [
+        "\u2191 Laguna's Home",
+        "\u2191 Titanic",
+        "\u2190 Water Park",
+        "\u2190 Storehouse"
+      ],
+      "group": "signpost",
+      "place": "signpost:-22,50"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -23,
+      "y": 71,
+      "z": 50,
+      "lines": [
+        "\u2193 Stadium",
+        "\u2193 Aiden's House",
+        "\u2193 Aquarium",
+        "\u2193 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-22,50"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -21,
+      "y": 71,
+      "z": 33,
+      "lines": [
+        "\u2193 Gemini's Home",
+        "\u2193 Baker St Stn",
+        "\u2193 Castle",
+        "\u2193 Plaza"
+      ],
+      "group": "signpost",
+      "place": "signpost:-21,34"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -20,
+      "y": 71,
+      "z": 34,
+      "lines": [
+        "\u2192 Science Tower",
+        "\u2192 Laguna's Home",
+        "\u2192 Titanic",
+        "\u2192 Aquarium"
+      ],
+      "group": "signpost",
+      "place": "signpost:-21,34"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -21,
+      "y": 71,
+      "z": 35,
+      "lines": [
+        "\u2193 Water Park",
+        "\u2193 Storehouse",
+        "\u2193 Stadium",
+        "\u2193 Aiden's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-21,34"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -22,
+      "y": 71,
+      "z": 34,
+      "lines": [
+        "\u2192 Victoria Stn",
+        "\u2193 Farm",
+        "\u2193 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-21,34"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -16,
+      "y": 71,
+      "z": 22,
+      "lines": [
+        "\u2190 Plaza",
+        "\u2190 Science Tower",
+        "\u2190 Laguna's Home",
+        "\u2190 Titanic"
+      ],
+      "group": "signpost",
+      "place": "signpost:-16,23"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -15,
+      "y": 71,
+      "z": 23,
+      "lines": [
+        "\u2193 Aquarium",
+        "\u2190 Qwen's House",
+        "\u2190 Farm",
+        "\u2190 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-16,23"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -16,
+      "y": 71,
+      "z": 24,
+      "lines": [
+        "\u2193 Water Park",
+        "\u2193 Storehouse",
+        "\u2193 Stadium",
+        "\u2193 Aiden's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-16,23"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -17,
+      "y": 71,
+      "z": 23,
+      "lines": [
+        "\u2192 Victoria Stn",
+        "\u2199 Baker St Stn",
+        "\u2199 Castle"
+      ],
+      "group": "signpost",
+      "place": "signpost:-16,23"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -4,
+      "y": 71,
+      "z": 2,
+      "lines": [
+        "\u2191 Plaza",
+        "\u2191 Science Tower",
+        "\u2191 Gemini's Home",
+        "\u2191 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -3,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2190 Baker St Stn",
+        "\u2190 Castle",
+        "\u2190 Laguna's Home",
+        "\u2190 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -4,
+      "y": 71,
+      "z": 4,
+      "lines": [
+        "\u2193 Titanic",
+        "\u2193 Abe's House",
+        "\u2193 Aquarium",
+        "\u2193 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -5,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2192 Storehouse",
+        "\u2192 Stadium",
+        "\u2192 Aiden's House",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-4,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -56,
+      "y": 71,
+      "z": 141,
+      "lines": [
+        "\u2193 Storehouse",
+        "\u2193 Water Park",
+        "\u2193 Qwen's House",
+        "\u2193 Gemini's Home"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,142"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -55,
+      "y": 71,
+      "z": 142,
+      "lines": [
+        "\u2192 Laguna's Home",
+        "\u2192 Farm",
+        "\u2192 Aquarium",
+        "\u2192 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,142"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -56,
+      "y": 71,
+      "z": 143,
+      "lines": [
+        "\u2191 Castle",
+        "\u2191 Plaza",
+        "\u2191 Science Tower",
+        "\u2191 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,142"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -57,
+      "y": 71,
+      "z": 142,
+      "lines": [
+        "\u2190 Titanic",
+        "\u2192 Stadium",
+        "\u2192 Aiden's House",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,142"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -38,
+      "y": 71,
+      "z": 93,
+      "lines": [
+        "\u2193 Qwen's House",
+        "\u2193 Gemini's Home",
+        "\u2193 Farm",
+        "\u2193 Baker St Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,94"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -37,
+      "y": 71,
+      "z": 94,
+      "lines": [
+        "\u2192 Castle",
+        "\u2192 Plaza",
+        "\u2192 Abe's House",
+        "\u2193 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,94"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -38,
+      "y": 71,
+      "z": 95,
+      "lines": [
+        "\u2192 Laguna's Home",
+        "\u2192 Aquarium",
+        "\u2192 Science Tower",
+        "\u2192 Titanic"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,94"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -39,
+      "y": 71,
+      "z": 94,
+      "lines": [
+        "\u2192 Storehouse",
+        "\u2192 Stadium",
+        "\u2192 Aiden's House",
+        "\u2192 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-38,94"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -56,
+      "y": 71,
+      "z": 172,
+      "lines": [
+        "\u2193 Stadium",
+        "\u2193 Aiden's House",
+        "\u2193 Storehouse",
+        "\u2193 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,173"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -55,
+      "y": 71,
+      "z": 173,
+      "lines": [
+        "\u2192 Qwen's House",
+        "\u2192 Gemini's Home",
+        "\u2192 Laguna's Home",
+        "\u2192 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,173"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -56,
+      "y": 71,
+      "z": 174,
+      "lines": [
+        "\u2191 Aquarium",
+        "\u2191 Baker St Stn",
+        "\u2191 Castle",
+        "\u2191 Plaza"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,173"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -57,
+      "y": 71,
+      "z": 173,
+      "lines": [
+        "\u2190 Science Tower",
+        "\u2190 Abe's House",
+        "\u2190 Titanic",
+        "\u2191 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-56,173"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 19,
+      "y": 71,
+      "z": 2,
+      "lines": [
+        "\u2192 Plaza",
+        "\u2192 Science Tower",
+        "\u2192 Gemini's Home",
+        "\u2192 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:19,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 20,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2191 Baker St Stn",
+        "\u2191 Castle",
+        "\u2191 Laguna's Home",
+        "\u2191 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:19,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 19,
+      "y": 71,
+      "z": 4,
+      "lines": [
+        "\u2190 Titanic",
+        "\u2190 Abe's House",
+        "\u2190 Aquarium",
+        "\u2190 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:19,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": 18,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2193 Storehouse",
+        "\u2193 Stadium",
+        "\u2193 Aiden's House",
+        "\u2193 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:19,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 23,
+      "y": 71,
+      "z": 44,
+      "lines": [
+        "\u2193 Science Tower",
+        "\u2193 Plaza",
+        "\u2193 Titanic",
+        "\u2193 Gemini's Home"
+      ],
+      "group": "signpost",
+      "place": "signpost:23,45"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 24,
+      "y": 71,
+      "z": 45,
+      "lines": [
+        "\u2192 Qwen's House",
+        "\u2192 Baker St Stn",
+        "\u2192 Castle",
+        "\u2192 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:23,45"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 23,
+      "y": 71,
+      "z": 46,
+      "lines": [
+        "\u2191 Abe's House",
+        "\u2199 Aquarium",
+        "\u2199 Water Park",
+        "\u2199 Storehouse"
+      ],
+      "group": "signpost",
+      "place": "signpost:23,45"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": 22,
+      "y": 71,
+      "z": 45,
+      "lines": [
+        "\u2198 Stadium",
+        "\u2198 Aiden's House",
+        "\u2198 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:23,45"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": 29,
+      "y": 71,
+      "z": 2,
+      "lines": [
+        "\u2192 Plaza",
+        "\u2192 Science Tower",
+        "\u2192 Gemini's Home",
+        "\u2192 Qwen's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:29,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 30,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2191 Baker St Stn",
+        "\u2191 Castle",
+        "\u2191 Laguna's Home",
+        "\u2191 Farm"
+      ],
+      "group": "signpost",
+      "place": "signpost:29,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": 29,
+      "y": 71,
+      "z": 4,
+      "lines": [
+        "\u2190 Titanic",
+        "\u2190 Abe's House",
+        "\u2190 Aquarium",
+        "\u2190 Water Park"
+      ],
+      "group": "signpost",
+      "place": "signpost:29,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": 28,
+      "y": 71,
+      "z": 3,
+      "lines": [
+        "\u2193 Storehouse",
+        "\u2193 Stadium",
+        "\u2193 Aiden's House",
+        "\u2193 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:29,3"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -66,
+      "y": 71,
+      "z": 13,
+      "lines": [
+        "\u2196 Farm",
+        "\u2196 Qwen's House",
+        "\u2196 Gemini's Home",
+        "\u2196 Abe's House"
+      ],
+      "group": "signpost",
+      "place": "signpost:-66,14"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -65,
+      "y": 71,
+      "z": 14,
+      "lines": [
+        "\u2199 Baker St Stn",
+        "\u2199 Castle",
+        "\u2199 Plaza",
+        "\u2199 Science Tower"
+      ],
+      "group": "signpost",
+      "place": "signpost:-66,14"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -66,
+      "y": 71,
+      "z": 15,
+      "lines": [
+        "\u2198 Water Park",
+        "\u2198 Storehouse",
+        "\u2198 Laguna's Home",
+        "\u2198 Titanic"
+      ],
+      "group": "signpost",
+      "place": "signpost:-66,14"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -67,
+      "y": 71,
+      "z": 14,
+      "lines": [
+        "\u2197 Stadium",
+        "\u2197 Aiden's House",
+        "\u2197 Aquarium",
+        "\u2197 Victoria Stn"
+      ],
+      "group": "signpost",
+      "place": "signpost:-66,14"
+    }
+  ]
+}

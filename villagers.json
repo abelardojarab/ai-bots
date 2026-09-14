@@ -1,0 +1,1002 @@
+{
+  "villagers": {
+    "f204a576-57f1-4214-96ad-c1b532886ce2": {
+      "uuid": "f204a576-57f1-4214-96ad-c1b532886ce2",
+      "name": "Aldric",
+      "profession": "farmer",
+      "joined": "2026-09-13T17:44:26.683Z",
+      "jobSite": {
+        "x": 8,
+        "y": 69,
+        "z": 23
+      },
+      "home": {
+        "x": 4,
+        "y": 69,
+        "z": 23
+      },
+      "house": "gazette lectern",
+      "workplace": "gazette lectern (8 69 23)",
+      "last": {
+        "x": 8,
+        "y": 70,
+        "z": 23
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.351Z",
+      "checkedBy": "Qwen"
+    },
+    "70c9b1b8-b46d-45ca-8506-42f6958a4b37": {
+      "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37",
+      "name": "Bertha",
+      "profession": "fisherman",
+      "joined": "2026-09-13T17:44:26.685Z",
+      "jobSite": {
+        "x": 36,
+        "y": 69,
+        "z": 43
+      },
+      "home": {
+        "x": 37,
+        "y": 75,
+        "z": 53
+      },
+      "house": "laguna house",
+      "workplace": "laguna house (36 69 43)",
+      "last": {
+        "x": 37,
+        "y": 69,
+        "z": 43
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.354Z",
+      "checkedBy": "Qwen"
+    },
+    "c9f49d40-5284-490c-aac8-6d8c26ea2c41": {
+      "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41",
+      "name": "Cedric",
+      "profession": "fletcher",
+      "joined": "2026-09-13T17:44:26.686Z",
+      "jobSite": {
+        "x": 24,
+        "y": 69,
+        "z": 13
+      },
+      "home": {
+        "x": 20,
+        "y": 69,
+        "z": 13
+      },
+      "house": "villager quarter",
+      "workplace": "villager quarter (24 69 13)",
+      "last": {
+        "x": 24,
+        "y": 69,
+        "z": 12
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.387Z",
+      "checkedBy": "Qwen"
+    },
+    "d75eebc6-6859-4bc1-bb98-17708dc53d54": {
+      "uuid": "d75eebc6-6859-4bc1-bb98-17708dc53d54",
+      "name": "Jocelyn",
+      "profession": "butcher",
+      "joined": "2026-09-13T17:44:26.687Z",
+      "jobSite": {
+        "x": 32,
+        "y": 69,
+        "z": 13
+      },
+      "home": {
+        "x": 28,
+        "y": 69,
+        "z": 13
+      },
+      "house": "villager quarter",
+      "workplace": "villager quarter (32 69 13)",
+      "last": {
+        "x": 32,
+        "y": 70,
+        "z": 13
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.385Z",
+      "checkedBy": "Qwen"
+    },
+    "909f833e-993c-44ff-89a2-8381e32e2f35": {
+      "uuid": "909f833e-993c-44ff-89a2-8381e32e2f35",
+      "name": "Dora",
+      "profession": "librarian",
+      "joined": "2026-09-13T17:44:26.689Z",
+      "jobSite": {
+        "x": 8,
+        "y": 69,
+        "z": 13
+      },
+      "home": {
+        "x": 4,
+        "y": 69,
+        "z": 13
+      },
+      "house": "farmer market stall",
+      "workplace": "farmer market stall (8 69 13)",
+      "last": {
+        "x": 8,
+        "y": 69,
+        "z": 12
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.365Z",
+      "checkedBy": "Qwen"
+    },
+    "5bdf7e86-80f5-41d0-a946-4ec772833bfa": {
+      "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa",
+      "name": "Edmund",
+      "profession": "cartographer",
+      "joined": "2026-09-13T17:44:26.691Z",
+      "jobSite": {
+        "x": 16,
+        "y": 69,
+        "z": 13
+      },
+      "home": {
+        "x": 12,
+        "y": 69,
+        "z": 13
+      },
+      "house": "villager quarter",
+      "workplace": "villager quarter (16 69 13)",
+      "last": {
+        "x": 16,
+        "y": 69,
+        "z": 12
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.364Z",
+      "checkedBy": "Qwen"
+    },
+    "ba6af62d-f2dd-4104-b43d-779424c35fba": {
+      "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba",
+      "name": "Freya",
+      "profession": "cleric",
+      "joined": "2026-09-13T17:44:26.692Z",
+      "jobSite": {
+        "x": 40,
+        "y": 69,
+        "z": -4
+      },
+      "home": {
+        "x": 36,
+        "y": 69,
+        "z": -4
+      },
+      "house": "northeast beacon",
+      "workplace": "northeast beacon (40 69 -4)",
+      "last": {
+        "x": 40,
+        "y": 69,
+        "z": -3
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.367Z",
+      "checkedBy": "Qwen"
+    },
+    "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a": {
+      "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a",
+      "name": "Godfrey",
+      "profession": "leatherworker",
+      "joined": "2026-09-13T17:44:26.693Z",
+      "jobSite": {
+        "x": 40,
+        "y": 69,
+        "z": 13
+      },
+      "home": {
+        "x": 36,
+        "y": 69,
+        "z": 13
+      },
+      "house": "science tower",
+      "workplace": "east gate (40 69 13)",
+      "last": {
+        "x": 40,
+        "y": 69,
+        "z": 12
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.370Z",
+      "checkedBy": "Qwen"
+    },
+    "8940ea9e-d6c2-471f-a735-f423c1f77488": {
+      "uuid": "8940ea9e-d6c2-471f-a735-f423c1f77488",
+      "name": "Hilda",
+      "profession": "weaponsmith",
+      "joined": "2026-09-13T17:44:26.694Z",
+      "jobSite": {
+        "x": 24,
+        "y": 69,
+        "z": -4
+      },
+      "home": {
+        "x": 20,
+        "y": 69,
+        "z": -4
+      },
+      "house": "villager quarter",
+      "workplace": "villager quarter (24 69 -4)",
+      "last": {
+        "x": 24,
+        "y": 70,
+        "z": -3
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.388Z",
+      "checkedBy": "Qwen"
+    },
+    "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5": {
+      "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5",
+      "name": "Ivo",
+      "profession": "mason",
+      "joined": "2026-09-13T17:44:26.695Z",
+      "jobSite": {
+        "x": 32,
+        "y": 69,
+        "z": -4
+      },
+      "home": {
+        "x": 28,
+        "y": 69,
+        "z": -4
+      },
+      "house": "villager quarter",
+      "workplace": "northeast beacon (32 69 -4)",
+      "last": {
+        "x": 32,
+        "y": 69,
+        "z": -3
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.389Z",
+      "checkedBy": "Qwen"
+    },
+    "13468115-b20f-4850-875f-846954dc0de4": {
+      "uuid": "13468115-b20f-4850-875f-846954dc0de4",
+      "name": "Juliana",
+      "profession": "toolsmith",
+      "joined": "2026-09-13T17:44:26.696Z",
+      "jobSite": {
+        "x": 16,
+        "y": 69,
+        "z": -4
+      },
+      "home": {
+        "x": 12,
+        "y": 69,
+        "z": -4
+      },
+      "house": "villager quarter",
+      "workplace": "villager quarter (16 69 -4)",
+      "last": {
+        "x": 16,
+        "y": 69,
+        "z": -3
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.360Z",
+      "checkedBy": "Qwen"
+    },
+    "b36b6d96-13c7-4585-892c-10ed80bd0712": {
+      "uuid": "b36b6d96-13c7-4585-892c-10ed80bd0712",
+      "name": "Kendrick",
+      "profession": "cleric",
+      "joined": "2026-09-13T17:44:26.697Z",
+      "jobSite": {
+        "x": -138,
+        "y": 69,
+        "z": 164
+      },
+      "house": "west gate",
+      "workplace": "west gate (-138 69 164)",
+      "last": {
+        "x": -138,
+        "y": 69,
+        "z": 163
+      },
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.409Z",
+      "checkedBy": "Qwen"
+    },
+    "333f9bd7-2e2a-4c86-b142-046fec945b53": {
+      "uuid": "333f9bd7-2e2a-4c86-b142-046fec945b53",
+      "name": "Lettice",
+      "profession": "leatherworker",
+      "joined": "2026-09-13T17:44:26.699Z",
+      "house": "aiden house",
+      "workplace": null,
+      "last": {
+        "x": -116,
+        "y": 71,
+        "z": 167
+      },
+      "level": 3,
+      "status": "no workstation",
+      "checkedAt": "2026-09-13T23:56:57.356Z",
+      "checkedBy": "Qwen"
+    },
+    "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c": {
+      "uuid": "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c",
+      "name": "Merek",
+      "profession": "fletcher",
+      "joined": "2026-09-13T17:44:26.700Z",
+      "jobSite": {
+        "x": -40,
+        "y": 69,
+        "z": 37
+      },
+      "home": {
+        "x": -37,
+        "y": 69,
+        "z": 25
+      },
+      "house": "abe house",
+      "workplace": "fletcher market stall (-40 69 37)",
+      "last": {
+        "x": -40,
+        "y": 70,
+        "z": 37
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.357Z",
+      "checkedBy": "Qwen"
+    },
+    "cff49e1c-408c-4294-b73a-cc525d2a75cd": {
+      "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd",
+      "name": "Nell",
+      "profession": "armorer",
+      "joined": "2026-09-13T17:44:26.701Z",
+      "jobSite": {
+        "x": -43,
+        "y": 69,
+        "z": -6
+      },
+      "home": {
+        "x": -53,
+        "y": 69,
+        "z": 2
+      },
+      "house": "animal pens",
+      "workplace": "armorer market stall (-43 69 -6)",
+      "last": {
+        "x": -43,
+        "y": 70,
+        "z": -6
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.359Z",
+      "checkedBy": "Qwen"
+    },
+    "406f78be-aa08-4dd1-adde-d0c69d6b514a": {
+      "uuid": "406f78be-aa08-4dd1-adde-d0c69d6b514a",
+      "name": "Osric",
+      "profession": "mason",
+      "joined": "2026-09-13T17:44:26.702Z",
+      "house": "aiden house front",
+      "workplace": null,
+      "last": {
+        "x": -137,
+        "y": 77,
+        "z": 111
+      },
+      "level": 3,
+      "status": "no workstation",
+      "checkedAt": "2026-09-13T23:56:57.383Z",
+      "checkedBy": "Qwen"
+    },
+    "d8682a0d-c68f-4bf3-a327-28a1a829b49a": {
+      "uuid": "d8682a0d-c68f-4bf3-a327-28a1a829b49a",
+      "name": "Petra",
+      "profession": "armorer",
+      "joined": "2026-09-13T17:44:26.703Z",
+      "house": "west gate",
+      "workplace": null,
+      "last": {
+        "x": -124,
+        "y": 77,
+        "z": 136
+      },
+      "level": 3,
+      "status": "no workstation",
+      "checkedAt": "2026-09-13T23:56:57.403Z",
+      "checkedBy": "Qwen"
+    },
+    "f8c33ac2-11fd-4f70-968e-296398fdf6b3": {
+      "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3",
+      "name": "Quentin",
+      "profession": "armorer",
+      "joined": "2026-09-13T17:44:26.704Z",
+      "jobSite": {
+        "x": 8,
+        "y": 69,
+        "z": -4
+      },
+      "home": {
+        "x": 4,
+        "y": 69,
+        "z": -4
+      },
+      "house": "mason market stall",
+      "workplace": "mason market stall (8 69 -4)",
+      "last": {
+        "x": 7,
+        "y": 69,
+        "z": -3
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.362Z",
+      "checkedBy": "Qwen"
+    },
+    "16d67bc6-6189-4040-bcc6-b9ce4c2fd071": {
+      "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071",
+      "name": "Rowena",
+      "profession": "shepherd",
+      "joined": "2026-09-13T17:44:26.705Z",
+      "jobSite": {
+        "x": 16,
+        "y": 69,
+        "z": 23
+      },
+      "home": {
+        "x": 12,
+        "y": 69,
+        "z": 23
+      },
+      "house": "gazette lectern",
+      "workplace": "plaza (16 69 23)",
+      "last": {
+        "x": 16,
+        "y": 69,
+        "z": 22
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.353Z",
+      "checkedBy": "Qwen"
+    },
+    "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2": {
+      "uuid": "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2",
+      "name": "Sewell",
+      "profession": "farmer",
+      "joined": "2026-09-13T17:44:26.706Z",
+      "jobSite": {
+        "x": -122,
+        "y": 69,
+        "z": 146
+      },
+      "house": "west gate",
+      "workplace": "west gate (-122 69 146)",
+      "last": {
+        "x": -122,
+        "y": 69,
+        "z": 147
+      },
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.404Z",
+      "checkedBy": "Qwen"
+    },
+    "7784cae7-5137-454f-853d-0ae20946f196": {
+      "uuid": "7784cae7-5137-454f-853d-0ae20946f196",
+      "name": "Tilda",
+      "profession": "farmer",
+      "joined": "2026-09-13T17:44:26.708Z",
+      "jobSite": {
+        "x": -4,
+        "y": 69,
+        "z": 15
+      },
+      "home": {
+        "x": -6,
+        "y": 69,
+        "z": 9
+      },
+      "house": "farmer market stall",
+      "workplace": "farmer market stall (-4 69 15)",
+      "last": {
+        "x": -4,
+        "y": 70,
+        "z": 15
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.393Z",
+      "checkedBy": "Qwen"
+    },
+    "8abf91e9-40ba-4ed3-866b-b85e7065984d": {
+      "uuid": "8abf91e9-40ba-4ed3-866b-b85e7065984d",
+      "name": "Ulric",
+      "profession": "librarian",
+      "joined": "2026-09-13T17:44:26.709Z",
+      "jobSite": {
+        "x": -14,
+        "y": 69,
+        "z": 38
+      },
+      "house": "librarian market stall",
+      "workplace": "librarian market stall (-14 69 38)",
+      "last": {
+        "x": -13,
+        "y": 69,
+        "z": 38
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.397Z",
+      "checkedBy": "Qwen"
+    },
+    "209bb22b-94a8-4847-a065-3d10e572faab": {
+      "uuid": "209bb22b-94a8-4847-a065-3d10e572faab",
+      "name": "Vera",
+      "profession": "fisherman",
+      "joined": "2026-09-13T17:44:26.710Z",
+      "jobSite": {
+        "x": -28,
+        "y": 69,
+        "z": 37
+      },
+      "home": {
+        "x": -27,
+        "y": 75,
+        "z": 47
+      },
+      "house": "qwen house",
+      "workplace": "qwen house (-28 69 37)",
+      "last": {
+        "x": -28,
+        "y": 70,
+        "z": 37
+      },
+      "level": 1,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.391Z",
+      "checkedBy": "Qwen"
+    },
+    "303c9811-0b21-4fef-841e-f1e1d8678b66": {
+      "uuid": "303c9811-0b21-4fef-841e-f1e1d8678b66",
+      "name": "Wystan",
+      "profession": "fletcher",
+      "joined": "2026-09-13T17:44:26.711Z",
+      "house": "aiden house",
+      "workplace": null,
+      "last": {
+        "x": -103,
+        "y": 88,
+        "z": 170
+      },
+      "level": 3,
+      "status": "no workstation",
+      "checkedAt": "2026-09-13T23:56:57.402Z",
+      "checkedBy": "Qwen"
+    },
+    "10f3c037-2e71-4abf-bdac-6bdf587ba286": {
+      "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286",
+      "name": "Yvaine",
+      "profession": "butcher",
+      "joined": "2026-09-13T17:44:26.712Z",
+      "jobSite": {
+        "x": -43,
+        "y": 69,
+        "z": 147
+      },
+      "home": {
+        "x": -43,
+        "y": 69,
+        "z": 150
+      },
+      "house": "stadium village",
+      "workplace": "stadium village (-43 69 147)",
+      "last": {
+        "x": -44,
+        "y": 69,
+        "z": 147
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.399Z",
+      "checkedBy": "Qwen"
+    },
+    "c0ef5263-523f-474c-8a5b-323bdbbd8c05": {
+      "uuid": "c0ef5263-523f-474c-8a5b-323bdbbd8c05",
+      "name": "Alaric",
+      "profession": "librarian",
+      "joined": "2026-09-13T17:44:26.713Z",
+      "house": "aiden house front",
+      "workplace": null,
+      "last": {
+        "x": -112,
+        "y": 94,
+        "z": 136
+      },
+      "level": 3,
+      "status": "no workstation",
+      "checkedAt": "2026-09-13T23:56:57.405Z",
+      "checkedBy": "Qwen"
+    },
+    "226d3181-c329-4ad3-9410-cd81d0be57e4": {
+      "uuid": "226d3181-c329-4ad3-9410-cd81d0be57e4",
+      "name": "Brigid",
+      "profession": "fisherman",
+      "joined": "2026-09-13T17:44:26.714Z",
+      "jobSite": {
+        "x": -66,
+        "y": 69,
+        "z": 147
+      },
+      "home": {
+        "x": -66,
+        "y": 69,
+        "z": 150
+      },
+      "house": "stadium village",
+      "workplace": "stadium village (-66 69 147)",
+      "last": {
+        "x": -65,
+        "y": 69,
+        "z": 147
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.401Z",
+      "checkedBy": "Qwen"
+    },
+    "ce20df66-f109-4bd6-b59b-4f8155d4df32": {
+      "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32",
+      "name": "Conrad",
+      "profession": "cartographer",
+      "joined": "2026-09-13T17:44:26.716Z",
+      "jobSite": {
+        "x": -43,
+        "y": 69,
+        "z": 169
+      },
+      "home": {
+        "x": -43,
+        "y": 69,
+        "z": 172
+      },
+      "house": "stadium",
+      "workplace": "stadium (-43 69 169)",
+      "last": {
+        "x": -44,
+        "y": 69,
+        "z": 169
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.407Z",
+      "checkedBy": "Qwen"
+    },
+    "0fbeb255-30d5-4f3a-9fb4-582c77a273a6": {
+      "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6",
+      "name": "Elsbeth",
+      "profession": "cleric",
+      "joined": "2026-09-13T17:44:26.717Z",
+      "jobSite": {
+        "x": -66,
+        "y": 69,
+        "z": 161
+      },
+      "home": {
+        "x": -66,
+        "y": 69,
+        "z": 178
+      },
+      "house": "stadium village",
+      "workplace": "stadium village (-66 69 161)",
+      "last": {
+        "x": -65,
+        "y": 69,
+        "z": 161
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.398Z",
+      "checkedBy": "Qwen"
+    },
+    "a4ccd0ac-6467-4612-a22d-43ae68342400": {
+      "uuid": "a4ccd0ac-6467-4612-a22d-43ae68342400",
+      "name": "Fulk",
+      "profession": "weaponsmith",
+      "joined": "2026-09-13T17:44:26.732Z",
+      "jobSite": {
+        "x": -109,
+        "y": 69,
+        "z": 151
+      },
+      "house": "aiden house",
+      "workplace": "aiden house (-109 69 151)",
+      "last": {
+        "x": -109,
+        "y": 70,
+        "z": 151
+      },
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.408Z",
+      "checkedBy": "Qwen"
+    },
+    "f2449365-c759-47c2-8547-9e28e5956db2": {
+      "uuid": "f2449365-c759-47c2-8547-9e28e5956db2",
+      "name": "Gisela",
+      "profession": "toolsmith",
+      "joined": "2026-09-13T17:44:26.734Z",
+      "jobSite": {
+        "x": -43,
+        "y": 69,
+        "z": 181
+      },
+      "home": {
+        "x": -43,
+        "y": 69,
+        "z": 184
+      },
+      "house": "stadium",
+      "workplace": "stadium (-43 69 181)",
+      "last": {
+        "x": -43,
+        "y": 69,
+        "z": 180
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.410Z",
+      "checkedBy": "Qwen"
+    },
+    "a3b38aa1-fa80-4b64-8507-1de208a02940": {
+      "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940",
+      "name": "Hamond",
+      "profession": "shepherd",
+      "joined": "2026-09-13T17:44:26.736Z",
+      "jobSite": {
+        "x": -66,
+        "y": 69,
+        "z": 175
+      },
+      "home": {
+        "x": -66,
+        "y": 69,
+        "z": 164
+      },
+      "house": "stadium village",
+      "workplace": "stadium village (-66 69 175)",
+      "last": {
+        "x": -65,
+        "y": 69,
+        "z": 175
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.412Z",
+      "checkedBy": "Qwen"
+    },
+    "d9a66fa1-49f9-4e94-807b-d4abebc51768": {
+      "uuid": "d9a66fa1-49f9-4e94-807b-d4abebc51768",
+      "name": "Isolde",
+      "profession": "mason",
+      "joined": "2026-09-13T17:44:26.740Z",
+      "jobSite": {
+        "x": -10,
+        "y": 69,
+        "z": 0
+      },
+      "house": "mason market stall",
+      "workplace": "mason market stall (-10 69 0)",
+      "last": {
+        "x": -9,
+        "y": 69,
+        "z": 0
+      },
+      "level": 2,
+      "status": "ok",
+      "checkedAt": "2026-09-13T23:56:57.395Z",
+      "checkedBy": "Qwen"
+    }
+  },
+  "checks": [
+    {
+      "at": "2026-09-13T17:44:26.741Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 27,
+      "newcomers": 33,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T17:47:05.010Z",
+      "by": "Qwen",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T18:15:17.763Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 27,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T18:47:16.064Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 26,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 2,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation",
+        "Wystan the fletcher has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T19:47:28.359Z",
+      "by": "Qwen",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Petra the armorer has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T20:48:45.712Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Alaric the librarian has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Petra the armorer has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T21:49:53.831Z",
+      "by": "Qwen",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Alaric the librarian has no workstation",
+        "Petra the armorer has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T22:55:42.041Z",
+      "by": "Laguna",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T23:49:24.105Z",
+      "by": "Gemini",
+      "total": 33,
+      "working": 22,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 6,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    },
+    {
+      "at": "2026-09-13T23:56:57.412Z",
+      "by": "Qwen",
+      "total": 33,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": [
+        "Lettice the leatherworker has no workstation",
+        "Osric the mason has no workstation",
+        "Wystan the fletcher has no workstation",
+        "Petra the armorer has no workstation",
+        "Alaric the librarian has no workstation"
+      ]
+    }
+  ]
+}

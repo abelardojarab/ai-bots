@@ -1,0 +1,434 @@
+{
+  "items": {
+    "bread": {
+      "count": 61,
+      "where": "Food"
+    },
+    "cooked_beef": {
+      "count": 32,
+      "where": "Food"
+    },
+    "baked_potato": {
+      "count": 32,
+      "where": "Food"
+    },
+    "apple": {
+      "count": 32,
+      "where": "Food"
+    },
+    "cookie": {
+      "count": 2,
+      "where": "Food"
+    },
+    "pumpkin_pie": {
+      "count": 16,
+      "where": "Food"
+    },
+    "golden_carrot": {
+      "count": 16,
+      "where": "Food"
+    },
+    "carrot": {
+      "count": 32,
+      "where": "Food"
+    },
+    "wheat": {
+      "count": 80,
+      "where": "Crops & Seeds"
+    },
+    "wheat_seeds": {
+      "count": 64,
+      "where": "Crops & Seeds"
+    },
+    "potato": {
+      "count": 32,
+      "where": "Crops & Seeds"
+    },
+    "beetroot_seeds": {
+      "count": 32,
+      "where": "Crops & Seeds"
+    },
+    "pumpkin_seeds": {
+      "count": 16,
+      "where": "Crops & Seeds"
+    },
+    "melon_seeds": {
+      "count": 16,
+      "where": "Crops & Seeds"
+    },
+    "sugar_cane": {
+      "count": 32,
+      "where": "Crops & Seeds"
+    },
+    "cocoa_beans": {
+      "count": 16,
+      "where": "Crops & Seeds"
+    },
+    "sugar": {
+      "count": 32,
+      "where": "Crops & Seeds"
+    },
+    "honey_bottle": {
+      "count": 32,
+      "where": "Honey & Milk"
+    },
+    "milk_bucket": {
+      "count": 10,
+      "where": "Honey & Milk"
+    },
+    "honeycomb": {
+      "count": 16,
+      "where": "Honey & Milk"
+    },
+    "white_wool": {
+      "count": 77,
+      "where": "Animal Goods"
+    },
+    "leather": {
+      "count": 32,
+      "where": "Animal Goods"
+    },
+    "feather": {
+      "count": 32,
+      "where": "Animal Goods"
+    },
+    "egg": {
+      "count": 16,
+      "where": "Animal Goods"
+    },
+    "string": {
+      "count": 65,
+      "where": "Animal Goods"
+    },
+    "bone": {
+      "count": 32,
+      "where": "Animal Goods"
+    },
+    "ink_sac": {
+      "count": 16,
+      "where": "Animal Goods"
+    },
+    "slime_ball": {
+      "count": 8,
+      "where": "Animal Goods"
+    },
+    "oak_log": {
+      "count": 129,
+      "where": "Wood"
+    },
+    "spruce_log": {
+      "count": 62,
+      "where": "Wood"
+    },
+    "birch_log": {
+      "count": 64,
+      "where": "Wood"
+    },
+    "dark_oak_log": {
+      "count": 64,
+      "where": "Wood"
+    },
+    "oak_planks": {
+      "count": 128,
+      "where": "Wood"
+    },
+    "stick": {
+      "count": 128,
+      "where": "Wood"
+    },
+    "cobblestone": {
+      "count": 65,
+      "where": "Stone & Bricks"
+    },
+    "bricks": {
+      "count": 128,
+      "where": "Stone & Bricks"
+    },
+    "stone_bricks": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "glass": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "sand": {
+      "count": 32,
+      "where": "Stone & Bricks"
+    },
+    "stone": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "brick": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "iron_ingot": {
+      "count": 65,
+      "where": "Ores & Ingots"
+    },
+    "gold_ingot": {
+      "count": 32,
+      "where": "Ores & Ingots"
+    },
+    "copper_ingot": {
+      "count": 64,
+      "where": "Ores & Ingots"
+    },
+    "coal": {
+      "count": 64,
+      "where": "Ores & Ingots"
+    },
+    "iron_nugget": {
+      "count": 32,
+      "where": "Ores & Ingots"
+    },
+    "netherite_ingot": {
+      "count": 4,
+      "where": "Ores & Ingots"
+    },
+    "diamond": {
+      "count": 65,
+      "where": "Diamonds & Gems"
+    },
+    "emerald": {
+      "count": 32,
+      "where": "Diamonds & Gems"
+    },
+    "lapis_lazuli": {
+      "count": 64,
+      "where": "Diamonds & Gems"
+    },
+    "amethyst_shard": {
+      "count": 16,
+      "where": "Diamonds & Gems"
+    },
+    "quartz": {
+      "count": 32,
+      "where": "Diamonds & Gems"
+    },
+    "diamond_block": {
+      "count": 4,
+      "where": "Diamonds & Gems"
+    },
+    "prismarine_crystals": {
+      "count": 8,
+      "where": "Diamonds & Gems"
+    },
+    "redstone": {
+      "count": 65,
+      "where": "Redstone"
+    },
+    "repeater": {
+      "count": 16,
+      "where": "Redstone"
+    },
+    "comparator": {
+      "count": 8,
+      "where": "Redstone"
+    },
+    "piston": {
+      "count": 8,
+      "where": "Redstone"
+    },
+    "sticky_piston": {
+      "count": 4,
+      "where": "Redstone"
+    },
+    "redstone_torch": {
+      "count": 16,
+      "where": "Redstone"
+    },
+    "lever": {
+      "count": 8,
+      "where": "Redstone"
+    },
+    "redstone_lamp": {
+      "count": 16,
+      "where": "Redstone"
+    },
+    "observer": {
+      "count": 4,
+      "where": "Redstone"
+    },
+    "hopper": {
+      "count": 4,
+      "where": "Redstone"
+    },
+    "iron_pickaxe": {
+      "count": 2,
+      "where": "Tools"
+    },
+    "diamond_pickaxe": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "iron_axe": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "iron_shovel": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "iron_hoe": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "shears": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "fishing_rod": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "bucket": {
+      "count": 2,
+      "where": "Tools"
+    },
+    "flint_and_steel": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "compass": {
+      "count": 1,
+      "where": "Tools"
+    },
+    "iron_sword": {
+      "count": 2,
+      "where": "Weapons & Armor"
+    },
+    "diamond_sword": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "bow": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "crossbow": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "arrow": {
+      "count": 64,
+      "where": "Weapons & Armor"
+    },
+    "shield": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "iron_helmet": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "iron_chestplate": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "iron_leggings": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "iron_boots": {
+      "count": 1,
+      "where": "Weapons & Armor"
+    },
+    "glass_bottle": {
+      "count": 33,
+      "where": "Potions"
+    },
+    "blaze_powder": {
+      "count": 8,
+      "where": "Potions"
+    },
+    "nether_wart": {
+      "count": 16,
+      "where": "Potions"
+    },
+    "book": {
+      "count": 33,
+      "where": "Books & Maps"
+    },
+    "paper": {
+      "count": 64,
+      "where": "Books & Maps"
+    },
+    "map": {
+      "count": 8,
+      "where": "Books & Maps"
+    },
+    "writable_book": {
+      "count": 1,
+      "where": "Books & Maps"
+    },
+    "poppy": {
+      "count": 33,
+      "where": "Flowers & Decor"
+    },
+    "dandelion": {
+      "count": 32,
+      "where": "Flowers & Decor"
+    },
+    "lantern": {
+      "count": 16,
+      "where": "Flowers & Decor"
+    },
+    "candle": {
+      "count": 16,
+      "where": "Flowers & Decor"
+    },
+    "flower_pot": {
+      "count": 16,
+      "where": "Flowers & Decor"
+    },
+    "white_dye": {
+      "count": 16,
+      "where": "Flowers & Decor"
+    },
+    "cod": {
+      "count": 33,
+      "where": "Fish"
+    },
+    "salmon": {
+      "count": 32,
+      "where": "Fish"
+    },
+    "cooked_cod": {
+      "count": 16,
+      "where": "Fish"
+    },
+    "flint": {
+      "count": 32,
+      "where": "Misc"
+    },
+    "prismarine_shard": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "tripwire_hook": {
+      "count": 8,
+      "where": "Misc"
+    },
+    "netherite_upgrade_smithing_template": {
+      "count": 2,
+      "where": "Misc"
+    },
+    "lead": {
+      "count": 8,
+      "where": "Misc"
+    },
+    "sulfur": {
+      "count": 4,
+      "where": "Misc"
+    },
+    "torch": {
+      "count": 64,
+      "where": "Misc"
+    }
+  },
+  "special": [],
+  "updated": "2026-09-14T00:37:16.065Z"
+}

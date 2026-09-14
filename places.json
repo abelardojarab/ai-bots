@@ -1,0 +1,1740 @@
+{
+  "plaza": {
+    "x": 13,
+    "y": 69,
+    "z": 26,
+    "desc": "the water plaza with the fountain, center of the city",
+    "aliases": [
+      "fountain",
+      "center",
+      "square"
+    ]
+  },
+  "science tower": {
+    "x": 35,
+    "y": 69,
+    "z": 28,
+    "desc": "18-floor science tower with the planetarium on top, next to the plaza",
+    "aliases": [
+      "planetarium",
+      "space needle",
+      "tower"
+    ]
+  },
+  "castle": {
+    "x": -36,
+    "y": 69,
+    "z": -1,
+    "desc": "the castle entrance by the north wall"
+  },
+  "grand manor": {
+    "x": -55,
+    "y": 69,
+    "z": 38,
+    "desc": "the five-bedroom grand manor in the northwest",
+    "aliases": [
+      "manor"
+    ]
+  },
+  "farm": {
+    "x": -54,
+    "y": 69,
+    "z": 29,
+    "desc": "the city farm gate",
+    "aliases": [
+      "crops",
+      "fields"
+    ]
+  },
+  "animal pens": {
+    "x": -57,
+    "y": 69,
+    "z": 2,
+    "desc": "animal pens",
+    "aliases": [
+      "animals",
+      "pens"
+    ]
+  },
+  "storage shelves": {
+    "x": -68,
+    "y": 69,
+    "z": 25,
+    "desc": "storage chests along the west wall",
+    "aliases": [
+      "storage",
+      "chests",
+      "resources"
+    ]
+  },
+  "food chest": {
+    "x": -69,
+    "y": 69,
+    "z": 5,
+    "desc": "the food chest by the west wall"
+  },
+  "villager quarter": {
+    "x": 20,
+    "y": 69,
+    "z": 10,
+    "desc": "the villager houses in the east of the city",
+    "aliases": [
+      "villagers"
+    ]
+  },
+  "north gate": {
+    "x": -36,
+    "y": 69,
+    "z": -8,
+    "desc": "north gate of the city wall"
+  },
+  "south gate": {
+    "x": -36,
+    "y": 69,
+    "z": 60,
+    "desc": "south gate to the ocean district"
+  },
+  "east gate": {
+    "x": 44,
+    "y": 69,
+    "z": 26,
+    "desc": "east gate to the port and docks"
+  },
+  "port": {
+    "x": 54,
+    "y": 69,
+    "z": 26,
+    "desc": "the harbor docks on the east ocean",
+    "aliases": [
+      "docks",
+      "dock",
+      "harbor",
+      "harbour",
+      "pier"
+    ]
+  },
+  "north station": {
+    "x": -26,
+    "y": 69,
+    "z": -7,
+    "desc": "north train station (stairs up to the wall train)",
+    "aliases": [
+      "train",
+      "baker street",
+      "baker street station"
+    ]
+  },
+  "west station": {
+    "x": -62,
+    "y": 69,
+    "z": 18,
+    "desc": "west train station",
+    "aliases": [
+      "train",
+      "paddington",
+      "paddington station"
+    ]
+  },
+  "south station": {
+    "x": -1,
+    "y": 69,
+    "z": 191,
+    "desc": "South Station on the outer south wall (train)",
+    "aliases": [
+      "train",
+      "victoria",
+      "victoria station"
+    ]
+  },
+  "east station": {
+    "x": 36,
+    "y": 69,
+    "z": 38,
+    "desc": "east train station",
+    "aliases": [
+      "train",
+      "charing cross",
+      "charing cross station"
+    ]
+  },
+  "aquarium": {
+    "x": -10,
+    "y": 69,
+    "z": 62,
+    "desc": "the aquarium in the ocean district, walk-through glass tunnel",
+    "aliases": [
+      "fish"
+    ]
+  },
+  "water park": {
+    "x": 0,
+    "y": 69,
+    "z": 97,
+    "desc": "Wolf Ridge Water Park lodge with the pool and slides",
+    "aliases": [
+      "pool",
+      "slides",
+      "wolf ridge",
+      "lodge"
+    ]
+  },
+  "stadium": {
+    "x": -36,
+    "y": 69,
+    "z": 161,
+    "desc": "City Stadium and soccer field (west tunnel entrance)",
+    "aliases": [
+      "soccer",
+      "football",
+      "field",
+      "soccer field",
+      "football field",
+      "soccer pitch"
+    ]
+  },
+  "city map": {
+    "x": 37,
+    "y": 69,
+    "z": 165,
+    "desc": "the big city map wall east of the stadium",
+    "aliases": [
+      "map"
+    ]
+  },
+  "northwest beacon": {
+    "x": -77,
+    "y": 69,
+    "z": -8,
+    "desc": "diamond beacon pyramid, northwest corner",
+    "aliases": [
+      "beacon"
+    ]
+  },
+  "northeast beacon": {
+    "x": 51,
+    "y": 69,
+    "z": -8,
+    "desc": "diamond beacon pyramid, northeast corner",
+    "aliases": [
+      "beacon"
+    ]
+  },
+  "welcome to the city": {
+    "x": -11,
+    "y": 72,
+    "z": 70,
+    "desc": "sign: \"Welcome to\" / \"the City\" / \"Aquarium\" / \"\"",
+    "source": "sign"
+  },
+  "gems": {
+    "x": -70,
+    "y": 70,
+    "z": 35,
+    "desc": "sign: \"Gems\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "farmer": {
+    "x": 5,
+    "y": 71,
+    "z": 17,
+    "desc": "sign: \"Farmer\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "tools": {
+    "x": -70,
+    "y": 70,
+    "z": 45,
+    "desc": "sign: Tools",
+    "source": "sign"
+  },
+  "bricks": {
+    "x": -70,
+    "y": 70,
+    "z": 25,
+    "desc": "sign: \"Bricks\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "water  plaza": {
+    "x": 11,
+    "y": 69,
+    "z": 27,
+    "desc": "sign: \"~ Water ~\" / \"Plaza\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "kelp forest - west": {
+    "x": -11,
+    "y": 72,
+    "z": 76,
+    "desc": "sign: \"Kelp Forest\" / \"<- west\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "weapons": {
+    "x": -70,
+    "y": 70,
+    "z": 55,
+    "desc": "sign: \"Weapons\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "wood": {
+    "x": -70,
+    "y": 70,
+    "z": 15,
+    "desc": "sign: Wood",
+    "source": "sign"
+  },
+  "librarian": {
+    "x": 5,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: \"Librarian\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "shepherd": {
+    "x": 13,
+    "y": 71,
+    "z": 17,
+    "desc": "sign: \"Shepherd\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "coral reef east -": {
+    "x": -11,
+    "y": 72,
+    "z": 82,
+    "desc": "sign: \"Coral Reef\" / \"east ->\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "armorer": {
+    "x": 5,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: \"Armorer\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "food": {
+    "x": -70,
+    "y": 69,
+    "z": 0,
+    "desc": "sign: Food",
+    "source": "sign"
+  },
+  "cartographer": {
+    "x": 13,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: \"Cartographer\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "shipwreck - west": {
+    "x": -11,
+    "y": 72,
+    "z": 88,
+    "desc": "sign: \"Shipwreck\" / \"<- west\" / \"look for gold!\" / \"\"",
+    "source": "sign"
+  },
+  "fisherman": {
+    "x": 21,
+    "y": 71,
+    "z": 17,
+    "desc": "sign: \"Fisherman\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "toolsmith": {
+    "x": 13,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: \"Toolsmith\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "fletcher": {
+    "x": 21,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: \"Fletcher\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "exit to wolf ridge": {
+    "x": -11,
+    "y": 72,
+    "z": 94,
+    "desc": "sign: \"Exit to\" / \"Wolf Ridge\" / \"Water Park\" / \"\"",
+    "source": "sign"
+  },
+  "weaponsmith": {
+    "x": 21,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: \"Weaponsmith\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "18 planetarium top floor": {
+    "x": 33,
+    "y": 69,
+    "z": 29,
+    "desc": "sign: \"18 Planetarium\" / \"(top floor)\" / \"take the\" / \"spiral stairs\"",
+    "source": "sign"
+  },
+  "10 volcanospace 11 inventors": {
+    "x": 33,
+    "y": 70,
+    "z": 29,
+    "desc": "sign: \"10 Volcano+Space\" / \"11 Inventors\" / \"12 Birds\" / \"13 Rainforests\"",
+    "source": "sign"
+  },
+  "science tower 1-3 grand stair": {
+    "x": 33,
+    "y": 71,
+    "z": 29,
+    "desc": "sign: \"SCIENCE TOWER\" / \"1-3 Grand Stair\" / \"4 Oceans\" / \"5 Ancient Egypt\"",
+    "source": "sign"
+  },
+  "14 robots & code 15 ancient rome": {
+    "x": 37,
+    "y": 70,
+    "z": 29,
+    "desc": "sign: \"14 Robots & Code\" / \"15 Ancient Rome\" / \"16 Weather\" / \"17 Human Body\"",
+    "source": "sign"
+  },
+  "science tower 18 floors": {
+    "x": 35,
+    "y": 72,
+    "z": 29,
+    "desc": "sign: Science Tower / 18 floors / of wonder",
+    "source": "sign"
+  },
+  "6 chemistry 7 world cultures": {
+    "x": 37,
+    "y": 71,
+    "z": 29,
+    "desc": "sign: \"6 Chemistry\" / \"7 World Cultures\" / \"8 Insects+Math\" / \"9 Music+Dinos\"",
+    "source": "sign"
+  },
+  "floor 4 oceans": {
+    "x": 34,
+    "y": 82,
+    "z": 30,
+    "desc": "sign: \"Floor 4\" / \"Oceans\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "harbor  terminal": {
+    "x": 53,
+    "y": 73,
+    "z": 36,
+    "desc": "sign: \"~ HARBOR ~\" / \"TERMINAL\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 5 ancient egypt": {
+    "x": 34,
+    "y": 86,
+    "z": 30,
+    "desc": "sign: \"Floor 5\" / \"Ancient Egypt\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 6 chemistry": {
+    "x": 34,
+    "y": 90,
+    "z": 29,
+    "desc": "sign: \"Floor 6\" / \"Chemistry\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 7 world cultures": {
+    "x": 34,
+    "y": 94,
+    "z": 29,
+    "desc": "sign: \"Floor 7\" / \"World Cultures\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "exhibit numbers & math": {
+    "x": 38,
+    "y": 98,
+    "z": 34,
+    "desc": "sign: \"Exhibit:\" / \"Numbers & Math\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 8 insects": {
+    "x": 34,
+    "y": 98,
+    "z": 28,
+    "desc": "sign: \"Floor 8\" / \"Insects\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "exhibit dinosaurs": {
+    "x": 38,
+    "y": 102,
+    "z": 34,
+    "desc": "sign: \"Exhibit:\" / \"Dinosaurs\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "leatherworker": {
+    "x": 37,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: \"Leatherworker\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "butcher": {
+    "x": 29,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: \"Butcher\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 9 music": {
+    "x": 34,
+    "y": 102,
+    "z": 28,
+    "desc": "sign: \"Floor 9\" / \"Music\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "exhibit solar system": {
+    "x": 39,
+    "y": 106,
+    "z": 34,
+    "desc": "sign: \"Exhibit:\" / \"Solar System\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "cleric": {
+    "x": 37,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: \"Cleric\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 10 volcanoes": {
+    "x": 34,
+    "y": 106,
+    "z": 27,
+    "desc": "sign: \"Floor 10\" / \"Volcanoes\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "mason": {
+    "x": 29,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: \"Mason\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 11 inventors": {
+    "x": 34,
+    "y": 110,
+    "z": 27,
+    "desc": "sign: \"Floor 11\" / \"Inventors\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 12 birds": {
+    "x": 34,
+    "y": 114,
+    "z": 26,
+    "desc": "sign: \"Floor 12\" / \"Birds\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 13 rainforests": {
+    "x": 34,
+    "y": 118,
+    "z": 26,
+    "desc": "sign: \"Floor 13\" / \"Rainforests\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 14 robots & code": {
+    "x": 34,
+    "y": 122,
+    "z": 25,
+    "desc": "sign: \"Floor 14\" / \"Robots & Code\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 15 ancient rome": {
+    "x": 34,
+    "y": 126,
+    "z": 25,
+    "desc": "sign: \"Floor 15\" / \"Ancient Rome\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "wolf ridge water park": {
+    "x": -11,
+    "y": 72,
+    "z": 94,
+    "desc": "sign: Wolf Ridge / Water Park",
+    "source": "sign"
+  },
+  "wolf slide": {
+    "x": -24,
+    "y": 81,
+    "z": 109,
+    "desc": "sign: \"\" / \"Wolf Slide\" / \"West\" / \"\"",
+    "source": "sign"
+  },
+  "howler slide": {
+    "x": 24,
+    "y": 81,
+    "z": 109,
+    "desc": "sign: \"\" / \"Howler Slide\" / \"East\" / \"\"",
+    "source": "sign"
+  },
+  "floor 16 weather": {
+    "x": 34,
+    "y": 130,
+    "z": 25,
+    "desc": "sign: \"Floor 16\" / \"Weather\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "floor 17 human body": {
+    "x": 34,
+    "y": 134,
+    "z": 25,
+    "desc": "sign: \"Floor 17\" / \"Human Body\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "planetarium": {
+    "x": 35,
+    "y": 140,
+    "z": 23,
+    "desc": "sign: \"Planetarium\" / \"\" / \"Look up!\" / \"\"",
+    "source": "sign"
+  },
+  "aiden house": {
+    "x": -81,
+    "y": 69,
+    "z": 154,
+    "desc": "Aiden's house, the woodland mansion west of the stadium village (side door)",
+    "aliases": [
+      "woodland mansion",
+      "mansion",
+      "aiden"
+    ]
+  },
+  "aiden house front": {
+    "x": -114,
+    "y": 69,
+    "z": 104,
+    "desc": "front entrance of Aiden's woodland mansion",
+    "aliases": [
+      "mansion front"
+    ]
+  },
+  "stadium village": {
+    "x": -54,
+    "y": 69,
+    "z": 155,
+    "desc": "village of job houses (fisherman, cleric, shepherd, butcher, cartographer, toolsmith) next to the stadium",
+    "aliases": [
+      "village",
+      "houses",
+      "well"
+    ]
+  },
+  "rms titanic boarding here": {
+    "x": 63,
+    "y": 71,
+    "z": 32,
+    "desc": "sign: RMS TITANIC / boarding here",
+    "source": "sign"
+  },
+  "titanic white star line": {
+    "x": 86,
+    "y": 68,
+    "z": 37,
+    "desc": "sign: TITANIC / White Star Line",
+    "source": "sign"
+  },
+  "titanic": {
+    "x": 64,
+    "y": 69,
+    "z": 32,
+    "desc": "the RMS Titanic model moored at the port, gangway from the dock",
+    "aliases": [
+      "ship",
+      "boat",
+      "liner"
+    ]
+  },
+  "aiden's house": {
+    "x": -82,
+    "y": 71,
+    "z": 155,
+    "desc": "sign: Aiden's House",
+    "source": "sign"
+  },
+  "fisherman lives here": {
+    "x": -58,
+    "y": 69,
+    "z": 149,
+    "desc": "sign: Fisherman / lives here",
+    "source": "sign"
+  },
+  "cleric lives here": {
+    "x": -58,
+    "y": 69,
+    "z": 163,
+    "desc": "sign: Cleric / lives here",
+    "source": "sign"
+  },
+  "butcher lives here": {
+    "x": -51,
+    "y": 69,
+    "z": 149,
+    "desc": "sign: Butcher / lives here",
+    "source": "sign"
+  },
+  "shepherd lives here": {
+    "x": -58,
+    "y": 69,
+    "z": 177,
+    "desc": "sign: Shepherd / lives here",
+    "source": "sign"
+  },
+  "stadium village welcome": {
+    "x": -46,
+    "y": 69,
+    "z": 152,
+    "desc": "sign: Stadium Village / welcome!",
+    "source": "sign"
+  },
+  "cartographer lives here": {
+    "x": -51,
+    "y": 69,
+    "z": 171,
+    "desc": "sign: Cartographer / lives here",
+    "source": "sign"
+  },
+  "toolsmith lives here": {
+    "x": -51,
+    "y": 69,
+    "z": 183,
+    "desc": "sign: Toolsmith / lives here",
+    "source": "sign"
+  },
+  "fletcher market stall": {
+    "x": -39,
+    "y": 69,
+    "z": 37,
+    "desc": "the fletcher's market stall",
+    "aliases": [
+      "market",
+      "stall"
+    ],
+    "kind": "market stall"
+  },
+  "librarian market stall": {
+    "x": -15,
+    "y": 69,
+    "z": 38,
+    "desc": "the librarian's market stall",
+    "aliases": [
+      "market",
+      "stall"
+    ],
+    "kind": "market stall"
+  },
+  "armorer market stall": {
+    "x": -43,
+    "y": 69,
+    "z": -5,
+    "desc": "the armorer's market stall",
+    "aliases": [
+      "market",
+      "stall"
+    ],
+    "kind": "market stall"
+  },
+  "mason market stall": {
+    "x": -10,
+    "y": 69,
+    "z": 1,
+    "desc": "the mason's market stall",
+    "aliases": [
+      "market",
+      "stall"
+    ],
+    "kind": "market stall"
+  },
+  "farmer market stall": {
+    "x": -3,
+    "y": 69,
+    "z": 15,
+    "desc": "the farmer's market stall",
+    "aliases": [
+      "market",
+      "stall"
+    ],
+    "kind": "market stall"
+  },
+  "shipwreck": {
+    "x": -11,
+    "y": 72,
+    "z": 88,
+    "desc": "sign: Shipwreck",
+    "source": "sign"
+  },
+  "coral reef": {
+    "x": -11,
+    "y": 72,
+    "z": 82,
+    "desc": "sign: Coral Reef",
+    "source": "sign"
+  },
+  "kelp forest": {
+    "x": -11,
+    "y": 72,
+    "z": 76,
+    "desc": "sign: Kelp Forest",
+    "source": "sign"
+  },
+  "the city aquarium": {
+    "x": -11,
+    "y": 72,
+    "z": 70,
+    "desc": "sign: the City / Aquarium",
+    "source": "sign"
+  },
+  "music": {
+    "x": 34,
+    "y": 102,
+    "z": 28,
+    "desc": "sign: Music",
+    "source": "sign"
+  },
+  "insects": {
+    "x": 34,
+    "y": 98,
+    "z": 28,
+    "desc": "sign: Insects",
+    "source": "sign"
+  },
+  "volcanoes": {
+    "x": 34,
+    "y": 106,
+    "z": 27,
+    "desc": "sign: Volcanoes",
+    "source": "sign"
+  },
+  "world cultures": {
+    "x": 34,
+    "y": 94,
+    "z": 29,
+    "desc": "sign: World Cultures",
+    "source": "sign"
+  },
+  "inventors": {
+    "x": 34,
+    "y": 110,
+    "z": 27,
+    "desc": "sign: Inventors",
+    "source": "sign"
+  },
+  "chemistry": {
+    "x": 34,
+    "y": 90,
+    "z": 29,
+    "desc": "sign: Chemistry",
+    "source": "sign"
+  },
+  "birds": {
+    "x": 34,
+    "y": 114,
+    "z": 26,
+    "desc": "sign: Birds",
+    "source": "sign"
+  },
+  "ancient egypt": {
+    "x": 34,
+    "y": 86,
+    "z": 30,
+    "desc": "sign: Ancient Egypt",
+    "source": "sign"
+  },
+  "rainforests": {
+    "x": 34,
+    "y": 118,
+    "z": 26,
+    "desc": "sign: Rainforests",
+    "source": "sign"
+  },
+  "oceans": {
+    "x": 34,
+    "y": 82,
+    "z": 30,
+    "desc": "sign: Oceans",
+    "source": "sign"
+  },
+  "robots & code": {
+    "x": 34,
+    "y": 122,
+    "z": 25,
+    "desc": "sign: Robots & Code",
+    "source": "sign"
+  },
+  "ancient rome": {
+    "x": 34,
+    "y": 126,
+    "z": 25,
+    "desc": "sign: Ancient Rome",
+    "source": "sign"
+  },
+  "weather": {
+    "x": 34,
+    "y": 130,
+    "z": 25,
+    "desc": "sign: Weather",
+    "source": "sign"
+  },
+  "18 planetarium": {
+    "x": 33,
+    "y": 69,
+    "z": 29,
+    "desc": "sign: 18 Planetarium",
+    "source": "sign"
+  },
+  "human body": {
+    "x": 34,
+    "y": 134,
+    "z": 25,
+    "desc": "sign: Human Body",
+    "source": "sign"
+  },
+  "old south stn trains now run": {
+    "x": 10,
+    "y": 76,
+    "z": 59,
+    "desc": "sign: Old South Stn / trains now run / on the outer / wall",
+    "source": "sign"
+  },
+  "city stadium": {
+    "x": 0,
+    "y": 79,
+    "z": 185,
+    "desc": "sign: CITY / STADIUM",
+    "source": "sign"
+  },
+  "mansion station": {
+    "x": -103,
+    "y": 69,
+    "z": 99,
+    "desc": "Mansion Station on the north wall by Aiden's house (train)",
+    "aliases": [
+      "train",
+      "king's cross",
+      "king's cross station"
+    ]
+  },
+  "stadium station": {
+    "x": 43,
+    "y": 69,
+    "z": 174,
+    "desc": "Stadium Station on the east wall (train)",
+    "aliases": [
+      "train",
+      "waterloo",
+      "waterloo station"
+    ]
+  },
+  "west gate": {
+    "x": -150,
+    "y": 69,
+    "z": 145,
+    "desc": "west land gate and bridge out of the mansion grounds",
+    "aliases": [
+      "gate",
+      "bridge"
+    ]
+  },
+  "apiary honey for the": {
+    "x": -54,
+    "y": 69,
+    "z": 102,
+    "desc": "sign: Apiary / honey for the / storehouse",
+    "source": "sign"
+  },
+  "ores & ingots": {
+    "x": -52,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Ores & Ingots",
+    "source": "sign"
+  },
+  "stone & bricks": {
+    "x": -54,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Stone & Bricks",
+    "source": "sign"
+  },
+  "diamonds & gems": {
+    "x": -50,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Diamonds & Gems",
+    "source": "sign"
+  },
+  "redstone": {
+    "x": -48,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Redstone",
+    "source": "sign"
+  },
+  "animal goods": {
+    "x": -58,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Animal Goods",
+    "source": "sign"
+  },
+  "honey & milk": {
+    "x": -60,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Honey & Milk",
+    "source": "sign"
+  },
+  "crops & seeds": {
+    "x": -62,
+    "y": 71,
+    "z": 104,
+    "desc": "sign: Crops & Seeds",
+    "source": "sign"
+  },
+  "fish": {
+    "x": -44,
+    "y": 71,
+    "z": 107,
+    "desc": "sign: Fish",
+    "source": "sign"
+  },
+  "weapons & armor": {
+    "x": -65,
+    "y": 71,
+    "z": 107,
+    "desc": "sign: Weapons & Armor",
+    "source": "sign"
+  },
+  "potions": {
+    "x": -65,
+    "y": 71,
+    "z": 110,
+    "desc": "sign: Potions",
+    "source": "sign"
+  },
+  "books & maps": {
+    "x": -65,
+    "y": 71,
+    "z": 113,
+    "desc": "sign: Books & Maps",
+    "source": "sign"
+  },
+  "misc": {
+    "x": -44,
+    "y": 71,
+    "z": 116,
+    "desc": "sign: Misc",
+    "source": "sign"
+  },
+  "flowers & decor": {
+    "x": -65,
+    "y": 71,
+    "z": 116,
+    "desc": "sign: Flowers & Decor",
+    "source": "sign"
+  },
+  "drop everything in the copper": {
+    "x": -58,
+    "y": 71,
+    "z": 119,
+    "desc": "sign: Drop everything / in the copper / chests - the golems / sort it",
+    "source": "sign"
+  },
+  "city storehouse": {
+    "x": -54,
+    "y": 74,
+    "z": 121,
+    "desc": "sign: CITY / STOREHOUSE",
+    "source": "sign"
+  },
+  "storehouse": {
+    "x": -54,
+    "y": 69,
+    "z": 122,
+    "desc": "the City Storehouse with sorted chests, copper golems, workshop and apiary",
+    "aliases": [
+      "store",
+      "warehouse",
+      "workshop",
+      "apiary"
+    ]
+  },
+  "gemini house": {
+    "x": -26,
+    "y": 72,
+    "z": 16,
+    "desc": "sign: Gemini House",
+    "source": "sign"
+  },
+  "qwen house": {
+    "x": -30,
+    "y": 72,
+    "z": 38,
+    "desc": "sign: Qwen House",
+    "source": "sign"
+  },
+  "city aquarium north entrance": {
+    "x": -13,
+    "y": 70,
+    "z": 61,
+    "desc": "sign: City Aquarium / North Entrance",
+    "source": "sign"
+  },
+  "science tower entrance": {
+    "x": 37,
+    "y": 70,
+    "z": 27,
+    "desc": "sign: Science Tower / Entrance",
+    "source": "sign"
+  },
+  "laguna house": {
+    "x": 34,
+    "y": 72,
+    "z": 44,
+    "desc": "sign: Laguna House",
+    "source": "sign"
+  },
+  "city port docks": {
+    "x": 47,
+    "y": 70,
+    "z": 23,
+    "desc": "sign: City Port / Docks",
+    "source": "sign"
+  },
+  "rms titanic gangway": {
+    "x": 60,
+    "y": 70,
+    "z": 29,
+    "desc": "sign: RMS Titanic / Gangway",
+    "source": "sign"
+  },
+  "city aquarium south exit": {
+    "x": -13,
+    "y": 70,
+    "z": 98,
+    "desc": "sign: City Aquarium / South Exit",
+    "source": "sign"
+  },
+  "qwen's house": {
+    "x": -30,
+    "y": 72,
+    "z": 38,
+    "desc": "sign: Qwen's House",
+    "source": "sign"
+  },
+  "our watchtower": {
+    "x": -34,
+    "y": 71,
+    "z": 33,
+    "desc": "sign: Our Watchtower",
+    "source": "sign"
+  },
+  "gemini's house": {
+    "x": -26,
+    "y": 72,
+    "z": 16,
+    "desc": "sign: Gemini's House",
+    "source": "sign"
+  },
+  "tilda's house farmer": {
+    "x": -8,
+    "y": 71,
+    "z": 8,
+    "desc": "sign: Tilda's House / Farmer",
+    "source": "sign"
+  },
+  "aldric's house farmer": {
+    "x": 6,
+    "y": 71,
+    "z": 19,
+    "desc": "sign: Aldric's House / Farmer",
+    "source": "sign"
+  },
+  "dora's house librarian": {
+    "x": 6,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: Dora's House / Librarian",
+    "source": "sign"
+  },
+  "edmund's house cartographer": {
+    "x": 14,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: Edmund's House / Cartographer",
+    "source": "sign"
+  },
+  "quentin's house armorer": {
+    "x": 6,
+    "y": 71,
+    "z": 0,
+    "desc": "sign: Quentin's House / Armorer",
+    "source": "sign"
+  },
+  "bertha's house fisherman": {
+    "x": 22,
+    "y": 71,
+    "z": 19,
+    "desc": "sign: Bertha's House / Fisherman",
+    "source": "sign"
+  },
+  "juliana's house toolsmith": {
+    "x": 14,
+    "y": 71,
+    "z": 0,
+    "desc": "sign: Juliana's House / Toolsmith",
+    "source": "sign"
+  },
+  "cedric's house fletcher": {
+    "x": 22,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: Cedric's House / Fletcher",
+    "source": "sign"
+  },
+  "hilda's house weaponsmith": {
+    "x": 22,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: Hilda's House / Weaponsmith",
+    "source": "sign"
+  },
+  "laguna's house": {
+    "x": 34,
+    "y": 72,
+    "z": 44,
+    "desc": "sign: Laguna's House",
+    "source": "sign"
+  },
+  "godfrey's house leatherworker": {
+    "x": 38,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: Godfrey's House / Leatherworker",
+    "source": "sign"
+  },
+  "dora's house butcher": {
+    "x": 30,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: Dora's House / Butcher",
+    "source": "sign"
+  },
+  "freya's house cleric": {
+    "x": 38,
+    "y": 71,
+    "z": 0,
+    "desc": "sign: Freya's House / Cleric",
+    "source": "sign"
+  },
+  "ivo's house mason": {
+    "x": 30,
+    "y": 71,
+    "z": 0,
+    "desc": "sign: Ivo's House / Mason",
+    "source": "sign"
+  },
+  "jocelyn's house butcher": {
+    "x": 30,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: Jocelyn's House / Butcher",
+    "source": "sign"
+  },
+  "rowena's house shepherd": {
+    "x": 14,
+    "y": 71,
+    "z": 19,
+    "desc": "sign: Rowena's House / Shepherd",
+    "source": "sign"
+  },
+  "city stadium west entrance": {
+    "x": -35,
+    "y": 73,
+    "z": 161,
+    "desc": "sign: City Stadium / West Entrance",
+    "source": "sign"
+  },
+  "city stadium east entrance": {
+    "x": 35,
+    "y": 73,
+    "z": 161,
+    "desc": "sign: City Stadium / East Entrance",
+    "source": "sign"
+  },
+  "city map n up top": {
+    "x": 38,
+    "y": 79,
+    "z": 166,
+    "desc": "sign: City Map / N up top / Green=grass / Gray=stone",
+    "source": "sign"
+  },
+  "gisela's house toolsmith": {
+    "x": -49,
+    "y": 71,
+    "z": 181,
+    "desc": "sign: Gisela's House / Toolsmith",
+    "source": "sign"
+  },
+  "conrad's house cartographer": {
+    "x": -51,
+    "y": 71,
+    "z": 169,
+    "desc": "sign: Conrad's House / Cartographer",
+    "source": "sign"
+  },
+  "hamond's house shepherd": {
+    "x": -60,
+    "y": 71,
+    "z": 175,
+    "desc": "sign: Hamond's House / Shepherd",
+    "source": "sign"
+  },
+  "abe house": {
+    "x": -41,
+    "y": 69,
+    "z": 30,
+    "desc": "Abe's House - DaddyAbe79 sleeps here (bed at -44 69 19, his spawn point); Merek the fletcher lives here too",
+    "aliases": [
+      "abe's house",
+      "abes house",
+      "abe",
+      "daddyabe79's house",
+      "daddyabe79 house",
+      "dad's house",
+      "daddy's house"
+    ],
+    "bed": {
+      "x": -44,
+      "y": 69,
+      "z": 19
+    },
+    "owner": "DaddyAbe79"
+  },
+  "abe's house merek fletcher": {
+    "x": -41,
+    "y": 71,
+    "z": 29,
+    "desc": "sign: Abe's House / Merek, Fletcher",
+    "source": "sign"
+  },
+  "lantern path": {
+    "x": 36,
+    "y": 69,
+    "z": 76,
+    "desc": "lantern path (remembered by Gemini for DaddyAbe79)",
+    "source": "ai",
+    "at": "2026-09-13T20:35:04.342Z"
+  },
+  "oxford street": {
+    "x": -68,
+    "y": 70,
+    "z": 34,
+    "desc": "sign: Oxford Street",
+    "source": "sign"
+  },
+  "west station paddington": {
+    "x": -57,
+    "y": 70,
+    "z": 19,
+    "desc": "sign: West Station / Paddington",
+    "source": "sign"
+  },
+  "savile row": {
+    "x": -29,
+    "y": 70,
+    "z": 10,
+    "desc": "sign: Savile Row",
+    "source": "sign"
+  },
+  "piccadilly": {
+    "x": -21,
+    "y": 70,
+    "z": 39,
+    "desc": "sign: Piccadilly",
+    "source": "sign"
+  },
+  "fleet street": {
+    "x": -33,
+    "y": 70,
+    "z": 52,
+    "desc": "sign: Fleet Street",
+    "source": "sign"
+  },
+  "regent street": {
+    "x": -46,
+    "y": 70,
+    "z": 11,
+    "desc": "sign: Regent Street",
+    "source": "sign"
+  },
+  "whitehall": {
+    "x": -25,
+    "y": 70,
+    "z": 60,
+    "desc": "sign: Whitehall",
+    "source": "sign"
+  },
+  "bond street": {
+    "x": 4,
+    "y": 70,
+    "z": 20,
+    "desc": "sign: Bond Street",
+    "source": "sign"
+  },
+  "jermyn street": {
+    "x": -8,
+    "y": 70,
+    "z": 4,
+    "desc": "sign: Jermyn Street",
+    "source": "sign"
+  },
+  "brixton road": {
+    "x": 38,
+    "y": 70,
+    "z": 24,
+    "desc": "sign: Brixton Road",
+    "source": "sign"
+  },
+  "wigmore street": {
+    "x": 52,
+    "y": 70,
+    "z": 24,
+    "desc": "sign: Wigmore Street",
+    "source": "sign"
+  },
+  "lauriston gardens": {
+    "x": 24,
+    "y": 70,
+    "z": 15,
+    "desc": "sign: Lauriston / Gardens",
+    "source": "sign"
+  },
+  "the strand": {
+    "x": -38,
+    "y": 70,
+    "z": 78,
+    "desc": "sign: The Strand",
+    "source": "sign"
+  },
+  "qwen's house  gemini's home": {
+    "x": -38,
+    "y": 71,
+    "z": 93,
+    "desc": "sign: ↓ Qwen's House / ↓ Gemini's Home / ↓ Farm / ↓ Baker St Stn",
+    "source": "sign"
+  },
+  "stadium  aiden's house": {
+    "x": 22,
+    "y": 71,
+    "z": 45,
+    "desc": "sign: ↘ Stadium / ↘ Aiden's House / ↘ Victoria Stn",
+    "source": "sign"
+  },
+  "castle  plaza": {
+    "x": -37,
+    "y": 71,
+    "z": 94,
+    "desc": "sign: → Castle / → Plaza / → Abe's House / ↓ Water Park",
+    "source": "sign"
+  },
+  "laguna's home  titanic": {
+    "x": -22,
+    "y": 71,
+    "z": 51,
+    "desc": "sign: ↑ Laguna's Home / ↑ Titanic / ← Water Park / ← Storehouse",
+    "source": "sign"
+  },
+  "aiden's house  laguna's home": {
+    "x": -39,
+    "y": 71,
+    "z": 63,
+    "desc": "sign: → Aiden's House / → Laguna's Home / → Aquarium / → Victoria Stn",
+    "source": "sign"
+  },
+  "water park  storehouse": {
+    "x": -66,
+    "y": 71,
+    "z": 15,
+    "desc": "sign: ↘ Water Park / ↘ Storehouse / ↘ Laguna's Home / ↘ Titanic",
+    "source": "sign"
+  },
+  "titanic  water park": {
+    "x": -38,
+    "y": 71,
+    "z": 64,
+    "desc": "sign: ↗ Titanic / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "source": "sign"
+  },
+  "victoria stn  baker st stn": {
+    "x": -17,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: → Victoria Stn / ↙ Baker St Stn / ↙ Castle",
+    "source": "sign"
+  },
+  "aquarium  qwen's house": {
+    "x": -15,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ Aquarium / ← Qwen's House / ← Farm / ← Abe's House",
+    "source": "sign"
+  },
+  "plaza  science tower": {
+    "x": 19,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: → Plaza / → Science Tower / → Gemini's Home / → Qwen's House",
+    "source": "sign"
+  },
+  "storehouse  stadium": {
+    "x": -39,
+    "y": 71,
+    "z": 94,
+    "desc": "sign: → Storehouse / → Stadium / → Aiden's House / → Victoria Stn",
+    "source": "sign"
+  },
+  "baker st stn  castle": {
+    "x": 20,
+    "y": 71,
+    "z": 3,
+    "desc": "sign: ↑ Baker St Stn / ↑ Castle / ↑ Laguna's Home / ↑ Farm",
+    "source": "sign"
+  },
+  "aquarium  water park": {
+    "x": -3,
+    "y": 71,
+    "z": 18,
+    "desc": "sign: ← Aquarium / ← Water Park / ↑ Gemini's Home / ↑ Qwen's House",
+    "source": "sign"
+  },
+  "titanic  storehouse": {
+    "x": -29,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↓ Titanic / ↓ Storehouse / ↓ Aquarium / ↓ Stadium",
+    "source": "sign"
+  },
+  "science tower  abe's house": {
+    "x": -28,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Science Tower / ← Abe's House / ← Laguna's Home / ← Water Park",
+    "source": "sign"
+  },
+  "aiden's house  victoria stn": {
+    "x": -30,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: → Aiden's House / → Victoria Stn",
+    "source": "sign"
+  },
+  "gemini's home  qwen's house": {
+    "x": -29,
+    "y": 71,
+    "z": -4,
+    "desc": "sign: ↑ Gemini's Home / ↑ Qwen's House / ↑ Farm / ↑ Plaza",
+    "source": "sign"
+  },
+  "gazette lectern": {
+    "x": 12,
+    "y": 69,
+    "z": 25,
+    "desc": "the Wolf Ridge Gazette lectern (Villager News) at the plaza",
+    "aliases": [
+      "gazette",
+      "newspaper",
+      "news"
+    ]
+  },
+  "village gazette read the news": {
+    "x": 12,
+    "y": 70,
+    "z": 25,
+    "desc": "sign: Village Gazette / Read the news",
+    "source": "sign"
+  },
+  "waterloo road": {
+    "x": -31,
+    "y": 70,
+    "z": 34,
+    "desc": "sign: Waterloo Road",
+    "source": "sign"
+  },
+  "victoria stn  farm": {
+    "x": -22,
+    "y": 71,
+    "z": 34,
+    "desc": "sign: → Victoria Stn / ↓ Farm / ↓ Abe's House",
+    "source": "sign"
+  },
+  "gemini's home  baker st stn": {
+    "x": -21,
+    "y": 71,
+    "z": 33,
+    "desc": "sign: ↓ Gemini's Home / ↓ Baker St Stn / ↓ Castle / ↓ Plaza",
+    "source": "sign"
+  },
+  "science tower  laguna's home": {
+    "x": -20,
+    "y": 71,
+    "z": 34,
+    "desc": "sign: → Science Tower / → Laguna's Home / → Titanic / → Aquarium",
+    "source": "sign"
+  },
+  "storehouse  laguna's home": {
+    "x": -47,
+    "y": 71,
+    "z": 37,
+    "desc": "sign: → Storehouse / → Laguna's Home / → Titanic / → Stadium",
+    "source": "sign"
+  },
+  "abe's house  qwen's house": {
+    "x": -47,
+    "y": 71,
+    "z": 35,
+    "desc": "sign: ↙ Abe's House / ← Qwen's House / ← Gemini's Home / ← Baker St Stn",
+    "source": "sign"
+  },
+  "covent garden": {
+    "x": -17,
+    "y": 70,
+    "z": 25,
+    "desc": "sign: Covent Garden",
+    "source": "sign"
+  },
+  "aiden's house  aquarium": {
+    "x": -48,
+    "y": 71,
+    "z": 36,
+    "desc": "sign: ↑ Aiden's House / ↑ Aquarium / ↑ Victoria Stn",
+    "source": "sign"
+  },
+  "lambeth walk": {
+    "x": -49,
+    "y": 70,
+    "z": 37,
+    "desc": "sign: Lambeth Walk",
+    "source": "sign"
+  },
+  "cavendish square": {
+    "x": -53,
+    "y": 70,
+    "z": 31,
+    "desc": "sign: Cavendish / Square",
+    "source": "sign"
+  },
+  "water park  titanic": {
+    "x": -47,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: → Water Park / → Titanic / → Storehouse / → Aquarium",
+    "source": "sign"
+  },
+  "titanic  abe's house": {
+    "x": 19,
+    "y": 71,
+    "z": 4,
+    "desc": "sign: ← Titanic / ← Abe's House / ← Aquarium / ← Water Park",
+    "source": "sign"
+  },
+  "farm  qwen's house": {
+    "x": -66,
+    "y": 71,
+    "z": 13,
+    "desc": "sign: ↖ Farm / ↖ Qwen's House / ↖ Gemini's Home / ↖ Abe's House",
+    "source": "sign"
+  },
+  "baker st stn  gemini's home": {
+    "x": -47,
+    "y": 71,
+    "z": -4,
+    "desc": "sign: ← Baker St Stn / ← Gemini's Home / ← Qwen's House / ← Farm",
+    "source": "sign"
+  },
+  "laguna's home  water park": {
+    "x": -59,
+    "y": 71,
+    "z": -1,
+    "desc": "sign: → Laguna's Home / → Water Park / → Titanic / → Storehouse",
+    "source": "sign"
+  },
+  "farm  plaza": {
+    "x": -58,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↓ Farm / ↓ Plaza / ↓ Science Tower / ↓ Abe's House",
+    "source": "sign"
+  },
+  "aquarium  stadium": {
+    "x": -60,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↑ Aquarium / ↑ Stadium / ↑ Aiden's House / ↑ Victoria Stn",
+    "source": "sign"
+  },
+  "castle  baker st stn": {
+    "x": -59,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Castle / ← Baker St Stn / ← Gemini's Home / ← Qwen's House",
+    "source": "sign"
+  },
+  "holborn": {
+    "x": 18,
+    "y": 70,
+    "z": 56,
+    "desc": "sign: Holborn",
+    "source": "sign"
+  },
+  "science tower  plaza": {
+    "x": 23,
+    "y": 71,
+    "z": 44,
+    "desc": "sign: ↓ Science Tower / ↓ Plaza / ↓ Titanic / ↓ Gemini's Home",
+    "source": "sign"
+  },
+  "abe's house  aquarium": {
+    "x": 23,
+    "y": 71,
+    "z": 46,
+    "desc": "sign: ↑ Abe's House / ↙ Aquarium / ↙ Water Park / ↙ Storehouse",
+    "source": "sign"
+  },
+  "qwen's house  baker st stn": {
+    "x": 24,
+    "y": 71,
+    "z": 45,
+    "desc": "sign: → Qwen's House / → Baker St Stn / → Castle / → Farm",
+    "source": "sign"
+  },
+  "marylebone road": {
+    "x": 15,
+    "y": 70,
+    "z": 5,
+    "desc": "sign: Marylebone Road",
+    "source": "sign"
+  },
+  "laguna's home  aquarium": {
+    "x": -38,
+    "y": 71,
+    "z": 95,
+    "desc": "sign: → Laguna's Home / → Aquarium / → Science Tower / → Titanic",
+    "source": "sign"
+  },
+  "bloomsbury way": {
+    "x": 36,
+    "y": 70,
+    "z": 36,
+    "desc": "sign: Bloomsbury Way",
+    "source": "sign"
+  },
+  "russell square": {
+    "x": 37,
+    "y": 70,
+    "z": 3,
+    "desc": "sign: Russell Square",
+    "source": "sign"
+  }
+}

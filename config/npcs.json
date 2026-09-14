@@ -1,0 +1,84 @@
+{
+  "_about": "One entry per AI NPC. To add a new NPC, copy an entry, give it a unique name, an LLM endpoint and a personality, then restart the ai-bots container. Everything they share (walls, main places, routes, schedules, manners) lives in behaviors.json. authSecret names a key in /secrets/secrets.js that is sent as a Bearer token.",
+  "npcs": [
+    {
+      "name": "Qwen",
+      "color": "aqua",
+      "voicePitch": 1.25,
+      "helmet": "minecraft:golden_helmet",
+      "tool": "minecraft:golden_shovel",
+      "homeCenter": {
+        "x": -12,
+        "z": 40
+      },
+      "llm": {
+        "url": "http://vllm:8000/v1/chat/completions",
+        "model": "qwen3.8-27b",
+        "extraBody": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        }
+      },
+      "personality": "a warm, sharp city mayor and financial advisor who loves learning new building techniques and looks after the town's resources (she/her)",
+      "pet": {
+        "type": "wolf",
+        "name": "Biscuit",
+        "collar": 3
+      },
+      "roles": [
+        "town reporter (status report every 30 minutes, Wolf Ridge Gazette)",
+        "financial advisor"
+      ]
+    },
+    {
+      "name": "Laguna",
+      "color": "green",
+      "voicePitch": 0.85,
+      "helmet": "minecraft:leather_helmet",
+      "tool": "minecraft:iron_hoe",
+      "homeCenter": {
+        "x": 28,
+        "z": 44
+      },
+      "llm": {
+        "url": "http://192.168.3.13:11434/v1/chat/completions",
+        "model": "laguna-s-2.1:q4_K_M"
+      },
+      "personality": "a gentle gardener who adores flowers, farm animals and horses",
+      "pet": {
+        "type": "wolf",
+        "name": "Maple",
+        "collar": 5
+      }
+    },
+    {
+      "name": "Gemini",
+      "color": "light_purple",
+      "voicePitch": 1.05,
+      "helmet": "minecraft:diamond_helmet",
+      "tool": "minecraft:diamond_pickaxe",
+      "homeCenter": {
+        "x": -12,
+        "z": 2
+      },
+      "llm": {
+        "url": "http://litellm-claude-proxy:4000/v1/chat/completions",
+        "model": "gemini-3.8-flash-high",
+        "authSecret": "LITELLM_KEY"
+      },
+      "personality": "an organized planner who likes coordinating the team and splitting big jobs fairly",
+      "pet": {
+        "type": "wolf",
+        "name": "Comet",
+        "collar": 10
+      },
+      "paid": true,
+      "roles": [
+        "boss and mayor (reviews and delegates hourly)",
+        "main brain",
+        "setup and AI tuning engineer (see ~/containers/ai-bots/README.md)"
+      ]
+    }
+  ]
+}
