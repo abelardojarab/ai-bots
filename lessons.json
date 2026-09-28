@@ -1,0 +1,691 @@
+{
+  "lessons": [
+    {
+      "id": 355,
+      "type": "todo",
+      "text": "When a todo task fails like \"fetch failed\", stop, tell the player what blocked it and try a different approach next time.",
+      "reason": "fetch failed",
+      "by": "Laguna",
+      "count": 3,
+      "at": "2026-09-28T00:38:30.253Z",
+      "distilled": false
+    },
+    {
+      "id": 92,
+      "type": "sleep",
+      "text": "When blocked by immovable obstacles during sleep, path to a clear open space first to ensure walkable access before attempting rest.",
+      "reason": "got stuck with no way to walk on",
+      "by": "Qwen",
+      "count": 2,
+      "at": "2026-09-18T00:48:46.084Z",
+      "distilled": false
+    },
+    {
+      "id": 369,
+      "type": "penpatrol",
+      "text": "When accessing NPC properties, verify the object exists before reading nested fields like position.",
+      "reason": "Cannot read properties of undefined (reading 'position')",
+      "by": "Laguna",
+      "count": 1,
+      "at": "2026-09-28T06:33:20.510Z",
+      "distilled": false
+    }
+  ],
+  "stats": {
+    "walk": {
+      "done": 38,
+      "failed": 293,
+      "note": "reset 2026-09-27: successes were never counted before",
+      "last": "2026-09-28T07:45:06.279Z"
+    },
+    "sleep": {
+      "done": 2240,
+      "failed": 6,
+      "last": "2026-09-28T07:42:06.804Z"
+    },
+    "garden": {
+      "done": 78,
+      "failed": 0,
+      "last": "2026-09-28T07:29:18.692Z"
+    },
+    "news": {
+      "done": 13,
+      "failed": 0,
+      "last": "2026-09-28T06:51:17.370Z"
+    },
+    "review": {
+      "done": 13,
+      "failed": 0,
+      "last": "2026-09-28T06:51:17.285Z"
+    },
+    "agenda": {
+      "done": 105,
+      "failed": 0,
+      "last": "2026-09-28T07:36:56.859Z"
+    },
+    "mentor": {
+      "done": 26,
+      "failed": 0,
+      "last": "2026-09-28T05:25:49.909Z"
+    },
+    "todo": {
+      "done": 157,
+      "failed": 4,
+      "last": "2026-09-28T06:57:33.761Z"
+    },
+    "animals": {
+      "done": 81,
+      "failed": 0,
+      "last": "2026-09-28T07:45:09.301Z"
+    },
+    "goto": {
+      "done": 32,
+      "failed": 0,
+      "last": "2026-09-28T06:57:47.221Z"
+    },
+    "todocheck": {
+      "done": 129,
+      "failed": 0,
+      "last": "2026-09-28T06:57:48.144Z"
+    },
+    "farm": {
+      "done": 230,
+      "failed": 0,
+      "last": "2026-09-28T07:37:42.008Z"
+    },
+    "kindness": {
+      "done": 79,
+      "failed": 1,
+      "last": "2026-09-28T07:31:57.514Z"
+    },
+    "report": {
+      "done": 22,
+      "failed": 0,
+      "last": "2026-09-28T07:21:18.239Z"
+    },
+    "villagers": {
+      "done": 41,
+      "failed": 0,
+      "last": "2026-09-28T07:23:34.225Z"
+    },
+    "maintenance": {
+      "done": 40,
+      "failed": 0,
+      "last": "2026-09-28T06:56:37.593Z"
+    },
+    "social": {
+      "done": 4,
+      "failed": 2,
+      "last": "2026-09-27T21:50:33.735Z"
+    },
+    "topath": {
+      "done": 6,
+      "failed": 0,
+      "last": "2026-09-18T04:43:47.725Z"
+    },
+    "event": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-17T03:56:11.586Z"
+    },
+    "remap": {
+      "done": 6,
+      "failed": 0,
+      "last": "2026-09-27T23:48:01.122Z"
+    },
+    "look": {
+      "done": 3,
+      "failed": 0,
+      "last": "2026-09-27T23:59:41.670Z"
+    },
+    "come": {
+      "done": 3,
+      "failed": 0,
+      "last": "2026-09-18T04:28:05.607Z"
+    },
+    "relax": {
+      "done": 4,
+      "failed": 0,
+      "last": "2026-09-17T16:09:14.922Z"
+    },
+    "bake": {
+      "done": 4,
+      "failed": 0,
+      "last": "2026-09-28T05:49:29.024Z"
+    },
+    "path": {
+      "done": 8,
+      "failed": 0,
+      "last": "2026-09-28T05:48:15.909Z"
+    },
+    "kitchen": {
+      "done": 40,
+      "failed": 0,
+      "last": "2026-09-28T06:58:39.255Z"
+    },
+    "labels": {
+      "done": 4,
+      "failed": 0,
+      "last": "2026-09-18T04:58:04.805Z"
+    },
+    "makelabels": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-18T05:06:26.836Z"
+    },
+    "signposts": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-18T05:06:34.065Z"
+    },
+    "penpatrol": {
+      "done": 101,
+      "failed": 1,
+      "last": "2026-09-28T07:35:32.049Z"
+    },
+    "emote": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-18T06:22:02.135Z"
+    },
+    "admin": {
+      "done": 2,
+      "failed": 0,
+      "last": "2026-09-18T16:18:55.240Z"
+    },
+    "tp": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-27T21:24:46.342Z"
+    },
+    "schematic": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-27T23:57:18.376Z"
+    },
+    "mapinside": {
+      "done": 2,
+      "failed": 0,
+      "last": "2026-09-28T00:03:25.061Z"
+    },
+    "play": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-28T00:36:01.891Z"
+    },
+    "home": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-28T00:36:45.139Z"
+    },
+    "learn": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-28T05:45:40.328Z"
+    },
+    "storehouse": {
+      "done": 1,
+      "failed": 0,
+      "last": "2026-09-28T06:54:45.748Z"
+    }
+  },
+  "nextId": 370,
+  "hotspots": {
+    "-56,69,28": {
+      "at": "-54 69 30",
+      "label": "reach a spot at -54 69 30",
+      "count": 48,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:37:31.413Z",
+      "reason": "no path from -62 69 85, looked around and found nothing"
+    },
+    "-32,69,36": {
+      "at": "-29 69 38",
+      "label": "reach french cuisine (waypoint 6) at -29 69 38",
+      "count": 15,
+      "by": [
+        "Qwen",
+        "Laguna"
+      ],
+      "last": "2026-09-28T07:31:52.660Z",
+      "reason": "no path from 37 71 53, looked around and found nothing"
+    },
+    "-64,69,0": {
+      "at": "-62 69 3",
+      "label": "reach a spot at -62 69 3",
+      "count": 19,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:45:06.280Z",
+      "reason": "no path from 37 71 53, looked around and found nothing"
+    },
+    "-56,69,92": {
+      "at": "-54 69 93",
+      "label": "reach a spot at -54 69 93",
+      "count": 31,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:35:22.416Z",
+      "reason": "no path from -54 69 89, looked around and found nothing"
+    },
+    "20,69,32": {
+      "at": "22 69 35",
+      "label": "reach a spot at 22 69 35",
+      "count": 22,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T07:41:10.341Z",
+      "reason": "no path from 21 69 31, looked around and found nothing"
+    },
+    "-48,69,84": {
+      "at": "-46 69 87",
+      "label": "reach a spot at -46 69 87",
+      "count": 6,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:43:18.481Z",
+      "reason": "no path from -26 71 48, looked around and found nothing"
+    },
+    "-64,69,76": {
+      "at": "-64 69 79",
+      "label": "reach a spot at -64 69 79",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T00:09:43.261Z",
+      "reason": "no path from 31 70 56, looked around and found nothing"
+    },
+    "-56,69,84": {
+      "at": "-54 69 87",
+      "label": "reach a spot at -54 69 87",
+      "count": 4,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T04:00:16.469Z",
+      "reason": "no path from -64 69 76, looked around and found nothing"
+    },
+    "-64,70,0": {
+      "at": "-61 70 3",
+      "label": "reach a spot at -61 70 3",
+      "count": 12,
+      "by": [
+        "Qwen",
+        "Laguna"
+      ],
+      "last": "2026-09-28T07:34:27.110Z",
+      "reason": "no path from -56 69 2, looked around and found nothing"
+    },
+    "-44,69,0": {
+      "at": "-44 69 1",
+      "label": "reach a spot at -44 69 1",
+      "count": 10,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:17:22.733Z",
+      "reason": "no path from -51 69 4, looked around and found nothing"
+    },
+    "-28,69,36": {
+      "at": "-25 69 39",
+      "label": "reach a spot at -25 69 39",
+      "count": 10,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T07:17:39.864Z",
+      "reason": "no path from -31 69 35, looked around and found nothing"
+    },
+    "-36,69,32": {
+      "at": "-35 69 32",
+      "label": "reach a spot at -35 69 32",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T00:23:45.201Z",
+      "reason": "no path from 38 71 53, looked around and found nothing"
+    },
+    "-44,69,28": {
+      "at": "-41 69 31",
+      "label": "reach a spot at -41 69 31",
+      "count": 2,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T02:06:50.503Z",
+      "reason": "no path from -28 70 47, looked around and found nothing"
+    },
+    "-64,70,8": {
+      "at": "-63 70 9",
+      "label": "reach a spot at -63 70 9",
+      "count": 9,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T06:47:54.398Z",
+      "reason": "no path from -57 69 2, looked around and found nothing"
+    },
+    "-52,69,0": {
+      "at": "-52 69 1",
+      "label": "reach the stadium (waypoint 4) at -52 69 1",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T00:32:22.196Z",
+      "reason": "no path from -67 69 25, looked around and found nothing"
+    },
+    "-68,74,92": {
+      "at": "-65 74 94",
+      "label": "reach a spot at -65 74 94",
+      "count": 19,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:35:31.137Z",
+      "reason": "no path from -53 69 94, looked around and found nothing"
+    },
+    "-48,69,0": {
+      "at": "-46 69 1",
+      "label": "reach the stadium (waypoint 5) at -46 69 1",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T00:32:29.519Z",
+      "reason": "no path from -66 74 19, looked around and found nothing"
+    },
+    "-24,69,36": {
+      "at": "-24 69 39",
+      "label": "reach the stadium (waypoint 17) at -24 69 39",
+      "count": 12,
+      "by": [
+        "Qwen",
+        "Laguna"
+      ],
+      "last": "2026-09-28T07:40:02.434Z",
+      "reason": "no path from -30 69 34, looked around and found nothing"
+    },
+    "-60,70,20": {
+      "at": "-57 70 22",
+      "label": "reach a spot at -57 70 22",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T00:47:43.462Z",
+      "reason": "no path from -57 69 19, looked around and found nothing"
+    },
+    "-28,69,16": {
+      "at": "-26 69 16",
+      "label": "reach a spot at -26 69 16",
+      "count": 30,
+      "by": [
+        "Gemini"
+      ],
+      "last": "2026-09-28T07:39:35.506Z",
+      "reason": "no path from -22 71 25, looked around and found nothing"
+    },
+    "unknown": {
+      "at": "",
+      "label": "",
+      "count": 4,
+      "by": [
+        "Gemini",
+        "Qwen",
+        "Laguna"
+      ],
+      "last": "2026-09-28T03:49:47.270Z",
+      "reason": "got stuck with no way to walk on"
+    },
+    "36,70,52": {
+      "at": "37 70 54",
+      "label": "reach a spot at 37 70 54",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T00:55:46.813Z",
+      "reason": "no path from -25 70 48, looked around and found nothing"
+    },
+    "-52,69,80": {
+      "at": "-49 69 82",
+      "label": "reach a spot at -49 69 82",
+      "count": 3,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:44:00.499Z",
+      "reason": "no path from -45 67 85, looked around and found nothing"
+    },
+    "32,69,44": {
+      "at": "35 69 44",
+      "label": "reach a spot at 35 69 44",
+      "count": 4,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T06:30:34.299Z",
+      "reason": "no path from 13 69 36, looked around and found nothing"
+    },
+    "-52,68,84": {
+      "at": "-49 68 85",
+      "label": "reach a spot at -49 68 85",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T01:33:06.532Z",
+      "reason": "no path from -27 70 48, looked around and found nothing"
+    },
+    "36,69,44": {
+      "at": "36 69 44",
+      "label": "reach a spot at 36 69 44",
+      "count": 2,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:02:28.150Z",
+      "reason": "no path from -299 95 -301, looked around and found nothing"
+    },
+    "12,69,36": {
+      "at": "14 69 38",
+      "label": "reach a spot at 14 69 38",
+      "count": 5,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:29:17.979Z",
+      "reason": "no path from -26 70 47, looked around and found nothing"
+    },
+    "32,69,12": {
+      "at": "32 69 12",
+      "label": "reach a spot at 32 69 12",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T02:06:53.237Z",
+      "reason": "no path from 37 70 53, looked around and found nothing"
+    },
+    "-64,69,72": {
+      "at": "-63 69 74",
+      "label": "reach a spot at -63 69 74",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T02:27:49.662Z",
+      "reason": "no path from -62 61 74, looked around and found nothing"
+    },
+    "-64,71,76": {
+      "at": "-64 71 79",
+      "label": "reach a spot at -64 71 79",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T02:29:21.946Z",
+      "reason": "no path from -51 69 88, looked around and found nothing"
+    },
+    "-120,94,148": {
+      "at": "-117 94 150",
+      "label": "reach a spot at -117 94 150",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T02:40:14.040Z",
+      "reason": "no path from -27 71 47, looked around and found nothing"
+    },
+    "12,69,20": {
+      "at": "14 69 22",
+      "label": "reach a spot at 14 69 22",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T03:13:39.549Z",
+      "reason": "no path from 10 69 22, looked around and found nothing"
+    },
+    "40,69,16": {
+      "at": "41 69 16",
+      "label": "reach a spot at 41 69 16",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T03:23:25.623Z",
+      "reason": "no path from -27 70 47, looked around and found nothing"
+    },
+    "-48,69,88": {
+      "at": "-47 69 89",
+      "label": "reach a spot at -47 69 89",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T03:56:27.984Z",
+      "reason": "no path from -44 64 88, looked around and found nothing"
+    },
+    "-68,70,8": {
+      "at": "-65 70 11",
+      "label": "reach a spot at -65 70 11",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T04:15:25.938Z",
+      "reason": "no path from -57 69 2, looked around and found nothing"
+    },
+    "-48,69,76": {
+      "at": "-48 69 78",
+      "label": "reach a spot at -48 69 78",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T04:45:27.778Z",
+      "reason": "no path from -45 69 79, looked around and found nothing"
+    },
+    "-64,69,16": {
+      "at": "-63 69 18",
+      "label": "reach a spot at -63 69 18",
+      "count": 3,
+      "by": [
+        "Laguna",
+        "Qwen"
+      ],
+      "last": "2026-09-28T06:15:20.341Z",
+      "reason": "no path from -60 71 21, looked around and found nothing"
+    },
+    "40,69,-4": {
+      "at": "41 69 -2",
+      "label": "reach a spot at 41 69 -2",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T05:23:26.612Z",
+      "reason": "no path from -26 70 47, looked around and found nothing"
+    },
+    "-40,69,32": {
+      "at": "-39 69 35",
+      "label": "reach a spot at -39 69 35",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T06:01:04.284Z",
+      "reason": "no path from -56 70 19, looked around and found nothing"
+    },
+    "-44,69,-4": {
+      "at": "-43 69 -1",
+      "label": "reach a spot at -43 69 -1",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T06:35:02.556Z",
+      "reason": "no path from -24 69 37, looked around and found nothing"
+    },
+    "-36,69,36": {
+      "at": "-34 69 38",
+      "label": "reach a spot at -34 69 38",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T06:35:13.387Z",
+      "reason": "no path from -35 69 34, looked around and found nothing"
+    },
+    "-40,69,-4": {
+      "at": "-40 69 -1",
+      "label": "reach a spot at -40 69 -1",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T06:35:52.229Z",
+      "reason": "no path from -61 63 30, looked around and found nothing"
+    },
+    "-56,69,100": {
+      "at": "-54 69 103",
+      "label": "reach a spot at -54 69 103",
+      "count": 1,
+      "by": [
+        "Laguna"
+      ],
+      "last": "2026-09-28T06:57:46.605Z",
+      "reason": "no path from 37 70 54, looked around and found nothing"
+    },
+    "-56,69,120": {
+      "at": "-54 69 123",
+      "label": "reach a spot at -54 69 123",
+      "count": 1,
+      "by": [
+        "Qwen"
+      ],
+      "last": "2026-09-28T07:36:55.219Z",
+      "reason": "no path from 15 69 39, looked around and found nothing"
+    }
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "structures": [
+    {
+      "key": "terralith:fortified_village@-300,-260",
+      "id": "terralith:fortified_village",
+      "name": "Highmarch",
+      "x": -300,
+      "y": 77,
+      "z": -260,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.632Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "walled town, 29 villagers, 3 golems, supply barrel -305 77 -258"
+      ]
+    },
+    {
+      "key": "towns_and_towers:village_forest@-30,-360",
+      "id": "towns_and_towers:village_forest",
+      "name": "Mossbrook",
+      "x": -30,
+      "y": 116,
+      "z": -360,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.635Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "forest village on the hill, supply barrel -24 116 -349"
+      ]
+    },
+    {
+      "key": "minecraft:ancient_city@-30,-360",
+      "id": "minecraft:ancient_city",
+      "name": "The Deep Below Mossbrook",
+      "x": -30,
+      "y": -51,
+      "z": -360,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.636Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "ancient city far under Mossbrook - Warden"
+      ]
+    },
+    {
+      "key": "towns_and_towers:village_jungle@-525,-405",
+      "id": "towns_and_towers:village_jungle",
+      "name": "Vinehollow",
+      "x": -525,
+      "y": 115,
+      "z": -405,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.636Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "jungle village, pandas and parrots around, supply barrel -521 115 -403"
+      ]
+    },
+    {
+      "key": "nova_structures:illager_manor@-30,-610",
+      "id": "nova_structures:illager_manor",
+      "name": "Ravenmoor Manor",
+      "x": -30,
+      "y": 65,
+      "z": -610,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.637Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:village_savanna@-30,790",
+      "id": "minecraft:village_savanna",
+      "name": "Sunreach",
+      "x": -30,
+      "y": 104,
+      "z": 790,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.637Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "savanna village, horses and llamas, supply barrel -37 104 801"
+      ]
+    },
+    {
+      "key": "nova_structures:lone_citadel@-737,120",
+      "id": "nova_structures:lone_citadel",
+      "name": "Frostspire Citadel",
+      "x": -737,
+      "y": 166,
+      "z": 120,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.638Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "ice castle on rock crags, towers from y166 up to y195"
+      ]
+    },
+    {
+      "key": "joshie:village_ocean@420,90",
+      "id": "joshie:village_ocean",
+      "name": "Driftwood Haven",
+      "x": 420,
+      "y": 64,
+      "z": 90,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.639Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": [
+        "floating village on the sea east of the harbor"
+      ]
+    },
+    {
+      "key": "minecraft:monument@288,-228",
+      "id": "minecraft:monument",
+      "name": "Tidewarden Monument",
+      "x": 288,
+      "y": 50,
+      "z": -228,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.639Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:monument@128,176",
+      "id": "minecraft:monument",
+      "name": "Harbor Monument",
+      "x": 128,
+      "y": 50,
+      "z": 176,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.640Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:trial_chambers@-200,-300",
+      "id": "minecraft:trial_chambers",
+      "name": "The Trial Vaults",
+      "x": -200,
+      "y": -20,
+      "z": -300,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.640Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:mineshaft@-348,408",
+      "id": "minecraft:mineshaft",
+      "name": "Old Copper Mine",
+      "x": -348,
+      "y": 30,
+      "z": 408,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.640Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "nova_structures:catacomb@-480,90",
+      "id": "nova_structures:catacomb",
+      "name": "Bonewood Catacomb",
+      "x": -480,
+      "y": 40,
+      "z": 90,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.641Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:pillager_outpost@-640,-100",
+      "id": "minecraft:pillager_outpost",
+      "name": "Crowfield Outpost",
+      "x": -640,
+      "y": 75,
+      "z": -100,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.641Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:pillager_outpost@-416,192",
+      "id": "minecraft:pillager_outpost",
+      "name": "Western Outpost",
+      "x": -416,
+      "y": 70,
+      "z": 192,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.642Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "terralith:mage_tower@-600,250",
+      "id": "terralith:mage_tower",
+      "name": "Eldermere Mage Tower",
+      "x": -600,
+      "y": 70,
+      "z": 250,
+      "source": "placed",
+      "found": "2026-09-28T07:04:03.642Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:shipwreck@192,208",
+      "id": "minecraft:shipwreck",
+      "name": "Harbor Shipwreck",
+      "x": 192,
+      "y": 55,
+      "z": 208,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.643Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:ocean_ruin_warm@112,-208",
+      "id": "minecraft:ocean_ruin_warm",
+      "name": "Coral Ruins",
+      "x": 112,
+      "y": 50,
+      "z": -208,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.643Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:trail_ruins@-976,-368",
+      "id": "minecraft:trail_ruins",
+      "name": "Far West Trail Ruins",
+      "x": -976,
+      "y": 60,
+      "z": -368,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.644Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:desert_pyramid@2400,352",
+      "id": "minecraft:desert_pyramid",
+      "name": "Far East Pyramid",
+      "x": 2400,
+      "y": 70,
+      "z": 352,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.644Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:trial_chambers@-864,-528",
+      "id": "minecraft:trial_chambers",
+      "name": "Northwest Trial Chambers",
+      "x": -864,
+      "y": -20,
+      "z": -528,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.644Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "terralith:fortified_village@-1216,560",
+      "id": "terralith:fortified_village",
+      "name": "Farwall",
+      "x": -1216,
+      "y": 70,
+      "z": 560,
+      "source": "located",
+      "found": "2026-09-28T07:04:03.645Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:village_plains@-704,64",
+      "id": "minecraft:village_plains",
+      "name": "village 675 blocks west of town",
+      "x": -704,
+      "y": null,
+      "z": 64,
+      "source": "located",
+      "found": "2026-09-28T07:05:58.542Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:pillager_outpost@-896,-1856",
+      "id": "minecraft:pillager_outpost",
+      "name": "pillager outpost 2130 blocks north-west of town",
+      "x": -896,
+      "y": null,
+      "z": -1856,
+      "source": "located",
+      "found": "2026-09-28T07:05:59.244Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:monument@1344,-1712",
+      "id": "minecraft:monument",
+      "name": "ocean monument 2266 blocks north-east of town",
+      "x": 1344,
+      "y": null,
+      "z": -1712,
+      "source": "located",
+      "found": "2026-09-28T07:06:03.627Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:ancient_city@-784,-240",
+      "id": "minecraft:ancient_city",
+      "name": "ancient city (deep dark) 823 blocks north-west of town",
+      "x": -784,
+      "y": null,
+      "z": -240,
+      "source": "located",
+      "found": "2026-09-28T07:06:03.707Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:mineshaft@-64,112",
+      "id": "minecraft:mineshaft",
+      "name": "abandoned mineshaft 40 blocks south-west of town",
+      "x": -64,
+      "y": null,
+      "z": 112,
+      "source": "located",
+      "found": "2026-09-28T07:06:03.712Z",
+      "foundBy": "cartographers",
+      "visited": [
+        {
+          "by": "Qwen",
+          "at": "2026-09-28T07:19:13.406Z"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "key": "minecraft:desert_pyramid@2848,96",
+      "id": "minecraft:desert_pyramid",
+      "name": "temple 2878 blocks east of town",
+      "x": 2848,
+      "y": null,
+      "z": 96,
+      "source": "located",
+      "found": "2026-09-28T07:06:07.851Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:jungle_pyramid@-928,-384",
+      "id": "minecraft:jungle_pyramid",
+      "name": "temple 1015 blocks north-west of town",
+      "x": -928,
+      "y": null,
+      "z": -384,
+      "source": "located",
+      "found": "2026-09-28T07:06:08.016Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "minecraft:mansion@864,-1216",
+      "id": "minecraft:mansion",
+      "name": "woodland mansion 1583 blocks north-east of town",
+      "x": 864,
+      "y": null,
+      "z": -1216,
+      "source": "located",
+      "found": "2026-09-28T07:06:08.418Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "towns_and_towers:village_meadow@-1392,560",
+      "id": "towns_and_towers:village_meadow",
+      "name": "village 1441 blocks west of town",
+      "x": -1392,
+      "y": null,
+      "z": 560,
+      "source": "located",
+      "found": "2026-09-28T07:06:08.476Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "nova_structures:catacomb@-1328,-464",
+      "id": "nova_structures:catacomb",
+      "name": "dungeon / crypt 1411 blocks north-west of town",
+      "x": -1328,
+      "y": null,
+      "z": -464,
+      "source": "located",
+      "found": "2026-09-28T07:06:16.135Z",
+      "foundBy": "cartographers",
+      "visited": [],
+      "notes": []
+    },
+    {
+      "key": "towns_and_towers:village_meadow@-440,-122",
+      "id": "towns_and_towers:village_meadow",
+      "name": "Meadowgate",
+      "x": -440,
+      "y": 120,
+      "z": -122,
+      "source": "placed",
+      "found": "2026-09-28T07:09:11.847Z",
+      "foundBy": "Claude (for DaddyAbe79)",
+      "visited": [],
+      "notes": []
+    }
+  ]
+}

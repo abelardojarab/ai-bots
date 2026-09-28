@@ -1,7 +1,11 @@
 {
   "items": {
+    "carrot": {
+      "count": 410,
+      "where": "Food"
+    },
     "bread": {
-      "count": 65,
+      "count": 89,
       "where": "Food"
     },
     "cooked_beef": {
@@ -24,32 +28,28 @@
       "count": 16,
       "where": "Food"
     },
-    "carrot": {
-      "count": 28,
+    "potato": {
+      "count": 256,
       "where": "Food"
     },
-    "wheat": {
-      "count": 38,
-      "where": "Crops & Seeds"
-    },
     "wheat_seeds": {
-      "count": 63,
+      "count": 384,
       "where": "Crops & Seeds"
     },
-    "potato": {
-      "count": 32,
+    "wheat": {
+      "count": 128,
       "where": "Crops & Seeds"
     },
     "beetroot_seeds": {
-      "count": 32,
+      "count": 256,
       "where": "Crops & Seeds"
     },
     "pumpkin_seeds": {
-      "count": 16,
+      "count": 80,
       "where": "Crops & Seeds"
     },
     "melon_seeds": {
-      "count": 16,
+      "count": 80,
       "where": "Crops & Seeds"
     },
     "sugar_cane": {
@@ -64,20 +64,32 @@
       "count": 32,
       "where": "Crops & Seeds"
     },
+    "poisonous_potato": {
+      "count": 48,
+      "where": "Crops & Seeds"
+    },
+    "beetroot": {
+      "count": 64,
+      "where": "Crops & Seeds"
+    },
     "honey_bottle": {
-      "count": 32,
+      "count": 29,
       "where": "Honey & Milk"
     },
     "milk_bucket": {
-      "count": 14,
+      "count": 50,
       "where": "Honey & Milk"
     },
     "honeycomb": {
       "count": 16,
       "where": "Honey & Milk"
     },
+    "honey_block": {
+      "count": 64,
+      "where": "Honey & Milk"
+    },
     "white_wool": {
-      "count": 89,
+      "count": 207,
       "where": "Animal Goods"
     },
     "leather": {
@@ -105,7 +117,11 @@
       "where": "Animal Goods"
     },
     "slime_ball": {
-      "count": 8,
+      "count": 72,
+      "where": "Animal Goods"
+    },
+    "bone_meal": {
+      "count": 256,
       "where": "Animal Goods"
     },
     "oak_log": {
@@ -125,7 +141,7 @@
       "where": "Wood"
     },
     "oak_planks": {
-      "count": 128,
+      "count": 122,
       "where": "Wood"
     },
     "stick": {
@@ -145,7 +161,7 @@
       "where": "Stone & Bricks"
     },
     "glass": {
-      "count": 64,
+      "count": 192,
       "where": "Stone & Bricks"
     },
     "sand": {
@@ -160,8 +176,32 @@
       "count": 64,
       "where": "Stone & Bricks"
     },
+    "stonecutter": {
+      "count": 16,
+      "where": "Stone & Bricks"
+    },
+    "grindstone": {
+      "count": 16,
+      "where": "Stone & Bricks"
+    },
+    "smooth_stone": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "tinted_glass": {
+      "count": 64,
+      "where": "Stone & Bricks"
+    },
+    "glass_pane": {
+      "count": 128,
+      "where": "Stone & Bricks"
+    },
+    "stone_pressure_plate": {
+      "count": 32,
+      "where": "Stone & Bricks"
+    },
     "iron_ingot": {
-      "count": 65,
+      "count": 129,
       "where": "Ores & Ingots"
     },
     "gold_ingot": {
@@ -182,6 +222,18 @@
     },
     "netherite_ingot": {
       "count": 4,
+      "where": "Ores & Ingots"
+    },
+    "copper_bulb": {
+      "count": 32,
+      "where": "Ores & Ingots"
+    },
+    "coal_block": {
+      "count": 64,
+      "where": "Ores & Ingots"
+    },
+    "charcoal": {
+      "count": 64,
       "where": "Ores & Ingots"
     },
     "diamond": {
@@ -213,43 +265,103 @@
       "where": "Diamonds & Gems"
     },
     "redstone": {
-      "count": 65,
+      "count": 193,
       "where": "Redstone"
     },
     "repeater": {
-      "count": 16,
+      "count": 80,
       "where": "Redstone"
     },
     "comparator": {
-      "count": 8,
+      "count": 72,
       "where": "Redstone"
     },
     "piston": {
-      "count": 8,
+      "count": 72,
       "where": "Redstone"
     },
     "sticky_piston": {
-      "count": 4,
+      "count": 68,
       "where": "Redstone"
     },
     "redstone_torch": {
-      "count": 16,
+      "count": 80,
       "where": "Redstone"
     },
     "lever": {
-      "count": 8,
+      "count": 72,
       "where": "Redstone"
     },
     "redstone_lamp": {
-      "count": 16,
+      "count": 80,
       "where": "Redstone"
     },
     "observer": {
-      "count": 4,
+      "count": 68,
       "where": "Redstone"
     },
     "hopper": {
-      "count": 4,
+      "count": 68,
+      "where": "Redstone"
+    },
+    "redstone_block": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "target": {
+      "count": 32,
+      "where": "Redstone"
+    },
+    "daylight_detector": {
+      "count": 32,
+      "where": "Redstone"
+    },
+    "stone_button": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "oak_button": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "tripwire_hook": {
+      "count": 72,
+      "where": "Redstone"
+    },
+    "slime_block": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "dropper": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "dispenser": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "crafter": {
+      "count": 32,
+      "where": "Redstone"
+    },
+    "rail": {
+      "count": 128,
+      "where": "Redstone"
+    },
+    "powered_rail": {
+      "count": 128,
+      "where": "Redstone"
+    },
+    "detector_rail": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "activator_rail": {
+      "count": 64,
+      "where": "Redstone"
+    },
+    "minecart": {
+      "count": 15,
       "where": "Redstone"
     },
     "iron_pickaxe": {
@@ -288,8 +400,16 @@
       "count": 1,
       "where": "Tools"
     },
+    "lava_bucket": {
+      "count": 16,
+      "where": "Tools"
+    },
     "compass": {
       "count": 1,
+      "where": "Tools"
+    },
+    "water_bucket": {
+      "count": 16,
       "where": "Tools"
     },
     "iron_sword": {
@@ -344,6 +464,10 @@
       "count": 16,
       "where": "Potions"
     },
+    "brewing_stand": {
+      "count": 16,
+      "where": "Potions"
+    },
     "book": {
       "count": 33,
       "where": "Books & Maps"
@@ -358,6 +482,10 @@
     },
     "writable_book": {
       "count": 1,
+      "where": "Books & Maps"
+    },
+    "bookshelf": {
+      "count": 32,
       "where": "Books & Maps"
     },
     "poppy": {
@@ -397,23 +525,23 @@
       "where": "Fish"
     },
     "flint": {
-      "count": 32,
+      "count": 96,
       "where": "Misc"
     },
     "prismarine_shard": {
       "count": 16,
       "where": "Misc"
     },
-    "tripwire_hook": {
-      "count": 8,
-      "where": "Misc"
-    },
     "netherite_upgrade_smithing_template": {
       "count": 2,
       "where": "Misc"
     },
+    "cauldron": {
+      "count": 16,
+      "where": "Misc"
+    },
     "lead": {
-      "count": 8,
+      "count": 24,
       "where": "Misc"
     },
     "sulfur": {
@@ -423,8 +551,76 @@
     "torch": {
       "count": 64,
       "where": "Misc"
+    },
+    "blast_furnace": {
+      "count": 48,
+      "where": "Misc"
+    },
+    "fletching_table": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "lectern": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "composter": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "cartography_table": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "smithing_table": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "loom": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "smoker": {
+      "count": 48,
+      "where": "Misc"
+    },
+    "barrel": {
+      "count": 16,
+      "where": "Misc"
+    },
+    "furnace": {
+      "count": 96,
+      "where": "Misc"
+    },
+    "heavy_weighted_pressure_plate": {
+      "count": 32,
+      "where": "Misc"
+    },
+    "light_weighted_pressure_plate": {
+      "count": 32,
+      "where": "Misc"
+    },
+    "iron_trapdoor": {
+      "count": 64,
+      "where": "Misc"
+    },
+    "iron_door": {
+      "count": 32,
+      "where": "Misc"
+    },
+    "campfire": {
+      "count": 32,
+      "where": "Misc"
+    },
+    "oak_fence": {
+      "count": 64,
+      "where": "Misc"
+    },
+    "oak_fence_gate": {
+      "count": 16,
+      "where": "Misc"
     }
   },
   "special": [],
-  "updated": "2026-09-14T03:35:52.161Z"
+  "updated": "2026-09-28T07:45:09.297Z"
 }

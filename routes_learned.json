@@ -1,0 +1,454 @@
+{
+  "routes": {
+    "-54,30": {
+      "stones": [],
+      "uses": 0,
+      "fails": 200
+    },
+    "hot tub at graywolf lodge@-21,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-45,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 6
+    },
+    "hot tub at graywolf lodge (waypoint 1)@21,138": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-21,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 14
+    },
+    "-27,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 161
+    },
+    "-30,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 65
+    },
+    "-24,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 22
+    },
+    "-54,156": {
+      "stones": [],
+      "uses": 0,
+      "fails": 11
+    },
+    "-24,12": {
+      "stones": [],
+      "uses": 0,
+      "fails": 4
+    },
+    "-42,171": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-33,36": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "36,45": {
+      "stones": [],
+      "uses": 0,
+      "fails": 481
+    },
+    "15,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 19
+    },
+    "-60,3": {
+      "stones": [],
+      "uses": 0,
+      "fails": 66
+    },
+    "-42,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 85
+    },
+    "-36,36": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-84,153": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-21,18": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "30,-3": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-39,30": {
+      "stones": [],
+      "uses": 0,
+      "fails": 3
+    },
+    "-30,36": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-54,36": {
+      "stones": [
+        [
+          -53.5,
+          69,
+          38.5
+        ]
+      ],
+      "uses": 1,
+      "fails": 0,
+      "at": "2026-09-18T03:26:43.050Z",
+      "by": "Laguna"
+    },
+    "-57,84": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "-54,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "39,63": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "45,174": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "9,27": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-45,87": {
+      "stones": [],
+      "uses": 0,
+      "fails": 10
+    },
+    "-63,78": {
+      "stones": [
+        [
+          -104.5,
+          72,
+          99.5
+        ]
+      ],
+      "uses": 6,
+      "fails": 10,
+      "at": "2026-09-28T03:58:05.253Z",
+      "by": "Qwen"
+    },
+    "-54,87": {
+      "stones": [],
+      "uses": 0,
+      "fails": 15
+    },
+    "-54,72": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-24,9": {
+      "stones": [],
+      "uses": 0,
+      "fails": 5
+    },
+    "-48,993": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "15,30": {
+      "stones": [],
+      "uses": 0,
+      "fails": 9
+    },
+    "-63,93": {
+      "stones": [
+        [
+          -64.5,
+          74,
+          90.5
+        ]
+      ],
+      "uses": 1,
+      "fails": 34,
+      "at": "2026-09-18T09:13:30.111Z",
+      "by": "Laguna"
+    },
+    "-57,3": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-90,153": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-54,93": {
+      "stones": [],
+      "uses": 0,
+      "fails": 61
+    },
+    "-33,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "-33,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "15,12": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "15,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-9,30": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "36,57": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-66,36": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-66,78": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-63,75": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "36,54": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "60,24": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "12,15": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "21,36": {
+      "stones": [],
+      "uses": 4,
+      "fails": 25,
+      "at": "2026-09-28T06:34:44.881Z",
+      "by": "Laguna"
+    },
+    "-18,33": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "-51,30": {
+      "stones": [],
+      "uses": 0,
+      "fails": 11
+    },
+    "french cuisine (waypoint 6)@-27,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-33,33": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-66,12": {
+      "stones": [
+        [
+          -61.5,
+          69,
+          12.5
+        ]
+      ],
+      "uses": 14,
+      "fails": 0,
+      "at": "2026-09-28T06:45:26.335Z",
+      "by": "Qwen"
+    },
+    "-63,12": {
+      "stones": [
+        [
+          -61.5,
+          69,
+          12.5
+        ]
+      ],
+      "uses": 12,
+      "fails": 1,
+      "at": "2026-09-28T06:45:55.504Z",
+      "by": "Qwen"
+    },
+    "-63,9": {
+      "stones": [
+        [
+          -61.5,
+          69,
+          12.5
+        ],
+        [
+          -61.5,
+          69,
+          12.5
+        ]
+      ],
+      "uses": 1,
+      "fails": 9,
+      "at": "2026-09-28T01:16:10.619Z",
+      "by": "Laguna"
+    },
+    "the stadium (waypoint 4)@-51,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "the stadium (waypoint 5)@-45,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "the stadium (waypoint 17)@-24,39": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-57,21": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-24,15": {
+      "stones": [],
+      "uses": 0,
+      "fails": 30
+    },
+    "-48,81": {
+      "stones": [],
+      "uses": 0,
+      "fails": 3
+    },
+    "-48,84": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "33,12": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-117,150": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "15,21": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "42,15": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-45,90": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-48,78": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-63,18": {
+      "stones": [],
+      "uses": 0,
+      "fails": 2
+    },
+    "42,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-60,18": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-39,36": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-39,0": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-54,102": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    },
+    "-54,123": {
+      "stones": [],
+      "uses": 0,
+      "fails": 1
+    }
+  }
+}

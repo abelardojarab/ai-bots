@@ -6,9 +6,9 @@
       "profession": "farmer",
       "joined": "2026-09-13T17:44:26.683Z",
       "jobSite": {
-        "x": 8,
+        "x": 13,
         "y": 69,
-        "z": 23
+        "z": 36
       },
       "home": {
         "x": 4,
@@ -16,22 +16,23 @@
         "z": 23
       },
       "house": "aldric house",
-      "workplace": "gazette lectern (8 69 23)",
+      "workplace": "plaza (13 69 36)",
       "last": {
-        "x": 19,
-        "y": 69,
-        "z": -6
+        "x": 12,
+        "y": 68,
+        "z": 34
       },
-      "level": 2,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.200Z",
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.449Z",
       "checkedBy": "Qwen",
       "assignedHouse": "aldric house",
       "assignedBed": {
         "x": 4,
         "y": 69,
         "z": 23
-      }
+      },
+      "isBaby": false
     },
     "70c9b1b8-b46d-45ca-8506-42f6958a4b37": {
       "uuid": "70c9b1b8-b46d-45ca-8506-42f6958a4b37",
@@ -51,38 +52,39 @@
       "house": "bertha house",
       "workplace": "laguna house (36 69 43)",
       "last": {
-        "x": 37,
-        "y": 79,
-        "z": 46
+        "x": -37,
+        "y": 67,
+        "z": -11
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.203Z",
-      "checkedBy": "Qwen",
+      "status": "gone",
+      "checkedAt": "2026-09-16T13:38:30.012Z",
+      "checkedBy": "Laguna",
       "assignedHouse": "bertha house",
       "assignedBed": {
         "x": 20,
         "y": 69,
         "z": 23
-      }
+      },
+      "isBaby": false
     },
     "c9f49d40-5284-490c-aac8-6d8c26ea2c41": {
       "uuid": "c9f49d40-5284-490c-aac8-6d8c26ea2c41",
       "name": "Cedric",
-      "profession": "fletcher",
+      "profession": "fisherman",
       "joined": "2026-09-13T17:44:26.686Z",
       "jobSite": {
-        "x": 24,
-        "y": 69,
-        "z": 13
+        "x": 58,
+        "y": 73,
+        "z": 35
       },
       "home": {
-        "x": 20,
-        "y": 69,
-        "z": 13
+        "x": 58,
+        "y": 73,
+        "z": 38
       },
-      "house": "cedric house",
-      "workplace": "villager quarter (24 69 13)",
+      "house": "marine storehouse floor 2",
+      "workplace": "marine storehouse floor 2 (58 73 35)",
       "last": {
         "x": 31,
         "y": 72,
@@ -92,11 +94,11 @@
       "status": "gone",
       "checkedAt": "2026-09-14T01:57:18.017Z",
       "checkedBy": "Qwen",
-      "assignedHouse": "cedric house",
+      "assignedHouse": "marine storehouse floor 2",
       "assignedBed": {
-        "x": 20,
-        "y": 69,
-        "z": 13
+        "x": 58,
+        "y": 73,
+        "z": 38
       }
     },
     "d75eebc6-6859-4bc1-bb98-17708dc53d54": {
@@ -117,20 +119,21 @@
       "house": "jocelyn house",
       "workplace": "villager quarter (32 69 13)",
       "last": {
-        "x": 40,
+        "x": 31,
         "y": 69,
-        "z": 18
+        "z": 11
       },
-      "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.213Z",
+      "level": 5,
+      "status": "gone",
+      "checkedAt": "2026-09-28T01:23:05.650Z",
       "checkedBy": "Qwen",
       "assignedHouse": "jocelyn house",
       "assignedBed": {
         "x": 28,
         "y": 69,
         "z": 13
-      }
+      },
+      "isBaby": false
     },
     "909f833e-993c-44ff-89a2-8381e32e2f35": {
       "uuid": "909f833e-993c-44ff-89a2-8381e32e2f35",
@@ -138,9 +141,9 @@
       "profession": "librarian",
       "joined": "2026-09-13T17:44:26.689Z",
       "jobSite": {
-        "x": 8,
+        "x": -10,
         "y": 69,
-        "z": 13
+        "z": 26
       },
       "home": {
         "x": 4,
@@ -148,22 +151,23 @@
         "z": 13
       },
       "house": "dora house",
-      "workplace": "farmer market stall (8 69 13)",
+      "workplace": "librarian market stall (-10 69 26)",
       "last": {
-        "x": 8,
+        "x": -9,
         "y": 69,
-        "z": 13
+        "z": 23
       },
-      "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.210Z",
+      "level": 3,
+      "status": "gone",
+      "checkedAt": "2026-09-27T21:22:16.923Z",
       "checkedBy": "Qwen",
       "assignedHouse": "dora house",
       "assignedBed": {
         "x": 4,
         "y": 69,
         "z": 13
-      }
+      },
+      "isBaby": false
     },
     "5bdf7e86-80f5-41d0-a946-4ec772833bfa": {
       "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa",
@@ -171,9 +175,9 @@
       "profession": "cartographer",
       "joined": "2026-09-13T17:44:26.691Z",
       "jobSite": {
-        "x": 16,
+        "x": 21,
         "y": 69,
-        "z": 13
+        "z": 30
       },
       "home": {
         "x": 12,
@@ -181,22 +185,23 @@
         "z": 13
       },
       "house": "edmund house",
-      "workplace": "villager quarter (16 69 13)",
+      "workplace": "plaza (21 69 30)",
       "last": {
         "x": 21,
-        "y": 69,
-        "z": -6
+        "y": 68,
+        "z": 29
       },
-      "level": 2,
+      "level": 4,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.208Z",
+      "checkedAt": "2026-09-28T07:23:33.504Z",
       "checkedBy": "Qwen",
       "assignedHouse": "edmund house",
       "assignedBed": {
         "x": 12,
         "y": 69,
         "z": 13
-      }
+      },
+      "isBaby": false
     },
     "ba6af62d-f2dd-4104-b43d-779424c35fba": {
       "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba",
@@ -216,20 +221,21 @@
       "house": "freya house",
       "workplace": "northeast beacon (40 69 -4)",
       "last": {
-        "x": 22,
+        "x": 40,
         "y": 69,
-        "z": -6
+        "z": -3
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.210Z",
+      "checkedAt": "2026-09-28T07:23:33.444Z",
       "checkedBy": "Qwen",
       "assignedHouse": "freya house",
       "assignedBed": {
         "x": 36,
         "y": 69,
         "z": -4
-      }
+      },
+      "isBaby": false
     },
     "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a": {
       "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a",
@@ -249,20 +255,21 @@
       "house": "godfrey house",
       "workplace": "east gate (40 69 13)",
       "last": {
-        "x": 41,
+        "x": 39,
         "y": 69,
-        "z": 17
+        "z": 11
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.211Z",
+      "checkedAt": "2026-09-28T07:23:33.462Z",
       "checkedBy": "Qwen",
       "assignedHouse": "godfrey house",
       "assignedBed": {
         "x": 36,
         "y": 69,
         "z": 13
-      }
+      },
+      "isBaby": false
     },
     "8940ea9e-d6c2-471f-a735-f423c1f77488": {
       "uuid": "8940ea9e-d6c2-471f-a735-f423c1f77488",
@@ -287,15 +294,16 @@
         "z": -4
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.214Z",
+      "status": "gone",
+      "checkedAt": "2026-09-16T21:44:14.849Z",
       "checkedBy": "Qwen",
       "assignedHouse": "hilda house",
       "assignedBed": {
         "x": 20,
         "y": 69,
         "z": -4
-      }
+      },
+      "isBaby": false
     },
     "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5": {
       "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5",
@@ -315,20 +323,21 @@
       "house": "ivo house",
       "workplace": "northeast beacon (32 69 -4)",
       "last": {
-        "x": 40,
+        "x": 32,
         "y": 69,
-        "z": 20
+        "z": -3
       },
-      "level": 2,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.215Z",
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.464Z",
       "checkedBy": "Qwen",
       "assignedHouse": "ivo house",
       "assignedBed": {
         "x": 28,
         "y": 69,
         "z": -4
-      }
+      },
+      "isBaby": false
     },
     "13468115-b20f-4850-875f-846954dc0de4": {
       "uuid": "13468115-b20f-4850-875f-846954dc0de4",
@@ -348,20 +357,21 @@
       "house": "juliana house",
       "workplace": "villager quarter (16 69 -4)",
       "last": {
-        "x": 6,
-        "y": 68,
-        "z": 4
+        "x": 16,
+        "y": 69,
+        "z": -3
       },
-      "level": 2,
+      "level": 5,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.207Z",
+      "checkedAt": "2026-09-28T07:23:33.466Z",
       "checkedBy": "Qwen",
       "assignedHouse": "juliana house",
       "assignedBed": {
         "x": 12,
         "y": 69,
         "z": -4
-      }
+      },
+      "isBaby": false
     },
     "b36b6d96-13c7-4585-892c-10ed80bd0712": {
       "uuid": "b36b6d96-13c7-4585-892c-10ed80bd0712",
@@ -369,38 +379,67 @@
       "profession": "cleric",
       "joined": "2026-09-13T17:44:26.697Z",
       "jobSite": {
-        "x": -138,
-        "y": 69,
-        "z": 164
-      },
-      "house": "west gate",
-      "workplace": "west gate (-138 69 164)",
-      "last": {
-        "x": -117,
+        "x": -121,
         "y": 69,
         "z": 168
       },
-      "level": 3,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.218Z",
-      "checkedBy": "Qwen"
+      "house": "woodland mansion gatehouse",
+      "workplace": "woodland mansion gatehouse (-121 69 168)",
+      "last": {
+        "x": -122,
+        "y": 69,
+        "z": 168
+      },
+      "level": 4,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.454Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "woodland mansion gatehouse",
+      "assignedBed": {
+        "x": -140,
+        "y": 69,
+        "z": 161
+      },
+      "home": {
+        "x": -140,
+        "y": 69,
+        "z": 161
+      },
+      "isBaby": false
     },
     "333f9bd7-2e2a-4c86-b142-046fec945b53": {
       "uuid": "333f9bd7-2e2a-4c86-b142-046fec945b53",
       "name": "Lettice",
       "profession": "leatherworker",
       "joined": "2026-09-13T17:44:26.699Z",
-      "house": "aiden house",
-      "workplace": null,
+      "house": "woodland mansion floor 1",
+      "workplace": "woodland mansion floor 3 (-110 77 181)",
       "last": {
-        "x": -117,
-        "y": 69,
-        "z": 169
+        "x": -110,
+        "y": 77,
+        "z": 182
       },
       "level": 3,
-      "status": "no workstation",
-      "checkedAt": "2026-09-14T03:57:32.204Z",
-      "checkedBy": "Qwen"
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.557Z",
+      "checkedBy": "Qwen",
+      "jobSite": {
+        "x": -110,
+        "y": 77,
+        "z": 181
+      },
+      "assignedHouse": "woodland mansion floor 1",
+      "assignedBed": {
+        "x": -116,
+        "y": 70,
+        "z": 170
+      },
+      "home": {
+        "x": -116,
+        "y": 70,
+        "z": 170
+      },
+      "isBaby": false
     },
     "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c": {
       "uuid": "4b51bf18-4ca1-4cdd-9c90-9379f6c0078c",
@@ -413,11 +452,11 @@
         "z": 37
       },
       "home": {
-        "x": -37,
-        "y": 69,
-        "z": 25
+        "x": -27,
+        "y": 70,
+        "z": 47
       },
-      "house": "abe house",
+      "house": "qwen house",
       "workplace": "fletcher market stall (-40 69 37)",
       "last": {
         "x": -40,
@@ -425,9 +464,15 @@
         "z": 37
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.205Z",
-      "checkedBy": "Qwen"
+      "status": "gone",
+      "checkedAt": "2026-09-17T21:55:30.803Z",
+      "checkedBy": "Qwen",
+      "assignedBed": {
+        "x": -27,
+        "y": 70,
+        "z": 47
+      },
+      "isBaby": false
     },
     "cff49e1c-408c-4294-b73a-cc525d2a75cd": {
       "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd",
@@ -444,7 +489,7 @@
         "y": 69,
         "z": 2
       },
-      "house": "animal pens",
+      "house": "nell house",
       "workplace": "armorer market stall (-43 69 -6)",
       "last": {
         "x": -43,
@@ -453,42 +498,83 @@
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.206Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-28T07:23:33.422Z",
+      "checkedBy": "Qwen",
+      "assignedBed": {
+        "x": -53,
+        "y": 69,
+        "z": 2
+      },
+      "isBaby": false,
+      "assignedHouse": "nell house"
     },
     "406f78be-aa08-4dd1-adde-d0c69d6b514a": {
       "uuid": "406f78be-aa08-4dd1-adde-d0c69d6b514a",
       "name": "Osric",
       "profession": "mason",
       "joined": "2026-09-13T17:44:26.702Z",
-      "house": "aiden house front",
-      "workplace": null,
+      "house": "woodland mansion floor 2",
+      "workplace": "aiden house front (-136 77 111)",
       "last": {
         "x": -137,
         "y": 77,
         "z": 111
       },
-      "level": 3,
-      "status": "no workstation",
-      "checkedAt": "2026-09-14T03:57:32.212Z",
-      "checkedBy": "Qwen"
+      "level": 4,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.510Z",
+      "checkedBy": "Qwen",
+      "jobSite": {
+        "x": -136,
+        "y": 77,
+        "z": 111
+      },
+      "assignedHouse": "woodland mansion floor 2",
+      "assignedBed": {
+        "x": -138,
+        "y": 77,
+        "z": 113
+      },
+      "home": {
+        "x": -138,
+        "y": 77,
+        "z": 113
+      },
+      "isBaby": false
     },
     "d8682a0d-c68f-4bf3-a327-28a1a829b49a": {
       "uuid": "d8682a0d-c68f-4bf3-a327-28a1a829b49a",
       "name": "Petra",
       "profession": "armorer",
       "joined": "2026-09-13T17:44:26.703Z",
-      "house": "west gate",
-      "workplace": null,
+      "house": "woodland mansion floor 2",
+      "workplace": "woodland mansion gatehouse (-119 70 167)",
       "last": {
+        "x": -119,
+        "y": 71,
+        "z": 167
+      },
+      "level": 4,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.456Z",
+      "checkedBy": "Qwen",
+      "jobSite": {
+        "x": -119,
+        "y": 70,
+        "z": 167
+      },
+      "home": {
         "x": -124,
         "y": 77,
-        "z": 136
+        "z": 139
       },
-      "level": 3,
-      "status": "no workstation",
-      "checkedAt": "2026-09-14T03:57:32.238Z",
-      "checkedBy": "Qwen"
+      "assignedBed": {
+        "x": -124,
+        "y": 77,
+        "z": 139
+      },
+      "assignedHouse": "woodland mansion floor 2",
+      "isBaby": false
     },
     "f8c33ac2-11fd-4f70-968e-296398fdf6b3": {
       "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3",
@@ -496,9 +582,9 @@
       "profession": "armorer",
       "joined": "2026-09-13T17:44:26.704Z",
       "jobSite": {
-        "x": 8,
-        "y": 69,
-        "z": -4
+        "x": -22,
+        "y": 70,
+        "z": 3
       },
       "home": {
         "x": 4,
@@ -506,22 +592,23 @@
         "z": -4
       },
       "house": "quentin house",
-      "workplace": "mason market stall (8 69 -4)",
+      "workplace": "north station (-22 70 3)",
       "last": {
-        "x": 6,
-        "y": 69,
-        "z": 2
+        "x": -22,
+        "y": 70,
+        "z": 4
       },
-      "level": 2,
+      "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.208Z",
+      "checkedAt": "2026-09-28T07:23:33.440Z",
       "checkedBy": "Qwen",
       "assignedHouse": "quentin house",
       "assignedBed": {
         "x": 4,
         "y": 69,
         "z": -4
-      }
+      },
+      "isBaby": false
     },
     "16d67bc6-6189-4040-bcc6-b9ce4c2fd071": {
       "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071",
@@ -529,9 +616,9 @@
       "profession": "shepherd",
       "joined": "2026-09-13T17:44:26.705Z",
       "jobSite": {
-        "x": 16,
+        "x": 11,
         "y": 69,
-        "z": 23
+        "z": 33
       },
       "home": {
         "x": 12,
@@ -539,22 +626,23 @@
         "z": 23
       },
       "house": "rowena house",
-      "workplace": "plaza (16 69 23)",
+      "workplace": "plaza (11 69 33)",
       "last": {
-        "x": 5,
-        "y": 70,
-        "z": 2
+        "x": 11,
+        "y": 69,
+        "z": 38
       },
-      "level": 2,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.202Z",
+      "level": 4,
+      "status": "gone",
+      "checkedAt": "2026-09-28T01:23:05.631Z",
       "checkedBy": "Qwen",
       "assignedHouse": "rowena house",
       "assignedBed": {
         "x": 12,
         "y": 69,
         "z": 23
-      }
+      },
+      "isBaby": false
     },
     "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2": {
       "uuid": "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2",
@@ -566,17 +654,29 @@
         "y": 69,
         "z": 146
       },
-      "house": "west gate",
-      "workplace": "west gate (-122 69 146)",
+      "house": "woodland mansion floor 1",
+      "workplace": "woodland mansion floor 1 (-122 69 146)",
       "last": {
-        "x": -108,
+        "x": -122,
         "y": 69,
-        "z": 137
+        "z": 147
       },
       "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.242Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-28T07:23:33.554Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "woodland mansion floor 1",
+      "assignedBed": {
+        "x": -124,
+        "y": 69,
+        "z": 143
+      },
+      "home": {
+        "x": -124,
+        "y": 69,
+        "z": 143
+      },
+      "isBaby": false
     },
     "7784cae7-5137-454f-853d-0ae20946f196": {
       "uuid": "7784cae7-5137-454f-853d-0ae20946f196",
@@ -593,17 +693,24 @@
         "y": 69,
         "z": 9
       },
-      "house": "farmer market stall",
+      "house": "tilda house",
       "workplace": "farmer market stall (-4 69 15)",
       "last": {
         "x": -4,
         "y": 70,
-        "z": 15
+        "z": 14
       },
-      "level": 2,
+      "level": 4,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.220Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-28T07:23:33.469Z",
+      "checkedBy": "Qwen",
+      "assignedBed": {
+        "x": -6,
+        "y": 69,
+        "z": 9
+      },
+      "isBaby": false,
+      "assignedHouse": "tilda house"
     },
     "8abf91e9-40ba-4ed3-866b-b85e7065984d": {
       "uuid": "8abf91e9-40ba-4ed3-866b-b85e7065984d",
@@ -615,17 +722,29 @@
         "y": 69,
         "z": 38
       },
-      "house": "librarian market stall",
+      "house": "qwen house",
       "workplace": "librarian market stall (-14 69 38)",
       "last": {
         "x": -13,
         "y": 69,
         "z": 38
       },
-      "level": 2,
+      "level": 3,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.219Z",
-      "checkedBy": "Qwen"
+      "checkedAt": "2026-09-28T07:23:33.446Z",
+      "checkedBy": "Qwen",
+      "isBaby": false,
+      "assignedHouse": "qwen house",
+      "assignedBed": {
+        "x": -27,
+        "y": 75,
+        "z": 47
+      },
+      "home": {
+        "x": -27,
+        "y": 75,
+        "z": 47
+      }
     },
     "209bb22b-94a8-4847-a065-3d10e572faab": {
       "uuid": "209bb22b-94a8-4847-a065-3d10e572faab",
@@ -633,43 +752,66 @@
       "profession": "fisherman",
       "joined": "2026-09-13T17:44:26.710Z",
       "jobSite": {
-        "x": -24,
-        "y": 69,
-        "z": 15
+        "x": 56,
+        "y": 73,
+        "z": 35
       },
       "home": {
-        "x": -37,
-        "y": 69,
-        "z": 23
+        "x": 56,
+        "y": 73,
+        "z": 38
       },
-      "house": "abe house",
-      "workplace": "gemini house (-24 69 15)",
+      "house": "marine storehouse floor 2",
+      "workplace": "marine storehouse floor 2 (56 73 35)",
       "last": {
-        "x": -21,
-        "y": 79,
-        "z": 20
+        "x": -47,
+        "y": 71,
+        "z": 41
       },
       "level": 2,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.237Z",
-      "checkedBy": "Qwen"
+      "status": "gone",
+      "checkedAt": "2026-09-16T05:37:57.411Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "marine storehouse floor 2",
+      "assignedBed": {
+        "x": 56,
+        "y": 73,
+        "z": 38
+      }
     },
     "303c9811-0b21-4fef-841e-f1e1d8678b66": {
       "uuid": "303c9811-0b21-4fef-841e-f1e1d8678b66",
       "name": "Wystan",
       "profession": "fletcher",
       "joined": "2026-09-13T17:44:26.711Z",
-      "house": "aiden house",
-      "workplace": null,
+      "house": "woodland mansion floor 3",
+      "workplace": "woodland mansion floor 1 (-122 88 136)",
       "last": {
-        "x": -116,
+        "x": -119,
         "y": 88,
-        "z": 157
+        "z": 135
       },
-      "level": 3,
-      "status": "no workstation",
-      "checkedAt": "2026-09-14T03:57:32.241Z",
-      "checkedBy": "Qwen"
+      "level": 5,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.543Z",
+      "checkedBy": "Qwen",
+      "jobSite": {
+        "x": -122,
+        "y": 88,
+        "z": 136
+      },
+      "home": {
+        "x": -122,
+        "y": 88,
+        "z": 138
+      },
+      "assignedBed": {
+        "x": -122,
+        "y": 88,
+        "z": 138
+      },
+      "assignedHouse": "woodland mansion floor 3",
+      "isBaby": false
     },
     "10f3c037-2e71-4abf-bdac-6bdf587ba286": {
       "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286",
@@ -687,39 +829,57 @@
         "z": 150
       },
       "house": "yvaine house",
-      "workplace": "stadium village (-43 69 147)",
+      "workplace": "stadium villa (-43 69 147)",
       "last": {
-        "x": -27,
+        "x": -48,
         "y": 69,
-        "z": 142
+        "z": 147
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.239Z",
+      "checkedAt": "2026-09-28T07:23:33.546Z",
       "checkedBy": "Qwen",
       "assignedHouse": "yvaine house",
       "assignedBed": {
         "x": -43,
         "y": 69,
         "z": 150
-      }
+      },
+      "isBaby": false
     },
     "c0ef5263-523f-474c-8a5b-323bdbbd8c05": {
       "uuid": "c0ef5263-523f-474c-8a5b-323bdbbd8c05",
       "name": "Alaric",
       "profession": "librarian",
       "joined": "2026-09-13T17:44:26.713Z",
-      "house": "aiden house front",
-      "workplace": null,
+      "house": "woodland mansion floor 3",
+      "workplace": "woodland mansion floor 1 (-118 94 148)",
       "last": {
-        "x": -108,
+        "x": -117,
         "y": 94,
-        "z": 137
+        "z": 149
       },
-      "level": 3,
-      "status": "no workstation",
-      "checkedAt": "2026-09-14T03:57:32.243Z",
-      "checkedBy": "Qwen"
+      "level": 4,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.555Z",
+      "checkedBy": "Qwen",
+      "jobSite": {
+        "x": -118,
+        "y": 94,
+        "z": 148
+      },
+      "home": {
+        "x": -122,
+        "y": 94,
+        "z": 139
+      },
+      "assignedBed": {
+        "x": -122,
+        "y": 94,
+        "z": 139
+      },
+      "assignedHouse": "woodland mansion floor 3",
+      "isBaby": false
     },
     "226d3181-c329-4ad3-9410-cd81d0be57e4": {
       "uuid": "226d3181-c329-4ad3-9410-cd81d0be57e4",
@@ -727,9 +887,9 @@
       "profession": "fisherman",
       "joined": "2026-09-13T17:44:26.714Z",
       "jobSite": {
-        "x": -66,
-        "y": 69,
-        "z": 147
+        "x": -90,
+        "y": 77,
+        "z": 154
       },
       "home": {
         "x": -66,
@@ -737,22 +897,23 @@
         "z": 150
       },
       "house": "brigid house",
-      "workplace": "stadium village (-66 69 147)",
+      "workplace": "aiden house (-90 77 154)",
       "last": {
-        "x": -62,
-        "y": 69,
-        "z": 148
+        "x": -90,
+        "y": 77,
+        "z": 153
       },
-      "level": 2,
+      "level": 4,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.240Z",
+      "checkedAt": "2026-09-28T07:23:33.548Z",
       "checkedBy": "Qwen",
       "assignedHouse": "brigid house",
       "assignedBed": {
         "x": -66,
         "y": 69,
         "z": 150
-      }
+      },
+      "isBaby": false
     },
     "ce20df66-f109-4bd6-b59b-4f8155d4df32": {
       "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32",
@@ -760,9 +921,9 @@
       "profession": "cartographer",
       "joined": "2026-09-13T17:44:26.716Z",
       "jobSite": {
-        "x": -43,
+        "x": 14,
         "y": 69,
-        "z": 169
+        "z": 88
       },
       "home": {
         "x": -43,
@@ -770,22 +931,23 @@
         "z": 172
       },
       "house": "conrad house",
-      "workplace": "stadium (-43 69 169)",
+      "workplace": "water park (14 69 88)",
       "last": {
-        "x": -52,
-        "y": 69,
-        "z": 179
+        "x": 14,
+        "y": 70,
+        "z": 89
       },
-      "level": 2,
+      "level": 5,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.248Z",
+      "checkedAt": "2026-09-28T07:23:33.460Z",
       "checkedBy": "Qwen",
       "assignedHouse": "conrad house",
       "assignedBed": {
         "x": -43,
         "y": 69,
         "z": 172
-      }
+      },
+      "isBaby": false
     },
     "0fbeb255-30d5-4f3a-9fb4-582c77a273a6": {
       "uuid": "0fbeb255-30d5-4f3a-9fb4-582c77a273a6",
@@ -793,9 +955,9 @@
       "profession": "cleric",
       "joined": "2026-09-13T17:44:26.717Z",
       "jobSite": {
-        "x": -66,
+        "x": -86,
         "y": 69,
-        "z": 161
+        "z": 141
       },
       "home": {
         "x": -66,
@@ -803,22 +965,23 @@
         "z": 164
       },
       "house": "elsbeth house",
-      "workplace": "stadium village (-66 69 161)",
+      "workplace": "aiden house (-86 69 141)",
       "last": {
-        "x": -58,
+        "x": -85,
         "y": 69,
-        "z": 174
+        "z": 141
       },
       "level": 2,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.244Z",
+      "checkedAt": "2026-09-28T07:23:33.522Z",
       "checkedBy": "Qwen",
       "assignedHouse": "elsbeth house",
       "assignedBed": {
         "x": -66,
         "y": 69,
         "z": 164
-      }
+      },
+      "isBaby": false
     },
     "a4ccd0ac-6467-4612-a22d-43ae68342400": {
       "uuid": "a4ccd0ac-6467-4612-a22d-43ae68342400",
@@ -830,17 +993,29 @@
         "y": 69,
         "z": 151
       },
-      "house": "aiden house",
-      "workplace": "aiden house (-109 69 151)",
+      "house": "woodland mansion floor 1",
+      "workplace": "woodland mansion floor 3 (-109 69 151)",
       "last": {
-        "x": -110,
+        "x": -116,
         "y": 69,
-        "z": 137
+        "z": 138
       },
       "level": 3,
-      "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.241Z",
-      "checkedBy": "Qwen"
+      "status": "gone",
+      "checkedAt": "2026-09-16T20:44:04.843Z",
+      "checkedBy": "Laguna",
+      "assignedHouse": "woodland mansion floor 1",
+      "assignedBed": {
+        "x": -110,
+        "y": 69,
+        "z": 149
+      },
+      "home": {
+        "x": -110,
+        "y": 69,
+        "z": 149
+      },
+      "isBaby": false
     },
     "f2449365-c759-47c2-8547-9e28e5956db2": {
       "uuid": "f2449365-c759-47c2-8547-9e28e5956db2",
@@ -848,9 +1023,9 @@
       "profession": "toolsmith",
       "joined": "2026-09-13T17:44:26.734Z",
       "jobSite": {
-        "x": -43,
-        "y": 69,
-        "z": 181
+        "x": -86,
+        "y": 77,
+        "z": 154
       },
       "home": {
         "x": -43,
@@ -858,22 +1033,23 @@
         "z": 184
       },
       "house": "gisela house",
-      "workplace": "stadium (-43 69 181)",
+      "workplace": "aiden house (-86 77 154)",
       "last": {
-        "x": -28,
-        "y": 71,
-        "z": 156
+        "x": -86,
+        "y": 77,
+        "z": 155
       },
-      "level": 2,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.247Z",
+      "level": 3,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.551Z",
       "checkedBy": "Qwen",
       "assignedHouse": "gisela house",
       "assignedBed": {
         "x": -43,
         "y": 69,
         "z": 184
-      }
+      },
+      "isBaby": false
     },
     "a3b38aa1-fa80-4b64-8507-1de208a02940": {
       "uuid": "a3b38aa1-fa80-4b64-8507-1de208a02940",
@@ -881,9 +1057,9 @@
       "profession": "shepherd",
       "joined": "2026-09-13T17:44:26.736Z",
       "jobSite": {
-        "x": -66,
+        "x": -84,
         "y": 69,
-        "z": 175
+        "z": 139
       },
       "home": {
         "x": -66,
@@ -891,22 +1067,23 @@
         "z": 178
       },
       "house": "hamond house",
-      "workplace": "stadium village (-66 69 175)",
+      "workplace": "aiden house (-84 69 139)",
       "last": {
-        "x": -61,
+        "x": -85,
         "y": 69,
-        "z": 149
+        "z": 141
       },
       "level": 2,
-      "status": "brought back to work",
-      "checkedAt": "2026-09-14T03:57:32.245Z",
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.520Z",
       "checkedBy": "Qwen",
       "assignedHouse": "hamond house",
       "assignedBed": {
         "x": -66,
         "y": 69,
         "z": 178
-      }
+      },
+      "isBaby": false
     },
     "d9a66fa1-49f9-4e94-807b-d4abebc51768": {
       "uuid": "d9a66fa1-49f9-4e94-807b-d4abebc51768",
@@ -918,343 +1095,1357 @@
         "y": 69,
         "z": 0
       },
-      "house": "mason market stall",
+      "house": "dora house",
       "workplace": "mason market stall (-10 69 0)",
       "last": {
-        "x": -10,
+        "x": -11,
         "y": 69,
         "z": 0
       },
-      "level": 2,
+      "level": 4,
       "status": "ok",
-      "checkedAt": "2026-09-14T03:57:32.221Z",
+      "checkedAt": "2026-09-28T07:23:33.473Z",
+      "checkedBy": "Qwen",
+      "home": {
+        "x": 4,
+        "y": 69,
+        "z": 13
+      },
+      "assignedBed": {
+        "x": 4,
+        "y": 69,
+        "z": 13
+      },
+      "isBaby": false,
+      "assignedHouse": "dora house"
+    },
+    "3ac33c1a-ac88-4125-a8d2-1ffef133293e": {
+      "uuid": "3ac33c1a-ac88-4125-a8d2-1ffef133293e",
+      "name": "Leofric",
+      "profession": "fisherman",
+      "joined": "2026-09-16T07:38:10.710Z",
+      "jobSite": {
+        "x": 48,
+        "y": 69,
+        "z": 32
+      },
+      "house": "marine storehouse floor 2",
+      "workplace": "east gate (48 69 32)",
+      "last": {
+        "x": 10,
+        "y": 69,
+        "z": 8
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "gone",
+      "checkedAt": "2026-09-16T10:38:28.615Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "marine storehouse floor 2",
+      "assignedBed": {
+        "x": 58,
+        "y": 73,
+        "z": 32
+      },
+      "home": {
+        "x": 58,
+        "y": 73,
+        "z": 32
+      }
+    },
+    "ca63c325-671d-4273-ae82-5ff69b34f160": {
+      "uuid": "ca63c325-671d-4273-ae82-5ff69b34f160",
+      "name": "Matilda",
+      "profession": "fisherman",
+      "joined": "2026-09-16T07:38:10.711Z",
+      "jobSite": {
+        "x": 48,
+        "y": 70,
+        "z": 32
+      },
+      "house": "marine storehouse floor 2",
+      "workplace": "east gate (48 70 32)",
+      "last": {
+        "x": 74,
+        "y": 62,
+        "z": 19
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "gone",
+      "checkedAt": "2026-09-16T11:38:28.150Z",
+      "checkedBy": "Laguna",
+      "assignedHouse": "marine storehouse floor 2",
+      "assignedBed": {
+        "x": 56,
+        "y": 73,
+        "z": 32
+      },
+      "home": {
+        "x": 56,
+        "y": 73,
+        "z": 32
+      }
+    },
+    "27dabe74-fc92-47dc-b803-9894bceafa9f": {
+      "uuid": "27dabe74-fc92-47dc-b803-9894bceafa9f",
+      "name": "Mathew",
+      "profession": "leatherworker",
+      "joined": "2026-09-16T07:38:10.713Z",
+      "jobSite": {
+        "x": 55,
+        "y": 69,
+        "z": 41
+      },
+      "house": "marine storehouse floor 2",
+      "workplace": "marine storehouse floor 1 (55 69 41)",
+      "last": {
+        "x": 54,
+        "y": 69,
+        "z": 33
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "gone",
+      "checkedAt": "2026-09-16T07:38:10.714Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "marine storehouse floor 2",
+      "assignedBed": {
+        "x": 54,
+        "y": 73,
+        "z": 32
+      },
+      "home": {
+        "x": 54,
+        "y": 73,
+        "z": 32
+      }
+    },
+    "46b32ad1-3608-4033-8b37-9e3eb7ddf788": {
+      "uuid": "46b32ad1-3608-4033-8b37-9e3eb7ddf788",
+      "name": "Norbert",
+      "profession": "fisherman",
+      "joined": "2026-09-16T08:38:26.918Z",
+      "jobSite": {
+        "x": -24,
+        "y": 69,
+        "z": 15
+      },
+      "home": {
+        "x": -24,
+        "y": 70,
+        "z": 26
+      },
+      "house": "gemini house",
+      "assignedBed": {
+        "x": -24,
+        "y": 70,
+        "z": 26
+      },
+      "workplace": "gemini house (-24 69 15)",
+      "last": {
+        "x": -4,
+        "y": 70,
+        "z": 15
+      },
+      "level": 5,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.472Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "gemini house"
+    },
+    "189e0ccd-852e-4355-96bf-6a969e6f5d70": {
+      "uuid": "189e0ccd-852e-4355-96bf-6a969e6f5d70",
+      "name": "Odette",
+      "profession": "fisherman",
+      "joined": "2026-09-16T08:38:26.932Z",
+      "home": {
+        "x": 56,
+        "y": 73,
+        "z": 38
+      },
+      "house": "harbor master",
+      "assignedBed": {
+        "x": 56,
+        "y": 73,
+        "z": 38
+      },
+      "workplace": null,
+      "last": {
+        "x": 55,
+        "y": 73,
+        "z": 38
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "gone",
+      "checkedAt": "2026-09-16T08:38:28.140Z",
+      "checkedBy": "Qwen"
+    },
+    "c330ec7e-672c-4e25-8d22-d024f299266c": {
+      "uuid": "c330ec7e-672c-4e25-8d22-d024f299266c",
+      "name": "Colette",
+      "profession": "butcher",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -60,
+        "y": 70,
+        "z": 88
+      },
+      "home": {
+        "x": -64,
+        "y": 69,
+        "z": 93
+      },
+      "assignedBed": {
+        "x": -64,
+        "y": 69,
+        "z": 93
+      },
+      "workplace": "apothicairerie (-60 70 88)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -62,
+        "y": 69,
+        "z": 87
+      },
+      "level": 4,
+      "isBaby": false,
+      "status": "gone",
+      "checkedAt": "2026-09-28T01:23:06.930Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "staff dortoir"
+    },
+    "de1587a9-f0cd-45b5-8e9d-57b0b56eb8b2": {
+      "uuid": "de1587a9-f0cd-45b5-8e9d-57b0b56eb8b2",
+      "name": "Marcel",
+      "profession": "butcher",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -67,
+        "y": 69,
+        "z": 92
+      },
+      "home": {
+        "x": -64,
+        "y": 69,
+        "z": 91
+      },
+      "assignedBed": {
+        "x": -64,
+        "y": 69,
+        "z": 91
+      },
+      "workplace": "poulailler (-67 69 92)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -66,
+        "y": 69,
+        "z": 92
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.492Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "staff dortoir"
+    },
+    "5c7694f8-f061-4bd6-90b6-cd4d00447427": {
+      "uuid": "5c7694f8-f061-4bd6-90b6-cd4d00447427",
+      "name": "Amélie",
+      "profession": "farmer",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -66,
+        "y": 69,
+        "z": 91
+      },
+      "home": {
+        "x": -63,
+        "y": 69,
+        "z": 94
+      },
+      "assignedBed": {
+        "x": -63,
+        "y": 69,
+        "z": 94
+      },
+      "workplace": "poulailler (-66 69 91)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -66,
+        "y": 70,
+        "z": 91
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.494Z",
+      "checkedBy": "Qwen",
+      "assignedHouse": "staff dortoir"
+    },
+    "c1f5155d-154a-4251-81fe-5d84ad03f0d2": {
+      "uuid": "c1f5155d-154a-4251-81fe-5d84ad03f0d2",
+      "name": "Pierre",
+      "profession": "farmer",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -62,
+        "y": 75,
+        "z": 86
+      },
+      "home": {
+        "x": -61,
+        "y": 69,
+        "z": 94
+      },
+      "assignedBed": {
+        "x": -61,
+        "y": 69,
+        "z": 94
+      },
+      "workplace": "apothicairerie (-62 75 86)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -62,
+        "y": 76,
+        "z": 86
+      },
+      "level": 2,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.508Z",
+      "checkedBy": "Qwen"
+    },
+    "99ca95e8-b5b6-47fd-b9dc-19e104286c50": {
+      "uuid": "99ca95e8-b5b6-47fd-b9dc-19e104286c50",
+      "name": "Jacques",
+      "profession": "fisherman",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -63,
+        "y": 69,
+        "z": 78
+      },
+      "home": {
+        "x": -59,
+        "y": 69,
+        "z": 94
+      },
+      "assignedBed": {
+        "x": -59,
+        "y": 69,
+        "z": 94
+      },
+      "workplace": "le vivier (-63 69 78)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -63,
+        "y": 69,
+        "z": 77
+      },
+      "level": 3,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.506Z",
+      "checkedBy": "Qwen"
+    },
+    "5d9444ab-dd50-42fa-8cf7-ca48e3788a38": {
+      "uuid": "5d9444ab-dd50-42fa-8cf7-ca48e3788a38",
+      "name": "Louis",
+      "profession": "fisherman",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -66,
+        "y": 69,
+        "z": 78
+      },
+      "home": {
+        "x": -60,
+        "y": 69,
+        "z": 94
+      },
+      "assignedBed": {
+        "x": -60,
+        "y": 69,
+        "z": 94
+      },
+      "workplace": "le vivier (-66 69 78)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -66,
+        "y": 69,
+        "z": 77
+      },
+      "level": 2,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.451Z",
+      "checkedBy": "Qwen"
+    },
+    "f433ed58-2789-4369-90e7-427f64f2f5dc": {
+      "uuid": "f433ed58-2789-4369-90e7-427f64f2f5dc",
+      "name": "Margot",
+      "profession": "farmer",
+      "joined": "2026-09-18T04:18:13.624769Z",
+      "jobSite": {
+        "x": -64,
+        "y": 68,
+        "z": 26
+      },
+      "home": {
+        "x": -58,
+        "y": 69,
+        "z": 94
+      },
+      "assignedBed": {
+        "x": -58,
+        "y": 69,
+        "z": 94
+      },
+      "workplace": "storage shelves (-64 68 26)",
+      "house": "staff dortoir",
+      "last": {
+        "x": -64,
+        "y": 68,
+        "z": 27
+      },
+      "level": 2,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.420Z",
+      "checkedBy": "Qwen"
+    },
+    "7fb62852-3340-4fce-bd24-d5419d070f6b": {
+      "uuid": "7fb62852-3340-4fce-bd24-d5419d070f6b",
+      "name": "Tayna",
+      "profession": "weaponsmith",
+      "joined": "2026-09-28T07:23:33.559Z",
+      "jobSite": {
+        "x": 369,
+        "y": 64,
+        "z": 68
+      },
+      "home": {
+        "x": 385,
+        "y": 63,
+        "z": 51
+      },
+      "house": "385 51",
+      "assignedBed": {
+        "x": 385,
+        "y": 63,
+        "z": 51
+      },
+      "workplace": "369 68 (369 64 68)",
+      "last": {
+        "x": 370,
+        "y": 63,
+        "z": 68
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.559Z",
+      "checkedBy": "Qwen"
+    },
+    "5b901f3c-91ed-4c49-aced-3b54abf6dff8": {
+      "uuid": "5b901f3c-91ed-4c49-aced-3b54abf6dff8",
+      "name": "Mellisa",
+      "profession": "weaponsmith",
+      "joined": "2026-09-28T07:23:33.561Z",
+      "jobSite": {
+        "x": 404,
+        "y": 64,
+        "z": 69
+      },
+      "home": {
+        "x": 389,
+        "y": 63,
+        "z": 51
+      },
+      "house": "389 51",
+      "assignedBed": {
+        "x": 389,
+        "y": 63,
+        "z": 51
+      },
+      "workplace": "404 69 (404 64 69)",
+      "last": {
+        "x": 405,
+        "y": 63,
+        "z": 69
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.561Z",
+      "checkedBy": "Qwen"
+    },
+    "439d1044-f425-4d2c-8382-4f43af43b074": {
+      "uuid": "439d1044-f425-4d2c-8382-4f43af43b074",
+      "name": "Terry",
+      "profession": "fisherman",
+      "joined": "2026-09-28T07:23:33.562Z",
+      "jobSite": {
+        "x": 433,
+        "y": 64,
+        "z": 45
+      },
+      "home": {
+        "x": 435,
+        "y": 64,
+        "z": 44
+      },
+      "house": "435 44",
+      "assignedBed": {
+        "x": 435,
+        "y": 64,
+        "z": 44
+      },
+      "workplace": "433 45 (433 64 45)",
+      "last": {
+        "x": 431,
+        "y": 64,
+        "z": 44
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.563Z",
+      "checkedBy": "Qwen"
+    },
+    "6c406240-3074-44e3-b1e3-1cd60db5cdc2": {
+      "uuid": "6c406240-3074-44e3-b1e3-1cd60db5cdc2",
+      "name": "Dorothy",
+      "profession": "fisherman",
+      "joined": "2026-09-28T07:23:33.564Z",
+      "jobSite": {
+        "x": 424,
+        "y": 64,
+        "z": 72
+      },
+      "house": "424 72",
+      "workplace": "424 72 (424 64 72)",
+      "last": {
+        "x": 424,
+        "y": 63,
+        "z": 73
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.564Z",
+      "checkedBy": "Qwen"
+    },
+    "ebde198f-1b0f-4762-8b49-4ce15a1202f4": {
+      "uuid": "ebde198f-1b0f-4762-8b49-4ce15a1202f4",
+      "name": "Peter",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.565Z",
+      "house": "426 67",
+      "workplace": null,
+      "last": {
+        "x": 426,
+        "y": 69,
+        "z": 67
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.566Z",
+      "checkedBy": "Qwen"
+    },
+    "ab44b05c-fa44-41b8-91c6-a341535b09ed": {
+      "uuid": "ab44b05c-fa44-41b8-91c6-a341535b09ed",
+      "name": "Vince",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.567Z",
+      "house": "426 67",
+      "workplace": null,
+      "last": {
+        "x": 426,
+        "y": 69,
+        "z": 67
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.567Z",
+      "checkedBy": "Qwen"
+    },
+    "51975ad4-bb20-40d1-a5df-8a26c1ccce52": {
+      "uuid": "51975ad4-bb20-40d1-a5df-8a26c1ccce52",
+      "name": "Christeen",
+      "profession": "fisherman",
+      "joined": "2026-09-28T07:23:33.568Z",
+      "jobSite": {
+        "x": 433,
+        "y": 62,
+        "z": 96
+      },
+      "home": {
+        "x": 437,
+        "y": 63,
+        "z": 107
+      },
+      "house": "437 107",
+      "assignedBed": {
+        "x": 437,
+        "y": 63,
+        "z": 107
+      },
+      "workplace": "433 96 (433 62 96)",
+      "last": {
+        "x": 431,
+        "y": 62,
+        "z": 95
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.569Z",
+      "checkedBy": "Qwen"
+    },
+    "31466860-7755-4e99-9379-6e6b42a65bba": {
+      "uuid": "31466860-7755-4e99-9379-6e6b42a65bba",
+      "name": "Elli",
+      "profession": "fisherman",
+      "joined": "2026-09-28T07:23:33.570Z",
+      "jobSite": {
+        "x": 434,
+        "y": 62,
+        "z": 96
+      },
+      "home": {
+        "x": 437,
+        "y": 63,
+        "z": 111
+      },
+      "house": "437 111",
+      "assignedBed": {
+        "x": 437,
+        "y": 63,
+        "z": 111
+      },
+      "workplace": "434 96 (434 62 96)",
+      "last": {
+        "x": 432,
+        "y": 62,
+        "z": 95
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.571Z",
+      "checkedBy": "Qwen"
+    },
+    "2e458123-d8ed-4879-ac11-6d2591d0046e": {
+      "uuid": "2e458123-d8ed-4879-ac11-6d2591d0046e",
+      "name": "Vickey",
+      "profession": "fisherman",
+      "joined": "2026-09-28T07:23:33.573Z",
+      "jobSite": {
+        "x": 436,
+        "y": 62,
+        "z": 96
+      },
+      "home": {
+        "x": 437,
+        "y": 63,
+        "z": 123
+      },
+      "house": "437 123",
+      "assignedBed": {
+        "x": 437,
+        "y": 63,
+        "z": 123
+      },
+      "workplace": "436 96 (436 62 96)",
+      "last": {
+        "x": 436,
+        "y": 62,
+        "z": 97
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.573Z",
+      "checkedBy": "Qwen"
+    },
+    "c81d5045-fdee-459e-9ef4-cdccae809e03": {
+      "uuid": "c81d5045-fdee-459e-9ef4-cdccae809e03",
+      "name": "Elden",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.593Z",
+      "house": "433 109",
+      "workplace": null,
+      "last": {
+        "x": 433,
+        "y": 68,
+        "z": 109
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.594Z",
+      "checkedBy": "Qwen"
+    },
+    "9e157cf6-a974-454f-825b-904e8c074627": {
+      "uuid": "9e157cf6-a974-454f-825b-904e8c074627",
+      "name": "Geoffrey",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.595Z",
+      "house": "432 109",
+      "workplace": null,
+      "last": {
+        "x": 432,
+        "y": 68,
+        "z": 109
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.596Z",
+      "checkedBy": "Qwen"
+    },
+    "d0f49a84-be2c-4f90-844a-c0d9996d350e": {
+      "uuid": "d0f49a84-be2c-4f90-844a-c0d9996d350e",
+      "name": "Keira",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.597Z",
+      "house": "432 109",
+      "workplace": null,
+      "last": {
+        "x": 432,
+        "y": 68,
+        "z": 109
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.597Z",
+      "checkedBy": "Qwen"
+    },
+    "8b51e978-ed22-4e22-8eff-35cf3d9f916f": {
+      "uuid": "8b51e978-ed22-4e22-8eff-35cf3d9f916f",
+      "name": "Augustus",
+      "profession": "none",
+      "joined": "2026-09-28T07:23:33.598Z",
+      "house": "435 111",
+      "workplace": null,
+      "last": {
+        "x": 435,
+        "y": 68,
+        "z": 111
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "no job",
+      "checkedAt": "2026-09-28T07:23:33.599Z",
+      "checkedBy": "Qwen"
+    },
+    "1884b29d-f365-43f2-adb7-4f0f7927f05e": {
+      "uuid": "1884b29d-f365-43f2-adb7-4f0f7927f05e",
+      "name": "Alva",
+      "profession": "cartographer",
+      "joined": "2026-09-28T07:23:33.600Z",
+      "jobSite": {
+        "x": 431,
+        "y": 63,
+        "z": 67
+      },
+      "house": "431 67",
+      "workplace": "431 67 (431 63 67)",
+      "last": {
+        "x": 432,
+        "y": 63,
+        "z": 67
+      },
+      "level": 1,
+      "isBaby": false,
+      "status": "ok",
+      "checkedAt": "2026-09-28T07:23:33.601Z",
       "checkedBy": "Qwen"
     }
   },
   "checks": [
     {
-      "at": "2026-09-13T17:44:26.741Z",
+      "at": "2026-09-16T20:44:04.855Z",
       "by": "Laguna",
-      "total": 33,
-      "working": 27,
-      "newcomers": 33,
-      "jobsRestored": 0,
-      "broughtBack": 1,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T17:47:05.010Z",
-      "by": "Qwen",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T18:15:17.763Z",
-      "by": "Laguna",
-      "total": 33,
-      "working": 27,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 1,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T18:47:16.064Z",
-      "by": "Laguna",
-      "total": 33,
-      "working": 26,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 2,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation",
-        "Wystan the fletcher has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T19:47:28.359Z",
-      "by": "Qwen",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T20:48:45.712Z",
-      "by": "Laguna",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Alaric the librarian has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T21:49:53.831Z",
-      "by": "Qwen",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation",
-        "Petra the armorer has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T22:55:42.041Z",
-      "by": "Laguna",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T23:49:24.105Z",
-      "by": "Gemini",
-      "total": 33,
-      "working": 22,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 6,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-13T23:56:57.412Z",
-      "by": "Qwen",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T00:57:15.670Z",
-      "by": "Laguna",
-      "total": 33,
-      "working": 28,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T01:57:18.054Z",
-      "by": "Qwen",
-      "total": 33,
-      "working": 18,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 10,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation",
-        "Wystan the fletcher has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T02:12:25.369Z",
-      "by": "Gemini",
-      "total": 32,
-      "working": 26,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 1,
-      "gone": 1,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation",
-        "Wystan the fletcher has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T02:14:21.318Z",
-      "by": "Gemini",
-      "total": 32,
-      "working": 26,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 1,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation",
-        "Wystan the fletcher has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T02:45:55.354Z",
-      "by": "Gemini",
-      "total": 32,
-      "working": 25,
+      "total": 31,
+      "working": 29,
       "newcomers": 0,
       "jobsRestored": 1,
       "broughtBack": 2,
       "gone": 0,
       "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Petra the armorer has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
+      "problems": []
     },
     {
-      "at": "2026-09-14T02:57:18.495Z",
-      "by": "Laguna",
-      "total": 32,
-      "working": 27,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T03:39:57.611Z",
-      "by": "Gemini",
-      "total": 32,
-      "working": 27,
-      "newcomers": 0,
-      "jobsRestored": 0,
-      "broughtBack": 0,
-      "gone": 0,
-      "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
-    },
-    {
-      "at": "2026-09-14T03:57:32.248Z",
+      "at": "2026-09-16T21:44:16.121Z",
       "by": "Qwen",
-      "total": 32,
+      "total": 30,
+      "working": 30,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 1,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-16T22:44:19.159Z",
+      "by": "Laguna",
+      "total": 29,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 1,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-16T23:44:18.134Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T00:44:17.090Z",
+      "by": "Laguna",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T01:44:19.442Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T02:44:18.486Z",
+      "by": "Qwen",
+      "total": 29,
       "working": 21,
       "newcomers": 0,
       "jobsRestored": 0,
-      "broughtBack": 6,
+      "broughtBack": 8,
       "gone": 0,
       "idle": 0,
-      "problems": [
-        "Lettice the leatherworker has no workstation",
-        "Osric the mason has no workstation",
-        "Petra the armorer has no workstation",
-        "Wystan the fletcher has no workstation",
-        "Alaric the librarian has no workstation"
-      ]
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T03:44:38.971Z",
+      "by": "Laguna",
+      "total": 29,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T15:28:11.049Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T16:28:09.954Z",
+      "by": "Laguna",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T17:28:11.077Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T18:28:11.695Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T20:53:29.308Z",
+      "by": "Laguna",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T21:55:32.084Z",
+      "by": "Qwen",
+      "total": 29,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T22:55:33.159Z",
+      "by": "Laguna",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 1,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-17T23:55:35.177Z",
+      "by": "Qwen",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T00:55:34.455Z",
+      "by": "Laguna",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T01:55:36.183Z",
+      "by": "Qwen",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T02:55:37.302Z",
+      "by": "Laguna",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T03:55:38.202Z",
+      "by": "Qwen",
+      "total": 28,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T04:55:51.194Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 30,
+      "newcomers": 0,
+      "jobsRestored": 4,
+      "broughtBack": 5,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T05:56:03.806Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 33,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 2,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T06:56:12.186Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 33,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 2,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T07:56:09.549Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T08:56:09.249Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 28,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 7,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T09:56:10.484Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T10:57:11.306Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T11:57:12.036Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T12:57:13.754Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T13:57:15.342Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T14:57:16.655Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T15:57:18.607Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 32,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 3,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T16:57:20.575Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T17:57:20.012Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 31,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 4,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T18:57:43.555Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-18T19:58:26.849Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-27T20:22:03.472Z",
+      "by": "Laguna",
+      "total": 35,
+      "working": 35,
+      "newcomers": 0,
+      "jobsRestored": 1,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-27T21:22:18.229Z",
+      "by": "Qwen",
+      "total": 35,
+      "working": 32,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 3,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-27T22:22:32.119Z",
+      "by": "Laguna",
+      "total": 34,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 1,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-27T23:22:35.436Z",
+      "by": "Qwen",
+      "total": 34,
+      "working": 33,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 1,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T00:23:00.993Z",
+      "by": "Laguna",
+      "total": 34,
+      "working": 34,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T01:23:08.177Z",
+      "by": "Qwen",
+      "total": 34,
+      "working": 31,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 3,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T02:23:08.289Z",
+      "by": "Laguna",
+      "total": 31,
+      "working": 31,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 3,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T03:23:14.930Z",
+      "by": "Qwen",
+      "total": 31,
+      "working": 29,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 2,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T04:23:14.886Z",
+      "by": "Laguna",
+      "total": 31,
+      "working": 31,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T05:23:15.927Z",
+      "by": "Qwen",
+      "total": 31,
+      "working": 27,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 4,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T06:23:20.494Z",
+      "by": "Laguna",
+      "total": 31,
+      "working": 31,
+      "newcomers": 0,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 0,
+      "problems": []
+    },
+    {
+      "at": "2026-09-28T07:23:33.601Z",
+      "by": "Qwen",
+      "total": 45,
+      "working": 39,
+      "newcomers": 14,
+      "jobsRestored": 0,
+      "broughtBack": 0,
+      "gone": 0,
+      "idle": 6,
+      "problems": []
     }
   ]
 }

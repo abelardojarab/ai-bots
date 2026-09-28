@@ -6,16 +6,16 @@
       "since": "2026-09-13T18:34:35.751Z",
       "name": "Pepper",
       "pos": {
-        "x": -59,
+        "x": 14,
         "y": 69,
-        "z": -7
+        "z": -8
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "animal pens",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.151Z"
+      "seen": "2026-09-28T07:19:33.473Z"
     },
     "90066097-6fa5-4c48-90ed-bb40cd18abea": {
       "uuid": "90066097-6fa5-4c48-90ed-bb40cd18abea",
@@ -23,16 +23,16 @@
       "since": "2026-09-13T18:34:35.753Z",
       "name": "Clover",
       "pos": {
-        "x": 26,
+        "x": -1,
         "y": 69,
-        "z": 48
+        "z": 58
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "laguna house",
+      "near": "aquarium",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.153Z"
+      "seen": "2026-09-28T07:19:33.441Z"
     },
     "1e4ccdf6-9e44-4517-98ad-f0a6878b89d1": {
       "uuid": "1e4ccdf6-9e44-4517-98ad-f0a6878b89d1",
@@ -40,16 +40,16 @@
       "since": "2026-09-13T18:34:35.754Z",
       "name": "Hazel",
       "pos": {
-        "x": 23,
+        "x": 44,
         "y": 69,
-        "z": 26
+        "z": -7
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "plaza",
+      "near": "northeast beacon",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.152Z"
+      "seen": "2026-09-28T07:19:33.488Z"
     },
     "88cfaf31-c128-4e02-97d3-534f3665da63": {
       "uuid": "88cfaf31-c128-4e02-97d3-534f3665da63",
@@ -57,226 +57,210 @@
       "since": "2026-09-13T18:34:35.756Z",
       "name": "Juniper",
       "pos": {
-        "x": -16,
+        "x": 10,
         "y": 69,
-        "z": 13
+        "z": 52
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "gemini house",
+      "near": "plaza",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.152Z"
+      "seen": "2026-09-28T07:19:33.442Z"
     },
     "93b9d895-fb7a-452d-9805-e6d956080a77": {
       "uuid": "93b9d895-fb7a-452d-9805-e6d956080a77",
       "type": "cow",
       "since": "2026-09-13T18:34:35.758Z",
       "pos": {
-        "x": -65,
+        "x": 30,
         "y": 69,
-        "z": -7
+        "z": 9
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "northwest beacon",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.157Z"
+      "seen": "2026-09-28T07:19:33.627Z"
     },
     "60310f07-6190-418a-8875-2a794f3ad1cd": {
       "uuid": "60310f07-6190-418a-8875-2a794f3ad1cd",
       "type": "cow",
       "since": "2026-09-13T18:34:35.759Z",
       "pos": {
-        "x": -55,
-        "y": 82,
-        "z": 55
+        "x": -53,
+        "y": 69,
+        "z": 91
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "grand manor",
+      "near": "garde-manger",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.157Z"
+      "seen": "2026-09-28T07:19:33.591Z"
     },
     "efe5e37c-5fbb-4288-abfa-857a7b7c5aee": {
       "uuid": "efe5e37c-5fbb-4288-abfa-857a7b7c5aee",
       "type": "cow",
       "since": "2026-09-13T18:34:35.759Z",
       "pos": {
-        "x": -60,
+        "x": 13,
         "y": 69,
         "z": -8
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "animal pens",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.158Z"
+      "seen": "2026-09-28T07:19:33.591Z"
     },
     "3eefc98d-db52-4401-a1dd-9d4579440a04": {
       "uuid": "3eefc98d-db52-4401-a1dd-9d4579440a04",
       "type": "cow",
       "since": "2026-09-13T18:34:35.760Z",
       "pos": {
-        "x": 44,
+        "x": 37,
         "y": 69,
-        "z": 4
+        "z": 9
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "northeast beacon",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.158Z"
+      "seen": "2026-09-28T07:19:33.635Z"
     },
     "fbe6bf31-dbfc-4406-8435-7f878acd764b": {
       "uuid": "fbe6bf31-dbfc-4406-8435-7f878acd764b",
       "type": "sheep",
       "since": "2026-09-13T18:34:35.761Z",
       "pos": {
-        "x": -123,
-        "y": 71,
-        "z": -4
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": null,
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.161Z",
-      "goneAt": "2026-09-13T20:04:51.340Z"
-    },
-    "5bf426fa-465e-4b6b-bf2e-1af56ab19366": {
-      "uuid": "5bf426fa-465e-4b6b-bf2e-1af56ab19366",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.761Z",
-      "pos": {
-        "x": -115,
-        "y": 71,
-        "z": -4
+        "x": -107,
+        "y": 65,
+        "z": -10
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "northwest beacon",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.160Z"
+      "seen": "2026-09-28T07:19:33.639Z",
+      "goneAt": "2026-09-27T20:48:14.025Z"
     },
-    "3ef2594c-1b0d-4a20-be05-b892150c1d7c": {
-      "uuid": "3ef2594c-1b0d-4a20-be05-b892150c1d7c",
+    "5bf426fa-465e-4b6b-bf2e-1af56ab19366": {
+      "uuid": "5bf426fa-465e-4b6b-bf2e-1af56ab19366",
       "type": "sheep",
-      "since": "2026-09-13T18:34:35.762Z",
+      "since": "2026-09-13T18:34:35.761Z",
       "pos": {
-        "x": -139,
-        "y": 73,
-        "z": 17
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": null,
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.160Z",
-      "goneAt": "2026-09-13T20:04:51.340Z"
-    },
-    "47769aed-123b-4df9-931d-5e180d465535": {
-      "uuid": "47769aed-123b-4df9-931d-5e180d465535",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.762Z",
-      "pos": {
-        "x": -68,
-        "y": 68,
-        "z": 28
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "storage shelves",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.161Z"
-    },
-    "30bac626-2691-406d-82df-72f596be62f4": {
-      "uuid": "30bac626-2691-406d-82df-72f596be62f4",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.762Z",
-      "pos": {
-        "x": -65,
-        "y": 69,
-        "z": 36
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "grand manor",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.162Z"
-    },
-    "07e5f42e-c02b-41d7-a6cb-72ea3302d41b": {
-      "uuid": "07e5f42e-c02b-41d7-a6cb-72ea3302d41b",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.763Z",
-      "pos": {
-        "x": -56,
-        "y": 69,
-        "z": -6
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "animal pens",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.162Z"
-    },
-    "a2c2aea6-3fca-4b0b-9a56-10c016c0ea5c": {
-      "uuid": "a2c2aea6-3fca-4b0b-9a56-10c016c0ea5c",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.763Z",
-      "pos": {
-        "x": 44,
-        "y": 69,
-        "z": -4
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "northeast beacon",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.163Z"
-    },
-    "7d7ce8f8-467f-4296-824b-dc5e7e05818b": {
-      "uuid": "7d7ce8f8-467f-4296-824b-dc5e7e05818b",
-      "type": "sheep",
-      "since": "2026-09-13T18:34:35.764Z",
-      "pos": {
-        "x": -70,
-        "y": 70,
-        "z": 5
+        "x": -113,
+        "y": 72,
+        "z": 10
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "food chest",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.161Z"
+      "seen": "2026-09-28T07:19:33.638Z"
     },
-    "43ac4ba3-dd15-45d8-a8db-ab4d64e7563e": {
-      "uuid": "43ac4ba3-dd15-45d8-a8db-ab4d64e7563e",
-      "type": "pig",
-      "since": "2026-09-13T18:34:35.765Z",
+    "3ef2594c-1b0d-4a20-be05-b892150c1d7c": {
+      "uuid": "3ef2594c-1b0d-4a20-be05-b892150c1d7c",
+      "type": "sheep",
+      "since": "2026-09-13T18:34:35.762Z",
       "pos": {
-        "x": -125,
-        "y": 66,
-        "z": 7
+        "x": -126,
+        "y": 73,
+        "z": 19
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": null,
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.165Z",
+      "seen": "2026-09-28T07:19:33.639Z",
+      "goneAt": "2026-09-13T20:04:51.340Z"
+    },
+    "30bac626-2691-406d-82df-72f596be62f4": {
+      "uuid": "30bac626-2691-406d-82df-72f596be62f4",
+      "type": "sheep",
+      "since": "2026-09-13T18:34:35.762Z",
+      "pos": {
+        "x": 36,
+        "y": 69,
+        "z": 13
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "science tower",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.737Z"
+    },
+    "07e5f42e-c02b-41d7-a6cb-72ea3302d41b": {
+      "uuid": "07e5f42e-c02b-41d7-a6cb-72ea3302d41b",
+      "type": "sheep",
+      "since": "2026-09-13T18:34:35.763Z",
+      "pos": {
+        "x": 40,
+        "y": 69,
+        "z": 0
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northeast beacon",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.737Z"
+    },
+    "a2c2aea6-3fca-4b0b-9a56-10c016c0ea5c": {
+      "uuid": "a2c2aea6-3fca-4b0b-9a56-10c016c0ea5c",
+      "type": "sheep",
+      "since": "2026-09-13T18:34:35.763Z",
+      "pos": {
+        "x": 38,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.737Z"
+    },
+    "7d7ce8f8-467f-4296-824b-dc5e7e05818b": {
+      "uuid": "7d7ce8f8-467f-4296-824b-dc5e7e05818b",
+      "type": "sheep",
+      "since": "2026-09-13T18:34:35.764Z",
+      "pos": {
+        "x": 32,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.738Z"
+    },
+    "43ac4ba3-dd15-45d8-a8db-ab4d64e7563e": {
+      "uuid": "43ac4ba3-dd15-45d8-a8db-ab4d64e7563e",
+      "type": "pig",
+      "since": "2026-09-13T18:34:35.765Z",
+      "pos": {
+        "x": -121,
+        "y": 63,
+        "z": 4
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": null,
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.742Z",
       "goneAt": "2026-09-13T20:04:51.340Z"
     },
     "17a182b2-29b8-48be-8577-07f3c4d3a6a8": {
@@ -284,56 +268,40 @@
       "type": "pig",
       "since": "2026-09-13T18:34:35.765Z",
       "pos": {
-        "x": -146,
-        "y": 63,
-        "z": 125
+        "x": -151,
+        "y": 64,
+        "z": 160
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "west gate",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.164Z"
-    },
-    "0f3af90a-262f-40f7-a242-45c7425bed51": {
-      "uuid": "0f3af90a-262f-40f7-a242-45c7425bed51",
-      "type": "pig",
-      "since": "2026-09-13T18:34:35.766Z",
-      "pos": {
-        "x": -144,
-        "y": 66,
-        "z": -9
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": null,
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.165Z"
+      "seen": "2026-09-28T07:19:33.740Z"
     },
     "def09765-40e9-499e-b17c-ca03d8a2c184": {
       "uuid": "def09765-40e9-499e-b17c-ca03d8a2c184",
       "type": "pig",
       "since": "2026-09-13T18:34:35.766Z",
       "pos": {
-        "x": -109,
-        "y": 71,
-        "z": -3
+        "x": -119,
+        "y": 72,
+        "z": 10
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "northwest beacon",
+      "near": null,
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.166Z"
+      "seen": "2026-09-28T07:19:33.743Z"
     },
     "710f62d6-3d67-4ed8-b506-281d512fd754": {
       "uuid": "710f62d6-3d67-4ed8-b506-281d512fd754",
       "type": "pig",
       "since": "2026-09-13T18:34:35.766Z",
       "pos": {
-        "x": -89,
-        "y": 60,
+        "x": -87,
+        "y": 59,
         "z": 48
       },
       "tame": false,
@@ -341,78 +309,62 @@
       "baby": false,
       "near": "grand manor",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.166Z"
+      "seen": "2026-09-28T07:19:33.773Z"
     },
     "6f0b3b11-212d-49e2-9e99-b6734684c1c9": {
       "uuid": "6f0b3b11-212d-49e2-9e99-b6734684c1c9",
       "type": "pig",
       "since": "2026-09-13T18:34:35.767Z",
       "pos": {
-        "x": -57,
+        "x": 12,
         "y": 69,
-        "z": 6
+        "z": -8
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "animal pens",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.168Z"
-    },
-    "62b71060-25c5-474e-a94a-cc72f0e3e485": {
-      "uuid": "62b71060-25c5-474e-a94a-cc72f0e3e485",
-      "type": "pig",
-      "since": "2026-09-13T18:34:35.786Z",
-      "pos": {
-        "x": -63,
-        "y": 69,
-        "z": 39
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "grand manor",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.169Z"
+      "seen": "2026-09-28T07:19:33.839Z"
     },
     "31677127-b338-4b59-a273-e64a69363637": {
       "uuid": "31677127-b338-4b59-a273-e64a69363637",
       "type": "pig",
       "since": "2026-09-13T18:34:35.786Z",
       "pos": {
-        "x": 24,
-        "y": 69,
-        "z": 30
+        "x": 16,
+        "y": 70,
+        "z": -4
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "science tower",
+      "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.169Z"
+      "seen": "2026-09-28T07:19:33.841Z"
     },
     "a7e0c33e-568b-499c-8862-a4884a534984": {
       "uuid": "a7e0c33e-568b-499c-8862-a4884a534984",
       "type": "pig",
       "since": "2026-09-13T18:34:35.787Z",
       "pos": {
-        "x": -70,
-        "y": 69,
-        "z": 2
+        "x": 8,
+        "y": 70,
+        "z": -4
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "food chest",
+      "near": "mason market stall",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.167Z"
+      "seen": "2026-09-28T07:19:33.839Z"
     },
     "6a9927be-6d2d-4547-a597-060c2fa80f57": {
       "uuid": "6a9927be-6d2d-4547-a597-060c2fa80f57",
       "type": "pig",
       "since": "2026-09-13T18:34:35.787Z",
       "pos": {
-        "x": 15,
+        "x": 14,
         "y": 69,
         "z": -4
       },
@@ -421,122 +373,55 @@
       "baby": false,
       "near": "villager quarter",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.169Z"
+      "seen": "2026-09-28T07:19:33.839Z"
     },
     "b88e7c4a-6012-4b2d-b44c-e57adf6056fb": {
       "uuid": "b88e7c4a-6012-4b2d-b44c-e57adf6056fb",
       "type": "chicken",
       "since": "2026-09-13T18:34:35.788Z",
       "pos": {
-        "x": -140,
+        "x": -107,
         "y": 68,
-        "z": 74
+        "z": 69
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": null,
+      "near": "mansion station",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.170Z"
+      "seen": "2026-09-28T07:19:33.873Z"
     },
     "fe842c32-a6ac-47d9-ad14-550edfc80f23": {
       "uuid": "fe842c32-a6ac-47d9-ad14-550edfc80f23",
       "type": "chicken",
       "since": "2026-09-13T18:34:35.789Z",
       "pos": {
-        "x": -120,
-        "y": 63,
-        "z": 49
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": null,
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.171Z"
-    },
-    "9ec1df05-d575-47bc-8d67-84b41555709a": {
-      "uuid": "9ec1df05-d575-47bc-8d67-84b41555709a",
-      "type": "chicken",
-      "since": "2026-09-13T18:34:35.789Z",
-      "pos": {
-        "x": -93,
-        "y": 71,
-        "z": 0
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "northwest beacon",
-      "status": "gone",
-      "seen": "2026-09-13T20:04:51.317Z",
-      "goneAt": "2026-09-13T20:35:05.646Z"
-    },
-    "7ec1debd-f09d-4c3a-9f72-bf90cd3cb740": {
-      "uuid": "7ec1debd-f09d-4c3a-9f72-bf90cd3cb740",
-      "type": "chicken",
-      "since": "2026-09-13T18:34:35.790Z",
-      "pos": {
-        "x": 0,
+        "x": -113,
         "y": 69,
-        "z": 1
+        "z": 63
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "mason market stall",
+      "near": "aiden house front",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.184Z"
+      "seen": "2026-09-28T07:19:33.843Z"
     },
     "880c7fc5-1ea3-4464-ac9f-c3a069b8bd22": {
       "uuid": "880c7fc5-1ea3-4464-ac9f-c3a069b8bd22",
       "type": "chicken",
       "since": "2026-09-13T18:34:35.790Z",
       "pos": {
-        "x": 30,
+        "x": 42,
         "y": 69,
-        "z": -8
+        "z": -1
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "northeast beacon",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.188Z"
-    },
-    "e4290fb4-dba4-4c27-8531-d52342c914aa": {
-      "uuid": "e4290fb4-dba4-4c27-8531-d52342c914aa",
-      "type": "chicken",
-      "since": "2026-09-13T18:34:35.791Z",
-      "pos": {
-        "x": -40,
-        "y": 74,
-        "z": -6
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "armorer market stall",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.183Z"
-    },
-    "e3ea2035-77e4-45e3-811e-2597aded5696": {
-      "uuid": "e3ea2035-77e4-45e3-811e-2597aded5696",
-      "type": "wolf",
-      "since": "2026-09-13T18:34:35.792Z",
-      "name": "Biscuit",
-      "pos": {
-        "x": -34,
-        "y": 70,
-        "z": 40
-      },
-      "tame": true,
-      "owner": "f6cd98a0-790d-3c8b-a8b2-0742c9926044",
-      "baby": false,
-      "npcPet": "qwen",
-      "near": "qwen house",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.191Z"
+      "seen": "2026-09-28T07:19:33.893Z"
     },
     "e215fddd-2f2d-42af-85d2-0e4e1434cc00": {
       "uuid": "e215fddd-2f2d-42af-85d2-0e4e1434cc00",
@@ -544,17 +429,17 @@
       "since": "2026-09-13T18:34:35.793Z",
       "name": "Comet",
       "pos": {
-        "x": -26,
-        "y": 70,
-        "z": 18
+        "x": -16,
+        "y": 69,
+        "z": 32
       },
       "tame": true,
       "owner": "1ed882e9-2372-3306-bb17-c7e74b80ef9d",
       "baby": false,
       "npcPet": "gemini",
-      "near": "gemini house",
+      "near": "librarian market stall",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.191Z"
+      "seen": "2026-09-28T07:19:33.940Z"
     },
     "a86ac627-c9eb-4ada-94ff-6f72842c5387": {
       "uuid": "a86ac627-c9eb-4ada-94ff-6f72842c5387",
@@ -562,52 +447,17 @@
       "since": "2026-09-13T18:34:35.793Z",
       "name": "Maple",
       "pos": {
-        "x": 28,
+        "x": 19,
         "y": 69,
-        "z": 36
+        "z": 28
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
       "npcPet": "laguna",
-      "near": "east station",
+      "near": "plaza",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.192Z"
-    },
-    "3acbf2e5-ddb1-4036-8c3b-2619beff726b": {
-      "uuid": "3acbf2e5-ddb1-4036-8c3b-2619beff726b",
-      "type": "cat",
-      "since": "2026-09-13T18:34:35.794Z",
-      "pos": {
-        "x": 15,
-        "y": 69,
-        "z": 60
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "aquarium",
-      "status": "gone",
-      "seen": "2026-09-13T18:34:35.794Z",
-      "goneAt": "2026-09-13T19:04:46.260Z"
-    },
-    "2db532a2-0586-41bf-a29e-48689c829d8e": {
-      "uuid": "2db532a2-0586-41bf-a29e-48689c829d8e",
-      "type": "cat",
-      "since": "2026-09-13T19:04:46.248Z",
-      "name": "Nutmeg",
-      "pos": {
-        "x": -25,
-        "y": 68,
-        "z": 8
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "gemini house",
-      "status": "gone",
-      "seen": "2026-09-13T19:04:46.248Z",
-      "goneAt": "2026-09-13T19:34:48.305Z"
+      "seen": "2026-09-28T07:19:33.941Z"
     },
     "517cc56c-b621-40df-b21b-71ffb840b22f": {
       "uuid": "517cc56c-b621-40df-b21b-71ffb840b22f",
@@ -615,52 +465,16 @@
       "since": "2026-09-13T19:34:48.263Z",
       "name": "Olive",
       "pos": {
-        "x": -56,
+        "x": -65,
         "y": 68,
-        "z": 4
+        "z": 31
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "animal pens",
+      "near": "storage shelves",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.150Z"
-    },
-    "a2c0e46e-d3a2-444e-ae0a-a1806ca7103e": {
-      "uuid": "a2c0e46e-d3a2-444e-ae0a-a1806ca7103e",
-      "type": "cat",
-      "since": "2026-09-13T19:34:48.295Z",
-      "name": "Pickles",
-      "pos": {
-        "x": -23,
-        "y": 69,
-        "z": -8
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "north station",
-      "status": "gone",
-      "seen": "2026-09-13T19:34:48.295Z",
-      "goneAt": "2026-09-13T20:04:51.340Z"
-    },
-    "5d39d694-78eb-41c4-b68c-b002cc477e79": {
-      "uuid": "5d39d694-78eb-41c4-b68c-b002cc477e79",
-      "type": "cat",
-      "since": "2026-09-13T19:34:48.296Z",
-      "name": "Rusty",
-      "pos": {
-        "x": 0,
-        "y": 69,
-        "z": -7
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "mason market stall",
-      "status": "gone",
-      "seen": "2026-09-13T19:34:48.296Z",
-      "goneAt": "2026-09-13T20:04:51.340Z"
+      "seen": "2026-09-28T07:19:33.438Z"
     },
     "2d3b6f17-2137-4e10-8f94-336943917ca9": {
       "uuid": "2d3b6f17-2137-4e10-8f94-336943917ca9",
@@ -668,34 +482,16 @@
       "since": "2026-09-13T20:04:51.305Z",
       "name": "Nutmeg",
       "pos": {
-        "x": 43,
-        "y": 69,
-        "z": -6
+        "x": 50,
+        "y": 70,
+        "z": 33
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "northeast beacon",
+      "near": "harbor master",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.154Z"
-    },
-    "4821a964-5610-4e68-9752-45f3bcd39118": {
-      "uuid": "4821a964-5610-4e68-9752-45f3bcd39118",
-      "type": "cat",
-      "since": "2026-09-13T20:04:51.331Z",
-      "name": "Sable",
-      "pos": {
-        "x": 1,
-        "y": 69,
-        "z": 49
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "aquarium",
-      "status": "gone",
-      "seen": "2026-09-13T20:04:51.331Z",
-      "goneAt": "2026-09-13T20:35:05.646Z"
+      "seen": "2026-09-28T07:19:33.943Z"
     },
     "1e1f16a1-1a5d-407c-955f-97d2f1831ab6": {
       "uuid": "1e1f16a1-1a5d-407c-955f-97d2f1831ab6",
@@ -703,52 +499,16 @@
       "since": "2026-09-13T20:35:05.600Z",
       "name": "Pickles",
       "pos": {
-        "x": -69,
+        "x": -62,
         "y": 69,
-        "z": -5
+        "z": 24
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "food chest",
+      "near": "west station",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.150Z"
-    },
-    "0ab7f6f5-2bd2-4aec-8090-b36654fa2f77": {
-      "uuid": "0ab7f6f5-2bd2-4aec-8090-b36654fa2f77",
-      "type": "cat",
-      "since": "2026-09-13T20:35:05.636Z",
-      "name": "Rusty",
-      "pos": {
-        "x": 23,
-        "y": 69,
-        "z": 56
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "laguna house",
-      "status": "gone",
-      "seen": "2026-09-13T20:35:05.636Z",
-      "goneAt": "2026-09-13T21:05:17.494Z"
-    },
-    "a7b9bc4d-625b-4077-a61c-4aae24813999": {
-      "uuid": "a7b9bc4d-625b-4077-a61c-4aae24813999",
-      "type": "cat",
-      "since": "2026-09-13T21:05:17.467Z",
-      "name": "Sable",
-      "pos": {
-        "x": -32,
-        "y": 68,
-        "z": 38
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "qwen house",
-      "status": "gone",
-      "seen": "2026-09-13T21:05:17.467Z",
-      "goneAt": "2026-09-13T21:35:40.369Z"
+      "seen": "2026-09-28T07:19:33.440Z"
     },
     "acaf8fe5-5578-4735-89ba-a555ad0be858": {
       "uuid": "acaf8fe5-5578-4735-89ba-a555ad0be858",
@@ -756,16 +516,16 @@
       "since": "2026-09-13T21:35:40.095Z",
       "name": "Rusty",
       "pos": {
-        "x": 26,
+        "x": 1,
         "y": 69,
-        "z": -8
+        "z": 60
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "villager quarter",
+      "near": "aquarium",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.154Z"
+      "seen": "2026-09-28T07:19:33.472Z"
     },
     "437e47ad-2993-40ce-80e6-16bff427b135": {
       "uuid": "437e47ad-2993-40ce-80e6-16bff427b135",
@@ -773,34 +533,16 @@
       "since": "2026-09-13T21:35:40.105Z",
       "name": "Thistle",
       "pos": {
-        "x": 43,
+        "x": 0,
         "y": 69,
-        "z": -4
+        "z": -8
       },
       "tame": true,
       "owner": "538aabb7-ae2e-3ad6-a360-7aa6418410e3",
       "baby": false,
-      "near": "northeast beacon",
+      "near": "mason market stall",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.154Z"
-    },
-    "e2aede46-82b7-4711-99db-0bcec72e6ebf": {
-      "uuid": "e2aede46-82b7-4711-99db-0bcec72e6ebf",
-      "type": "cat",
-      "since": "2026-09-13T21:35:40.143Z",
-      "name": "Willow",
-      "pos": {
-        "x": -66,
-        "y": 68,
-        "z": 31
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "storage shelves",
-      "status": "gone",
-      "seen": "2026-09-13T21:35:40.143Z",
-      "goneAt": "2026-09-13T22:05:59.089Z"
+      "seen": "2026-09-28T07:19:33.473Z"
     },
     "e68c8e16-5b74-4fe0-9dd2-67b304174bef": {
       "uuid": "e68c8e16-5b74-4fe0-9dd2-67b304174bef",
@@ -808,32 +550,32 @@
       "since": "2026-09-13T22:05:59.040Z",
       "name": "Sable",
       "pos": {
-        "x": 44,
+        "x": -62,
         "y": 69,
-        "z": -3
+        "z": 36
       },
       "tame": true,
       "owner": "f6cd98a0-790d-3c8b-a8b2-0742c9926044",
       "baby": false,
-      "near": "northeast beacon",
+      "near": "grand manor",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.155Z"
+      "seen": "2026-09-28T07:19:33.440Z"
     },
     "e80492c7-6d7b-4c86-88d4-cc8ae25fca20": {
       "uuid": "e80492c7-6d7b-4c86-88d4-cc8ae25fca20",
       "type": "pig",
       "since": "2026-09-13T22:36:12.148Z",
       "pos": {
-        "x": -154,
-        "y": 67,
-        "z": 1
+        "x": -121,
+        "y": 64,
+        "z": 5
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": null,
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.164Z",
+      "seen": "2026-09-28T07:19:33.743Z",
       "goneAt": "2026-09-13T23:07:28.906Z"
     },
     "e7d5d3be-a646-4840-ab53-1d46c15b5814": {
@@ -841,40 +583,910 @@
       "type": "pig",
       "since": "2026-09-13T23:07:28.868Z",
       "pos": {
-        "x": -121,
-        "y": 71,
-        "z": 3
+        "x": -136,
+        "y": 72,
+        "z": 1
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": null,
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.165Z"
+      "seen": "2026-09-28T07:19:33.741Z"
     },
-    "7c01f07b-4998-4c61-b7f5-f1567c350102": {
-      "uuid": "7c01f07b-4998-4c61-b7f5-f1567c350102",
-      "type": "cat",
-      "since": "2026-09-13T23:07:28.892Z",
-      "name": "Willow",
+    "96dd065d-25d4-4ec9-9e96-e5f309705fdd": {
+      "uuid": "96dd065d-25d4-4ec9-9e96-e5f309705fdd",
+      "type": "pig",
+      "since": "2026-09-14T01:08:18.102Z",
       "pos": {
-        "x": -3,
-        "y": 69,
-        "z": 172
+        "x": 40,
+        "y": 70,
+        "z": 13
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "south station",
-      "status": "gone",
-      "seen": "2026-09-13T23:07:28.892Z",
-      "goneAt": "2026-09-13T23:37:42.548Z"
+      "near": "east gate",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.842Z"
     },
-    "03d6959b-caf8-41d3-a9e4-ce407f0eba75": {
-      "uuid": "03d6959b-caf8-41d3-a9e4-ce407f0eba75",
+    "967fa978-44a6-4385-b026-2efe2a2af542": {
+      "uuid": "967fa978-44a6-4385-b026-2efe2a2af542",
+      "type": "pig",
+      "since": "2026-09-14T01:38:17.989Z",
+      "pos": {
+        "x": 38,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.841Z"
+    },
+    "73714ba8-1415-4810-ae80-d89b0376c5ce": {
+      "uuid": "73714ba8-1415-4810-ae80-d89b0376c5ce",
+      "type": "sheep",
+      "since": "2026-09-14T02:08:17.997Z",
+      "pos": {
+        "x": 36,
+        "y": 69,
+        "z": -1
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northeast beacon",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.738Z"
+    },
+    "f97253f7-f126-4453-883a-994867df1e7a": {
+      "uuid": "f97253f7-f126-4453-883a-994867df1e7a",
+      "type": "cow",
+      "since": "2026-09-16T06:07:58.785Z",
+      "pos": {
+        "x": -110,
+        "y": 63,
+        "z": 50
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": null,
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.525Z"
+    },
+    "e28a563f-9e9e-4f32-8748-5b1307e46f26": {
+      "uuid": "e28a563f-9e9e-4f32-8748-5b1307e46f26",
+      "type": "cow",
+      "since": "2026-09-16T06:38:04.401Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.583Z"
+    },
+    "8ea70994-8431-42f9-848d-b233d3a7d1a2": {
+      "uuid": "8ea70994-8431-42f9-848d-b233d3a7d1a2",
+      "type": "cow",
+      "since": "2026-09-16T06:38:04.405Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.542Z"
+    },
+    "e8ba9da5-49f3-489f-bc70-91a335862d0e": {
+      "uuid": "e8ba9da5-49f3-489f-bc70-91a335862d0e",
+      "type": "cow",
+      "since": "2026-09-16T06:38:04.407Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.540Z"
+    },
+    "15ad7dea-2f97-4b98-8e0d-e2f381494170": {
+      "uuid": "15ad7dea-2f97-4b98-8e0d-e2f381494170",
+      "type": "sheep",
+      "since": "2026-09-16T06:38:04.438Z",
+      "pos": {
+        "x": -63,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.642Z"
+    },
+    "cdd5dea9-d18e-4ac5-80f9-ae58cf62c9d4": {
+      "uuid": "cdd5dea9-d18e-4ac5-80f9-ae58cf62c9d4",
+      "type": "sheep",
+      "since": "2026-09-16T06:38:04.445Z",
+      "pos": {
+        "x": -63,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.672Z"
+    },
+    "c193f3e3-79bb-4647-8c5d-4c635eb78067": {
+      "uuid": "c193f3e3-79bb-4647-8c5d-4c635eb78067",
+      "type": "pig",
+      "since": "2026-09-16T06:38:04.461Z",
+      "pos": {
+        "x": -62,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.790Z"
+    },
+    "ae76680b-67d9-4c13-97a3-21eaf8f470ba": {
+      "uuid": "ae76680b-67d9-4c13-97a3-21eaf8f470ba",
+      "type": "pig",
+      "since": "2026-09-16T06:38:04.465Z",
+      "pos": {
+        "x": 21,
+        "y": 69,
+        "z": 25
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "plaza",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.840Z"
+    },
+    "fc295736-ec82-4547-8949-8693436de1e1": {
+      "uuid": "fc295736-ec82-4547-8949-8693436de1e1",
+      "type": "pig",
+      "since": "2026-09-16T06:38:04.466Z",
+      "pos": {
+        "x": -9,
+        "y": 69,
+        "z": 17
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "farmer market stall",
+      "status": "gone",
+      "seen": "2026-09-28T01:48:45.201Z",
+      "goneAt": "2026-09-28T02:18:47.041Z"
+    },
+    "ec529f10-bbe2-44ad-83ad-b7f4a8620a75": {
+      "uuid": "ec529f10-bbe2-44ad-83ad-b7f4a8620a75",
+      "type": "chicken",
+      "since": "2026-09-16T06:38:04.470Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.873Z"
+    },
+    "96eb2577-62b0-460d-a111-dee8b9de0008": {
+      "uuid": "96eb2577-62b0-460d-a111-dee8b9de0008",
+      "type": "chicken",
+      "since": "2026-09-16T06:38:04.471Z",
+      "pos": {
+        "x": -61,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.891Z"
+    },
+    "a893ea4a-685c-433c-8e56-74613c2ec802": {
+      "uuid": "a893ea4a-685c-433c-8e56-74613c2ec802",
+      "type": "chicken",
+      "since": "2026-09-16T06:38:04.479Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.885Z"
+    },
+    "20801f98-995e-49d6-a48f-0f1e12b3183a": {
+      "uuid": "20801f98-995e-49d6-a48f-0f1e12b3183a",
+      "type": "chicken",
+      "since": "2026-09-16T06:38:04.481Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.889Z"
+    },
+    "da5ea92a-130f-4b4c-be92-2959905b3b11": {
+      "uuid": "da5ea92a-130f-4b4c-be92-2959905b3b11",
+      "type": "sheep",
+      "since": "2026-09-16T07:08:23.954Z",
+      "pos": {
+        "x": -127,
+        "y": 69,
+        "z": 1
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": null,
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.638Z",
+      "goneAt": "2026-09-16T14:43:54.892Z"
+    },
+    "86d67d68-f3f9-48eb-ab8d-9428a40c388d": {
+      "uuid": "86d67d68-f3f9-48eb-ab8d-9428a40c388d",
+      "type": "chicken",
+      "since": "2026-09-16T07:08:23.992Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.886Z"
+    },
+    "646b3909-76b6-4f4f-8755-420c71be98ce": {
+      "uuid": "646b3909-76b6-4f4f-8755-420c71be98ce",
+      "type": "chicken",
+      "since": "2026-09-16T11:38:48.096Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.887Z"
+    },
+    "30659774-05bb-40f4-a44f-9b6c575b1874": {
+      "uuid": "30659774-05bb-40f4-a44f-9b6c575b1874",
+      "type": "chicken",
+      "since": "2026-09-16T12:38:48.656Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.887Z"
+    },
+    "d0db32ff-5777-4e88-bdd4-1b0757cbf512": {
+      "uuid": "d0db32ff-5777-4e88-bdd4-1b0757cbf512",
+      "type": "chicken",
+      "since": "2026-09-16T14:08:48.960Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.888Z"
+    },
+    "ec5f854a-1221-4cd1-a7d5-1acbac81f261": {
+      "uuid": "ec5f854a-1221-4cd1-a7d5-1acbac81f261",
+      "type": "chicken",
+      "since": "2026-09-16T14:43:54.858Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.888Z"
+    },
+    "976563db-565e-4829-8b4b-6b099f439300": {
+      "uuid": "976563db-565e-4829-8b4b-6b099f439300",
+      "type": "chicken",
+      "since": "2026-09-16T15:13:59.152Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.889Z"
+    },
+    "5415b599-5a16-4ca2-9bc8-a3d1979c67e7": {
+      "uuid": "5415b599-5a16-4ca2-9bc8-a3d1979c67e7",
+      "type": "cow",
+      "since": "2026-09-18T04:24:27.084Z",
+      "pos": {
+        "x": -55,
+        "y": 70,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "brasserie",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.589Z"
+    },
+    "e36640bf-6e91-48f1-b9fa-db8e8aa1922b": {
+      "uuid": "e36640bf-6e91-48f1-b9fa-db8e8aa1922b",
+      "type": "cow",
+      "since": "2026-09-18T04:24:33.252Z",
+      "pos": {
+        "x": -90,
+        "y": 70,
+        "z": 149
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "aiden house",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.539Z"
+    },
+    "83fafb6a-b9b8-4538-a25f-e5b96644ee33": {
+      "uuid": "83fafb6a-b9b8-4538-a25f-e5b96644ee33",
+      "type": "cow",
+      "since": "2026-09-18T04:24:35.110Z",
+      "pos": {
+        "x": -52,
+        "y": 69,
+        "z": 92
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "garde-manger",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.588Z"
+    },
+    "8dab544d-d847-4dcb-a619-8cd6a51494c1": {
+      "uuid": "8dab544d-d847-4dcb-a619-8cd6a51494c1",
+      "type": "cow",
+      "since": "2026-09-18T04:24:36.631Z",
+      "pos": {
+        "x": -52,
+        "y": 69,
+        "z": 94
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "garde-manger",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.588Z"
+    },
+    "57726a34-d2d1-4da3-8ee5-e3c65d4eff6a": {
+      "uuid": "57726a34-d2d1-4da3-8ee5-e3c65d4eff6a",
+      "type": "cow",
+      "since": "2026-09-18T04:24:37.141Z",
+      "pos": {
+        "x": -53,
+        "y": 69,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "garde-manger",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.590Z"
+    },
+    "d43d3749-bf29-4ecb-8a89-ba866045ca93": {
+      "uuid": "d43d3749-bf29-4ecb-8a89-ba866045ca93",
+      "type": "chicken",
+      "since": "2026-09-18T04:24:37.201Z",
+      "pos": {
+        "x": -66,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.891Z"
+    },
+    "6e991e77-39a6-4056-aaf9-713019d0ceba": {
+      "uuid": "6e991e77-39a6-4056-aaf9-713019d0ceba",
+      "type": "chicken",
+      "since": "2026-09-18T04:24:37.201Z",
+      "pos": {
+        "x": -66,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.890Z"
+    },
+    "12ec1558-fdf7-4de2-bc7a-abfe114b91c6": {
+      "uuid": "12ec1558-fdf7-4de2-bc7a-abfe114b91c6",
+      "type": "chicken",
+      "since": "2026-09-18T04:24:37.202Z",
+      "pos": {
+        "x": -64,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.892Z"
+    },
+    "ac8564c6-234d-4f9e-9dc7-a94aaf7e9021": {
+      "uuid": "ac8564c6-234d-4f9e-9dc7-a94aaf7e9021",
+      "type": "chicken",
+      "since": "2026-09-18T04:24:37.203Z",
+      "pos": {
+        "x": -64,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.893Z"
+    },
+    "536f036e-c144-4051-a1ba-6e3ed231aa2b": {
+      "uuid": "536f036e-c144-4051-a1ba-6e3ed231aa2b",
+      "type": "cow",
+      "since": "2026-09-18T04:54:06.244Z",
+      "pos": {
+        "x": -53,
+        "y": 69,
+        "z": 94
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "garde-manger",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.589Z"
+    },
+    "89afaeb8-2e46-4b72-a935-4b57927abfa6": {
+      "uuid": "89afaeb8-2e46-4b72-a935-4b57927abfa6",
+      "type": "cow",
+      "since": "2026-09-18T05:24:20.906Z",
+      "pos": {
+        "x": 11,
+        "y": 69,
+        "z": -8
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.592Z"
+    },
+    "0b2b0d6e-6c69-4e78-a9e1-63a5fe70d853": {
+      "uuid": "0b2b0d6e-6c69-4e78-a9e1-63a5fe70d853",
+      "type": "chicken",
+      "since": "2026-09-18T05:24:21.010Z",
+      "pos": {
+        "x": -66,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.890Z"
+    },
+    "fc6bca4f-444a-4902-8f4a-eb34d7c7d944": {
+      "uuid": "fc6bca4f-444a-4902-8f4a-eb34d7c7d944",
+      "type": "chicken",
+      "since": "2026-09-18T05:54:38.913Z",
+      "pos": {
+        "x": -64,
+        "y": 75,
+        "z": 93
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "poulailler",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.892Z"
+    },
+    "82c088c4-1433-4a41-9dbc-dda9106e2c4e": {
+      "uuid": "82c088c4-1433-4a41-9dbc-dda9106e2c4e",
+      "type": "wolf",
+      "since": "2026-09-18T06:24:44.927Z",
+      "name": "Biscuit",
+      "pos": {
+        "x": -70,
+        "y": 70,
+        "z": 4
+      },
+      "tame": true,
+      "owner": "f6cd98a0-790d-3c8b-a8b2-0742c9926044",
+      "baby": false,
+      "npcPet": "qwen",
+      "near": "food chest",
+      "status": "gone",
+      "seen": "2026-09-28T06:49:14.072Z",
+      "goneAt": "2026-09-28T07:19:34.265Z"
+    },
+    "69a9ee43-2f0a-4180-b11f-d804acc2bb68": {
+      "uuid": "69a9ee43-2f0a-4180-b11f-d804acc2bb68",
+      "type": "cow",
+      "since": "2026-09-18T06:54:45.191Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northwest beacon",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.586Z"
+    },
+    "db52110c-b127-4c3c-a9de-049e05235c26": {
+      "uuid": "db52110c-b127-4c3c-a9de-049e05235c26",
+      "type": "cow",
+      "since": "2026-09-18T06:54:45.194Z",
+      "pos": {
+        "x": -52,
+        "y": 69,
+        "z": 91
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "garde-manger",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.590Z"
+    },
+    "c756c40a-c289-41b3-9789-c0e45bf7100d": {
+      "uuid": "c756c40a-c289-41b3-9789-c0e45bf7100d",
+      "type": "pig",
+      "since": "2026-09-18T07:54:45.778Z",
+      "pos": {
+        "x": -62,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.791Z"
+    },
+    "4fb9a531-62d0-41c4-a182-52522ac03151": {
+      "uuid": "4fb9a531-62d0-41c4-a182-52522ac03151",
+      "type": "pig",
+      "since": "2026-09-18T08:24:47.101Z",
+      "pos": {
+        "x": -62,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.791Z"
+    },
+    "9734246c-d573-4225-af31-e17f3ddbd74f": {
+      "uuid": "9734246c-d573-4225-af31-e17f3ddbd74f",
+      "type": "sheep",
+      "since": "2026-09-18T09:24:49.199Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northwest beacon",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.640Z"
+    },
+    "325b16c2-f413-4033-b0c1-173228e3f018": {
+      "uuid": "325b16c2-f413-4033-b0c1-173228e3f018",
+      "type": "pig",
+      "since": "2026-09-18T09:24:49.209Z",
+      "pos": {
+        "x": -61,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.823Z"
+    },
+    "1f463137-ff2d-46da-8c2c-2591f0ae6e1f": {
+      "uuid": "1f463137-ff2d-46da-8c2c-2591f0ae6e1f",
+      "type": "sheep",
+      "since": "2026-09-18T09:54:50.400Z",
+      "pos": {
+        "x": -68,
+        "y": 69,
+        "z": 8
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.640Z"
+    },
+    "7806735a-dcea-4754-a508-316cc83ed51a": {
+      "uuid": "7806735a-dcea-4754-a508-316cc83ed51a",
+      "type": "pig",
+      "since": "2026-09-18T11:24:51.449Z",
+      "pos": {
+        "x": -62,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.792Z"
+    },
+    "3e0621f2-44be-4029-8ace-3ee16858375b": {
+      "uuid": "3e0621f2-44be-4029-8ace-3ee16858375b",
+      "type": "pig",
+      "since": "2026-09-18T12:54:52.480Z",
+      "pos": {
+        "x": 15,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.836Z"
+    },
+    "5fab35ea-e96f-4cd7-acca-19f6899e0cd1": {
+      "uuid": "5fab35ea-e96f-4cd7-acca-19f6899e0cd1",
+      "type": "sheep",
+      "since": "2026-09-18T13:24:52.988Z",
+      "pos": {
+        "x": -70,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "gone",
+      "seen": "2026-09-27T21:18:14.442Z",
+      "goneAt": "2026-09-27T21:48:16.781Z"
+    },
+    "0dbd50da-a0ef-4e75-a1db-2a8c14a5c9a8": {
+      "uuid": "0dbd50da-a0ef-4e75-a1db-2a8c14a5c9a8",
+      "type": "pig",
+      "since": "2026-09-18T13:24:52.995Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.786Z"
+    },
+    "a4b15bea-4963-4ec9-9a3f-df035df613b1": {
+      "uuid": "a4b15bea-4963-4ec9-9a3f-df035df613b1",
       "type": "cat",
-      "since": "2026-09-14T00:07:54.045Z",
+      "since": "2026-09-18T13:54:54.058Z",
       "name": "Willow",
+      "pos": {
+        "x": -39,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "castle",
+      "status": "gone",
+      "seen": "2026-09-28T00:18:38.136Z",
+      "goneAt": "2026-09-28T00:48:46.103Z"
+    },
+    "be3c9514-5bf4-4159-ad45-a8141c08c88c": {
+      "uuid": "be3c9514-5bf4-4159-ad45-a8141c08c88c",
+      "type": "sheep",
+      "since": "2026-09-18T14:24:54.194Z",
+      "pos": {
+        "x": -62,
+        "y": 69,
+        "z": -2
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.736Z"
+    },
+    "0d27f17c-816c-48e6-98b2-e596c89deed0": {
+      "uuid": "0d27f17c-816c-48e6-98b2-e596c89deed0",
+      "type": "pig",
+      "since": "2026-09-18T14:54:54.383Z",
+      "pos": {
+        "x": -60,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.793Z"
+    },
+    "15838383-e488-4719-a6e9-4bdfec6332d3": {
+      "uuid": "15838383-e488-4719-a6e9-4bdfec6332d3",
+      "type": "pig",
+      "since": "2026-09-18T15:24:54.556Z",
+      "pos": {
+        "x": 11,
+        "y": 69,
+        "z": 58
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "aquarium",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.838Z"
+    },
+    "051a252d-34e2-4583-bc31-36598938e7d4": {
+      "uuid": "051a252d-34e2-4583-bc31-36598938e7d4",
+      "type": "sheep",
+      "since": "2026-09-18T15:54:54.994Z",
+      "pos": {
+        "x": -63,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.692Z"
+    },
+    "d0e9f71c-c515-4fde-bee9-c4cebb8acbf4": {
+      "uuid": "d0e9f71c-c515-4fde-bee9-c4cebb8acbf4",
+      "type": "cow",
+      "since": "2026-09-18T16:54:58.034Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.573Z"
+    },
+    "fc7e5085-1c4b-497c-99fe-4447238750af": {
+      "uuid": "fc7e5085-1c4b-497c-99fe-4447238750af",
+      "type": "sheep",
+      "since": "2026-09-18T16:54:58.044Z",
+      "pos": {
+        "x": -63,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.722Z"
+    },
+    "a96cb590-59df-413c-9126-3a8216fcce29": {
+      "uuid": "a96cb590-59df-413c-9126-3a8216fcce29",
+      "type": "cat",
+      "since": "2026-09-18T16:54:58.081Z",
+      "name": "Cinder",
       "pos": {
         "x": -36,
         "y": 69,
@@ -885,394 +1497,1327 @@
       "baby": false,
       "near": "castle",
       "status": "gone",
-      "seen": "2026-09-14T02:38:18.014Z",
-      "goneAt": "2026-09-14T03:08:32.202Z"
+      "seen": "2026-09-28T00:18:38.137Z",
+      "goneAt": "2026-09-28T00:48:46.103Z"
     },
-    "e16124ab-4d71-4aa0-932c-ed5503b08222": {
-      "uuid": "e16124ab-4d71-4aa0-932c-ed5503b08222",
+    "6fb0bd9f-1131-4038-a6c1-d6ea7428eba5": {
+      "uuid": "6fb0bd9f-1131-4038-a6c1-d6ea7428eba5",
       "type": "cat",
-      "since": "2026-09-14T00:37:55.515Z",
-      "name": "Acorn",
+      "since": "2026-09-18T16:54:58.082Z",
+      "name": "Ember",
       "pos": {
-        "x": 3,
-        "y": 69,
-        "z": 49
+        "x": -7,
+        "y": 70,
+        "z": 22
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "aquarium",
+      "near": "farmer market stall",
       "status": "gone",
-      "seen": "2026-09-14T00:37:55.515Z",
-      "goneAt": "2026-09-14T01:08:18.158Z"
+      "seen": "2026-09-27T20:18:02.142Z",
+      "goneAt": "2026-09-27T20:48:14.025Z"
     },
-    "da5ea92a-130f-4b4c-be92-2959905b3b11": {
-      "uuid": "da5ea92a-130f-4b4c-be92-2959905b3b11",
+    "bcbbd195-bd2f-4780-807c-a4b0ebc472f0": {
+      "uuid": "bcbbd195-bd2f-4780-807c-a4b0ebc472f0",
       "type": "sheep",
-      "since": "2026-09-14T01:08:18.033Z",
+      "since": "2026-09-18T17:24:59.511Z",
       "pos": {
-        "x": -153,
-        "y": 67,
-        "z": 16
+        "x": -63,
+        "y": 69,
+        "z": -5
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": null,
-      "status": "gone",
-      "seen": "2026-09-14T02:38:17.999Z",
-      "goneAt": "2026-09-14T03:08:32.202Z"
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.723Z"
     },
-    "96dd065d-25d4-4ec9-9e96-e5f309705fdd": {
-      "uuid": "96dd065d-25d4-4ec9-9e96-e5f309705fdd",
+    "6c00db28-15ce-45b9-be72-220ea8cdbdad": {
+      "uuid": "6c00db28-15ce-45b9-be72-220ea8cdbdad",
       "type": "pig",
-      "since": "2026-09-14T01:08:18.102Z",
+      "since": "2026-09-18T17:24:59.561Z",
+      "pos": {
+        "x": -47,
+        "y": 68,
+        "z": 38
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "grand manor",
+      "status": "gone",
+      "seen": "2026-09-27T23:18:32.944Z",
+      "goneAt": "2026-09-27T23:48:37.196Z"
+    },
+    "897b35ee-d36c-43ab-9d54-fc56d43249b6": {
+      "uuid": "897b35ee-d36c-43ab-9d54-fc56d43249b6",
+      "type": "cow",
+      "since": "2026-09-18T17:54:59.913Z",
+      "pos": {
+        "x": 22,
+        "y": 69,
+        "z": -4
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.634Z"
+    },
+    "3b186e98-3313-4be1-80da-80aeecce8ec6": {
+      "uuid": "3b186e98-3313-4be1-80da-80aeecce8ec6",
+      "type": "sheep",
+      "since": "2026-09-18T18:25:00.961Z",
+      "pos": {
+        "x": -63,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.734Z"
+    },
+    "8cbc8382-581d-4287-8267-c1d22ac31d6d": {
+      "uuid": "8cbc8382-581d-4287-8267-c1d22ac31d6d",
+      "type": "pig",
+      "since": "2026-09-18T18:25:00.977Z",
       "pos": {
         "x": -65,
         "y": 69,
-        "z": 8
+        "z": 10
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "food chest",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.167Z"
+      "seen": "2026-09-28T07:19:33.787Z"
     },
-    "967fa978-44a6-4385-b026-2efe2a2af542": {
-      "uuid": "967fa978-44a6-4385-b026-2efe2a2af542",
-      "type": "pig",
-      "since": "2026-09-14T01:38:17.989Z",
+    "e7d18a51-a4df-4412-9af2-a995b634bd88": {
+      "uuid": "e7d18a51-a4df-4412-9af2-a995b634bd88",
+      "type": "sheep",
+      "since": "2026-09-18T18:55:02.246Z",
       "pos": {
-        "x": -69,
+        "x": -63,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.735Z"
+    },
+    "a44dced2-41c2-4667-80fa-9509c0a75dd5": {
+      "uuid": "a44dced2-41c2-4667-80fa-9509c0a75dd5",
+      "type": "cat",
+      "since": "2026-09-18T20:25:07.980Z",
+      "name": "Acorn",
+      "pos": {
+        "x": -42,
+        "y": 69,
+        "z": 31
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "abe house",
+      "status": "gone",
+      "seen": "2026-09-18T20:25:07.980Z",
+      "goneAt": "2026-09-27T20:18:02.165Z"
+    },
+    "74297911-d785-4be8-92e1-1f2e3a621860": {
+      "uuid": "74297911-d785-4be8-92e1-1f2e3a621860",
+      "type": "cat",
+      "since": "2026-09-18T20:25:07.981Z",
+      "name": "Fern",
+      "pos": {
+        "x": -39,
+        "y": 74,
+        "z": 61
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "south gate",
+      "status": "gone",
+      "seen": "2026-09-18T20:25:07.981Z",
+      "goneAt": "2026-09-27T20:18:02.165Z"
+    },
+    "9c8233df-1147-411d-8825-31e124dc32dd": {
+      "uuid": "9c8233df-1147-411d-8825-31e124dc32dd",
+      "type": "cat",
+      "since": "2026-09-18T20:25:07.981Z",
+      "name": "Ginger",
+      "pos": {
+        "x": -32,
         "y": 69,
         "z": -8
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "northwest beacon",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.167Z"
-    },
-    "e8a616d7-5a87-4bb3-8aca-4e1ebcf1d0eb": {
-      "uuid": "e8a616d7-5a87-4bb3-8aca-4e1ebcf1d0eb",
-      "type": "cat",
-      "since": "2026-09-14T01:38:18.001Z",
-      "name": "Acorn",
-      "pos": {
-        "x": -28,
-        "y": 79,
-        "z": 40
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "qwen house",
+      "near": "north gate",
       "status": "gone",
-      "seen": "2026-09-14T01:38:18.001Z",
-      "goneAt": "2026-09-14T02:08:18.019Z"
+      "seen": "2026-09-18T20:25:07.981Z",
+      "goneAt": "2026-09-27T20:18:02.165Z"
     },
-    "25429087-010d-4861-9b16-b6b9e65c6457": {
-      "uuid": "25429087-010d-4861-9b16-b6b9e65c6457",
+    "7b54b294-5372-47a7-b3d2-5b5357b30006": {
+      "uuid": "7b54b294-5372-47a7-b3d2-5b5357b30006",
       "type": "cat",
-      "since": "2026-09-14T01:38:18.002Z",
+      "since": "2026-09-27T20:18:02.140Z",
       "name": "Bramble",
       "pos": {
-        "x": 29,
+        "x": -57,
         "y": 69,
-        "z": 28
+        "z": 8
       },
       "tame": false,
       "owner": null,
       "baby": false,
-      "near": "science tower",
+      "near": "animal pens",
       "status": "gone",
-      "seen": "2026-09-14T01:38:18.002Z",
-      "goneAt": "2026-09-14T02:08:18.019Z"
+      "seen": "2026-09-27T20:18:02.140Z",
+      "goneAt": "2026-09-27T20:48:14.025Z"
     },
-    "d3076994-221f-4080-99ca-a3d031198511": {
-      "uuid": "d3076994-221f-4080-99ca-a3d031198511",
-      "type": "cat",
-      "since": "2026-09-14T01:38:18.009Z",
-      "name": "Cinder",
-      "pos": {
-        "x": 49,
-        "y": 69,
-        "z": 28
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "east gate",
-      "status": "gone",
-      "seen": "2026-09-14T01:38:18.009Z",
-      "goneAt": "2026-09-14T02:08:18.019Z"
-    },
-    "73714ba8-1415-4810-ae80-d89b0376c5ce": {
-      "uuid": "73714ba8-1415-4810-ae80-d89b0376c5ce",
+    "fe6738d2-ff9e-4803-a2f5-5f7f0573ef23": {
+      "uuid": "fe6738d2-ff9e-4803-a2f5-5f7f0573ef23",
       "type": "sheep",
-      "since": "2026-09-14T02:08:17.997Z",
-      "pos": {
-        "x": -41,
-        "y": 69,
-        "z": 47
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "fletcher market stall",
-      "status": "ok",
-      "seen": "2026-09-14T03:08:32.163Z"
-    },
-    "2944981a-8915-4e79-adc5-f2afe70afe04": {
-      "uuid": "2944981a-8915-4e79-adc5-f2afe70afe04",
-      "type": "cat",
-      "since": "2026-09-14T02:08:18.010Z",
-      "name": "Dusty",
-      "pos": {
-        "x": 5,
-        "y": 69,
-        "z": 59
-      },
-      "tame": false,
-      "owner": null,
-      "baby": false,
-      "near": "aquarium",
-      "status": "gone",
-      "seen": "2026-09-14T02:08:18.010Z",
-      "goneAt": "2026-09-14T02:38:18.029Z"
-    },
-    "d4cf2336-48ac-4a91-800d-a460eb84ca9f": {
-      "uuid": "d4cf2336-48ac-4a91-800d-a460eb84ca9f",
-      "type": "pig",
-      "since": "2026-09-14T02:38:18.007Z",
+      "since": "2026-09-27T20:48:13.933Z",
       "pos": {
         "x": -64,
         "y": 69,
-        "z": 9
+        "z": 6
       },
       "tame": false,
       "owner": null,
       "baby": false,
       "near": "food chest",
       "status": "ok",
-      "seen": "2026-09-14T03:08:32.168Z"
+      "seen": "2026-09-28T07:19:33.641Z"
+    },
+    "34fb830f-89a5-4ea1-99b6-5f36dec4b195": {
+      "uuid": "34fb830f-89a5-4ea1-99b6-5f36dec4b195",
+      "type": "pig",
+      "since": "2026-09-27T20:48:13.950Z",
+      "pos": {
+        "x": 12,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "villager quarter",
+      "status": "gone",
+      "seen": "2026-09-27T21:48:16.629Z",
+      "goneAt": "2026-09-27T22:18:32.052Z"
+    },
+    "dcfcd251-1049-465e-9bf8-b9b02863e30c": {
+      "uuid": "dcfcd251-1049-465e-9bf8-b9b02863e30c",
+      "type": "cow",
+      "since": "2026-09-27T21:18:14.432Z",
+      "pos": {
+        "x": -64,
+        "y": 69,
+        "z": 3
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "gone",
+      "seen": "2026-09-28T01:48:45.180Z",
+      "goneAt": "2026-09-28T02:18:47.041Z"
+    },
+    "6d470903-d492-4226-b5cf-0b8822eb20b2": {
+      "uuid": "6d470903-d492-4226-b5cf-0b8822eb20b2",
+      "type": "cat",
+      "since": "2026-09-27T21:18:14.484Z",
+      "name": "Acorn",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -7
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northwest beacon",
+      "status": "gone",
+      "seen": "2026-09-27T21:18:14.484Z",
+      "goneAt": "2026-09-27T21:48:16.781Z"
+    },
+    "4745063a-213e-4348-9d1d-a9bc72425704": {
+      "uuid": "4745063a-213e-4348-9d1d-a9bc72425704",
+      "type": "cat",
+      "since": "2026-09-27T21:18:14.484Z",
+      "name": "Bramble",
+      "pos": {
+        "x": -55,
+        "y": 68,
+        "z": 0
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "gone",
+      "seen": "2026-09-27T21:18:14.485Z",
+      "goneAt": "2026-09-27T21:48:16.781Z"
+    },
+    "8c5bc87e-92ec-4275-9e03-e79eaf9ae923": {
+      "uuid": "8c5bc87e-92ec-4275-9e03-e79eaf9ae923",
+      "type": "cat",
+      "since": "2026-09-27T21:48:16.729Z",
+      "name": "Dusty",
+      "pos": {
+        "x": -66,
+        "y": 68,
+        "z": 32
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "storage shelves",
+      "status": "gone",
+      "seen": "2026-09-27T21:48:16.729Z",
+      "goneAt": "2026-09-27T22:18:32.052Z"
+    },
+    "7e159edc-f4be-40bc-88d4-b47136d41e28": {
+      "uuid": "7e159edc-f4be-40bc-88d4-b47136d41e28",
+      "type": "cat",
+      "since": "2026-09-27T21:48:16.729Z",
+      "name": "Ember",
+      "pos": {
+        "x": -62,
+        "y": 68,
+        "z": 24
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "west station",
+      "status": "gone",
+      "seen": "2026-09-27T21:48:16.729Z",
+      "goneAt": "2026-09-27T22:18:32.052Z"
+    },
+    "a8a3d36e-0ac9-40ac-8201-97914006c455": {
+      "uuid": "a8a3d36e-0ac9-40ac-8201-97914006c455",
+      "type": "cat",
+      "since": "2026-09-27T21:48:16.731Z",
+      "name": "Fern",
+      "pos": {
+        "x": -22,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "north station",
+      "status": "gone",
+      "seen": "2026-09-27T21:48:16.731Z",
+      "goneAt": "2026-09-27T22:18:32.052Z"
+    },
+    "50d5079f-7c22-404b-8ca5-bcaba2387b5d": {
+      "uuid": "50d5079f-7c22-404b-8ca5-bcaba2387b5d",
+      "type": "cow",
+      "since": "2026-09-27T22:18:31.994Z",
+      "pos": {
+        "x": -58,
+        "y": 69,
+        "z": 9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.587Z"
+    },
+    "981a9319-0d8a-447c-986f-2f74bda95eac": {
+      "uuid": "981a9319-0d8a-447c-986f-2f74bda95eac",
+      "type": "cat",
+      "since": "2026-09-27T23:18:32.972Z",
+      "name": "Acorn",
+      "pos": {
+        "x": -64,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "gone",
+      "seen": "2026-09-27T23:48:37.185Z",
+      "goneAt": "2026-09-28T00:18:38.145Z"
+    },
+    "ebfe8513-5b71-4e7c-ace6-1f2cbcb00064": {
+      "uuid": "ebfe8513-5b71-4e7c-ace6-1f2cbcb00064",
+      "type": "cow",
+      "since": "2026-09-27T23:48:37.136Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.585Z"
+    },
+    "1591ac7d-3c56-4d26-a706-94ca3dec055e": {
+      "uuid": "1591ac7d-3c56-4d26-a706-94ca3dec055e",
+      "type": "cat",
+      "since": "2026-09-27T23:48:37.186Z",
+      "name": "Bramble",
+      "pos": {
+        "x": -57,
+        "y": 68,
+        "z": 2
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "animal pens",
+      "status": "gone",
+      "seen": "2026-09-27T23:48:37.186Z",
+      "goneAt": "2026-09-28T00:18:38.145Z"
+    },
+    "617650fc-e2e4-4187-b3eb-78cba05c0a1a": {
+      "uuid": "617650fc-e2e4-4187-b3eb-78cba05c0a1a",
+      "type": "cat",
+      "since": "2026-09-27T23:48:37.187Z",
+      "name": "Dusty",
+      "pos": {
+        "x": -37,
+        "y": 68,
+        "z": -8
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "north gate",
+      "status": "gone",
+      "seen": "2026-09-27T23:48:37.187Z",
+      "goneAt": "2026-09-28T00:18:38.145Z"
+    },
+    "e94758be-1488-4780-b08f-a156f7d16611": {
+      "uuid": "e94758be-1488-4780-b08f-a156f7d16611",
+      "type": "pig",
+      "since": "2026-09-28T00:18:38.119Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.789Z"
+    },
+    "d446ff3f-be94-4131-96dd-53c751f85eec": {
+      "uuid": "d446ff3f-be94-4131-96dd-53c751f85eec",
+      "type": "cat",
+      "since": "2026-09-28T00:18:38.136Z",
+      "name": "Ember",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": -2
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "gone",
+      "seen": "2026-09-28T00:18:38.136Z",
+      "goneAt": "2026-09-28T00:48:46.103Z"
+    },
+    "0a75d895-a01a-4ea5-bb98-eccae0b7d2e6": {
+      "uuid": "0a75d895-a01a-4ea5-bb98-eccae0b7d2e6",
+      "type": "cat",
+      "since": "2026-09-28T00:18:38.137Z",
+      "name": "Fern",
+      "pos": {
+        "x": -23,
+        "y": 69,
+        "z": -1
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "north station",
+      "status": "gone",
+      "seen": "2026-09-28T00:18:38.137Z",
+      "goneAt": "2026-09-28T00:48:46.103Z"
+    },
+    "bf66659a-e9b6-436e-86da-18c62d34d27b": {
+      "uuid": "bf66659a-e9b6-436e-86da-18c62d34d27b",
+      "type": "cat",
+      "since": "2026-09-28T00:18:38.137Z",
+      "name": "Ginger",
+      "pos": {
+        "x": -13,
+        "y": 69,
+        "z": 28
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "librarian market stall",
+      "status": "gone",
+      "seen": "2026-09-28T00:18:38.137Z",
+      "goneAt": "2026-09-28T00:48:46.103Z"
+    },
+    "07440df1-2b19-4ec9-8020-24d4509a2b66": {
+      "uuid": "07440df1-2b19-4ec9-8020-24d4509a2b66",
+      "type": "cow",
+      "since": "2026-09-28T00:48:46.046Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.585Z"
+    },
+    "b8fedc62-bdf4-4dcd-a390-96fb9c10b86b": {
+      "uuid": "b8fedc62-bdf4-4dcd-a390-96fb9c10b86b",
+      "type": "cat",
+      "since": "2026-09-28T00:48:46.092Z",
+      "name": "Acorn",
+      "pos": {
+        "x": -66,
+        "y": 68,
+        "z": 23
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "storage shelves",
+      "status": "gone",
+      "seen": "2026-09-28T00:48:46.092Z",
+      "goneAt": "2026-09-28T01:18:45.034Z"
+    },
+    "74658df4-8f2b-4866-b096-376c30a6ec14": {
+      "uuid": "74658df4-8f2b-4866-b096-376c30a6ec14",
+      "type": "cat",
+      "since": "2026-09-28T00:48:46.092Z",
+      "name": "Bramble",
+      "pos": {
+        "x": -9,
+        "y": 69,
+        "z": 60
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "aquarium",
+      "status": "gone",
+      "seen": "2026-09-28T00:48:46.093Z",
+      "goneAt": "2026-09-28T01:18:45.034Z"
+    },
+    "00b93fc9-d12b-4091-b98b-ef1946f5e01d": {
+      "uuid": "00b93fc9-d12b-4091-b98b-ef1946f5e01d",
+      "type": "cat",
+      "since": "2026-09-28T00:48:46.093Z",
+      "name": "Dusty",
+      "pos": {
+        "x": 10,
+        "y": 69,
+        "z": 23
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "gazette lectern",
+      "status": "gone",
+      "seen": "2026-09-28T00:48:46.093Z",
+      "goneAt": "2026-09-28T01:18:45.034Z"
+    },
+    "8ed5395e-236e-46e7-8027-07419c5d8e3a": {
+      "uuid": "8ed5395e-236e-46e7-8027-07419c5d8e3a",
+      "type": "pig",
+      "since": "2026-09-28T01:18:44.988Z",
+      "pos": {
+        "x": 19,
+        "y": 69,
+        "z": 41
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "laguna house",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.840Z"
+    },
+    "8de06f13-1bb9-4af0-acc8-bb8537399dc4": {
+      "uuid": "8de06f13-1bb9-4af0-acc8-bb8537399dc4",
+      "type": "pig",
+      "since": "2026-09-28T01:48:45.198Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": 10
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.789Z"
+    },
+    "55b12574-069d-46dc-b2c8-a26aabaf5d02": {
+      "uuid": "55b12574-069d-46dc-b2c8-a26aabaf5d02",
+      "type": "cat",
+      "since": "2026-09-28T01:48:45.226Z",
+      "name": "Willow",
+      "pos": {
+        "x": -30,
+        "y": 69,
+        "z": -8
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "north station",
+      "status": "gone",
+      "seen": "2026-09-28T01:48:45.226Z",
+      "goneAt": "2026-09-28T02:18:47.041Z"
+    },
+    "00f50fae-d6b7-4a8c-8390-5bc5fe1db7f2": {
+      "uuid": "00f50fae-d6b7-4a8c-8390-5bc5fe1db7f2",
+      "type": "cow",
+      "since": "2026-09-28T02:48:49.697Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.586Z"
+    },
+    "e708a545-3f71-402f-ab9d-d24635d30ea7": {
+      "uuid": "e708a545-3f71-402f-ab9d-d24635d30ea7",
+      "type": "cow",
+      "since": "2026-09-28T03:18:50.979Z",
+      "pos": {
+        "x": -67,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.586Z"
+    },
+    "47f8bf39-aae6-4c8a-a2bd-f64974e3e42d": {
+      "uuid": "47f8bf39-aae6-4c8a-a2bd-f64974e3e42d",
+      "type": "sheep",
+      "since": "2026-09-28T04:18:53.592Z",
+      "pos": {
+        "x": -65,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "northwest beacon",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.641Z"
+    },
+    "f3acd913-ba2d-4081-8421-e6fc89bd2b9e": {
+      "uuid": "f3acd913-ba2d-4081-8421-e6fc89bd2b9e",
+      "type": "cat",
+      "since": "2026-09-28T04:18:53.630Z",
+      "name": "Willow",
+      "pos": {
+        "x": -51,
+        "y": 71,
+        "z": 56
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "south gate",
+      "status": "gone",
+      "seen": "2026-09-28T04:18:53.630Z",
+      "goneAt": "2026-09-28T04:48:55.438Z"
+    },
+    "cd423672-5dbc-4734-b340-2cfeb2d9f2c6": {
+      "uuid": "cd423672-5dbc-4734-b340-2cfeb2d9f2c6",
+      "type": "cat",
+      "since": "2026-09-28T04:48:55.429Z",
+      "name": "Acorn",
+      "pos": {
+        "x": -10,
+        "y": 69,
+        "z": -6
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": "mason market stall",
+      "status": "gone",
+      "seen": "2026-09-28T04:48:55.429Z",
+      "goneAt": "2026-09-28T05:18:55.844Z"
+    },
+    "cfc78af2-2b16-49de-bc8b-200c2604cd46": {
+      "uuid": "cfc78af2-2b16-49de-bc8b-200c2604cd46",
+      "type": "cow",
+      "since": "2026-09-28T07:19:33.587Z",
+      "pos": {
+        "x": -66,
+        "y": 69,
+        "z": -5
+      },
+      "tame": false,
+      "owner": null,
+      "baby": true,
+      "near": "food chest",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.587Z"
+    },
+    "db642bb0-1868-4f96-a27e-e373b3905e94": {
+      "uuid": "db642bb0-1868-4f96-a27e-e373b3905e94",
+      "type": "pig",
+      "since": "2026-09-28T07:19:33.741Z",
+      "pos": {
+        "x": -144,
+        "y": 66,
+        "z": -9
+      },
+      "tame": false,
+      "owner": null,
+      "baby": false,
+      "near": null,
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.742Z"
+    },
+    "37aa5fb3-d1db-45a3-a009-cdfd8a8fb226": {
+      "uuid": "37aa5fb3-d1db-45a3-a009-cdfd8a8fb226",
+      "type": "wolf",
+      "since": "2026-09-28T07:19:33.939Z",
+      "name": "Biscuit",
+      "pos": {
+        "x": -60,
+        "y": 74,
+        "z": 93
+      },
+      "tame": true,
+      "owner": "f6cd98a0-790d-3c8b-a8b2-0742c9926044",
+      "baby": false,
+      "npcPet": "qwen",
+      "near": "staff dortoir",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.939Z"
+    },
+    "a4333563-bfd7-4154-9a6a-3e0adea2d78f": {
+      "uuid": "a4333563-bfd7-4154-9a6a-3e0adea2d78f",
+      "type": "wolf",
+      "since": "2026-09-28T07:19:33.940Z",
+      "name": "Biscuit",
+      "pos": {
+        "x": -55,
+        "y": 74,
+        "z": 94
+      },
+      "tame": true,
+      "owner": "f6cd98a0-790d-3c8b-a8b2-0742c9926044",
+      "baby": false,
+      "npcPet": "qwen",
+      "near": "staff dortoir",
+      "status": "ok",
+      "seen": "2026-09-28T07:19:33.940Z"
     }
   },
   "censuses": [
     {
-      "at": "2026-09-13T18:34:35.805Z",
+      "at": "2026-09-18T08:24:47.136Z",
       "counts": {
-        "horse": 4,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 6,
+        "horse": 10,
+        "cow": 18,
+        "sheep": 14,
+        "pig": 19,
+        "chicken": 19,
         "wolf": 3,
         "cat": 1
       }
     },
     {
-      "at": "2026-09-13T19:04:46.260Z",
+      "at": "2026-09-18T08:54:47.988Z",
       "counts": {
-        "horse": 4,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 6,
+        "horse": 10,
+        "cow": 18,
+        "sheep": 14,
+        "pig": 19,
+        "chicken": 19,
         "wolf": 3,
         "cat": 1
       }
     },
     {
-      "at": "2026-09-13T19:34:48.305Z",
+      "at": "2026-09-18T09:24:49.250Z",
       "counts": {
-        "horse": 5,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 6,
+        "horse": 10,
+        "cow": 18,
+        "sheep": 15,
+        "pig": 20,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 1
+      }
+    },
+    {
+      "at": "2026-09-18T09:54:50.488Z",
+      "counts": {
+        "horse": 10,
+        "cow": 18,
+        "sheep": 16,
+        "pig": 20,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-18T10:24:50.761Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 16,
+        "pig": 19,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 1
+      }
+    },
+    {
+      "at": "2026-09-18T10:54:51.240Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 19,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-18T11:24:51.478Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 19,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-18T11:54:51.939Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 19,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-18T12:24:52.181Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 20,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 1
+      }
+    },
+    {
+      "at": "2026-09-18T12:54:52.524Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 13,
+        "pig": 21,
+        "chicken": 19,
         "wolf": 3,
         "cat": 2
       }
     },
     {
-      "at": "2026-09-13T20:04:51.340Z",
+      "at": "2026-09-18T13:24:53.031Z",
       "counts": {
-        "horse": 6,
-        "cow": 4,
-        "sheep": 6,
-        "pig": 9,
-        "chicken": 6,
-        "cat": 1,
+        "horse": 10,
+        "cow": 17,
+        "sheep": 14,
+        "pig": 22,
+        "chicken": 19,
         "wolf": 3
       }
     },
     {
-      "at": "2026-09-13T20:35:05.646Z",
-      "counts": {
-        "horse": 7,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 5,
-        "wolf": 3,
-        "cat": 1
-      }
-    },
-    {
-      "at": "2026-09-13T21:05:17.494Z",
-      "counts": {
-        "horse": 7,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 5,
-        "wolf": 3,
-        "cat": 1
-      }
-    },
-    {
-      "at": "2026-09-13T21:35:40.369Z",
-      "counts": {
-        "horse": 9,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 5,
-        "wolf": 3,
-        "cat": 1
-      }
-    },
-    {
-      "at": "2026-09-13T22:05:59.089Z",
+      "at": "2026-09-18T13:54:54.077Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 10,
-        "chicken": 5,
-        "wolf": 3
-      }
-    },
-    {
-      "at": "2026-09-13T22:36:12.179Z",
-      "counts": {
-        "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 11,
-        "chicken": 5,
-        "wolf": 3
-      }
-    },
-    {
-      "at": "2026-09-13T23:07:28.906Z",
-      "counts": {
-        "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 11,
-        "chicken": 5,
-        "wolf": 3,
-        "cat": 1
-      }
-    },
-    {
-      "at": "2026-09-13T23:37:42.548Z",
-      "counts": {
-        "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 11,
-        "chicken": 5,
-        "wolf": 3
-      }
-    },
-    {
-      "at": "2026-09-14T00:07:54.067Z",
-      "counts": {
-        "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 11,
-        "chicken": 5,
-        "wolf": 3,
-        "cat": 1
-      }
-    },
-    {
-      "at": "2026-09-14T00:37:55.531Z",
-      "counts": {
-        "horse": 10,
-        "cow": 4,
-        "sheep": 8,
-        "pig": 11,
-        "chicken": 5,
+        "cow": 17,
+        "sheep": 14,
+        "pig": 23,
+        "chicken": 19,
         "wolf": 3,
         "cat": 2
       }
     },
     {
-      "at": "2026-09-14T01:08:18.158Z",
+      "at": "2026-09-18T14:24:54.249Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 9,
-        "pig": 12,
-        "chicken": 5,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 23,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 2
+      }
+    },
+    {
+      "at": "2026-09-18T14:54:54.438Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 24,
+        "chicken": 19,
         "wolf": 3,
         "cat": 1
       }
     },
     {
-      "at": "2026-09-14T01:38:18.019Z",
+      "at": "2026-09-18T15:24:54.597Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 9,
-        "pig": 13,
-        "chicken": 5,
+        "cow": 17,
+        "sheep": 15,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 3
+      }
+    },
+    {
+      "at": "2026-09-18T15:54:55.039Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 16,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 2
+      }
+    },
+    {
+      "at": "2026-09-18T16:24:56.038Z",
+      "counts": {
+        "horse": 10,
+        "cow": 17,
+        "sheep": 16,
+        "pig": 24,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 2
+      }
+    },
+    {
+      "at": "2026-09-18T16:54:58.090Z",
+      "counts": {
+        "horse": 10,
+        "cow": 18,
+        "sheep": 17,
+        "pig": 24,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 6
+      }
+    },
+    {
+      "at": "2026-09-18T17:24:59.761Z",
+      "counts": {
+        "horse": 10,
+        "cow": 18,
+        "sheep": 18,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 3
+      }
+    },
+    {
+      "at": "2026-09-18T17:55:00.045Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 18,
+        "pig": 24,
+        "chicken": 19,
         "wolf": 3,
         "cat": 4
       }
     },
     {
-      "at": "2026-09-14T02:08:18.019Z",
+      "at": "2026-09-18T18:25:01.004Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 10,
-        "pig": 13,
-        "chicken": 5,
+        "cow": 19,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 4
+      }
+    },
+    {
+      "at": "2026-09-18T18:55:02.291Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 4
+      }
+    },
+    {
+      "at": "2026-09-18T19:25:04.262Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 5
+      }
+    },
+    {
+      "at": "2026-09-18T19:55:06.789Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 5
+      }
+    },
+    {
+      "at": "2026-09-18T20:25:07.991Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 6
+      }
+    },
+    {
+      "at": "2026-09-27T20:18:02.165Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 4
+      }
+    },
+    {
+      "at": "2026-09-27T20:48:14.025Z",
+      "counts": {
+        "horse": 10,
+        "cow": 19,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
         "wolf": 3,
         "cat": 2
       }
     },
     {
-      "at": "2026-09-14T02:38:18.029Z",
+      "at": "2026-09-27T21:18:14.494Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 10,
-        "pig": 14,
-        "chicken": 5,
+        "cow": 20,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 4
+      }
+    },
+    {
+      "at": "2026-09-27T21:48:16.781Z",
+      "counts": {
+        "horse": 10,
+        "cow": 20,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 5
+      }
+    },
+    {
+      "at": "2026-09-27T22:18:32.052Z",
+      "counts": {
+        "horse": 10,
+        "cow": 21,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 2
+      }
+    },
+    {
+      "at": "2026-09-27T22:48:32.592Z",
+      "counts": {
+        "horse": 10,
+        "cow": 21,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 2
+      }
+    },
+    {
+      "at": "2026-09-27T23:18:32.982Z",
+      "counts": {
+        "horse": 10,
+        "cow": 21,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 3
+      }
+    },
+    {
+      "at": "2026-09-27T23:48:37.196Z",
+      "counts": {
+        "horse": 10,
+        "cow": 22,
+        "sheep": 19,
+        "pig": 24,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 5
+      }
+    },
+    {
+      "at": "2026-09-28T00:18:38.145Z",
+      "counts": {
+        "horse": 10,
+        "cow": 22,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 5
+      }
+    },
+    {
+      "at": "2026-09-28T00:48:46.103Z",
+      "counts": {
+        "horse": 10,
+        "cow": 23,
+        "sheep": 19,
+        "pig": 25,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 3
+      }
+    },
+    {
+      "at": "2026-09-28T01:18:45.034Z",
+      "counts": {
+        "horse": 10,
+        "cow": 23,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T01:48:45.234Z",
+      "counts": {
+        "horse": 10,
+        "cow": 23,
+        "sheep": 19,
+        "pig": 27,
+        "chicken": 19,
         "wolf": 3,
         "cat": 1
       }
     },
     {
-      "at": "2026-09-14T03:08:32.202Z",
+      "at": "2026-09-28T02:18:47.041Z",
       "counts": {
         "horse": 10,
-        "cow": 4,
-        "sheep": 9,
-        "pig": 15,
-        "chicken": 5,
+        "cow": 22,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
         "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T02:48:49.800Z",
+      "counts": {
+        "horse": 10,
+        "cow": 23,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T03:18:51.046Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T03:48:52.385Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 19,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T04:18:53.638Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 1
+      }
+    },
+    {
+      "at": "2026-09-28T04:48:55.438Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3,
+        "cat": 1
+      }
+    },
+    {
+      "at": "2026-09-28T05:18:55.844Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T05:48:56.582Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T06:19:25.897Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 20,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T06:49:14.095Z",
+      "counts": {
+        "horse": 10,
+        "cow": 24,
+        "sheep": 21,
+        "pig": 26,
+        "chicken": 19,
+        "wolf": 3
+      }
+    },
+    {
+      "at": "2026-09-28T07:19:34.265Z",
+      "counts": {
+        "horse": 10,
+        "cow": 25,
+        "sheep": 21,
+        "pig": 27,
+        "chicken": 19,
+        "wolf": 4
       }
     }
   ],
-  "at": "2026-09-14T03:08:32.202Z"
+  "at": "2026-09-28T07:19:34.265Z"
 }

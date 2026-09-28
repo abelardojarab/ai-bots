@@ -647,10 +647,10 @@
     ]
   },
   "aiden's house": {
-    "x": -82,
-    "y": 71,
-    "z": 155,
-    "desc": "sign: Aiden's House",
+    "x": -56,
+    "y": 70,
+    "z": 151,
+    "desc": "sign: → Aiden's House",
     "source": "sign"
   },
   "fisherman lives here": {
@@ -1147,7 +1147,7 @@
   "aldric's house farmer": {
     "x": 6,
     "y": 71,
-    "z": 19,
+    "z": 17,
     "desc": "sign: Aldric's House / Farmer",
     "source": "sign"
   },
@@ -1161,35 +1161,35 @@
   "edmund's house cartographer": {
     "x": 14,
     "y": 71,
-    "z": 9,
+    "z": 7,
     "desc": "sign: Edmund's House / Cartographer",
     "source": "sign"
   },
   "quentin's house armorer": {
     "x": 6,
     "y": 71,
-    "z": 0,
+    "z": 2,
     "desc": "sign: Quentin's House / Armorer",
     "source": "sign"
   },
   "bertha's house fisherman": {
     "x": 22,
     "y": 71,
-    "z": 19,
+    "z": 17,
     "desc": "sign: Bertha's House / Fisherman",
     "source": "sign"
   },
   "juliana's house toolsmith": {
     "x": 14,
     "y": 71,
-    "z": 0,
+    "z": 2,
     "desc": "sign: Juliana's House / Toolsmith",
     "source": "sign"
   },
   "cedric's house fletcher": {
     "x": 22,
     "y": 71,
-    "z": 9,
+    "z": 7,
     "desc": "sign: Cedric's House / Fletcher",
     "source": "sign"
   },
@@ -1210,7 +1210,7 @@
   "godfrey's house leatherworker": {
     "x": 38,
     "y": 71,
-    "z": 9,
+    "z": 7,
     "desc": "sign: Godfrey's House / Leatherworker",
     "source": "sign"
   },
@@ -1224,28 +1224,28 @@
   "freya's house cleric": {
     "x": 38,
     "y": 71,
-    "z": 0,
+    "z": 2,
     "desc": "sign: Freya's House / Cleric",
     "source": "sign"
   },
   "ivo's house mason": {
     "x": 30,
     "y": 71,
-    "z": 0,
+    "z": 2,
     "desc": "sign: Ivo's House / Mason",
     "source": "sign"
   },
   "jocelyn's house butcher": {
     "x": 30,
     "y": 71,
-    "z": 9,
+    "z": 7,
     "desc": "sign: Jocelyn's House / Butcher",
     "source": "sign"
   },
   "rowena's house shepherd": {
     "x": 14,
     "y": 71,
-    "z": 19,
+    "z": 17,
     "desc": "sign: Rowena's House / Shepherd",
     "source": "sign"
   },
@@ -1278,14 +1278,14 @@
     "source": "sign"
   },
   "conrad's house cartographer": {
-    "x": -51,
+    "x": -49,
     "y": 71,
     "z": 169,
     "desc": "sign: Conrad's House / Cartographer",
     "source": "sign"
   },
   "hamond's house shepherd": {
-    "x": -60,
+    "x": -58,
     "y": 71,
     "z": 175,
     "desc": "sign: Hamond's House / Shepherd",
@@ -1342,9 +1342,9 @@
     "source": "sign"
   },
   "savile row": {
-    "x": -29,
+    "x": -28,
     "y": 70,
-    "z": 10,
+    "z": 6,
     "desc": "sign: Savile Row",
     "source": "sign"
   },
@@ -1377,9 +1377,9 @@
     "source": "sign"
   },
   "bond street": {
-    "x": 4,
+    "x": -9,
     "y": 70,
-    "z": 20,
+    "z": 18,
     "desc": "sign: Bond Street",
     "source": "sign"
   },
@@ -1405,31 +1405,31 @@
     "source": "sign"
   },
   "lauriston gardens": {
-    "x": 24,
+    "x": -55,
     "y": 70,
-    "z": 15,
+    "z": 32,
     "desc": "sign: Lauriston / Gardens",
     "source": "sign"
   },
   "the strand": {
     "x": -38,
     "y": 70,
-    "z": 78,
+    "z": 68,
     "desc": "sign: The Strand",
     "source": "sign"
   },
   "qwen's house  gemini's home": {
-    "x": -38,
+    "x": -43,
     "y": 71,
-    "z": 62,
-    "desc": "sign: ↙ Qwen's House / ↙ Gemini's Home / ↙ Farm / ↙ Baker St Stn",
+    "z": 36,
+    "desc": "sign: ← Qwen's House / ← Gemini's Home / ← Baker St Stn / ← Plaza",
     "source": "sign"
   },
   "stadium  aiden's house": {
-    "x": 22,
+    "x": -30,
     "y": 71,
-    "z": 45,
-    "desc": "sign: ↘ Stadium / ↘ Aiden's House / ↘ Victoria Stn",
+    "z": -3,
+    "desc": "sign: → Stadium / → Aiden's House / → Victoria Stn",
     "source": "sign"
   },
   "castle  plaza": {
@@ -1440,66 +1440,66 @@
     "source": "sign"
   },
   "laguna's home  titanic": {
-    "x": -22,
+    "x": 27,
     "y": 71,
-    "z": 51,
-    "desc": "sign: ↑ Laguna's Home / ↑ Titanic / ← Water Park / ← Storehouse",
+    "z": 4,
+    "desc": "sign: ← Laguna's Home / ← Titanic / ← La Cuisine / ← Water Park",
     "source": "sign"
   },
   "aiden's house  laguna's home": {
     "x": -39,
     "y": 71,
-    "z": 63,
+    "z": 74,
     "desc": "sign: → Aiden's House / → Laguna's Home / → Aquarium / → Victoria Stn",
     "source": "sign"
   },
   "water park  storehouse": {
-    "x": -66,
+    "x": -3,
     "y": 71,
-    "z": 15,
-    "desc": "sign: ↘ Water Park / ↘ Storehouse / ↘ Laguna's Home / ↘ Titanic",
+    "z": 19,
+    "desc": "sign: ↓ Water Park / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
     "source": "sign"
   },
   "titanic  water park": {
     "x": -38,
     "y": 71,
-    "z": 64,
-    "desc": "sign: ↗ Titanic / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "z": 75,
+    "desc": "sign: ↑ Titanic / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
     "source": "sign"
   },
   "victoria stn  baker st stn": {
-    "x": -17,
+    "x": -18,
     "y": 71,
-    "z": 23,
+    "z": 18,
     "desc": "sign: → Victoria Stn / ↙ Baker St Stn / ↙ Castle",
     "source": "sign"
   },
   "aquarium  qwen's house": {
-    "x": -15,
+    "x": -14,
     "y": 71,
-    "z": 23,
-    "desc": "sign: ↓ Aquarium / ← Qwen's House / ← Farm / ← Abe's House",
+    "z": 25,
+    "desc": "sign: ↓ Aquarium / ← Qwen's House / ← Abe's House / ← Farm",
     "source": "sign"
   },
   "plaza  science tower": {
-    "x": 29,
+    "x": -2,
     "y": 71,
-    "z": 2,
-    "desc": "sign: → Plaza / → Science Tower / → Gemini's Home / → Qwen's House",
+    "z": 18,
+    "desc": "sign: ↖ Plaza / ↖ Science Tower / ↖ Laguna's Home / ↖ Titanic",
     "source": "sign"
   },
   "storehouse  stadium": {
-    "x": 28,
+    "x": -29,
     "y": 71,
-    "z": 3,
-    "desc": "sign: ↓ Storehouse / ↓ Stadium / ↓ Aiden's House / ↓ Victoria Stn",
+    "z": 54,
+    "desc": "sign: ↘ Storehouse / ↘ Stadium / ↘ Aiden's House / ↘ Aquarium",
     "source": "sign"
   },
   "baker st stn  castle": {
-    "x": 30,
+    "x": 22,
     "y": 71,
-    "z": 3,
-    "desc": "sign: ↑ Baker St Stn / ↑ Castle / ↑ Laguna's Home / ↑ Farm",
+    "z": 45,
+    "desc": "sign: ↙ Baker St Stn / ↙ Castle / ↙ Abe's House / ↙ Farm",
     "source": "sign"
   },
   "aquarium  water park": {
@@ -1517,24 +1517,24 @@
     "source": "sign"
   },
   "science tower  abe's house": {
-    "x": -28,
+    "x": -57,
     "y": 71,
-    "z": -3,
-    "desc": "sign: ← Science Tower / ← Abe's House / ← Laguna's Home / ← Water Park",
+    "z": 177,
+    "desc": "sign: ← Science Tower / ← Abe's House / ← Titanic / ↑ Victoria Stn",
     "source": "sign"
   },
   "aiden's house  victoria stn": {
-    "x": -30,
+    "x": -24,
     "y": 71,
-    "z": -3,
-    "desc": "sign: → Aiden's House / → Victoria Stn",
+    "z": 34,
+    "desc": "sign: → Aiden's House / → Victoria Stn / ↓ Abe's House / ↓ Farm",
     "source": "sign"
   },
   "gemini's home  qwen's house": {
     "x": -29,
     "y": 71,
     "z": -4,
-    "desc": "sign: ↑ Gemini's Home / ↑ Qwen's House / ↑ Farm / ↑ Plaza",
+    "desc": "sign: ↑ Gemini's Home / ↑ Qwen's House / ↑ Plaza / ↑ Abe's House",
     "source": "sign"
   },
   "gazette lectern": {
@@ -1556,7 +1556,7 @@
     "source": "sign"
   },
   "waterloo road": {
-    "x": -31,
+    "x": -38,
     "y": 70,
     "z": 34,
     "desc": "sign: Waterloo Road",
@@ -1570,30 +1570,30 @@
     "source": "sign"
   },
   "gemini's home  baker st stn": {
-    "x": -21,
+    "x": -23,
     "y": 71,
     "z": 33,
-    "desc": "sign: ↓ Gemini's Home / ↓ Baker St Stn / ↓ Castle / ↓ Plaza",
+    "desc": "sign: ↓ Gemini's Home / ↓ Baker St Stn / ↓ Plaza / ↓ Castle",
     "source": "sign"
   },
   "science tower  laguna's home": {
-    "x": -20,
+    "x": -22,
     "y": 71,
     "z": 34,
     "desc": "sign: → Science Tower / → Laguna's Home / → Titanic / → Aquarium",
     "source": "sign"
   },
   "storehouse  laguna's home": {
-    "x": -47,
+    "x": -43,
     "y": 71,
-    "z": 37,
+    "z": 38,
     "desc": "sign: → Storehouse / → Laguna's Home / → Titanic / → Stadium",
     "source": "sign"
   },
   "abe's house  qwen's house": {
-    "x": -47,
+    "x": -43,
     "y": 71,
-    "z": 35,
+    "z": 33,
     "desc": "sign: ↙ Abe's House / ← Qwen's House / ← Gemini's Home / ← Baker St Stn",
     "source": "sign"
   },
@@ -1605,10 +1605,10 @@
     "source": "sign"
   },
   "aiden's house  aquarium": {
-    "x": -48,
+    "x": -44,
     "y": 71,
-    "z": 36,
-    "desc": "sign: ↑ Aiden's House / ↑ Aquarium / ↑ Victoria Stn",
+    "z": 37,
+    "desc": "sign: ↑ Aiden's House / ↑ Aquarium / ↑ Victoria Stn / ↓ Farm",
     "source": "sign"
   },
   "lambeth walk": {
@@ -1619,9 +1619,9 @@
     "source": "sign"
   },
   "cavendish square": {
-    "x": -53,
+    "x": -63,
     "y": 70,
-    "z": 31,
+    "z": 20,
     "desc": "sign: Cavendish / Square",
     "source": "sign"
   },
@@ -1633,10 +1633,10 @@
     "source": "sign"
   },
   "titanic  abe's house": {
-    "x": 29,
+    "x": -4,
     "y": 71,
     "z": 4,
-    "desc": "sign: ← Titanic / ← Abe's House / ← Aquarium / ← Water Park",
+    "desc": "sign: ↓ Titanic / ↓ Abe's House / ↓ Water Park / ↓ Aquarium",
     "source": "sign"
   },
   "farm  qwen's house": {
@@ -1650,7 +1650,7 @@
     "x": -47,
     "y": 71,
     "z": -4,
-    "desc": "sign: ← Baker St Stn / ← Gemini's Home / ← Qwen's House / ← Farm",
+    "desc": "sign: ← Baker St Stn / ← Gemini's Home / ← Qwen's House / ← Plaza",
     "source": "sign"
   },
   "laguna's home  water park": {
@@ -1668,9 +1668,9 @@
     "source": "sign"
   },
   "aquarium  stadium": {
-    "x": -60,
+    "x": -48,
     "y": 71,
-    "z": -2,
+    "z": -3,
     "desc": "sign: ↑ Aquarium / ↑ Stadium / ↑ Aiden's House / ↑ Victoria Stn",
     "source": "sign"
   },
@@ -1703,10 +1703,10 @@
     "source": "sign"
   },
   "qwen's house  baker st stn": {
-    "x": 24,
+    "x": 21,
     "y": 71,
-    "z": 45,
-    "desc": "sign: → Qwen's House / → Baker St Stn / → Castle / → Farm",
+    "z": 56,
+    "desc": "sign: ↙ Qwen's House / ↙ Baker St Stn / ↙ Castle / ↙ Abe's House",
     "source": "sign"
   },
   "marylebone road": {
@@ -1724,9 +1724,9 @@
     "source": "sign"
   },
   "bloomsbury way": {
-    "x": 36,
+    "x": 22,
     "y": 70,
-    "z": 36,
+    "z": 48,
     "desc": "sign: Bloomsbury Way",
     "source": "sign"
   },
@@ -1735,6 +1735,1288 @@
     "y": 70,
     "z": 3,
     "desc": "sign: Russell Square",
+    "source": "sign"
+  },
+  "brook street": {
+    "x": -76,
+    "y": 70,
+    "z": 151,
+    "desc": "sign: Brook Street",
+    "source": "sign"
+  },
+  "brigid's house fisherman": {
+    "x": -60,
+    "y": 71,
+    "z": 147,
+    "desc": "sign: Brigid's House / Fisherman",
+    "source": "sign"
+  },
+  "titanic  stadium": {
+    "x": -67,
+    "y": 71,
+    "z": 14,
+    "desc": "sign: ↗ Titanic / ↗ Stadium / ↗ Aiden's House / ↗ Aquarium",
+    "source": "sign"
+  },
+  "elsbeth's house cleric": {
+    "x": -60,
+    "y": 71,
+    "z": 161,
+    "desc": "sign: Elsbeth's House / Cleric",
+    "source": "sign"
+  },
+  "storehouse  water park": {
+    "x": -56,
+    "y": 71,
+    "z": 141,
+    "desc": "sign: ↓ Storehouse / ↓ Water Park / ↓ La Cuisine Fr / ↓ Qwen's House",
+    "source": "sign"
+  },
+  "abe's house  titanic": {
+    "x": -59,
+    "y": 71,
+    "z": -1,
+    "desc": "sign: → Abe's House / → Titanic / → Water Park / → Storehouse",
+    "source": "sign"
+  },
+  "laguna's home  farm": {
+    "x": -55,
+    "y": 71,
+    "z": 142,
+    "desc": "sign: → Laguna's Home / → Farm / → Aquarium / → Baker St Stn",
+    "source": "sign"
+  },
+  "aiden's house  storehouse": {
+    "x": -56,
+    "y": 71,
+    "z": 162,
+    "desc": "sign: ↓ Aiden's House / ↓ Storehouse / ↓ Water Park / ↓ La Cuisine Fr",
+    "source": "sign"
+  },
+  "gemini's home  laguna's home": {
+    "x": -55,
+    "y": 71,
+    "z": 145,
+    "desc": "sign: → Gemini's Home / → Laguna's Home / → Baker St Stn / → Plaza",
+    "source": "sign"
+  },
+  "aldersgate": {
+    "x": -52,
+    "y": 70,
+    "z": 149,
+    "desc": "sign: Aldersgate",
+    "source": "sign"
+  },
+  "yvaine's house butcher": {
+    "x": -49,
+    "y": 71,
+    "z": 147,
+    "desc": "sign: Yvaine's House / Butcher",
+    "source": "sign"
+  },
+  "aquarium  baker st stn": {
+    "x": -56,
+    "y": 71,
+    "z": 174,
+    "desc": "sign: ↑ Aquarium / ↑ Baker St Stn / ↑ Castle / ↑ Plaza",
+    "source": "sign"
+  },
+  "park lane": {
+    "x": -52,
+    "y": 70,
+    "z": 171,
+    "desc": "sign: Park Lane",
+    "source": "sign"
+  },
+  "cheapside": {
+    "x": -56,
+    "y": 70,
+    "z": 130,
+    "desc": "sign: Cheapside",
+    "source": "sign"
+  },
+  "euston road": {
+    "x": -43,
+    "y": 70,
+    "z": 159,
+    "desc": "sign: Euston Road",
+    "source": "sign"
+  },
+  "grosvenor square": {
+    "x": -56,
+    "y": 70,
+    "z": 184,
+    "desc": "sign: Grosvenor / Square",
+    "source": "sign"
+  },
+  "city storehouse main entrance": {
+    "x": -54,
+    "y": 74,
+    "z": 121,
+    "desc": "sign: City Storehouse / Main Entrance",
+    "source": "sign"
+  },
+  "workshop": {
+    "x": -54,
+    "y": 71,
+    "z": 108,
+    "desc": "sign: WORKSHOP",
+    "source": "sign"
+  },
+  "city storehouse east door": {
+    "x": -42,
+    "y": 72,
+    "z": 111,
+    "desc": "sign: City Storehouse / East Door",
+    "source": "sign"
+  },
+  "woodland mansion floor 1": {
+    "x": -113,
+    "y": 69,
+    "z": 143,
+    "desc": "Woodland mansion resident quarters (floor 1)"
+  },
+  "woodland mansion floor 2": {
+    "x": -113,
+    "y": 77,
+    "z": 143,
+    "desc": "Woodland mansion resident quarters (floor 2)"
+  },
+  "woodland mansion floor 3": {
+    "x": -111,
+    "y": 88,
+    "z": 145,
+    "desc": "Woodland mansion resident quarters (floor 3)"
+  },
+  "woodland mansion gatehouse": {
+    "x": -138,
+    "y": 69,
+    "z": 164,
+    "desc": "Woodland mansion west gatehouse"
+  },
+  "bishopsgate": {
+    "x": -38,
+    "y": 70,
+    "z": 103,
+    "desc": "sign: Bishopsgate",
+    "source": "sign"
+  },
+  "soccer north 0 - 0 south": {
+    "x": 4,
+    "y": 70,
+    "z": 145,
+    "desc": "sign: SOCCER / North 0 - 0 South / 5:15 left / goal: -",
+    "source": "sign"
+  },
+  "plaza  castle": {
+    "x": -38,
+    "y": 71,
+    "z": 58,
+    "desc": "sign: ↘ Plaza / ↘ Castle / ↘ Farm / ↘ Science Tower",
+    "source": "sign"
+  },
+  "aquarium  aiden's house": {
+    "x": -44,
+    "y": 71,
+    "z": 34,
+    "desc": "sign: ↑ Aquarium / ↑ Aiden's House / ↑ Victoria Stn / ↘ Farm",
+    "source": "sign"
+  },
+  "castle  farm": {
+    "x": -2,
+    "y": 71,
+    "z": 20,
+    "desc": "sign: ← Castle / ← Farm / ← Abe's House / ← Water Park",
+    "source": "sign"
+  },
+  "aquarium  gemini's home": {
+    "x": -1,
+    "y": 71,
+    "z": 19,
+    "desc": "sign: ↙ Aquarium / ↑ Gemini's Home / ↑ Qwen's House / ↑ Baker St Stn",
+    "source": "sign"
+  },
+  "plaza  gemini's home": {
+    "x": 27,
+    "y": 71,
+    "z": 2,
+    "desc": "sign: → Plaza / → Gemini's Home / → Qwen's House / → Baker St Stn",
+    "source": "sign"
+  },
+  "farm  science tower": {
+    "x": -28,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Farm / ← Science Tower / ← La Cuisine Fr / ← Laguna's Home",
+    "source": "sign"
+  },
+  "baker st stn  plaza": {
+    "x": -27,
+    "y": 71,
+    "z": 54,
+    "desc": "sign: ↘ Baker St Stn / ↘ Plaza / ↘ Castle / ↘ Science Tower",
+    "source": "sign"
+  },
+  "water park  laguna's home": {
+    "x": -66,
+    "y": 71,
+    "z": 15,
+    "desc": "sign: ↘ Water Park / ↘ Laguna's Home / ↘ Storehouse / ↘ Titanic",
+    "source": "sign"
+  },
+  "plaza  farm": {
+    "x": -37,
+    "y": 71,
+    "z": 74,
+    "desc": "sign: → Plaza / → Farm / → Castle / → Science Tower",
+    "source": "sign"
+  },
+  "stadium  aquarium": {
+    "x": -67,
+    "y": 71,
+    "z": 14,
+    "desc": "sign: ↗ Stadium / ↗ Aquarium / ↗ Aiden's House / ↗ Victoria Stn",
+    "source": "sign"
+  },
+  "laguna's home  science tower": {
+    "x": 22,
+    "y": 71,
+    "z": 55,
+    "desc": "sign: ↓ Laguna's Home / ↓ Science Tower / ↓ Plaza / ↓ Titanic",
+    "source": "sign"
+  },
+  "farm  abe's house": {
+    "x": -66,
+    "y": 71,
+    "z": 13,
+    "desc": "sign: ↖ Farm / ↖ Abe's House / ↖ Qwen's House / ↖ Gemini's Home",
+    "source": "sign"
+  },
+  "harbor master": {
+    "x": 54,
+    "y": 69,
+    "z": 36,
+    "desc": "the Harbor Master office and warehouse on the dock",
+    "aliases": [
+      "dock house",
+      "port house",
+      "port warehouse"
+    ]
+  },
+  "stadium villa": {
+    "x": -40,
+    "y": 69,
+    "z": 144,
+    "desc": "Stadium Villa along Bishopsgate next to the stadium",
+    "aliases": [
+      "stadium house",
+      "villa",
+      "bishopsgate house"
+    ]
+  },
+  "marine storehouse": {
+    "x": 54,
+    "y": 69,
+    "z": 36,
+    "desc": "the Marine Storehouse with fish market, cooking smokers, and copper golems",
+    "aliases": [
+      "dock house",
+      "port house",
+      "marine store",
+      "fish store",
+      "harbor master"
+    ]
+  },
+  "marine storehouse floor 2": {
+    "x": 57,
+    "y": 73,
+    "z": 34,
+    "desc": "Fishermen residence quarters on floor 2 of the Marine Storehouse",
+    "aliases": [
+      "fishermen quarters",
+      "fisherman house"
+    ]
+  },
+  "marine store fish & tackle": {
+    "x": 53,
+    "y": 71,
+    "z": 36,
+    "desc": "sign: Marine Store / Fish & Tackle",
+    "source": "sign"
+  },
+  "montague street": {
+    "x": -147,
+    "y": 70,
+    "z": 143,
+    "desc": "sign: Montague Street",
+    "source": "sign"
+  },
+  "pall mall": {
+    "x": -143,
+    "y": 70,
+    "z": 106,
+    "desc": "sign: Pall Mall",
+    "source": "sign"
+  },
+  "farm  laguna's home": {
+    "x": -28,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Farm / ← Laguna's Home / ← Abe's House / ← Titanic",
+    "source": "sign"
+  },
+  "castle  aquarium": {
+    "x": -57,
+    "y": 71,
+    "z": 173,
+    "desc": "sign: ← Castle / ← Aquarium / ← Science Tower / ← Titanic",
+    "source": "sign"
+  },
+  "gemini's home  farm": {
+    "x": -55,
+    "y": 71,
+    "z": 166,
+    "desc": "sign: → Gemini's Home / → Farm / → Laguna's Home / → Baker St Stn",
+    "source": "sign"
+  },
+  "stadium villa bishopsgate": {
+    "x": -41,
+    "y": 71,
+    "z": 144,
+    "desc": "sign: Stadium Villa / Bishopsgate",
+    "source": "sign"
+  },
+  "science tower  farm": {
+    "x": -46,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ↓ Science Tower / ↓ Farm / ↓ Laguna's Home / ↓ Abe's House",
+    "source": "sign"
+  },
+  "gower street": {
+    "x": -17,
+    "y": 70,
+    "z": 15,
+    "desc": "sign: Gower Street",
+    "source": "sign"
+  },
+  "laguna's home  storehouse": {
+    "x": -43,
+    "y": 71,
+    "z": 35,
+    "desc": "sign: → Laguna's Home / → Storehouse / → Titanic / → Stadium",
+    "source": "sign"
+  },
+  "farm  castle": {
+    "x": -21,
+    "y": 71,
+    "z": 50,
+    "desc": "sign: → Farm / → Castle / → Science Tower / → Abe's House",
+    "source": "sign"
+  },
+  "laguna's home  baker st stn": {
+    "x": -56,
+    "y": 71,
+    "z": 174,
+    "desc": "sign: ↑ Laguna's Home / ↑ Baker St Stn / ↑ Plaza / ↑ Farm",
+    "source": "sign"
+  },
+  "stumptown coffee": {
+    "x": 6,
+    "y": 69,
+    "z": 23,
+    "desc": "sign: Stumptown / Coffee / food cart",
+    "source": "sign"
+  },
+  "rose city tacos": {
+    "x": 20,
+    "y": 69,
+    "z": 27,
+    "desc": "sign: Rose City / Tacos / food cart",
+    "source": "sign"
+  },
+  "waffle window": {
+    "x": 23,
+    "y": 69,
+    "z": 33,
+    "desc": "sign: Waffle / Window / food cart",
+    "source": "sign"
+  },
+  "wolf ridge lodge check-in": {
+    "x": 11,
+    "y": 72,
+    "z": 100,
+    "desc": "sign: Wolf Ridge Lodge / Check-in / Welcome, guests!",
+    "source": "sign"
+  },
+  "howler slide ride the flume": {
+    "x": 24,
+    "y": 82,
+    "z": 109,
+    "desc": "sign: Howler Slide / Ride the flume!",
+    "source": "sign"
+  },
+  "hot tub": {
+    "x": 0,
+    "y": 69,
+    "z": 136,
+    "desc": "the bubbling hot tub at the south end of Graywolf Lodge",
+    "aliases": [
+      "bubble bath",
+      "jacuzzi",
+      "spa",
+      "hot springs"
+    ]
+  },
+  "stadium stands": {
+    "x": -30,
+    "y": 73,
+    "z": 155,
+    "desc": "the west stand seats of the City Stadium (up the stair rows from the pitch)",
+    "aliases": [
+      "stands",
+      "benches",
+      "stadium benches",
+      "stadium seats",
+      "west stand"
+    ]
+  },
+  "east stand": {
+    "x": 30,
+    "y": 73,
+    "z": 155,
+    "desc": "the east stand seats of the City Stadium",
+    "aliases": [
+      "east stands"
+    ]
+  },
+  "lodge fireplace": {
+    "x": -26,
+    "y": 69,
+    "z": 104,
+    "desc": "the west fireplace and armchairs in the Graywolf Lodge lobby",
+    "aliases": [
+      "fireplace",
+      "lodge lobby"
+    ]
+  },
+  "deck chairs": {
+    "x": -20,
+    "y": 69,
+    "z": 121,
+    "desc": "deck chairs on the west side of the lodge pool",
+    "aliases": [
+      "deck chair",
+      "poolside"
+    ]
+  },
+  "snack bar": {
+    "x": -22,
+    "y": 69,
+    "z": 137,
+    "desc": "the Wolf Den snack bar at the south end of Graywolf Lodge",
+    "aliases": [
+      "wolf den",
+      "tiki bar"
+    ]
+  },
+  "abe's house  farm": {
+    "x": -46,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ↓ Abe's House / ↓ Farm / ↓ Science Tower / ↓ La Cuisine",
+    "source": "sign"
+  },
+  "plaza  abe's house": {
+    "x": -58,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↓ Plaza / ↓ Abe's House / ↓ Farm / ↓ Science Tower",
+    "source": "sign"
+  },
+  "castle  science tower": {
+    "x": 28,
+    "y": 71,
+    "z": 3,
+    "desc": "sign: ↑ Castle / ↑ Science Tower / ↑ Abe's House / ↑ Farm",
+    "source": "sign"
+  },
+  "aquarium  victoria stn": {
+    "x": -45,
+    "y": 71,
+    "z": 32,
+    "desc": "sign: ↑ Aquarium / ↑ Victoria Stn / ↘ Farm",
+    "source": "sign"
+  },
+  "castle  abe's house": {
+    "x": -2,
+    "y": 71,
+    "z": 20,
+    "desc": "sign: ← Castle / ← Abe's House / ← Farm / ← La Cuisine Fr",
+    "source": "sign"
+  },
+  "victoria stn  abe's house": {
+    "x": -19,
+    "y": 71,
+    "z": 35,
+    "desc": "sign: → Victoria Stn / ↓ Abe's House / ↓ Farm",
+    "source": "sign"
+  },
+  "qwen's house  abe's house": {
+    "x": -38,
+    "y": 71,
+    "z": 73,
+    "desc": "sign: ↓ Qwen's House / ↓ Abe's House / ↓ Gemini's Home / ↓ Baker St Stn",
+    "source": "sign"
+  },
+  "wolf slide ride the flume": {
+    "x": -24,
+    "y": 82,
+    "z": 109,
+    "desc": "sign: Wolf Slide / Ride the flume!",
+    "source": "sign"
+  },
+  "wolf den snack bar": {
+    "x": -22,
+    "y": 72,
+    "z": 140,
+    "desc": "sign: Wolf Den / Snack Bar / ice cream & bread",
+    "source": "sign"
+  },
+  "abe's house  gemini's home": {
+    "x": -55,
+    "y": 71,
+    "z": 142,
+    "desc": "sign: → Abe's House / → Gemini's Home / → Laguna's Home / → Baker St Stn",
+    "source": "sign"
+  },
+  "science tower  titanic": {
+    "x": 23,
+    "y": 71,
+    "z": 44,
+    "desc": "sign: ↓ Science Tower / ↓ Titanic / ↑ Aquarium / ↑ Water Park",
+    "source": "sign"
+  },
+  "wolf den cafe hot cocoa": {
+    "x": -11,
+    "y": 72,
+    "z": 100,
+    "desc": "sign: Wolf Den Cafe / Hot cocoa / & fresh bread",
+    "source": "sign"
+  },
+  "city stadium wolf ridge": {
+    "x": -3,
+    "y": 75,
+    "z": 143,
+    "desc": "sign: CITY STADIUM / Wolf Ridge / Howlers",
+    "source": "sign"
+  },
+  "wolf ridge great lodge": {
+    "x": -1,
+    "y": 73,
+    "z": 100,
+    "desc": "sign: Wolf Ridge / Great Lodge / & Water Park",
+    "source": "sign"
+  },
+  "fireworks after every": {
+    "x": 0,
+    "y": 75,
+    "z": 143,
+    "desc": "sign: Fireworks / after every / GOAL!",
+    "source": "sign"
+  },
+  "hot springs spa": {
+    "x": 5,
+    "y": 70,
+    "z": 136,
+    "desc": "sign: Hot Springs / Spa / bubbles!",
+    "source": "sign"
+  },
+  "north vs south kick the ball": {
+    "x": 3,
+    "y": 75,
+    "z": 143,
+    "desc": "sign: NORTH vs SOUTH / kick the ball / into the goal!",
+    "source": "sign"
+  },
+  "haymarket": {
+    "x": 34,
+    "y": 70,
+    "z": 36,
+    "desc": "sign: Haymarket",
+    "source": "sign"
+  },
+  "victoria stn  aquarium": {
+    "x": 22,
+    "y": 71,
+    "z": 52,
+    "desc": "sign: ← Victoria Stn / ↖ Aquarium / ↖ Water Park / ↖ Storehouse",
+    "source": "sign"
+  },
+  "laguna's home  plaza": {
+    "x": 22,
+    "y": 71,
+    "z": 55,
+    "desc": "sign: ↓ Laguna's Home / ↓ Plaza / ↓ Science Tower / ↓ Titanic",
+    "source": "sign"
+  },
+  "french cuisine": {
+    "x": -59,
+    "y": 69,
+    "z": 77,
+    "desc": "La Cuisine Française: French restaurant, boulangerie-pâtisserie (cakes), café-crêperie, brasserie, elixir lab, terrace, greenhouse, fishing hole, copper-golem food sorting",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "la cuisine francaise": {
+    "x": -59,
+    "y": 69,
+    "z": 77,
+    "desc": "alias of french cuisine (front door)",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "restaurant": {
+    "x": -59,
+    "y": 69,
+    "z": 77,
+    "desc": "alias of french cuisine",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "boulangerie": {
+    "x": -58,
+    "y": 69,
+    "z": 81,
+    "desc": "bakery counter inside the french cuisine, cakes & bread",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "french greenhouse": {
+    "x": -45,
+    "y": 69,
+    "z": 79,
+    "desc": "greenhouse annex of the french cuisine: crops, melons, auto sugar cane, farmer Margot",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "le vivier": {
+    "x": -64,
+    "y": 69,
+    "z": 78,
+    "desc": "fishing hole in front of the french cuisine, fishermen Jacques & Louis",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "garde-manger": {
+    "x": -54,
+    "y": 69,
+    "z": 86,
+    "desc": "copper chest + copper golems that sort food into labeled chests, french cuisine kitchen",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "apothicairerie": {
+    "x": -62,
+    "y": 80,
+    "z": 88,
+    "desc": "elixir lab on floor 3 of the french cuisine: brewing stands, healing potions, golden apples, milk",
+    "source": "ai",
+    "added": "2026-09-18T04:18:13.624769Z"
+  },
+  "le vivier fishing hole": {
+    "x": -64,
+    "y": 70,
+    "z": 74,
+    "desc": "sign: \"Le Vivier\" / \"fishing hole\" / \"cod & salmon\" / \"for the kitchen\"",
+    "source": "sign"
+  },
+  "boulangerie ptisserie": {
+    "x": -56,
+    "y": 71,
+    "z": 80,
+    "desc": "sign: \"Boulangerie\" / \"Pâtisserie\" / \"Croissants\" / \"& Gâteaux\"",
+    "source": "sign"
+  },
+  "la cuisine franaise": {
+    "x": -59,
+    "y": 72,
+    "z": 78,
+    "desc": "sign: \"La Cuisine\" / \"Française\" / \"restaurant &\" / \"boulangerie\"",
+    "source": "sign"
+  },
+  "caf-crperie crpes cakes": {
+    "x": -59,
+    "y": 76,
+    "z": 80,
+    "desc": "sign: \"Café-Crêperie\" / \"crêpes, cakes\" / \"& café au lait\" / \"\"",
+    "source": "sign"
+  },
+  "cooked beef": {
+    "x": -52,
+    "y": 70,
+    "z": 85,
+    "desc": "sign: \"cooked beef\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "bread": {
+    "x": -56,
+    "y": 70,
+    "z": 85,
+    "desc": "sign: \"bread\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "garde-manger copper golems": {
+    "x": -54,
+    "y": 71,
+    "z": 87,
+    "desc": "sign: \"Garde-manger\" / \"copper golems\" / \"sort the food\" / \"into chests\"",
+    "source": "sign"
+  },
+  "cake": {
+    "x": -56,
+    "y": 70,
+    "z": 87,
+    "desc": "sign: \"cake\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "salmon": {
+    "x": -52,
+    "y": 70,
+    "z": 89,
+    "desc": "sign: \"salmon\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "cooked chicken": {
+    "x": -56,
+    "y": 70,
+    "z": 89,
+    "desc": "sign: \"cooked chicken\" / \"\" / \"\" / \"\"",
+    "source": "sign"
+  },
+  "serre greenhouse": {
+    "x": -45,
+    "y": 72,
+    "z": 94,
+    "desc": "sign: \"Serre\" / \"greenhouse\" / \"auto sugar cane\" / \"for the cakes\"",
+    "source": "sign"
+  },
+  "cuisine auto-smokers": {
+    "x": -63,
+    "y": 72,
+    "z": 86,
+    "desc": "sign: \"Cuisine\" / \"auto-smokers\" / \"raw in top\" / \"coal on side\"",
+    "source": "sign"
+  },
+  "bar  lait fresh milk": {
+    "x": -52,
+    "y": 70,
+    "z": 92,
+    "desc": "sign: \"Bar à Lait\" / \"fresh milk\" / \"buckets in\" / \"the chest\"",
+    "source": "sign"
+  },
+  "fort wolf ridge kids' splash pad": {
+    "x": 27,
+    "y": 71,
+    "z": 136,
+    "desc": "sign: Fort Wolf Ridge / kids' splash pad",
+    "source": "sign"
+  },
+  "south": {
+    "x": 3,
+    "y": 81,
+    "z": 185,
+    "desc": "sign: SOUTH",
+    "source": "sign"
+  },
+  "north": {
+    "x": -3,
+    "y": 81,
+    "z": 185,
+    "desc": "sign: NORTH",
+    "source": "sign"
+  },
+  "cafe-creperie": {
+    "x": -59,
+    "y": 74,
+    "z": 81,
+    "desc": "Café-Crêperie on floor 2 of La Cuisine Française: crêpes, cakes and café au lait",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "brasserie": {
+    "x": -59,
+    "y": 74,
+    "z": 90,
+    "desc": "Brasserie on floor 2 of La Cuisine Française: steak-frites, soupe & stew, the bar",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "salon de the": {
+    "x": -59,
+    "y": 80,
+    "z": 82,
+    "desc": "Salon de Thé on floor 3 of La Cuisine Française: tea, macarons, tartes",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "la terrasse": {
+    "x": -59,
+    "y": 85,
+    "z": 82,
+    "desc": "La Terrasse on floor 4 (roof) of La Cuisine Française: fromage, wine and desserts with a view",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "poulailler": {
+    "x": -65,
+    "y": 74,
+    "z": 93,
+    "desc": "Egg hatchery on floor 2 of La Cuisine Française: chickens, hopper-fed dispenser",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "staff dortoir": {
+    "x": -62,
+    "y": 69,
+    "z": 94,
+    "desc": "Staff dormitory on floor 1 of La Cuisine Française: 7 beds for the restaurant's villagers",
+    "source": "ai",
+    "added": "2026-09-18T05:20:44.618451Z"
+  },
+  "la cuisine fr  water park": {
+    "x": -15,
+    "y": 71,
+    "z": 26,
+    "desc": "sign: ↓ La Cuisine Fr / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "source": "sign"
+  },
+  "castle  la cuisine fr": {
+    "x": -42,
+    "y": 71,
+    "z": 37,
+    "desc": "sign: ↓ Castle / ↓ La Cuisine Fr / ↓ Science Tower / ↓ Water Park",
+    "source": "sign"
+  },
+  "victoria stn": {
+    "x": 27,
+    "y": 70,
+    "z": 2,
+    "desc": "sign: → Victoria Stn",
+    "source": "sign"
+  },
+  "la cuisine fr": {
+    "x": -38,
+    "y": 70,
+    "z": 73,
+    "desc": "sign: → La Cuisine Fr",
+    "source": "sign"
+  },
+  "aquarium  storehouse": {
+    "x": 26,
+    "y": 71,
+    "z": 3,
+    "desc": "sign: ↓ Aquarium / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
+    "source": "sign"
+  },
+  "water park  qwen's house": {
+    "x": -50,
+    "y": 71,
+    "z": 75,
+    "desc": "sign: ← Water Park / ← Qwen's House / ← Storehouse / ← Abe's House",
+    "source": "sign"
+  },
+  "science tower  aquarium": {
+    "x": -51,
+    "y": 71,
+    "z": 76,
+    "desc": "sign: ↑ Science Tower / ↑ Aquarium / ↑ Titanic / ↑ Victoria Stn",
+    "source": "sign"
+  },
+  "castle  stadium": {
+    "x": -50,
+    "y": 71,
+    "z": 77,
+    "desc": "sign: → Castle / → Stadium / → Aiden's House / → Laguna's Home",
+    "source": "sign"
+  },
+  "science tower  water park": {
+    "x": -66,
+    "y": 71,
+    "z": 15,
+    "desc": "sign: ↘ Science Tower / ↘ Water Park / ↘ Storehouse / ↘ Laguna's Home",
+    "source": "sign"
+  },
+  "northumberland ave": {
+    "x": -55,
+    "y": 70,
+    "z": 75,
+    "desc": "sign: Northumberland / Ave",
+    "source": "sign"
+  },
+  "la cuisine fr  laguna's home": {
+    "x": -59,
+    "y": 71,
+    "z": -1,
+    "desc": "sign: → La Cuisine Fr / → Laguna's Home / → Titanic / → Water Park",
+    "source": "sign"
+  },
+  "storehouse  aquarium": {
+    "x": -60,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↑ Storehouse / ↑ Aquarium / ↑ Stadium / ↑ Aiden's House",
+    "source": "sign"
+  },
+  "blackfriars lane": {
+    "x": -38,
+    "y": 70,
+    "z": 86,
+    "desc": "sign: Blackfriars / Lane",
+    "source": "sign"
+  },
+  "victoria stn  plaza": {
+    "x": 23,
+    "y": 71,
+    "z": 46,
+    "desc": "sign: ↓ Victoria Stn / ↖ Plaza / ↖ Gemini's Home / ↖ Qwen's House",
+    "source": "sign"
+  },
+  "storehouse  la cuisine fr": {
+    "x": 24,
+    "y": 71,
+    "z": 45,
+    "desc": "sign: ← Storehouse / ← La Cuisine Fr / ← Stadium / ← Aiden's House",
+    "source": "sign"
+  },
+  "la cuisine fr  qwen's house": {
+    "x": -38,
+    "y": 71,
+    "z": 93,
+    "desc": "sign: ↓ La Cuisine Fr / ↓ Qwen's House / ↓ Abe's House / ↓ Gemini's Home",
+    "source": "sign"
+  },
+  "harbor master port & docks": {
+    "x": 53,
+    "y": 71,
+    "z": 36,
+    "desc": "sign: Harbor Master / Port & Docks",
+    "source": "sign"
+  },
+  "message board": {
+    "x": -31,
+    "y": 69,
+    "z": 33,
+    "desc": "writable sign near the watchtower entrance: write a message here (start with a bot name, e.g. Gemini, ...) and an NPC will read and act on it like normal chat, within about 20 seconds - a fallback for when whisper/chat is broken",
+    "source": "ai",
+    "added": "2026-09-18T06:15:19.553931Z"
+  },
+  "message board write on the": {
+    "x": -30,
+    "y": 70,
+    "z": 33,
+    "desc": "sign: \"MESSAGE BOARD\" / \"Write on the\" / \"sign next to\" / \"this one →\"",
+    "source": "sign"
+  },
+  "gemini write your": {
+    "x": -31,
+    "y": 70,
+    "z": 33,
+    "desc": "sign: \"Gemini,\" / \"(write your\" / \"message here)\" / \"\"",
+    "source": "sign"
+  },
+  "woodland mansion gatehou": {
+    "x": -134,
+    "y": 90,
+    "z": 169,
+    "desc": "sign: Woodland / Mansion Gatehou",
+    "source": "sign"
+  },
+  "poulailler egg hatchery": {
+    "x": -65,
+    "y": 76,
+    "z": 95,
+    "desc": "sign: \"Poulailler\" / \"egg hatchery\" / \"eggs -> dispenser\" / \"-> new chicks\"",
+    "source": "sign"
+  },
+  "dortoir du personnel": {
+    "x": -62,
+    "y": 71,
+    "z": 95,
+    "desc": "sign: \"Dortoir\" / \"du personnel\" / \"staff beds\" / \"\"",
+    "source": "sign"
+  },
+  "apothicairerie lixirs de soin": {
+    "x": -62,
+    "y": 82,
+    "z": 87,
+    "desc": "sign: \"Apothicairerie\" / \"élixirs de soin\" / \"healing potions\" / \"regen & milk\"",
+    "source": "sign"
+  },
+  "brasserie steak-frites": {
+    "x": -59,
+    "y": 76,
+    "z": 95,
+    "desc": "sign: \"Brasserie\" / \"steak-frites\" / \"soupe & stew\" / \"\"",
+    "source": "sign"
+  },
+  "golden apple": {
+    "x": -56,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: golden apple",
+    "source": "sign"
+  },
+  "salon de th tea macarons": {
+    "x": -59,
+    "y": 81,
+    "z": 80,
+    "desc": "sign: \"Salon de Thé\" / \"tea, macarons\" / \"& tartes\" / \"\"",
+    "source": "sign"
+  },
+  "golden carrot": {
+    "x": -53,
+    "y": 70,
+    "z": 89,
+    "desc": "sign: Golden Carrot",
+    "source": "sign"
+  },
+  "la terrasse fromage & vin": {
+    "x": -59,
+    "y": 86,
+    "z": 80,
+    "desc": "sign: \"La Terrasse\" / \"fromage & vin\" / \"desserts\" / \"view of Wolf Ridge\"",
+    "source": "sign"
+  },
+  "honey bottle": {
+    "x": -54,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: honey bottle",
+    "source": "sign"
+  },
+  "milk bucket": {
+    "x": -53,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: milk bucket",
+    "source": "sign"
+  },
+  "aquarium  science tower": {
+    "x": -57,
+    "y": 71,
+    "z": 163,
+    "desc": "sign: ← Aquarium / ← Science Tower / ← Titanic / ↑ Stadium",
+    "source": "sign"
+  },
+  "qwen's house & ulric": {
+    "x": -29,
+    "y": 72,
+    "z": 38,
+    "desc": "sign: Qwen's House / & Ulric",
+    "source": "sign"
+  },
+  "gemini's house & norbert": {
+    "x": -25,
+    "y": 72,
+    "z": 16,
+    "desc": "sign: Gemini's House / & Norbert",
+    "source": "sign"
+  },
+  "nell's house armorer": {
+    "x": -55,
+    "y": 70,
+    "z": 5,
+    "desc": "sign: Nell's House / Armorer",
+    "source": "sign"
+  },
+  "dora's house & isolde": {
+    "x": 6,
+    "y": 71,
+    "z": 7,
+    "desc": "sign: Dora's House / & Isolde",
+    "source": "sign"
+  },
+  "laguna's house ai builder": {
+    "x": 35,
+    "y": 72,
+    "z": 44,
+    "desc": "sign: Laguna's House / AI builder",
+    "source": "sign"
+  },
+  "la cuisine  water park": {
+    "x": -23,
+    "y": 71,
+    "z": 35,
+    "desc": "sign: ↓ La Cuisine / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "source": "sign"
+  },
+  "castle  la cuisine": {
+    "x": -42,
+    "y": 71,
+    "z": 37,
+    "desc": "sign: ↓ Castle / ↓ La Cuisine / ↓ Science Tower / ↓ Water Park",
+    "source": "sign"
+  },
+  "la cuisine": {
+    "x": -38,
+    "y": 70,
+    "z": 73,
+    "desc": "sign: → La Cuisine",
+    "source": "sign"
+  },
+  "la cuisine  laguna's home": {
+    "x": -59,
+    "y": 71,
+    "z": -1,
+    "desc": "sign: → La Cuisine / → Laguna's Home / → Titanic / → Water Park",
+    "source": "sign"
+  },
+  "boulangerie sweet berries": {
+    "x": -52,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Sweet Berries",
+    "source": "sign"
+  },
+  "boulangerie pumpkins": {
+    "x": -53,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Pumpkins",
+    "source": "sign"
+  },
+  "boulangerie cocoa beans": {
+    "x": -54,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Cocoa Beans",
+    "source": "sign"
+  },
+  "boulangerie eggs": {
+    "x": -55,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Eggs",
+    "source": "sign"
+  },
+  "boulangerie sugar": {
+    "x": -56,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Sugar",
+    "source": "sign"
+  },
+  "boulangerie wheat": {
+    "x": -57,
+    "y": 69,
+    "z": 81,
+    "desc": "sign: Boulangerie / Wheat",
+    "source": "sign"
+  },
+  "fish catch cod & salmon": {
+    "x": -66,
+    "y": 70,
+    "z": 78,
+    "desc": "sign: Fish Catch / cod & salmon",
+    "source": "sign"
+  },
+  "copper chest drop food here": {
+    "x": -54,
+    "y": 69,
+    "z": 85,
+    "desc": "sign: Copper Chest / drop food here / golems sort it",
+    "source": "sign"
+  },
+  "storehouse  la cuisine": {
+    "x": 24,
+    "y": 71,
+    "z": 45,
+    "desc": "sign: ← Storehouse / ← La Cuisine / ← Stadium / ← Aiden's House",
+    "source": "sign"
+  },
+  "seeds & bone meal": {
+    "x": -47,
+    "y": 70,
+    "z": 89,
+    "desc": "sign: Seeds & / Bone Meal",
+    "source": "sign"
+  },
+  "la cuisine  qwen's house": {
+    "x": -38,
+    "y": 71,
+    "z": 93,
+    "desc": "sign: ↓ La Cuisine / ↓ Qwen's House / ↓ Abe's House / ↓ Gemini's Home",
+    "source": "sign"
+  },
+  "raw food for the furnace": {
+    "x": -60,
+    "y": 71,
+    "z": 85,
+    "desc": "sign: Raw Food / for the furnace",
+    "source": "sign"
+  },
+  "smoker output cooked food": {
+    "x": -62,
+    "y": 69,
+    "z": 86,
+    "desc": "sign: Smoker Output / cooked food / golems sort it",
+    "source": "sign"
+  },
+  "fuel coal  charcoal": {
+    "x": -61,
+    "y": 70,
+    "z": 85,
+    "desc": "sign: Fuel / coal / charcoal",
+    "source": "sign"
+  },
+  "baked potato": {
+    "x": -55,
+    "y": 70,
+    "z": 89,
+    "desc": "sign: Baked Potato",
+    "source": "sign"
+  },
+  "raw food for the smoker": {
+    "x": -63,
+    "y": 71,
+    "z": 85,
+    "desc": "sign: Raw Food / for the smoker",
+    "source": "sign"
+  },
+  "milk buckets & empty buckets": {
+    "x": -53,
+    "y": 70,
+    "z": 91,
+    "desc": "sign: Milk Buckets / & empty buckets",
+    "source": "sign"
+  },
+  "brasserie beetroot": {
+    "x": -54,
+    "y": 75,
+    "z": 92,
+    "desc": "sign: Brasserie / Beetroot",
+    "source": "sign"
+  },
+  "brasserie carrots": {
+    "x": -56,
+    "y": 75,
+    "z": 92,
+    "desc": "sign: Brasserie / Carrots",
+    "source": "sign"
+  },
+  "brasserie potatoes": {
+    "x": -58,
+    "y": 75,
+    "z": 92,
+    "desc": "sign: Brasserie / Potatoes",
+    "source": "sign"
+  },
+  "brasserie mushrooms": {
+    "x": -60,
+    "y": 75,
+    "z": 92,
+    "desc": "sign: Brasserie / Mushrooms",
     "source": "sign"
   }
 }
