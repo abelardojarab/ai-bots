@@ -1,0 +1,20 @@
+{
+ "name": "desert_farm_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  5,
+  6,
+  7
+ ],
+ "blocks": 37,
+ "dropped": {
+  "water": 6,
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 71/71 spots reachable; floor 2 (y 1): 27/27 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.587Z"
+}

@@ -1,0 +1,22 @@
+{
+ "name": "savanna_animal_pen_1",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  9,
+  5,
+  9
+ ],
+ "blocks": 165,
+ "dropped": {
+  "water": 3,
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 84/85 spots reachable; floor 2 (y 1): 0/26 spots reachable. Ways up: none. Problems: floor 2 (feet y 1) cannot be walked to from the entrance.",
+ "problems": [
+  "floor 2 (feet y 1) cannot be walked to from the entrance"
+ ],
+ "at": "2026-09-27T23:54:14.914Z"
+}

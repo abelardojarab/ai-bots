@@ -1,0 +1,19 @@
+{
+ "name": "plains_butcher_shop_2",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  15,
+  12,
+  7
+ ],
+ "blocks": 379,
+ "dropped": {
+  "jigsaw": 6
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 139/139 spots reachable; floor 2 (y 1): 30/30 spots reachable; floor 3 (y 5): 6/31 spots reachable. Ways up: stairs floor y1->y5 from 4 2 2 to 6 4 2. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.742Z"
+}

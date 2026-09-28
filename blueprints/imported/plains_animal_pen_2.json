@@ -1,0 +1,19 @@
+{
+ "name": "plains_animal_pen_2",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  7,
+  7,
+  11
+ ],
+ "blocks": 123,
+ "dropped": {
+  "jigsaw": 4
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 91/91 spots reachable; floor 2 (y 1): 42/42 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.709Z"
+}

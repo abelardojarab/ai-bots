@@ -1,0 +1,19 @@
+{
+ "name": "taiga_animal_pen_1",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  13,
+  5,
+  8
+ ],
+ "blocks": 145,
+ "dropped": {
+  "jigsaw": 3
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 105/107 spots reachable; floor 2 (y 1): 33/61 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.172Z"
+}

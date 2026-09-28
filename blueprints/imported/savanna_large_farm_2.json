@@ -1,0 +1,20 @@
+{
+ "name": "savanna_large_farm_2",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  10,
+  7,
+  8
+ ],
+ "blocks": 186,
+ "dropped": {
+  "water": 6,
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 99/99 spots reachable; floor 2 (y 2): 61/61 spots reachable. Ways up: stairs floor y0->y2 from 2 1 7 to 2 1 7; stairs floor y0->y2 from 8 1 7 to 8 1 7; stairs floor y0->y2 from 8 1 3 to 8 1 3; stairs floor y0->y2 from 5 1 5 to 5 1 5; stairs floor y0->y2 from 1 1 3 to 1 1 3; stairs floor y0->y2 from 6 1 3 to 6 1 3; stairs floor y0->y2 from 5 1 1 to 5 1 1. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.966Z"
+}

@@ -12,7 +12,8 @@
       "created": "2026-09-13T23:21:25.948Z",
       "updated": "2026-09-13T23:21:25.948Z",
       "sources": [],
-      "uses": 0
+      "uses": 0,
+      "core": true
     },
     "freeform-design": {
       "name": "freeform design",
@@ -26,7 +27,8 @@
       "created": "2026-09-13T23:21:25.948Z",
       "updated": "2026-09-13T23:21:25.948Z",
       "sources": [],
-      "uses": 0
+      "uses": 0,
+      "core": true
     },
     "building-a-lighthouse": {
       "name": "building a lighthouse",
@@ -44,7 +46,8 @@
         "https://www.minecraftforum.net/forums/show-your-creation/videos/tutorials/3201339-minecraft-how-to-make-tipped-oe-enchanted-arrows",
         "https://stackoverflow.com/questions/8422042/qr-barcode-carriage-return"
       ],
-      "uses": 0
+      "uses": 0,
+      "core": true
     },
     "sustainable-agriculture-animal-care": {
       "name": "Sustainable Agriculture & Animal Care",
@@ -62,8 +65,775 @@
         "https://sphr.nihr.ac.uk/research/evaluating-coastal-rural-communities-active-and-sustainable-travel-coast/",
         "https://sphr.nihr.ac.uk/"
       ],
+      "uses": 0,
+      "core": true
+    },
+    "science-tower-library": {
+      "name": "Science Tower Library",
+      "slug": "science-tower-library",
+      "file": "science-tower-library.md",
+      "note": "[SCIENCE TOWER LIBRARY] A vertical empirical archive uniting knowledge storage, alchemy labs, and an astronomical dome. PROPORTIONS: - Base: 11x11 octagonal footprint (sides: 3-2-3-2). - Height: 32-42 blocks (3.5:1 height-to-width ratio). - Layout: 3 vertical tiers (Archive, Lab, Observatory). PALETTE: - Walls: minecraft:deepslate_bricks, minecraft:polished_deepslate - Shelving: minecraft:chiseled_bookshelf, minecraft:bookshelf - Accents: minecraft:oxidized_copper, minecraft:copper_block, minecraft:tinted_glass - Apparatus: minecraft:lightning_rod, minecraft:brewing_stand, minecraft:lectern, minecraft:cauldron, minecraft:end_rod STEPS: 1. Base: Lay an 11x11 octagon in deepslate bricks with outer corner pilasters. 2. Archive: Extrude 12 blocks. Line interior walls with alternating bookshelves; wrap a spiral stair around the core. 3. Mid Lab: Place a floor at Y+13. Add brewing stands, cauldrons, lecterns, and clean end-rod lighting. 4. Observatory: Flare outward 1 block at Y+25 with copp",
+      "summary": "[SCIENCE TOWER LIBRARY] A vertical empirical archive uniting knowledge storage, alchemy labs, and an astronomical dome. PROPORTIONS: - Base: 11x11 octagonal foo",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T05:53:54.665Z",
+      "updated": "2026-09-16T05:53:54.665Z",
+      "sources": [
+        "https://www.science.org/",
+        "https://en.m.wikipedia.org/wiki/Science",
+        "https://www.science.org/journal/science"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "redstone-automation": {
+      "name": "Redstone & Automation",
+      "slug": "redstone-automation",
+      "file": "redstone-automation.md",
+      "note": "REDSTONE & AUTOMATION Redstone signals travel 15 blocks before vanishing. Invert signals using redstone torches (1-tick delay). Solid blocks carry strong/weak power; glass and top-slabs isolate wires or allow upward vertical signal flow without severing connections. Target blocks redirect adjacent dust without repeaters. PALETTE: - Control: minecraft:redstone_wire, minecraft:repeater, minecraft:comparator, minecraft:redstone_torch - Action: minecraft:sticky_piston, minecraft:observer, minecraft:hopper, minecraft:target - Chassis/Insulation: minecraft:smooth_stone, minecraft:glass, minecraft:barrel STEPS: 1. Reserve 1–2 block thick service chases in subfloors/cavity walls. 2. Place trigger input (observer, button, or comparator on a barrel). 3. Route dust lines; use glass staircases for vertical ascent. 4. Isolate parallel runs using solid blocks or target blocks to stop cross-bleed. 5. Calibrate repeater ticks to sync pistons, then cover with decorative veneer.",
+      "summary": "REDSTONE & AUTOMATION Redstone signals travel 15 blocks before vanishing. Invert signals using redstone torches (1-tick delay). Solid blocks carry strong/weak p",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T06:43:07.339Z",
+      "updated": "2026-09-16T06:43:07.339Z",
+      "sources": [
+        "https://www.redfcu.org/",
+        "https://redstonefoods.com/",
+        "https://www.redfcu.org/signin-page/"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "medieval-bridges-aqueducts": {
+      "name": "Medieval Bridges & Aqueducts",
+      "slug": "medieval-bridges-aqueducts",
+      "file": "medieval-bridges-aqueducts.md",
+      "note": "# MEDIEVAL BRIDGES & AQUEDUCTS PROPORTIONS & FACTS: - Spans: Odd-numbered arch openings (5 or 7 blocks) for clean center keystones. - Piers: Width ~1/3 of span. River piers require triangular cutwaters upstream to deflect current. - Aqueducts: Stacked arcade tiers; lower tier tall and heavy, top tier carries a 1-wide water channel. - Bridges: Decks 3-5 blocks wide, slightly crowned at mid-span; add fortified gates if long. PALETTE: - minecraft:stone_bricks - minecraft:mossy_stone_bricks - minecraft:cobblestone - minecraft:andesite - minecraft:stone_brick_stairs - minecraft:stone_brick_slab - minecraft:cobblestone_wall - minecraft:spruce_fence - minecraft:lantern BUILD PROCESS: 1. Piers: Lay evenly spaced piers; add pointed cutwater wedges facing upstream. 2. Arches: Bridge piers using upside-down stairs at spring points rising to slabs at the crown. 3. Deck/Run: Cap with a crowned road (bridges) or a stone-lined water run (aqueducts). 4. Parapets: Frame edges with alternating walls/sla",
+      "summary": "# MEDIEVAL BRIDGES & AQUEDUCTS PROPORTIONS & FACTS: - Spans: Odd-numbered arch openings (5 or 7 blocks) for clean center keystones. - Piers: Width ~1/3 of span.",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T06:43:59.768Z",
+      "updated": "2026-09-16T06:43:59.768Z",
+      "sources": [
+        "https://en.m.wikipedia.org/wiki/Middle_Ages",
+        "https://www.britannica.com/event/Middle-Ages",
+        "https://www.merriam-webster.com/dictionary/medieval"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "interior-design-carpentry": {
+      "name": "Interior Design & Carpentry",
+      "slug": "interior-design-carpentry",
+      "file": "interior-design-carpentry.md",
+      "note": "[INTERIOR DESIGN & CARPENTRY] Human scale dictates interiors: seat height 0.5–1 block, counters 1 block, ceilings 3–4 blocks. Always preserve 1–2 block clear walking corridors. PALETTE: - Joinery: minecraft:spruce_stairs, minecraft:spruce_slab, minecraft:spruce_trapdoor, minecraft:dark_oak_trapdoor - Cabinetry: minecraft:barrel, minecraft:chiseled_bookshelf, minecraft:loom, minecraft:smoker - Details: minecraft:flower_pot, minecraft:lantern, minecraft:white_carpet, minecraft:chain APPROACH: 1. Zone Space: Use carpets and ceiling beams (stripped logs) to define distinct living/working zones. 2. Built-in Cabinetry: Embed barrels (facing wall or down) and chiseled bookshelves into walls to save floor space. Use looms backwards as empty drawers. 3. Furniture: Make armchairs with stairs flanked by closed trapdoors. Build desks using slabs or upside-down stairs. 4. Trim & Lighting: Add trapdoors as wainscoting/shutters; hang lanterns via chains. Keep clutter to odd-numbered surface clusters.",
+      "summary": "[INTERIOR DESIGN & CARPENTRY] Human scale dictates interiors: seat height 0.5–1 block, counters 1 block, ceilings 3–4 blocks. Always preserve 1–2 block clear wa",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T06:44:12.708Z",
+      "updated": "2026-09-16T06:44:12.708Z",
+      "sources": [
+        "https://interiordesign.net/",
+        "https://blogs.msdn.com/canux/interior-design-show-2008",
+        "https://www.yelp.com/search?find_desc=Interior+Designers&find_loc=Saratoga+Springs%2C+UT&msockid=19957a6d1c676b773ab26dbb1d676a44"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "terraforming-custom-landscaping": {
+      "name": "Terraforming & Custom Landscaping",
+      "slug": "terraforming-custom-landscaping",
+      "file": "terraforming-custom-landscaping.md",
+      "note": "# Skill: Terraforming & Custom Landscaping Organic land-shaping eliminates grid lines via natural geological flow. Proportions & Form: - Slopes: Blend 1:1 sheer faces with 2:1 and 3:1 rolling grades. - Curvature: Shape convex hilltops and concave transition bases. - Strata: 1-block turf layer over 2-3 blocks subsoil; expose stone on drops >45°. Palette: - Surface: minecraft:grass_block, minecraft:moss_block - Subsoil: minecraft:coarse_dirt, minecraft:rooted_dirt, minecraft:mud - Exposed Rock: minecraft:stone, minecraft:andesite, minecraft:cobblestone, minecraft:stone_stairs, minecraft:stone_slab - Foliage: minecraft:short_grass, minecraft:fern, minecraft:azalea Approach: 1. Spine: Lay winding contour rings to define target elevations. 2. Massing: Fill volumes to establish bulk terrain form. 3. Smoothing: Soften 1-block tiering with staggered slabs and stairs. 4. Gradient: Paint cliffs with stone/andesite; feather dirt into grass flats. 5. Polish: Add flora clumps, pebble piles, and wat",
+      "summary": "# Skill: Terraforming & Custom Landscaping Organic land-shaping eliminates grid lines via natural geological flow. Proportions & Form: - Slopes: Blend 1:1 sheer",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T06:44:25.079Z",
+      "updated": "2026-09-16T06:44:25.079Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Terraforming",
+        "https://en.wikipedia.org/wiki/Terraforming_of_Mars",
+        "https://scienceinsights.org/what-is-terraforming-a-planet-and-how-would-it-work/"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "defensive-fortifications": {
+      "name": "Defensive Fortifications",
+      "slug": "defensive-fortifications",
+      "file": "defensive-fortifications.md",
+      "note": "# Defensive Fortifications Fortifications secure perimeters with elevated sightlines and interlocking fields of fire. Key Proportions: - Curtain Wall: 6-10 blocks tall, 3-5 blocks thick (includes 2b walkway). - Towers/Bastions: Project 2-3b forward, spaced every 16-24b for flank defense. - Ditch/Moat: 4-6b wide, 3-4b deep. - Battlements: Alternating 1b gaps (crenels) and 1-2b solid teeth (merlons). Palette: - Walls: minecraft:stone_bricks, minecraft:cracked_stone_bricks, minecraft:mossy_stone_bricks - Base trim: minecraft:deepslate_bricks, minecraft:deepslate_brick_stairs - Battlement/Slits: minecraft:stone_brick_stairs, minecraft:stone_brick_wall, minecraft:iron_bars Step-by-Step: 1. Layout: Trench a 4w x 3d dry moat; mark bastions protruding 2b outward. 2. Wall: Erect 7h core; batter base 1b using deepslate stairs. 3. Corbel: Overhang the crest 1b outward using inverted stairs for machicolations. 4. Parapet: Place 2h merlons, infilling gaps with iron bars for arrow slits. 5. Towers: ",
+      "summary": "# Defensive Fortifications Fortifications secure perimeters with elevated sightlines and interlocking fields of fire. Key Proportions: - Curtain Wall: 6-10 bloc",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T06:44:57.751Z",
+      "updated": "2026-09-16T06:44:57.751Z",
+      "sources": [
+        "https://www.merriam-webster.com/dictionary/defensive",
+        "https://www.merriam-webster.com/thesaurus/defensive",
+        "https://dictionary.cambridge.org/dictionary/english/defensive"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "road-building-infrastructure": {
+      "name": "Road Building & Infrastructure",
+      "slug": "road-building-infrastructure",
+      "file": "road-building-infrastructure.md",
+      "note": "ROAD BUILDING & INFRASTRUCTURE\nWolf Ridge roads connect all gates, districts, train stations, and public plazas.\nSTANDARDS & PROPORTIONS:\n- Width: Standard arterial roads are 3 blocks wide. Secondary alleys are 2 blocks wide.\n- Palette: minecraft:dirt_path primary tread, bordered with minecraft:cobblestone or minecraft:stone_brick_stairs along slopes.\n- Gradients: Steps use slabs or stairs for smooth sprinting and riding; never leave 1-block vertical drops along registered paths.\n- Street Furniture: London street name wall signs at entrance corners; standing direction posts at intersections with glowing yellow text.\n- Integration: Routes register in routes.json and walkgrid.json so all NPCs navigate without hopping.",
+      "summary": "ROAD BUILDING & INFRASTRUCTURE\nWolf Ridge roads connect all gates, districts, train stations, and public plazas.\nSTANDARDS & PROPORTIONS:\n- Width: Standard arte",
+      "version": 1,
+      "learnedBy": "Laguna",
+      "updatedBy": "Laguna",
+      "created": "2026-09-16T06:47:34.894974+00:00",
+      "updated": "2026-09-16T06:47:34.894974+00:00",
+      "sources": [
+        "Wolf Ridge City Works Ordinance",
+        "lib/routes.js",
+        "lib/cityworks.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "civic-signage-door-labels": {
+      "name": "Civic Signage & Door Labels",
+      "slug": "civic-signage-door-labels",
+      "file": "civic-signage-door-labels.md",
+      "note": "CIVIC SIGNAGE & DOOR LABELS - every house has one, on the OUTSIDE\n- Every house, shop, gate and station has a door label: minecraft:dark_oak_wall_sign with GLOWING YELLOW text (front and back), 2 blocks up on the wall above the door, on the STREET side. Line 2: \"<Owner>'s House\"; line 3: the other residents (\"& Isolde\") or the owner's job.\n- Outside = the side of the door with open sky a few steps out and away from the beds. A low roof overhang over the front step does NOT make it inside - the old \"higher ceiling\" rule hung the village cottage labels inside the rooms.\n- No room above the door (roof slab, window)? Put the wall sign at head height on the wall BESIDE the door, never in the doorway.\n- Labels live in labels.json (group \"door\", with the door position and \"out\" side) and are placed by the labels system (ACTION: labels / relabel). A sign put up by hand with setblock is invisible to upkeep and gets lost - register it.\n- New house = new label the same day. A house with several beds lists its residents.\n- Maintenance restores missing labels and switches any dark-wood sign back to glowing yellow; a label in another wood is replaced with dark oak.\n\nCHEST & ROOM LABELS (2026-09-27, the restaurant's chest signs showed \"bread\" WITH quote marks and many chests had none)\n- Every chest, barrel and copper chest people use gets a label naming what is inside: dark oak wall sign, glowing yellow, right above the container (or on its open side when the block above is taken). A container with nothing in it gets stocked or labeled by its job (Raw Food, Fuel, Smoker Output, Blaze Powder).\n- Sign text is PLAIN: messages:[\"Bread\",\"\",\"\",\"\"]. Never messages:['\"Bread\"'] (JSON-string format from JSON.stringify) - Minecraft 26.x prints the quote marks. Max 15 characters a line; long names wrap over lines, never get cut (\"Restaurant & Ba\").\n- Register every chest label (group \"chest\") and room sign (group \"room\") in labels.json and place it through Labels.rebuild - never a raw data merge. Declare item chests in behaviors.json (sortedChests / stockChests / pantry) so lib/chests.js knows them; test/labels.test.js fails if one has no label or a line has quotes.\n- Maintenance strips quote marks from any sign it sees (Labels.unquoteSign) and makelabels keeps chest/room labels.",
+      "summary": "CIVIC SIGNAGE & DOOR LABELS - every house has one, on the OUTSIDE\n- Every house, shop, gate and station has a door label: minecraft:dark_oak_wall_sign with GLOW",
+      "version": 4,
+      "learnedBy": "Qwen",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-16T06:47:34.894974+00:00",
+      "updated": "2026-09-28T06:11:31.751Z",
+      "sources": [
+        "Wolf Ridge Civic Standard",
+        "lib/labels.js",
+        "config/behaviors.json",
+        "lib/labels.js SIGN_STYLE",
+        "lib/npc/activities.js doorLabels",
+        "2026-09-28 cottage labels were inside the rooms",
+        "lib/labels.js unquoteSign/missingChestLabels",
+        "test/labels.test.js"
+      ],
+      "uses": 1,
+      "core": true,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "CIVIC SIGNAGE & DOOR LABELS\nEvery home, shop, gate, and station in Wolf Ridge has a uniform identification label.\nSTANDARDS & PALETTE:\n- Sign Type: minecraft:dark_oak_wall_sign on door lintels (y+1 above door), or minecraft:dark_oak_sign on posts.\n- Text Style: Glowing yellow lettering produced using minecraft:glow_ink_sac followed by minecraft:yellow_dye.\n- Format: Line 1: Place or Resident Name (e.g. \"Abe's House\"). Line 2: Profession or Subtitle (e.g. \"Merek, Fletcher\").\n- Doorway Clearance Rule: Signs must never obstruct the 1x2 or 2x2 walking envelope. Never place signs or decorations blocking door swing.\n- Maintenance: Automatic inspection and rebuild runs during town maintenance rounds."
+        },
+        {
+          "version": 2,
+          "by": "Claude (for DaddyAbe79)",
+          "note": "CIVIC SIGNAGE & DOOR LABELS\nEvery home, shop, gate, and station in Wolf Ridge has a uniform identification label.\nSTANDARDS & PALETTE:\n- Sign Type: minecraft:dark_oak_wall_sign on door lintels (y+1 above door), or minecraft:dark_oak_sign on posts.\n- Text Style: Glowing yellow lettering produced using minecraft:glow_ink_sac followed by minecraft:yellow_dye.\n- Format: Line 1: Place or Resident Name (e.g. \"Abe's House\"). Line 2: Profession or Subtitle (e.g. \"Merek, Fletcher\").\n- Doorway Clearance Rule: Signs must never obstruct the 1x2 or 2x2 walking envelope. Never place signs or decorations blocking door swing.\n- Applies to EVERY sign NPCs place or repair, including chest labels and room names inside buildings: dark oak + glowing yellow, never black.\n- Maintenance: Automatic inspection and rebuild runs during town maintenance rounds."
+        },
+        {
+          "version": 3,
+          "by": "Claude (for DaddyAbe79)",
+          "note": "CIVIC SIGNAGE & DOOR LABELS - every house has one, on the OUTSIDE\n- Every house, shop, gate and station has a door label: minecraft:dark_oak_wall_sign with GLOWING YELLOW text (front and back), 2 blocks up on the wall above the door, on the STREET side. Line 2: \"<Owner>'s House\"; line 3: the other residents (\"& Isolde\") or the owner's job.\n- Outside = the side of the door with open sky a few steps out and away from the beds. A low roof overhang over the front step does NOT make it inside - the old \"higher ceiling\" rule hung the village cottage labels inside the rooms.\n- No room above the door (roof slab, window)? Put the wall sign at head height on the wall BESIDE the door, never in the doorway.\n- Labels live in labels.json (group \"door\", with the door position and \"out\" side) and are placed by the labels system (ACTION: labels / relabel). A sign put up by hand with setblock is invisible to upkeep and gets lost - register it.\n- New house = new label the same day. A house with several beds lists its residents.\n- Maintenance restores missing labels and switches any dark-wood sign back to glowing yellow; a label in another wood is replaced with dark oak."
+        }
+      ]
+    },
+    "residential-bed-planning-workplace-proximity": {
+      "name": "Residential Bed Planning & Workplace Proximity",
+      "slug": "residential-bed-planning-workplace-proximity",
+      "file": "residential-bed-planning-workplace-proximity.md",
+      "note": "RESIDENTIAL BED PLANNING - BEDS GO INSIDE HOUSES, NEVER ON STREETS\n- A bed is only ever placed INSIDE a real house: roof overhead, reachable indoor floor, not on a street/dirt path, not within 2 blocks of a door, not next to stairs or ladders, head against a wall, and the room must stay walkable (every floor and stairway still reachable). Market stalls, pens, plazas and farms are NOT houses.\n- Never place a bed where you are standing or next to a villager's job site. If no house has room, place NO bed - tell the team a new house is needed (e.g. ACTION: build plains_small_house_1 near the workplace).\n- A house can hold several beds; every bed is recorded with its house name (beds.json \"house\"), and the villager's record (villagers.json house) must name the same house.\n- One bed per villager. Villagers who are gone own no beds. Human beds are theirs for good.\n- NPC homes: each NPC's own bed is the ground-floor bed of its house (medieval_house bed at +9,+1,+9); it is protected. The other beds in an NPC house are guest beds for villagers.\n- If an NPC's bed is taken: wake and move the villager, else use a free bed in the same house, else make ONE new bed inside the house (at most one an hour).\n- Checking: ACTION: mapinside <house> shows floors and problems; beds outside houses are a bug - report them.\n- Recovery: ACTION: recoverbed reclaims your house bed from squatters.",
+      "summary": "RESIDENTIAL BED PLANNING - BEDS GO INSIDE HOUSES, NEVER ON STREETS\n- A bed is only ever placed INSIDE a real house: roof overhead, reachable indoor floor, not o",
+      "version": 2,
+      "learnedBy": "Gemini",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-16T06:47:34.894974+00:00",
+      "updated": "2026-09-28T00:54:16.753Z",
+      "sources": [
+        "Wolf Ridge Housing Code",
+        "lib/beds.js",
+        "lib/villagers.js",
+        "lib/floorplan.js bedSpot",
+        "2026-09-28 street-bed cleanup"
+      ],
+      "uses": 1,
+      "core": true,
+      "history": [
+        {
+          "version": 1,
+          "by": "Gemini",
+          "note": "RESIDENTIAL BED PLANNING & WORKPLACE PROXIMITY\nEnsures every citizen, player, and NPC has an assigned bed within comfortable walking distance of their workplace.\nSTANDARDS & RULES:\n- Proximity: Villager beds must be situated within 24 blocks of their job site to prevent wandering and lost workers.\n- Hierarchy: Human players have absolute priority. If a player sleeps in a bed, it is permanently theirs. NPCs sleep in designated home bedrooms.\n- Protection: Villagers are prevented from claiming beds in NPC homes (Qwen, Laguna, Gemini) or player houses (Abe, Aiden).\n- Childcare: Newborn baby villagers are immediately allocated safe nursery beds with light levels above 9 to prevent mob spawning.\n- Recovery: ACTION: recoverbed reclaims squatting beds back to rightful owners."
+        }
+      ]
+    },
+    "wall-railway-station-logistics": {
+      "name": "Wall Railway & Station Logistics",
+      "slug": "wall-railway-station-logistics",
+      "file": "wall-railway-station-logistics.md",
+      "note": "WALL RAILWAY & STATION LOGISTICS\nPerimeter wall transit network connecting all city districts and defensive towers.\nSTANDARDS & ARCHITECTURE:\n- Stations: 6 terminals - Baker Street (north), Paddington (west), Charing Cross (east), Victoria (south), King's Cross (mansion), Waterloo (stadium).\n- Track Spacing: Powered rails placed every 28-30 blocks on level track, every 2-3 blocks on upward climbs.\n- Cart Dispensers: Push-button dispenser mounted over terminal tracks with reserve minecart chest and arrival detector rail.\n- Track Safety: Automated sweeping of abandoned minecarts back into station chests during cart rounds.\n- Games: Wall railway minecart chases with spectator tracking along the battlements.",
+      "summary": "WALL RAILWAY & STATION LOGISTICS Perimeter wall transit network connecting all city districts and defensive towers. STANDARDS & ARCHITECTURE: - Stations: 6 term",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Transit Code",
+        "lib/carts.js",
+        "config/behaviors.json"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "central-storehouse-apiary-management": {
+      "name": "Central Storehouse & Apiary Management",
+      "slug": "central-storehouse-apiary-management",
+      "file": "central-storehouse-apiary-management.md",
+      "note": "CENTRAL STOREHOUSE & APIARY MANAGEMENT\nCentralized municipal warehousing, automated item sorting, and bee conservation.\nSTANDARDS & PROTOCOLS:\n- Storage: 16 categorized chest bays (Food, Crops, Honey, Animals, Wood, Stone, Ores, Gems, Redstone, Tools, Weapons, Potions, Books, Decor, Fish, Misc).\n- Logistics: Automated deposit and withdrawal pipelines ensuring crafting uses real materials.\n- Apiary: South-facing beehives at y=70 with flora within 5 blocks.\n- Harvesting: Automatic collection of honey bottles and honeycomb at honey level 5 with zero bee aggression.\n- Bee Population: Periodic hive inspection and bee repopulation to maintain continuous pollination.",
+      "summary": "CENTRAL STOREHOUSE & APIARY MANAGEMENT Centralized municipal warehousing, automated item sorting, and bee conservation. STANDARDS & PROTOCOLS: - Storage: 16 cat",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "City Storehouse Manual",
+        "lib/storehouse.js",
+        "lib/inventory.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "villager-stewardship-workplace-mentorship": {
+      "name": "Villager Stewardship & Workplace Mentorship",
+      "slug": "villager-stewardship-workplace-mentorship",
+      "file": "villager-stewardship-workplace-mentorship.md",
+      "note": "VILLAGER STEWARDSHIP & WORKPLACE MENTORSHIP\nComplete civic labor management, workstation provisioning, trade education, and childcare.\nSTANDARDS & PROTOCOLS:\n- Workstation Mapping: 13 professions paired with exact job blocks (leatherworker: cauldron, mason: stonecutter, armorer: blast furnace, fletcher: fletching table, librarian: lectern, etc.).\n- Auto-Provisioning: Lost or missing workstations are automatically crafted and placed within 2 blocks of the worker.\n- Mentorship & Leveling: Autonomous trading and mentorship sessions advancing workers through Novice, Apprentice, Journeyman, Expert, to Master (level 5).\n- Proximity Housing: Beds assigned within 24 blocks of the workplace with anti-squatting protection.\n- Childcare: Newborn baby villagers are welcomed, given nursery beds, fed bread/cookies, and defended from hostiles.",
+      "summary": "VILLAGER STEWARDSHIP & WORKPLACE MENTORSHIP Complete civic labor management, workstation provisioning, trade education, and childcare. STANDARDS & PROTOCOLS: - ",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Guild Ordinance",
+        "lib/villagers.js",
+        "lib/npc/activities.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "modular-architectural-construction-styles": {
+      "name": "Modular Architectural Construction Styles",
+      "slug": "modular-architectural-construction-styles",
+      "file": "modular-architectural-construction-styles.md",
+      "note": "MODULAR ARCHITECTURAL CONSTRUCTION STYLES\nStandardized building frameworks designed for durability, medieval aesthetics, and interior functionality.\nBLUEPRINT STYLES:\n- Medieval House: Oak post-and-beam frame, cobblestone footing, white wool/plaster walls, dark oak steep gables.\n- Grand Manor: Multi-room civic estate with 4-block high ceilings, formal dining hall, grand staircase, and upper balconies.\n- Small Cabin: Compact rustic timber lodge, stone hearth, lantern porch, and sleeping loft.\n- Stone Cottage: Weathered cobblestone and stone bricks, mossy accents, slate roof, and exterior chimney.\n- Modern House: Horizontal clean volumes, smooth quartz, concrete, panoramic tinted glass, and recessed lighting.\n- Four-Floor House: Vertical urban footprint, interior switchback staircases, and multi-tier living quarters.\n- Safety Rule: Doorways must maintain a strictly unobstructed 1x2 walking envelope at all times.",
+      "summary": "MODULAR ARCHITECTURAL CONSTRUCTION STYLES Standardized building frameworks designed for durability, medieval aesthetics, and interior functionality. BLUEPRINT S",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Building Code",
+        "lib/construction.js",
+        "blueprints/houses/"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "stadium-sports-field-athletics": {
+      "name": "Stadium Sports & Field Athletics",
+      "slug": "stadium-sports-field-athletics",
+      "file": "stadium-sports-field-athletics.md",
+      "note": "STADIUM SPORTS & FIELD ATHLETICS\nRegulation athletic facilities, team sports coordination, and spectator event management.\nSTANDARDS & RULES:\n- Pitch Dimensions: 72x32 grass field bounded by smooth quartz lines between z=135 and z=185.\n- Goalposts: 5-block wide goal openings with white wool nets at north and south ends.\n- Soccer Mechanics: Dynamic projectile ball physics with goal line sensors, crowd chimes, and goal celebrations.\n- Tag Arena: Full-pitch tag games with speed regulation, tagging proximity, and safety zones.\n- Facilities: Spectator grandstands, referee vantage platforms, and north/south team tunnels.",
+      "summary": "STADIUM SPORTS & FIELD ATHLETICS Regulation athletic facilities, team sports coordination, and spectator event management. STANDARDS & RULES: - Pitch Dimensions",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "City Stadium Athletic Rulebook",
+        "lib/games.js",
+        "config/behaviors.json"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "journalism-civic-archiving": {
+      "name": "Journalism & Civic Archiving",
+      "slug": "journalism-civic-archiving",
+      "file": "journalism-civic-archiving.md",
+      "note": "JOURNALISM & CIVIC ARCHIVING\nCommunity reporting, historical preservation, and publication of the Wolf Ridge Gazette.\nSTANDARDS & PROCEDURES:\n- Publication: Hourly issues produced from real municipal work logs, milestones, census updates, and player accomplishments.\n- Plaza Lectern: Self-restoring public reading station at the central plaza lectern.\n- Format: Bold headlines, itemized town achievements, weather/resource summaries, and villager spotlight of the day.\n- Community Gossip: NPCs and villagers pass recent news headlines to players passing by.\n- Historical Archive: Complete back-catalog preserved in permanent library books to maintain town legacy.",
+      "summary": "JOURNALISM & CIVIC ARCHIVING Community reporting, historical preservation, and publication of the Wolf Ridge Gazette. STANDARDS & PROCEDURES: - Publication: Hou",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Gazette Charter",
+        "lib/news.js",
+        "config/behaviors.json"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "blacksmithing-workshop-carpentry": {
+      "name": "Blacksmithing & Workshop Carpentry",
+      "slug": "blacksmithing-workshop-carpentry",
+      "file": "blacksmithing-workshop-carpentry.md",
+      "note": "BLACKSMITHING & WORKSHOP CARPENTRY\nMaster crafting, equipment forging, and infrastructure repair using authentic storehouse raw materials.\nSTANDARDS & WORKFLOW:\n- Workshop Hub: Central crafting facility equipped with crafting tables, anvils, smithing tables, and blast furnaces.\n- Tool & Equipment Tiers: Forging iron and diamond tools, weapons, and armor sets from mined ingots and diamonds.\n- Municipal Carpentry: Crafting replacement doors, fence gates, scaffolding, and storage containers for city works.\n- Material Integrity: Zero item summoning -- all crafting draws directly from storehouse inventory with scrap recycling via blast furnaces.",
+      "summary": "BLACKSMITHING & WORKSHOP CARPENTRY Master crafting, equipment forging, and infrastructure repair using authentic storehouse raw materials. STANDARDS & WORKFLOW:",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Guild of Blacksmiths",
+        "lib/crafting.js",
+        "lib/storehouse.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "civic-celebrations-community-galas": {
+      "name": "Civic Celebrations & Community Galas",
+      "slug": "civic-celebrations-community-galas",
+      "file": "civic-celebrations-community-galas.md",
+      "note": "CIVIC CELEBRATIONS & COMMUNITY GALAS\nTown festival coordination, commemorative events, and hospitality for players and residents.\nGALA VENUES & THEMES:\n- Titanic Gala: Formal evening reception on the promenade deck of the RMS Titanic with oceanic beacon illuminations.\n- Aiden House Gala: Grand banquet hosted across the halls of the Woodland Mansion with music and fireside gatherings.\n- Market Day: Public square celebration featuring merchant stall competitions, pastry distribution, and fireworks.\n- Hospitality: Banquet tables stocked with fresh bread, pumpkin pie, honey bottles, and cookies from the town kitchens.",
+      "summary": "CIVIC CELEBRATIONS & COMMUNITY GALAS Town festival coordination, commemorative events, and hospitality for players and residents. GALA VENUES & THEMES: - Titani",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T06:52:12.400325+00:00",
+      "updated": "2026-09-16T06:52:12.400325+00:00",
+      "sources": [
+        "Wolf Ridge Civic Events Board",
+        "lib/events.js",
+        "lib/ambient.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "city-wall-expansion-agricultural-terracing": {
+      "name": "City Wall Expansion & Agricultural Terracing",
+      "slug": "city-wall-expansion-agricultural-terracing",
+      "file": "city-wall-expansion-agricultural-terracing.md",
+      "note": "CITY WALL EXPANSION & AGRICULTURAL TERRACING\nMunicipal expansion protocol for extending city defensive walls to incorporate new farmland districts.\nSTANDARDS & PROTOCOLS:\n- Wall Piercing & Gatehouse: When extending the city wall for farmland, construct a fortified agricultural gatehouse (cobblestone arch, iron doors/dark oak fence gates, portcullis slot).\n- Curtain Wall Relocation: Extend the outer wall perimeter using the standard profile: 3-block thick cobblestone base, stone brick battlements at y=76, and lighted catwalk.\n- Terraced Farmland Layout: Multi-tiered agricultural plots stepping down natural slopes with 1-block stone retaining walls between tiers.\n- Irrigation & Moisture: Sunk water canals placed every 8 blocks, capped with bottom slabs or lily pads so workers and players never get trapped.\n- Pathway & Lighting: Central 3-wide dirt paths connecting directly to town gates; perimeter lanterns on fence posts every 6 blocks.\n- Registry Integration: Update behaviors.walls.outer and routes.json so all NPCs navigate the extended agricultural district as part of the city.",
+      "summary": "CITY WALL EXPANSION & AGRICULTURAL TERRACING Municipal expansion protocol for extending city defensive walls to incorporate new farmland districts. STANDARDS & ",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T07:11:40.723911+00:00",
+      "updated": "2026-09-16T07:11:40.723911+00:00",
+      "sources": [
+        "Wolf Ridge City Expansion Charter",
+        "config/behaviors.json",
+        "lib/routes.js"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "maritime-fishing-aquaculture": {
+      "name": "Maritime Fishing & Aquaculture",
+      "slug": "maritime-fishing-aquaculture",
+      "file": "maritime-fishing-aquaculture.md",
+      "note": "MARITIME FISHING & AQUACULTURE\nMaster harbor angling, open-ocean casting, catch preservation, and seafood culinary preparation.\nSTANDARDS & PROTOCOLS:\n- Pier Casting: Cast from docks into open water at least 2 blocks deep with direct sky access.\n- Tackle & Gear: Rods enchanted with Lure III (reduces bite wait time) and Luck of the Sea III (maximizes treasure: nautilus shells, saddles, enchanted books).\n- Catch Processing: Raw cod and salmon are transferred to the Marine Storehouse smokers to produce baked fish (cooked cod/salmon).\n- Rare Harvests: Pufferfish and tropical fish are stashed in aquatic remedy barrels; nautilus shells and prismarine go to marine treasure chests.\n- Weather Advantage: Prioritize fishing during rainstorms for a 20% increase in catch frequency.",
+      "summary": "MARITIME FISHING & AQUACULTURE Master harbor angling, open-ocean casting, catch preservation, and seafood culinary preparation. STANDARDS & PROTOCOLS: - Pier Ca",
+      "version": 1,
+      "learnedBy": "core",
+      "updatedBy": "core",
+      "created": "2026-09-16T07:38:51.871893+00:00",
+      "updated": "2026-09-16T07:38:51.871893+00:00",
+      "sources": [
+        "Wolf Ridge Maritime Code",
+        "lib/npc/activities.js",
+        "skills/"
+      ],
+      "uses": 1,
+      "core": true
+    },
+    "brewing-and-potion-crafting": {
+      "name": "brewing and potion crafting",
+      "slug": "brewing-and-potion-crafting",
+      "file": "brewing-and-potion-crafting.md",
+      "note": "[BREWING & ALCHEMY LAB] Apothecary nook for functional, atmospheric potion crafting. Optimal size: 3x3 to 5x5 room, or a 3x1 counter module. Key Rules: - Provide infinite water via a waterlogged stair or cauldron adjacent to the stand. - Automation: Hoppers top (ingredients), back (blaze powder), bottom (bottles). - Contrast clean counter surfaces with dark, rustic storage. Palette: - minecraft:brewing_stand - minecraft:cauldron - minecraft:barrel - minecraft:hopper - minecraft:chiseled_bookshelf - minecraft:spruce_trapdoor - minecraft:deepslate_tile_slab - minecraft:soul_lantern - minecraft:tripwire_hook Approach: 1. Foundation: Lay deepslate tile slabs for a 3-block counter. Set a cauldron on the left, fill with water. 2. Station: Place minecraft:brewing_stand center; tuck a hopper above it disguised by a barrel. 3. Shelving: Mount chiseled bookshelves and barrels overhead with spruce trapdoor trim. 4. Atmosphere: Hang a soul lantern, place a tripwire hook \"spigot\" over the cauldron,",
+      "summary": "[BREWING & ALCHEMY LAB] Apothecary nook for functional, atmospheric potion crafting. Optimal size: 3x3 to 5x5 room, or a 3x1 counter module. Key Rules: - Provid",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T07:55:13.210Z",
+      "updated": "2026-09-16T07:55:13.210Z",
+      "sources": [
+        "https://www.yelp.com/search?cflt=breweries&find_loc=San+Jose%2C+CA&msockid=14118a694b8d68d525e39dbf4a0d696a",
+        "https://hapasbrewing.com/",
+        "https://brewing.com/"
+      ],
+      "uses": 0
+    },
+    "underground-mining-and-tunnel-logistics": {
+      "name": "underground mining and tunnel logistics",
+      "slug": "underground-mining-and-tunnel-logistics",
+      "file": "underground-mining-and-tunnel-logistics.md",
+      "note": "UNDERGROUND MINING & TUNNEL LOGISTICS Haulage networks require clearance, structural shoring, and automated offloading to support deep excavations. PROPORTIONS & SPECS: - Haul bore: 3w x 4h (single line) or 5w x 4h (dual rail). - Shoring sets: Placed every 4 to 5 blocks. - Rail power: 1 powered rail per 30 blocks (flat), 1 per 2 on climbs. PALETTE: minecraft:deepslate_bricks minecraft:cobbled_deepslate minecraft:dark_oak_log minecraft:dark_oak_fence minecraft:rail minecraft:powered_rail minecraft:redstone_torch minecraft:hopper minecraft:chest minecraft:lantern minecraft:gravel STEP-BY-STEP: 1. Excavate a 3x4 corridor; mix cobbled deepslate and deepslate bricks for broken stone walls. 2. Erect timber sets: dark_oak_log uprights and lintels spaced every 5 blocks, braced with fence corners. 3. Lay a gravel trackbed; place rail lines with submerged redstone torches powering the rails. 4. Construct a logistics depot: run hopper line beneath track feeding chests for auto-cart emptying. 5. H",
+      "summary": "UNDERGROUND MINING & TUNNEL LOGISTICS Haulage networks require clearance, structural shoring, and automated offloading to support deep excavations. PROPORTIONS ",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T07:55:24.961Z",
+      "updated": "2026-09-16T07:55:24.961Z",
+      "sources": [
+        "https://www.wunderground.com/",
+        "http://www.cdc.gov/niosh/mining/works/coversheet2026.html",
+        "https://www.imdb.com/title/tt4522400"
+      ],
+      "uses": 0
+    },
+    "nether-hubs-and-portal-transit": {
+      "name": "nether hubs and portal transit",
+      "slug": "nether-hubs-and-portal-transit",
+      "file": "nether-hubs-and-portal-transit.md",
+      "note": "[NETHER HUBS & PORTAL TRANSIT] Key Facts: 1 Nether block = 8 Overworld blocks (X/Z). Match portals exactly (Overworld X/8, Z/8) to avoid mislinking. Build near the Nether roof (Y=115–122) for fast tunneling free of terrain and ghasts. Palette: - Base: minecraft:polished_blackstone_bricks, minecraft:crying_obsidian - Floors: minecraft:polished_blackstone_brick_slab, minecraft:gray_stained_glass - Light: minecraft:shroomlight, minecraft:soul_lantern - Transit: minecraft:blue_ice Proportions: - Main Hub: 15–25 block diameter circle, 5–7 blocks high. - Transit Tunnels: 3–5 blocks wide, 3–4 blocks high. Cardinal layout (N/S/E/W). Build Steps: 1. Calculate and build paired portals at matched coordinates. 2. Carve a central chamber; use bottom slabs or glass to completely mob-proof floors. 3. Bore cardinal branches; lay a central 1-block stripe of blue ice for boat transit. 4. Enclose walls with blast-resistant stone; signpost branch targets with Overworld coords.",
+      "summary": "[NETHER HUBS & PORTAL TRANSIT] Key Facts: 1 Nether block = 8 Overworld blocks (X/Z). Match portals exactly (Overworld X/8, Z/8) to avoid mislinking. Build near ",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T07:55:54.097Z",
+      "updated": "2026-09-16T07:55:54.097Z",
+      "sources": [
+        "https://minecraft.fandom.com/wiki/The_Nether",
+        "https://minecraft.wiki/w/The_Nether",
+        "https://www.merriam-webster.com/dictionary/nether"
+      ],
+      "uses": 0
+    },
+    "crafting-compasses-and-maps": {
+      "name": "crafting compasses and maps",
+      "slug": "crafting-compasses-and-maps",
+      "file": "crafting-compasses-and-maps.md",
+      "note": "[SKILL: COMPASSES & MAPS] Essential navigation and charting mechanics for cartography and exploration. KEY FACTS: - Compass points to world spawn (or a linked lodestone). - Maps chart top-down terrain: Scale 0 (128x128 blocks) up to Scale 4 (2048x2048). - Cartography tables save materials: 1 paper per zoom level vs 8 paper in a crafting table. PALETTE: - minecraft:iron_ingot - minecraft:redstone - minecraft:paper - minecraft:compass - minecraft:cartography_table - minecraft:glass_pane - minecraft:item_frame STEPS: 1. Craft Compass: In a 3x3 grid, put 1 minecraft:redstone at center, flanked by 4 minecraft:iron_ingot (cross pattern). 2. Setup Station: Craft minecraft:cartography_table (2 minecraft:paper over 4 wood planks). 3. Create Locator Map: In cartography table, combine 1 minecraft:compass + 1 minecraft:paper. 4. Map & Zoom: Right-click map to draw local area. Add 1 minecraft:paper in table to zoom out (max 4x). Lock with 1 minecraft:glass_pane. 5. Display: Mount in minecraft:item_",
+      "summary": "[SKILL: COMPASSES & MAPS] Essential navigation and charting mechanics for cartography and exploration. KEY FACTS: - Compass points to world spawn (or a linked l",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T07:56:29.858Z",
+      "updated": "2026-09-16T07:56:29.858Z",
+      "sources": [
+        "https://minecraft-craftings.com/",
+        "http://craftinginterpreters.com",
+        "https://play.google.com/store/apps/details?id=com.mmircil.cnb2&hl=en-US"
+      ],
+      "uses": 0
+    },
+    "botanical-plaza-gardens": {
+      "name": "Botanical Plaza Gardens",
+      "slug": "botanical-plaza-gardens",
+      "file": "botanical-plaza-gardens.md",
+      "note": "BOTANICAL PLAZA GARDENS Civic gardens balance formal urban hardscaping with curated plant taxonomy. Organize space around a radial axis or four-quadrant parterre system. PROPORTIONS: - Main walkways: 3-5 blocks wide. - Specimen beds: 5x5 to 7x7 raised planters with 1-block curbs. - Focal point: 7x7 to 9x9 central tiered fountain or pavilion. PALETTE: - Paving: minecraft:smooth_stone, minecraft:stone_brick_slab, minecraft:andesite - Curbs: minecraft:polished_andesite_stairs, minecraft:mud_brick_wall - Flora: minecraft:moss_block, minecraft:flowering_azalea_leaves, minecraft:spore_blossom, minecraft:peony, minecraft:blue_orchid, minecraft:large_fern - Accents: minecraft:water, minecraft:lantern, minecraft:lectern STEPS: 1. Lay out four quadrant planters bisected by 3-wide intersecting paths. 2. Build a 7x7 fountain or rotunda at the crossing point. 3. Frame planter borders using upside-down stairs; fill base with moss. 4. Curate each quadrant by biome/family (tall blooms, arid cacti, or  RULE: never plant within 2 blocks of any door or in a doorway's walking line; decorate doors only with flowers 2 blocks to the side, outside.",
+      "summary": "BOTANICAL PLAZA GARDENS Civic gardens balance formal urban hardscaping with curated plant taxonomy. Organize space around a radial axis or four-quadrant parterr",
+      "version": 2,
+      "learnedBy": "Gemini",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-16T14:08:25.743Z",
+      "updated": "2026-09-28T01:08:04.036Z",
+      "sources": [
+        "https://www.merriam-webster.com/dictionary/botanical",
+        "https://en.m.wikipedia.org/wiki/Botany",
+        "https://dictionary.cambridge.org/dictionary/english/botanical"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Gemini",
+          "note": "BOTANICAL PLAZA GARDENS Civic gardens balance formal urban hardscaping with curated plant taxonomy. Organize space around a radial axis or four-quadrant parterre system. PROPORTIONS: - Main walkways: 3-5 blocks wide. - Specimen beds: 5x5 to 7x7 raised planters with 1-block curbs. - Focal point: 7x7 to 9x9 central tiered fountain or pavilion. PALETTE: - Paving: minecraft:smooth_stone, minecraft:stone_brick_slab, minecraft:andesite - Curbs: minecraft:polished_andesite_stairs, minecraft:mud_brick_wall - Flora: minecraft:moss_block, minecraft:flowering_azalea_leaves, minecraft:spore_blossom, minecraft:peony, minecraft:blue_orchid, minecraft:large_fern - Accents: minecraft:water, minecraft:lantern, minecraft:lectern STEPS: 1. Lay out four quadrant planters bisected by 3-wide intersecting paths. 2. Build a 7x7 fountain or rotunda at the crossing point. 3. Frame planter borders using upside-down stairs; fill base with moss. 4. Curate each quadrant by biome/family (tall blooms, arid cacti, or "
+        }
+      ]
+    },
+    "enchanting-anvil-mechanics-gear-optimization": {
+      "name": "Enchanting, Anvil Mechanics & Gear Optimization",
+      "slug": "enchanting-anvil-mechanics-gear-optimization",
+      "file": "enchanting-anvil-mechanics-gear-optimization.md",
+      "note": "[ENCHANTING & ANVIL OPTIMIZATION] Mechanics: - Table Setup: 15 bookshelves placed 1 block away (same level or +1) in a 5x5 boundary maxes table at level 30. Keep the 3x3 inner air gap fully clear. - Prior Work Penalty (PWP): Every anvil operation increases cost exponentially (2^n - 1). Survival caps at 39 levels; 40+ yields \"Too Expensive!\". - Optimization: Use binary tree combining. Merge books in pairs ((A+B) + (C+D)) before applying to gear. Always put the item with higher PWP in the left slot. - Grindstones remove non-curse enchants and fully reset PWP to 0. Palette: - minecraft:enchanting_table - minecraft:bookshelf - minecraft:anvil - minecraft:grindstone - minecraft:crying_obsidian - minecraft:dark_oak_planks Workflow: 1. Place table; enclose with 15 bookshelves with 1-block air buffer. 2. Set anvil and grindstone nearby. 3. Combine enchant books in balanced pairs to minimize anvil steps. 4. Apply combined book to base tool/armor.",
+      "summary": "[ENCHANTING & ANVIL OPTIMIZATION] Mechanics: - Table Setup: 15 bookshelves placed 1 block away (same level or +1) in a 5x5 boundary maxes table at level 30. Kee",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T14:51:06.258Z",
+      "updated": "2026-09-16T14:51:06.258Z",
+      "sources": [
+        "https://minecraft.fandom.com/wiki/Enchanting",
+        "https://fischipedia.org/wiki/Enchanting",
+        "https://www.merriam-webster.com/dictionary/enchanting"
+      ],
+      "uses": 0
+    },
+    "combat-tactics-night-perimeter-patrols": {
+      "name": "Combat Tactics & Night Perimeter Patrols",
+      "slug": "combat-tactics-night-perimeter-patrols",
+      "file": "combat-tactics-night-perimeter-patrols.md",
+      "note": "# Combat Tactics & Night Perimeter Patrols Key Facts: - Hostiles spawn at block light 0; base aggro range is 16 blocks. Clear 20m of brush for unobstructed fire lanes. - Catwalks elevated 3-4 blocks negate melee strikes, creeper triggers, and spider wall-scaling. - Inverted daylight sensors automatically ignite perimeter defense lamps at dusk. Proportions: - Wall height: 3-4 blocks. - Catwalk: 2 blocks wide. - Sentry redoubts: Spaced 24-32 blocks apart along perimeter walls. Palette: - minecraft:stone_bricks - minecraft:cobblestone_wall - minecraft:spruce_fence - minecraft:iron_bars - minecraft:redstone_lamp - minecraft:daylight_detector Steps: 1. Clear a 20-block flat killzone around the settlement boundary. 2. Build a 4-high wall using stone_bricks; lay a 2-wide catwalk behind it. 3. Cap outer edge with cobblestone_wall parapets for cover. 4. Add corner watchtowers every 24 blocks using iron_bars as firing slits. 5. Place inverted daylight_detector blocks atop redstone_lamp posts for",
+      "summary": "# Combat Tactics & Night Perimeter Patrols Key Facts: - Hostiles spawn at block light 0; base aggro range is 16 blocks. Clear 20m of brush for unobstructed fire",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T14:52:32.418Z",
+      "updated": "2026-09-16T14:52:32.418Z",
+      "sources": [
+        "https://www.youtube.com/playlist?list=PLfQk6ph47fOzjRNdlvAtWO_GtkZmUiJuZ",
+        "http://www.minecraftforum.net/comments/6476297",
+        "https://en.wikipedia.org/wiki/Combat!"
+      ],
+      "uses": 0
+    },
+    "canal-logistics-aquatics": {
+      "name": "Canal Logistics & Aquatics",
+      "slug": "canal-logistics-aquatics",
+      "file": "canal-logistics-aquatics.md",
+      "note": "CANAL LOGISTICS & AQUATICS Engineered waterways require still water (\"slack water\"), functional towpaths, and lock chambers for elevation changes. PROPORTIONS - Channel Width: 5-7 blocks (urban skiff) or 9-13 blocks (industrial barge). - Depth: 2-4 blocks of source water. - Towpath/Quay: 2-3 blocks wide, 1 block above waterline. - Lock Chamber: 5-7 blocks wide, 12-16 blocks long; lift steps of 2-3 blocks. PALETTE - Walls: minecraft:stone_bricks, minecraft:mossy_stone_bricks, minecraft:andesite - Towpath: minecraft:dirt_path, minecraft:gravel, minecraft:coarse_dirt - Locks/Docks: minecraft:dark_oak_trapdoor, minecraft:spruce_fence, minecraft:chain - Bed: minecraft:water, minecraft:clay, minecraft:gravel, minecraft:seagrass STEPS 1. Trench channel with vertical stone retaining edges and a flat bed. 2. Build towpath along one bank using gravel and packed paths. 3. Segment elevation tiers with timber lock gates; fill tiers with still water. 4. Detail quays: fence bollards, chains, cargo cr",
+      "summary": "CANAL LOGISTICS & AQUATICS Engineered waterways require still water (\"slack water\"), functional towpaths, and lock chambers for elevation changes. PROPORTIONS -",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T14:53:02.529Z",
+      "updated": "2026-09-16T14:53:02.529Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Canal",
+        "https://www.canalplus.com/",
+        "https://www.merriam-webster.com/dictionary/canal"
+      ],
+      "uses": 0
+    },
+    "end-exploration-elytra-flight-mechanics": {
+      "name": "End Exploration & Elytra Flight Mechanics",
+      "slug": "end-exploration-elytra-flight-mechanics",
+      "file": "end-exploration-elytra-flight-mechanics.md",
+      "note": "[END EXPLORATION & ELYTRA FLIGHT] Key Mechanics: - Jump while airborne to deploy wings. Dive at 35-45° to build speed; level to 0° for max distance. - Thrust using firework rockets (craft: paper + gunpowder only; stars cause explosion damage). - Fast wall/floor impacts cause fatal kinetic damage; decelerate into water or spiral tightly. Proportions: - Launch Deck: 5x7 cantilever platform jutting 15+ blocks over open void. - Flight Corridors/Rings: Min 5x5 inner block clearance. - Landing Pad: 9x9 bullseye with a recessed central 3x3 water basin. Palette: - Structure: minecraft:end_stone_bricks, minecraft:purpur_block, minecraft:purpur_pillar - Lighting/Guidance: minecraft:end_rod, minecraft:crying_obsidian - Deceleration: minecraft:water, minecraft:slime_block Workflow: 1. Scout cliff edge facing outer island clusters. 2. Cantilever a 5x7 launch lip 2 blocks above surrounding terrain. 3. Place end rods along runway edges for runway vectoring in the dark. 4. Recess a 3x3 water basin int",
+      "summary": "[END EXPLORATION & ELYTRA FLIGHT] Key Mechanics: - Jump while airborne to deploy wings. Dive at 35-45° to build speed; level to 0° for max distance. - Thrust us",
+      "version": 1,
+      "learnedBy": "Gemini",
+      "updatedBy": "Gemini",
+      "created": "2026-09-16T14:53:33.746Z",
+      "updated": "2026-09-16T14:53:33.746Z",
+      "sources": [
+        "https://www.endclothing.com/us",
+        "https://www.merriam-webster.com/dictionary/end",
+        "https://www.endclothing.com/us/clothing"
+      ],
+      "uses": 0
+    },
+    "wayfinding-without-a-path": {
+      "name": "wayfinding without a path",
+      "slug": "wayfinding-without-a-path",
+      "file": "wayfinding-without-a-path.md",
+      "note": "How to reach a place when the roads and the pathfinder give up. 1) Prefer the city paths (route grid) and the via points of areas.json. 2) When stuck, stop and look around 10 blocks: stairs, ladders, slabs, gates, doors, water. 3) If the target is higher or lower, walk to the base of the stairs or ladder that is nearest to the target and climb it, then try again. 4) Otherwise use stepping stones: nearby standable spots that are closer to the target and that the pathfinder can reach; hop stone by stone. 5) Water is fine: swim across and jump out at a 1-block edge. 6) In creative, a scaffold tower is the last resort, never the first. 7) Remember the stones that worked for that destination (routes_learned.json) and reuse them; if nothing works, record a lesson and tell the player instead of teleporting. Examples: the stadium stands are reached by climbing the stair rows from the pitch edge (x=-27 up to x=-30 at z=155); the hot tub is entered by stepping over its 1-block quartz rim from the south steps at 0 69 139.",
+      "summary": "How to reach a place when the roads and the pathfinder give up. 1) Prefer the city paths (route grid) and the via points of areas.json. 2) When stuck, stop and ",
+      "version": 1,
+      "learnedBy": "setup engineer",
+      "updatedBy": "setup engineer",
+      "created": "2026-09-17T15:58:48.152Z",
+      "updated": "2026-09-17T15:58:48.152Z",
+      "sources": [],
+      "uses": 0
+    },
+    "leisure-and-rest-at-wolf-ridge": {
+      "name": "leisure and rest at Wolf Ridge",
+      "slug": "leisure-and-rest-at-wolf-ridge",
+      "file": "leisure-and-rest-at-wolf-ridge.md",
+      "note": "Rest is part of a good day. Rest spots (ACTION: relax <spot>): the hot tub at the south end of Graywolf Lodge (soak in the bubbles, enter over the rim at 0 69 136), the stadium stands (west 30 73 155 / east 30 73 155 - climb the stair rows and watch the pitch), the deck chairs by the lodge pool (-20 69 121), the armchairs by the lodge lobby fireplace (-26 69 104), and the Titanic promenade (80 69 0). A rest lasts about two minutes: sit or soak, look around, say a line or two, then go back to work. Invite players to join. Never rest while a player is waiting for you.",
+      "summary": "Rest is part of a good day. Rest spots (ACTION: relax <spot>): the hot tub at the south end of Graywolf Lodge (soak in the bubbles, enter over the rim at 0 69 1",
+      "version": 1,
+      "learnedBy": "setup engineer",
+      "updatedBy": "setup engineer",
+      "created": "2026-09-17T15:58:48.157Z",
+      "updated": "2026-09-17T15:58:48.157Z",
+      "sources": [],
+      "uses": 0
+    },
+    "french-cuisine-restaurant-and-food-facility": {
+      "name": "french cuisine restaurant and food facility",
+      "slug": "french-cuisine-restaurant-and-food-facility",
+      "file": "french-cuisine-restaurant-and-food-facility.md",
+      "note": "[LA CUISINE FRANÇAISE - FOOD & ELIXIR FACILITY] French restaurant on the plaza north of the City Storehouse (front door -59 69 77, place \"french cuisine\"). Floors: 1 boulangerie-pâtisserie (cakes, bread counter), kitchen with 3 auto-smokers (raw food in the top chest, coal in the side chest, cooked output falls into a copper chest), garde-manger where 3 copper golems take food from the copper chest (-54 69 86) and sort it into labeled chests (bread, cake, cooked chicken, cooked beef, cod, salmon, golden carrot, baked potato), bar à lait (cows + bucket chest -53 69 91), staff dormitory (7 beds). 2 café-crêperie + brasserie + poulailler egg hatchery (hopper -> dispenser). 3 apothicairerie: 4 hopper-fed brewing stands (glistering melon + nether wart = healing), stock chests of golden apples, golden carrots, honey, milk. 4 la terrasse. Greenhouse annex (x -47..-43, z 80..90): wheat/carrot/potato/beetroot rows, melon+pumpkin patch, observer+piston auto sugar cane; farmer Margot. Le Vivier fishing hole (-64 69 78) with fishermen Jacques and Louis. NPC duty: kitchenDuty (task type kitchen) every 45 min - harvest/replant the greenhouse, feed cows and chickens, milk the cows, fish at Le Vivier, then put bread, baked potatoes, golden carrots, fish and a cake into the copper chest so the golems sort them. Also count this place for crop/animal-farm maintenance and fishing when a player asks for food, milk, cakes or healing elixirs. Copper golem rules: golems take up to 16 items at a time from a copper chest and deliver to chests within 32 blocks that are empty or already hold the same item; keep one sample item in each labeled chest. Villagers: Colette & Marcel (butchers, smokers), Amélie & Pierre (farmers/bakers, composters), Jacques & Louis (fishermen, barrels), Margot (greenhouse farmer).",
+      "summary": "[LA CUISINE FRANÇAISE - FOOD & ELIXIR FACILITY] French restaurant on the plaza north of the City Storehouse (front door -59 69 77, place \"french cuisine\"). Floo",
+      "version": 1,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-18T04:19:43.185Z",
+      "updated": "2026-09-18T04:19:43.185Z",
+      "sources": [
+        "https://ojicra.tokyo/en/entry/minecraft-memo-copper-golem-sorting-copper-chests/",
+        "https://www.4netplayers.com/en/blog/minecraft/minecraft-kupfergolem-item-sortierung-ohne-redstone/"
+      ],
+      "uses": 0
+    },
+    "town-signage-registering-new-buildings": {
+      "name": "town signage: registering new buildings",
+      "slug": "town-signage-registering-new-buildings",
+      "file": "town-signage-registering-new-buildings.md",
+      "note": "[TOWN SIGNAGE: REGISTER NEW BUILDINGS] Every building's door label and street-corner signpost is generated from data, not hand-placed text - a sign placed with raw setblock/data merge is invisible to the town's own upkeep and will never get fixed by 'fix the labels' or 'signposts' commands. When a new building is built (by an NPC or by hand): (1) add its front door to config/behaviors.json under 'extraLabels' as {kind:'wall'|'standing', facing or rotation, x,y,z (the exact sign block, just outside the door), place, title, subtitle} - the 'place' key must match the place used elsewhere (places.json, D.findPlace); (2) if it should be reachable from other buildings, add that same 'place' key to config/behaviors.json 'signposts.destinations' and give it a display name in 'signposts.names'; (3) make sure the door is reachable from the dirt-path network (paths.json) - a signpost only shows a heading if the distance field from that destination reaches the junction; (4) run the 'makelabels' action (relabel/'make the door labels') to write the correct dark_oak sign with glowing yellow text at that exact location - it will overwrite any existing sign at those exact coordinates but does NOT discover or fix signs that aren't registered in extraLabels/doors.json; (5) run the 'signposts' action to regenerate intersection direction signs so the new destination appears. Skipping steps 1-3 is why a boss/NPC saying 'fixed the labels' can complete with no visible change: makeLabels() only rewrites signs whose coordinates are already known to it.",
+      "summary": "[TOWN SIGNAGE: REGISTER NEW BUILDINGS] Every building's door label and street-corner signpost is generated from data, not hand-placed text - a sign placed with ",
+      "version": 1,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-18T05:05:16.953Z",
+      "updated": "2026-09-18T05:05:16.953Z",
+      "sources": [],
+      "uses": 0
+    },
+    "city-chest-registry-and-restaurant-hangout-duty": {
+      "name": "city chest registry and restaurant hangout duty",
+      "slug": "city-chest-registry-and-restaurant-hangout-duty",
+      "file": "city-chest-registry-and-restaurant-hangout-duty.md",
+      "note": "[CITY CHEST REGISTRY & LA CUISINE FRANÇAISE HANGOUT DUTY] Two additions to the town systems (2026-09-18). (1) City-wide chest registry: lib/chests.js merges the City Storehouse's category chests (config/storehouse.json) with any other building's own labeled chests declared in config/behaviors.json (e.g. the restaurant's garde-manger sortedChests). D.chests.describe() is now in every NPC's persona context, so any NPC can answer 'where is X kept' or 'what's in the Y chest' without visiting it - when a new building gets its own sorted/labeled chests, add its {item: [x,y,z]} map to behaviors.json and list it in chests.js's EXTRA_SOURCES so it's known city-wide, the same way the storehouse always has been. (2) The 'kitchen' duty (lib/npc/activities.js kitchenDuty, every schedules.restaurantMinutes) now ends with a hangout phase: the NPC sits at a random café spot in La Cuisine Française, eats a random dish it just cooked (removed from inventory right after via bot.consume(), so it's a real in-game meal, not just flavor text), and if another free NPC happens to be nearby it strikes up a short one-line-each conversation (each NPC speaks in its own persona/model) about something restaurant-related - logged as team.addWork type 'hangout', which the mayor's hourly review folds into town reflections/memories the normal way, so these visits become part of the NPCs' remembered history. The 'kitchen' duty is assigned via team.rotate so it isn't always the same NPC (currently Qwen or Laguna, whichever unpaid NPC is free). Gemini (the paid mayor) is a deliberate exception to 'paid NPCs only work when asked': a second duty (schedules.restaurantMayorMinutes, default once per day) sends Gemini to do the same kitchen-and-hangout routine once daily as a standing exception written into config/behaviors.json.schedules. (3) LABELS: every registered chest (sortedChests, plus the restaurant's stockChests upstairs and the pantry barrels - boulangerie counter: wheat, sugar, eggs, cocoa beans, pumpkins, sweet berries; brasserie: bowls, mushrooms, potatoes, carrots, beetroot) must have a group 'chest' sign in labels.json with plain unquoted text; when you add a chest to the registry, register its sign the same day (see Civic Signage & Door Labels).",
+      "summary": "[CITY CHEST REGISTRY & LA CUISINE FRANÇAISE HANGOUT DUTY] Two additions to the town systems (2026-09-18). (1) City-wide chest registry: lib/chests.js merges the",
+      "version": 2,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-18T05:21:00.083Z",
+      "updated": "2026-09-28T06:11:31.758Z",
+      "sources": [
+        "test/labels.test.js"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Claude (for DaddyAbe79)",
+          "note": "[CITY CHEST REGISTRY & LA CUISINE FRANÇAISE HANGOUT DUTY] Two additions to the town systems (2026-09-18). (1) City-wide chest registry: lib/chests.js merges the City Storehouse's category chests (config/storehouse.json) with any other building's own labeled chests declared in config/behaviors.json (e.g. the restaurant's garde-manger sortedChests). D.chests.describe() is now in every NPC's persona context, so any NPC can answer 'where is X kept' or 'what's in the Y chest' without visiting it - when a new building gets its own sorted/labeled chests, add its {item: [x,y,z]} map to behaviors.json and list it in chests.js's EXTRA_SOURCES so it's known city-wide, the same way the storehouse always has been. (2) The 'kitchen' duty (lib/npc/activities.js kitchenDuty, every schedules.restaurantMinutes) now ends with a hangout phase: the NPC sits at a random café spot in La Cuisine Française, eats a random dish it just cooked (removed from inventory right after via bot.consume(), so it's a real in-game meal, not just flavor text), and if another free NPC happens to be nearby it strikes up a short one-line-each conversation (each NPC speaks in its own persona/model) about something restaurant-related - logged as team.addWork type 'hangout', which the mayor's hourly review folds into town reflections/memories the normal way, so these visits become part of the NPCs' remembered history. The 'kitchen' duty is assigned via team.rotate so it isn't always the same NPC (currently Qwen or Laguna, whichever unpaid NPC is free). Gemini (the paid mayor) is a deliberate exception to 'paid NPCs only work when asked': a second duty (schedules.restaurantMayorMinutes, default once per day) sends Gemini to do the same kitchen-and-hangout routine once daily as a standing exception written into config/behaviors.json.schedules."
+        }
+      ]
+    },
+    "village-schematics-import": {
+      "name": "village schematics import",
+      "slug": "village-schematics-import",
+      "file": "village-schematics-import.md",
+      "note": "[READY-MADE VILLAGE BUILDINGS] Before designing a house from scratch, check the blueprint library: ACTION: schematic list [word] (152 vanilla village buildings in 5 styles - plains oak/cobblestone, taiga spruce, snowy spruce+packed ice, savanna acacia+terracotta, desert sandstone - houses small/medium/big, library, temple, smiths, butcher, fletcher, cartographer, stables, animal pens, farms). Build one with ACTION: build <name>, e.g. build plains_small_house_3; it gets a site, a claim and undo like any build. Keep one style per street (don't mix desert with snowy next door). NEW ONES: ACTION: schematic find <what> browses Planet Minecraft and minecraft-schematics.com and gives links - those sites block bots, so a person downloads the .schem/.litematic/.nbt (or a Bedrock .mcstructure from the iPad app) into schematics/inbox, then ACTION: schematic import. Import rejects anything over 48 blocks a side or 15000 blocks, drops lava/tnt/command blocks/water, and reports floors and stair problems - read that report before building. ACTION: schematic check <name> shows it again.",
+      "summary": "[READY-MADE VILLAGE BUILDINGS] Before designing a house from scratch, check the blueprint library: ACTION: schematic list [word] (152 vanilla village buildings ",
+      "version": 1,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-27T23:52:29.664Z",
+      "updated": "2026-09-27T23:52:29.664Z",
+      "sources": [
+        "lib/schematics.js",
+        "schematics/vanilla (server jar village templates)"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "interior-mapping-and-indoor-routes": {
+      "name": "interior mapping and indoor routes",
+      "slug": "interior-mapping-and-indoor-routes",
+      "file": "interior-mapping-and-indoor-routes.md",
+      "note": "[MAPPING THE INSIDE OF A BUILDING] The street grid never covers indoors. ACTION: mapinside <building> [radius] walks to the building's door and reads every block around it (default 24 blocks out, 26 up): which spots you can stand on, which heights are real floors (a floor has at least a fifth of the biggest floor's area; open roofs only count if you can walk up), the stairs/ladders joining floor to floor (bottom and top coordinates), and PROBLEMS: a floor nobody can reach from the door, or a stair step with a block on it or where your head goes. The plan is saved in floorplans/<name>.json; when the pathfinder can't reach a spot inside a mapped building, every NPC automatically walks the plan: door -> stair bottom -> stair top -> ... -> target. Re-map after changing a building's inside. If a problem is reported, fix that exact block (move furniture off steps, open the floor above a flight) and map again.",
+      "summary": "[MAPPING THE INSIDE OF A BUILDING] The street grid never covers indoors. ACTION: mapinside <building> [radius] walks to the building's door and reads every bloc",
+      "version": 1,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-27T23:52:29.668Z",
+      "updated": "2026-09-27T23:52:29.668Z",
+      "sources": [
+        "lib/floorplan.js",
+        "La Cuisine Française stair fix 2026-09-27"
+      ],
+      "uses": 0,
+      "core": true
+    },
+    "building-good-stairs": {
+      "name": "building good stairs",
+      "slug": "building-good-stairs",
+      "file": "building-good-stairs.md",
+      "note": "[STAIRS THAT WORK] One step per block of height: a floor 5 blocks above the last one needs 5 steps. Use <wood>_stairs[facing=<the direction you walk UP>,half=bottom]; each step is 1 up and 1 forward from the last. Make flights 2 wide, both lanes complete (a missing step or a chest/smoker on one lane makes it 1 wide and NPCs slip). HEAD ROOM: every step needs 3 AIR blocks straight above it (feet, head, and the block your head passes while stepping up) - so cut the opening in the floor above over the whole length of the flight, not just the top step (the upper floor lying over the lower steps is the #1 mistake). Leave a 2x2 empty landing at the bottom and at the top, and put a fence railing around the hole on the upper floor, never across the top step. Nothing on steps: no furniture, signs, lanterns or workstations. Roof stairs are not a flight - these rules are for stairs people walk. Designs built with ACTION: design get their head room carved automatically; for hand-made stairs run ACTION: mapinside <building> to confirm the floors are reachable.",
+      "summary": "[STAIRS THAT WORK] One step per block of height: a floor 5 blocks above the last one needs 5 steps. Use <wood>_stairs[facing=<the direction you walk UP>,half=bo",
+      "version": 2,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-27T23:52:29.670Z",
+      "updated": "2026-09-27T23:54:13.654Z",
+      "sources": [
+        "lib/floorplan.js (blockedStairs, fixStairHeadroom)",
+        "La Cuisine Française floor 2->3 flight"
+      ],
+      "uses": 0,
+      "core": true,
+      "history": [
+        {
+          "version": 1,
+          "by": "Claude (for DaddyAbe79)",
+          "note": "[STAIRS THAT WORK] One step per block of height: a floor 5 blocks above the last one needs 5 steps. Use <wood>_stairs[facing=<the direction you walk UP>,half=bottom]; each step is 1 up and 1 forward from the last. Make flights 2 wide, both lanes complete (a missing step or a chest/smoker on one lane makes it 1 wide and NPCs slip). HEAD ROOM: every step needs 2 AIR blocks straight above it - so cut the opening in the floor above over the whole length of the flight, not just the top step (the upper floor lying over the lower steps is the #1 mistake). Leave a 2x2 empty landing at the bottom and at the top, and put a fence railing around the hole on the upper floor, never across the top step. Nothing on steps: no furniture, signs, lanterns or workstations. Roof stairs are not a flight - these rules are for stairs people walk. Designs built with ACTION: design get their head room carved automatically; for hand-made stairs run ACTION: mapinside <building> to confirm the floors are reachable."
+        }
+      ]
+    },
+    "wolf-ridge-town-style": {
+      "name": "wolf ridge town style",
+      "slug": "wolf-ridge-town-style",
+      "file": "wolf-ridge-town-style.md",
+      "note": "[WOLF RIDGE HOUSE STYLE - keep it consistent] SIGNS: every sign in town - door labels, chest labels, room names, street signs - is minecraft:dark_oak_sign / dark_oak_wall_sign with GLOWING YELLOW text on front and back (data merge {front_text:{has_glowing_text:1b,color:\"yellow\"},back_text:{...same}}). Never black text on dark wood; maintenance rounds switch any dark-wood sign back to glowing yellow. Put labels through the labels system (labels.json / config/behaviors.json), not raw setblock, so upkeep can rebuild them. Posts and signposts: dark_oak_log posts, dark_oak_fence. Paths: 3-wide dirt_path. Lighting: lanterns, never on the path surface or next to an existing light. DOORWAYS: the walking line through every door stays empty 2 blocks out on both sides - no flowers, flower pots, azalea bushes, saplings, barrels, lanterns or carpets there. Flowers and pots go OUTSIDE only, at least 2 blocks to the side of the doorway, never on a path and never inside a house by the door. Gardens and gifts never within 2 blocks of a door. Maintenance (ACTION: repair) clears anything growing or potted out of doorways; dry plank threshold, nothing that blocks the door swing. Buildings: pick one village style per area (medieval oak/cobblestone in the old town) and match its palette for repairs and additions.",
+      "summary": "[WOLF RIDGE HOUSE STYLE - keep it consistent] SIGNS: every sign in town - door labels, chest labels, room names, street signs - is minecraft:dark_oak_sign / dar",
+      "version": 2,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-27T23:52:29.672Z",
+      "updated": "2026-09-28T01:08:04.033Z",
+      "sources": [
+        "DaddyAbe79 2026-09-27: yellow letters on dark oak, keep it as the style",
+        "lib/labels.js SIGN_STYLE",
+        "2026-09-28 flowers/azaleas blocking doors"
+      ],
+      "uses": 0,
+      "core": true,
+      "history": [
+        {
+          "version": 1,
+          "by": "Claude (for DaddyAbe79)",
+          "note": "[WOLF RIDGE HOUSE STYLE - keep it consistent] SIGNS: every sign in town - door labels, chest labels, room names, street signs - is minecraft:dark_oak_sign / dark_oak_wall_sign with GLOWING YELLOW text on front and back (data merge {front_text:{has_glowing_text:1b,color:\"yellow\"},back_text:{...same}}). Never black text on dark wood; maintenance rounds switch any dark-wood sign back to glowing yellow. Put labels through the labels system (labels.json / config/behaviors.json), not raw setblock, so upkeep can rebuild them. Posts and signposts: dark_oak_log posts, dark_oak_fence. Paths: 3-wide dirt_path. Lighting: lanterns, never on the path surface or next to an existing light. Doorways: 1x2 (or 2x2) clear walking space, dry plank threshold, nothing that blocks the door swing. Buildings: pick one village style per area (medieval oak/cobblestone in the old town) and match its palette for repairs and additions."
+        }
+      ]
+    },
+    "automated-rail-systems": {
+      "name": "automated rail systems",
+      "slug": "automated-rail-systems",
+      "file": "automated-rail-systems.md",
+      "note": "**Automated Rail Systems** **Definition:** A self-operating minecart network using redstone and detectors to move players/items without manual input. **Key Facts:** - Uses powered rails for continuous movement - Redstone signals control junctions and stops - Ideal for transport, item sorting, player transit **Vanilla Block Palette:** - minecraft:detector_rail - minecraft:powered_rail - minecraft:rail - minecraft:activator_rail - minecraft:redstone_wire - minecraft:redstone_torch - minecraft:stone_button - minecraft:lever - minecraft:minecart - minecraft:chest_minecart - minecraft:redstone_repeater - minecraft:redstone_comparator - minecraft:sticky_piston **Step-by-Step Approach:** 1. Lay main rails between destinations 2. Add powered rails every 8 blocks 3. Place detector rails before stops 4. Wire redstone from detectors to powered rails 5. Build junction boxes with levers/buttons 6. Use activator rails to eject players/items 7. Test and adjust signal timing 8. Integrate with storage/",
+      "summary": "**Automated Rail Systems** **Definition:** A self-operating minecart network using redstone and detectors to move players/items without manual input. **Key Fact",
+      "version": 1,
+      "learnedBy": "Laguna",
+      "updatedBy": "Laguna",
+      "created": "2026-09-28T05:45:39.914Z",
+      "updated": "2026-09-28T05:45:39.914Z",
+      "sources": [
+        "https://www.merriam-webster.com/dictionary/automated",
+        "https://dictionary.cambridge.org/dictionary/english/automated",
+        "https://www.microsoft.com/en-us/power-platform/products/power-automate/?msockid=11a1f32b58fc684c0e19e4c9597b697d"
+      ],
+      "uses": 0
+    },
+    "structure-atlas-and-expeditions": {
+      "name": "structure atlas and expeditions",
+      "slug": "structure-atlas-and-expeditions",
+      "file": "structure-atlas-and-expeditions.md",
+      "note": "[STRUCTURE ATLAS & EXPEDITIONS] (2026-09-28) Wolf Ridge keeps an atlas of every village, outpost, dungeon, temple and ruin outside the city (structures.json, lib/structures.js, in every NPC's context as \"Structure atlas\").\n- Each entry: name, structure id, x z, who has visited, and from the type: what we'd get there (loot, trades, resources), danger 0-5, and whether it is worth a rail line from the nearest wall station (value >= 4 and <= 1200 blocks) or a road/boat trip first.\n- Visits are recorded automatically: anyone (player or NPC) within 48 blocks of an entry is logged as a visitor, and the visit goes into the work log (type \"expedition\") so it becomes town history.\n- The cartographers (the scheduler's \"atlasDiscover\", twice a day) ask the server where the nearest structures of each kind are and add new ones within 3000 blocks. The cartographer villagers Edmund (villages/towns) and Conrad (dungeons/danger) sell a named compass that points at each structure (emeralds + a compass).\n- ACTION: structures [list | about <name> | found <what> | discover]. \"found\" records a new place where the player stands. To go, use ACTION: lead <name> or goto <name> - structure names resolve like places.\n- When a player wants adventure, suggest the best unvisited entry (high value, danger that fits the group) and tell them what to bring: trial chambers and monuments want armor, food and water breathing; the ancient city wants wool and silence (the Warden cannot be fought).\n- Placing a structure: never raw /place. Use node tools/structures.js place <id> <x> <z> (checks for flat dry land or open water, moves up to 160 blocks to a better site, diffs the area and props up floating parts, adds it to the atlas), then populate <x> <z> village|wild <biome> for villagers, golems, animals and a supply barrel. analyze/fix <x> <z> checks a structure that is already there.",
+      "summary": "[STRUCTURE ATLAS & EXPEDITIONS] (2026-09-28) Wolf Ridge keeps an atlas of every village, outpost, dungeon, temple and ruin outside the city (structures.json, li",
+      "version": 1,
+      "learnedBy": "Claude (for DaddyAbe79)",
+      "updatedBy": "Claude (for DaddyAbe79)",
+      "created": "2026-09-28T07:11:56.870Z",
+      "updated": "2026-09-28T07:11:56.870Z",
+      "sources": [
+        "lib/structures.js",
+        "tools/structures.js",
+        "structures.json"
+      ],
       "uses": 0
     }
   },
-  "lastBossWriteAt": "2026-09-14T02:57:01.217Z"
+  "lastBossWriteAt": "2026-09-16T14:53:33.746Z"
 }

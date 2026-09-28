@@ -1,0 +1,19 @@
+{
+ "name": "taiga_weaponsmith_2",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  6,
+  5,
+  7
+ ],
+ "blocks": 80,
+ "dropped": {
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 74/74 spots reachable; floor 2 (y 1): 19/19 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.305Z"
+}

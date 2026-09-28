@@ -25,7 +25,7 @@ const UNDO_DIR = __dirname;
 const BOTS = JSON.parse(fs.readFileSync(path.join(__dirname, "config", "npcs.json"), "utf8")).npcs.map((n) => ({
   ...n,
   pitch: n.voicePitch ?? 1,
-  llm: { url: n.llm.url, model: n.llm.model, extraBody: n.llm.extraBody, headers: n.llm.authSecret ? { Authorization: `Bearer ${SECRETS[n.llm.authSecret]}` } : {} },
+  llm: { npc: n.name, url: n.llm.url, model: n.llm.model, extraBody: n.llm.extraBody, headers: n.llm.authSecret ? { Authorization: `Bearer ${SECRETS[n.llm.authSecret]}` } : {} },
 }));
 const BOT_NAMES = new Set(BOTS.map((b) => b.name.toLowerCase()));
 const HUMAN_EXCLUDE = new Set(["surveyor"]);
@@ -47,7 +47,7 @@ function saveState() {
 // ---------- shared context & places ----------
 const { TownContext } = require("./lib/context");
 const { PlacesManager } = require("./lib/places");
-const { houseEntrance, STYLES, constructionMethods } = require("./lib/construction");
+const { houseEntrance, STYLES, constructionMethods, matchImported } = require("./lib/construction");
 
 const placesMgr = new PlacesManager({
   filePath: path.join(__dirname, "places.json"),
@@ -86,12 +86,17 @@ class AiBot {
     if (collectBlockPlugin) { try { bot.loadPlugin(collectBlockPlugin); } catch (e) { log(this.name, "collectblock load failed:", e.message); } }
     bot.once("spawn", () => this.onSpawn().catch((e) => log(this.name, "spawn setup failed:", e.message)));
     bot.on("chat", (username, message) => this.onChat(username, message));
+    // Whispers (/tell, /msg, /w) reach the bot even when Bedrock chat is dropped by Geyser
+    // (Bedrock 26.51 / protocol 2193 on Geyser b1243, GeyserMC/Geyser#6715). Prefix the bot name
+    // so onChat treats the whisper as addressed to this bot.
+    bot.on("whisper", (username, message) => this.onChat(username, `${this.name}, ${message}`));
     bot.on("kicked", (reason) => log(this.name, "kicked:", JSON.stringify(reason)));
     bot.on("error", (e) => log(this.name, "error:", e.message));
     bot.on("end", (reason) => {
       log(this.name, "disconnected:", reason, "- reconnecting in 15s");
       clearInterval(this.idleTimer);
       clearInterval(this.hostTimer);
+      clearInterval(this.jumpTimer);
       clearTimeout(this.hostStart);
       this.running = false;
       this.queue = [];
@@ -141,6 +146,7 @@ class AiBot {
     if (!this.bot._rescueHooked) { this.bot._rescueHooked = true; this.bot.on("death", () => { this.diedAt = Date.now(); log(this.name, "died"); }); }
     clearInterval(this.doorTimer);
     this.doorTimer = setInterval(() => this.doorAssist().catch(() => {}), 350);
+    this.startJumpListener();
   }
 
   async settle() {
@@ -157,7 +163,12 @@ class AiBot {
     if (pos) {
       await rcon(`playsound minecraft:entity.villager.ambient player @a ${pos.x.toFixed(1)} ${pos.y.toFixed(1)} ${pos.z.toFixed(1)} 1 ${this.cfg.pitch}`);
     }
-    const clean = text.replace(/\s+/g, " ").replace(/^\/+/, "").trim();
+    let clean = text.replace(/\s+/g, " ").replace(/^\/+/, "").trim();
+    if (this.speakingTo && !new RegExp(`\\b${this.speakingTo}\\b`, "i").test(clean) && !/^(Town check|Stock:|Recent|Wolf Ridge Gazette|We're on the pitch|Beds:)/i.test(clean)) {
+      if (!/^(everyone|everybody|team|all|both)\b/i.test(clean) && ![...BOT_NAMES].some((b) => new RegExp(`^${b}\\b`, "i").test(clean))) {
+        clean = `${this.speakingTo}, ${clean}`;
+      }
+    }
     this.recent = [...(this.recent ?? []), `${new Date().toISOString().slice(11, 16)} ${clean.slice(0, 160)}`].slice(-8);
     this.ctx?.chatlog?.add(this.name, clean, "npc");
     for (let i = 0; i < clean.length; i += 230) {
@@ -206,8 +217,10 @@ class AiBot {
       this.cancel = false;
       try {
         await this.runTask(task);
+        this.ctx?.lessons?.outcome(task.type, true);
       } catch (e) {
         log(this.name, `task ${task.type} failed:`, e.message);
+        this.ctx?.lessons?.learn({ npc: this, type: task.type, label: task.text || task.arg || task.label || "", reason: e.message }).catch(() => {});
       }
       this.busy = null;
       await sleep(500);
@@ -222,6 +235,96 @@ class AiBot {
       this.bot.pathfinder.setGoal(null);
       await rcon(`tp ${this.name} ${Math.round(x)} ${Math.round(y)} ${Math.round(z)}`);
       await sleep(500);
+    }
+  }
+
+  startJumpListener() {
+    this._jumpCooldown = new Map();
+    this._proxCooldown = new Map();
+    this._playerY = new Map();
+
+    this.bot.on("entityMoved", (entity) => {
+      if (entity.type !== "player") return;
+      const username = entity.username;
+      if (!username || BOT_NAMES.has(username.toLowerCase()) || HUMAN_EXCLUDE.has(username.toLowerCase())) return;
+      if (this.busy?.label === "sleeping") return;
+
+      const myPos = this.bot.entity?.position;
+      if (!myPos) return;
+
+      const d = Math.hypot(myPos.x - entity.position.x, myPos.z - entity.position.z);
+      const dy = Math.abs(myPos.y - entity.position.y);
+      
+      // MULTIMODAL FRIENDLINESS: Look at players who get close when bot is idle
+      if (d <= 5.0 && dy <= 2.0 && !this.current && (!this.bot.pathfinder || !this.bot.pathfinder.isMoving())) {
+        const now = Date.now();
+        const pLast = this._proxCooldown.get(username) || 0;
+        if (now - pLast > 2500) {
+          this._proxCooldown.set(username, now);
+          this.bot.lookAt(entity.position.offset(0, 1.6, 0), true).catch(() => {});
+          
+          // Occasional friendly wave/sneak if they stay close
+          if (Math.random() < 0.15) {
+             this.bot.setControlState("sneak", true);
+             setTimeout(() => this.bot.setControlState("sneak", false), 350);
+          }
+        }
+      }
+
+      if (d > 4.5 || dy > 2.5) {
+        this._playerY.delete(username);
+        return;
+      }
+
+      const prevY = this._playerY.get(username);
+      this._playerY.set(username, entity.position.y);
+
+      if (prevY !== undefined && entity.position.y - prevY > 0.28 && entity.position.y - prevY < 1.4) {
+        const now = Date.now();
+        const last = this._jumpCooldown.get(username) || 0;
+        if (now - last > 12000) {
+          this._jumpCooldown.set(username, now);
+          this.interactOnJump(username, entity).catch(() => {});
+        }
+      }
+    });
+  }
+
+  async interactOnJump(username, pEntity) {
+    log(this.name, `jumping interaction with ${username}`);
+    this.speakingTo = username;
+    try {
+      if (pEntity?.position) {
+        await this.bot.lookAt(pEntity.position.offset(0, 1.6, 0), true);
+      }
+      this.bot.setControlState("jump", true);
+      setTimeout(() => this.bot.setControlState("jump", false), 350);
+      this.bot.swingArm();
+
+      const greetings = {
+        Qwen: [
+          `${username}! Love the energy! *jumps with you*`,
+          `${username}, up and at 'em! What's the plan today?`,
+          `*hops* Haha, ${username}, you're in high spirits today!`,
+        ],
+        Laguna: [
+          `Boing! Hey ${username}! *jumps*`,
+          `${username}! Bouncing around like a rabbit in the carrot patch!`,
+          `*jumps* Hey ${username}, got plenty of energy today!`,
+        ],
+        Gemini: [
+          `${username}! Ready for action, I see! *jumps*`,
+          `Haha, hey ${username}! That's the spirit!`,
+          `*jumps* Good to see you, ${username}! What are we building today?`,
+        ],
+      };
+      const list = greetings[this.name] || greetings.Qwen;
+      const msg = list[Math.floor(Math.random() * list.length)];
+      await this.say(msg);
+    } catch (e) {
+      log(this.name, "interactOnJump error:", e.message);
+    } finally {
+      this.speakingTo = null;
     }
   }
 
@@ -311,7 +414,7 @@ async function baseRunTask(t) {
         this.busy = { label: "building a Titanic-style ship" };
         return this.buildShip(t, /\b(big|large|huge|bigger)\b/i.test(t.message ?? "") ? 61 : 41);
       }
-      const style = STYLES.includes(t.arg) ? t.arg : "medieval_house";
+      const style = STYLES.includes(t.arg) ? t.arg : matchImported(`${t.arg ?? ""} ${t.text ?? ""}`) ?? "medieval_house";
       this.busy = { label: `building a ${style.replace(/_/g, " ")}` };
       return this.build(style, t);
     }
@@ -433,19 +536,28 @@ const ACTIONS = [
   "ACTION: improve [lamps | lights | flowers | paintings] - make the area around the player nicer",
   "ACTION: ask <NPC name> <request> - pass a request to a teammate",
   "ACTION: split <job> - divide a big job fairly between the team",
-  "ACTION: play <soccer | tag | cart chase> - soccer/tag at the stadium, or a minecart chase on the wall railway (NPCs against each other if the player wants to watch)",
+  "ACTION: play <soccer | tag | cart chase | slide | swim> - soccer/tag at the stadium, a minecart chase on the wall railway (NPCs against each other if the player wants to watch), ride a water slide or swim in the pool at Graywolf Lodge",
+  "ACTION: lessons - tell what the team has learned from past mistakes and the track record",
+  "ACTION: relax [hot tub | stands | deck chair | fireplace | promenade] - take a break: soak in the lodge hot tub, sit in the stadium stands, lounge on a deck chair, warm up by the fireplace or stroll the Titanic promenade",
+  "ACTION: nation - the state of the nation: citizens, beds, landmarks, skills, work done and the national goals",
+  "ACTION: event fireworks - a fireworks show over the City Stadium (event titanic / mansion / market day for the other galas)",
   "ACTION: craft <item with optional enchantments and name> - make it at the workshop from storehouse materials; bring it if the player asked you to bring it, otherwise store it",
   "ACTION: give <item> <count> - bring the player items from the storehouse",
   "ACTION: bake - bake bread from storehouse wheat",
+  "ACTION: fish [minutes] - head down to the harbor pier with a fishing rod, catch fish, and store them in the Marine Storehouse",
   "ACTION: garden | animals | tame | farm | villagers | storehouse - town chores (tame = tame a wild horse and bring it to the stable)",
+  "ACTION: penpatrol - check every animal pen in town (including buildings' own pens like the restaurant's cows and chickens) and round up any strays; use this if a player says animals escaped",
   "ACTION: harvest <carrots | potatoes | wheat | beetroots | crops> - pick the ripe ones, replant, store the harvest",
   "ACTION: feed <chickens | cows | sheep | pigs | horses | animals> - feed the animals in the pens",
   "ACTION: collect <wool | milk | eggs | honey> - gather it into the storehouse",
   "ACTION: rename <old name> to <new name> - rename a structure or a room/area for the whole team (and its door labels)",
   "ACTION: labels - check every door label in town and rebuild missing ones",
+  "ACTION: structures [list | about <name> | found <what it is> | discover] - the structure atlas: villages, outposts, dungeons, temples outside the city, what we would get there and whether it is worth a rail line; found = record a new one where the player stands; to go there use ACTION: lead <name>",
   "ACTION: learn <topic> - research it on the web and remember it as a skill",
   "ACTION: design <description> - design and build something with no ready-made style",
-  "ACTION: build <style> - medieval_house, grand_manor, small_cabin, stone_cottage, modern_house, four_floor_house, titanic_ship",
+  "ACTION: build <style> - medieval_house, grand_manor, small_cabin, stone_cottage, modern_house, four_floor_house, titanic_ship, or an imported village building by name (e.g. plains_small_house_1, taiga_medium_house_2, snowy_library_1, desert_temple_1, plains_animal_pen_1; say ACTION: schematic list to see them all)",
+  "ACTION: schematic <list [word] | find [what, default village house] | import [url] | check <name>> - ready-made structures: list the imported blueprints, browse Planet Minecraft / minecraft-schematics for new ones (a person downloads the file into the bots' schematics/inbox), import the inbox or a direct link, or check a blueprint's floors and stairs. Never write blueprint names or lists yourself - the action prints the real ones",
+  "ACTION: mapinside <building> [radius] - walk to the building and map its inside: floors, stairs/ladders between them, and problems like blocked stairs or floors nobody can reach; saved so every NPC can find its way inside",
   "ACTION: plant <trees | flowers>, ACTION: lights, ACTION: mural, ACTION: decorate - decorating",
   "ACTION: undo [what, e.g. the path to the stadium / the reroute of Pall Mall / the cottage] - take back a project (yours by default) with its blocks, labels, paths and signposts",
   "ACTION: path <from X to Y | to X | in front of me> - lay a new 3-wide dirt path, register it in the routes, give it a street name and update signposts",
@@ -474,7 +586,8 @@ const townContext = new TownContext({
   saveAreas: () => writeJSON(path.join(__dirname, "config", "areas.json"), areasData),
   saveBehaviors: () => writeJSON(path.join(__dirname, "config", "behaviors.json"), behaviors),
   allPlaces: () => placesMgr.all(),
-  findPlace: (q) => placesMgr.find(q),
+  // city places first; then the structure atlas, so "goto/lead Mossbrook" walks to a structure outside the city
+  findPlace: (q) => placesMgr.find(q) ?? (() => { const st = townContext.structures?.find(q); return st ? [st.name.toLowerCase(), { x: st.x, y: st.y ?? 70, z: st.z, desc: st.id, kind: "structure" }] : null; })(),
   state,
   houseEntrance,
   saveState,
@@ -505,10 +618,26 @@ const milestones = new Milestones();
 townContext.register("milestones", milestones);
 
 townContext.register("skills", skills);
+const { Lessons } = require("./lib/lessons");
+const lessons = new Lessons(townContext);
+townContext.register("lessons", lessons);
+const { Nation } = require("./lib/nation");
+townContext.register("nation", new Nation(townContext));
+team.onFailure = (e) => lessons.learn({ npc: team.get?.(e.by), type: e.type, label: e.label, reason: e.status }).catch(() => {});
 townContext.register("carts", new Carts(townContext));
 townContext.register("works", new CityWorks(townContext));
 townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((v) => typeof v === "string")));
 townContext.register("news", new News(townContext));
+const { Chests } = require("./lib/chests");
+townContext.register("chests", new Chests(townContext));
+const { Structures } = require("./lib/structures");
+townContext.register("structures", new Structures(() => placesMgr.all()));
+const { AmbientEngine } = require("./lib/ambient");
+const ambient = new AmbientEngine(team);
+townContext.register("ambient", ambient);
+const { TownEvents } = require("./lib/events");
+const events = new TownEvents(townContext);
+townContext.register("events", events);
 
 // Initialize legacy npcLib hook with context
 npcLib.init(townContext);
@@ -519,7 +648,7 @@ BOTS.forEach((cfg, i) => setTimeout(() => { const ai = new AiBot(cfg, townContex
 setTimeout(() => new Scheduler({
   team, routes, inventory, behaviors, labels, villagers: villagersReg,
   animals, beds, carts: townContext.carts, games, todo, works: townContext.works, news: townContext.news,
-  dayTime: townContext.dayTime,
+  dayTime: townContext.dayTime, ambient, structures: townContext.structures,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook

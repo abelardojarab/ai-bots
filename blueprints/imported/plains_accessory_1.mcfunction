@@ -1,0 +1,14 @@
+setblock ~1 ~0 ~1 minecraft:grass_block[snowy=false]
+setblock ~1 ~0 ~2 minecraft:grass_block[snowy=false]
+setblock ~1 ~0 ~3 minecraft:grass_block[snowy=false]
+setblock ~0 ~0 ~1 minecraft:oak_trapdoor[half=bottom,powered=false,facing=west,open=true]
+setblock ~0 ~0 ~2 minecraft:oak_trapdoor[half=bottom,powered=false,facing=west,open=true]
+setblock ~0 ~0 ~3 minecraft:oak_trapdoor[half=bottom,powered=false,facing=west,open=true]
+setblock ~1 ~0 ~0 minecraft:oak_trapdoor[half=bottom,powered=false,facing=north,open=true]
+setblock ~1 ~0 ~4 minecraft:oak_trapdoor[half=bottom,powered=false,facing=south,open=true]
+setblock ~2 ~0 ~1 minecraft:oak_trapdoor[half=bottom,powered=false,facing=east,open=true]
+setblock ~2 ~0 ~2 minecraft:oak_trapdoor[half=bottom,powered=false,facing=east,open=true]
+setblock ~2 ~0 ~3 minecraft:oak_trapdoor[half=bottom,powered=false,facing=east,open=true]
+setblock ~1 ~1 ~1 minecraft:poppy
+setblock ~1 ~1 ~2 minecraft:oxeye_daisy
+setblock ~1 ~1 ~3 minecraft:dandelion

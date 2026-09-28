@@ -1,0 +1,19 @@
+{
+ "name": "savanna_tannery_1",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  8,
+  6,
+  9
+ ],
+ "blocks": 218,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 85/85 spots reachable; floor 2 (y 1): 52/52 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.033Z"
+}

@@ -1,0 +1,19 @@
+{
+ "name": "desert_fletcher_house_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  6,
+  12,
+  12
+ ],
+ "blocks": 242,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 105/105 spots reachable; floor 2 (y 1): 23/23 spots reachable; floor 3 (y 4): 1/35 spots reachable. Ways up: ladder floor y1->y4 from 3 2 10 to 3 3 10. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.610Z"
+}

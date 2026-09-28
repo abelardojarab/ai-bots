@@ -1,0 +1,19 @@
+{
+ "name": "snowy_small_house_2",
+ "source": "vanilla Minecraft village template (snowy)",
+ "format": "nbt",
+ "style": "village (snowy)",
+ "size": [
+  7,
+  8,
+  7
+ ],
+ "blocks": 236,
+ "dropped": {
+  "jigsaw": 2
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 81/81 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.133Z"
+}

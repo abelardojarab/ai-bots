@@ -1,0 +1,20 @@
+{
+ "name": "desert_shepherd_house_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  11,
+  6,
+  5
+ ],
+ "blocks": 193,
+ "dropped": {
+  "water": 1,
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 82/82 spots reachable; floor 2 (y 1): 22/22 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.640Z"
+}

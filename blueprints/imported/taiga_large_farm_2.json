@@ -1,0 +1,20 @@
+{
+ "name": "taiga_large_farm_2",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  8,
+  7,
+  9
+ ],
+ "blocks": 118,
+ "dropped": {
+  "water": 2,
+  "jigsaw": 2
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 98/98 spots reachable; floor 2 (y 1): 21/21 spots reachable; floor 3 (y 2): 34/35 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.212Z"
+}

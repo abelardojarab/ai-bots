@@ -1,0 +1,20 @@
+{
+ "name": "plains_fisher_cottage_1",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  11,
+  9,
+  10
+ ],
+ "blocks": 292,
+ "dropped": {
+  "water": 29,
+  "jigsaw": 1
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 132/132 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.756Z"
+}

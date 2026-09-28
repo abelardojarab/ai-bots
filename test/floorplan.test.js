@@ -1,0 +1,108 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const path = require("path");
+const fp = require("../lib/floorplan");
+const { Lessons } = require("../lib/lessons");
+
+// A 12x12 two-storey box: ground floor y0 (feet y1), upper floor y6 (feet y7), a 2-wide flight going north at x 3-4.
+function house({ blockFlight = false } = {}) {
+  const cells = new Map();
+  const set = (x, y, z, b) => cells.set(`${x},${y},${z}`, b);
+  for (let x = 0; x <= 11; x++) for (let z = 0; z <= 11; z++) { set(x, 0, z, "minecraft:oak_planks"); set(x, 6, z, "minecraft:oak_planks"); set(x, 12, z, "minecraft:oak_planks"); }
+  for (let y = 1; y <= 11; y++) for (let i = 0; i <= 11; i++) { set(i, y, 0, "minecraft:stone_bricks"); set(i, y, 11, "minecraft:stone_bricks"); set(0, y, i, "minecraft:stone_bricks"); set(11, y, i, "minecraft:stone_bricks"); }
+  set(6, 1, 0, "minecraft:air"); set(6, 2, 0, "minecraft:air"); // door
+  // flight: step k at (x, k, 8-k) for k=1..5 facing north, lands on the upper floor at z 2
+  for (let k = 1; k <= 5; k++) for (const x of [3, 4]) set(x, k, 9 - k, "minecraft:oak_stairs[facing=north,half=bottom]");
+  // opening in the upper floor over the flight (the top step is at z4; the landing at z3 keeps its floor).
+  // blockFlight: the upper floor was laid right over the flight - the classic mistake
+  if (!blockFlight) for (let z = 4; z <= 8; z++) for (const x of [3, 4]) set(x, 6, z, "minecraft:air");
+  return cells;
+}
+const getter = (cells) => (x, y, z) => cells.get(`${x},${y},${z}`) ?? (y < 0 ? "minecraft:grass_block" : "air");
+const BOX = { x1: -1, x2: 12, y1: -1, y2: 13, z1: -2, z2: 12 };
+const DOOR = [{ x: 6, y: 1, z: -1 }];
+
+test("floorplan - finds both floors and the stairs between them", () => {
+  const cells = house();
+  const plan = fp.analyze(getter(cells), BOX, { entrances: DOOR });
+  const ys = plan.floors.map((f) => f.y);
+  assert.ok(ys.includes(1) && ys.includes(7), `floors at feet y1 and y7, got ${ys}`);
+  assert.ok(plan.floors.find((f) => f.y === 7).reached > 0, "upper floor reachable");
+  assert.equal(plan.problems.filter((p) => p.kind === "blocked stair").length, 0);
+  assert.ok(plan.stairways.some((s) => s.from === 1 && s.to === 7), "stairway y1 -> y7");
+  const wps = fp.routeWaypoints(plan, { x: 6, y: 1, z: -1 }, { x: 9, y: 7, z: 3 });
+  assert.ok(wps && wps.length >= 2, "indoor route has waypoints");
+  assert.deepEqual(wps[wps.length - 1], { x: 9, y: 7, z: 3 });
+});
+
+test("floorplan - the floor above over the flight is reported and fixStairHeadroom carves it", () => {
+  const cells = house({ blockFlight: true });
+  const plan = fp.analyze(getter(cells), BOX, { entrances: DOOR });
+  assert.ok(plan.problems.some((p) => p.kind === "blocked stair"), "blocked steps reported");
+  assert.equal(plan.floors.find((f) => f.y === 7)?.reached ?? 0, 0, "upper floor unreachable");
+  const n = fp.fixStairHeadroom(cells);
+  assert.ok(n > 0, "carved head room");
+  const again = fp.analyze(getter(cells), BOX, { entrances: DOOR });
+  assert.equal(again.problems.filter((p) => p.kind === "blocked stair").length, 0);
+  assert.ok(again.floors.find((f) => f.y === 7).reached > 0, "upper floor reachable after the fix");
+});
+
+test("floorplan - roof shingles are not a stair flight", () => {
+  const cells = new Map();
+  // a gable: rows of stairs climbing north with a second layer on top, over air (nobody can step onto the bottom one)
+  for (let k = 0; k < 4; k++) for (let x = 0; x < 5; x++) {
+    cells.set(`${x},${10 + k},${k}`, "minecraft:oak_stairs[facing=north,half=bottom]");
+    cells.set(`${x},${11 + k},${k}`, "minecraft:oak_stairs[facing=north,half=bottom]");
+  }
+  assert.equal(fp.fixStairHeadroom(cells), 0, "roof untouched");
+});
+
+test("schematics - Sponge varints and a vanilla structure file", async () => {
+  const S = require("../lib/schematics");
+  assert.deepEqual(S.varints([0x05, 0xac, 0x02]), [5, 300]);
+  const nbt = require("prismarine-nbt");
+  const root = nbt.comp({
+    size: nbt.list(nbt.int([3, 2, 3])),
+    palette: nbt.list(nbt.comp([{ Name: nbt.string("minecraft:cobblestone") }, { Name: nbt.string("minecraft:oak_stairs"), Properties: nbt.comp({ facing: nbt.string("north") }) }, { Name: nbt.string("minecraft:jigsaw") }])),
+    blocks: nbt.list(nbt.comp([{ pos: nbt.list(nbt.int([0, 0, 0])), state: nbt.int(0) }, { pos: nbt.list(nbt.int([1, 1, 1])), state: nbt.int(1) }, { pos: nbt.list(nbt.int([2, 0, 2])), state: nbt.int(2) }])),
+  });
+  const buf = nbt.writeUncompressed(root);
+  const raw = await S.parseBuffer(buf, ".nbt");
+  const bp = S.toBlueprint(raw);
+  assert.equal(bp.list.length, 2, "jigsaw dropped");
+  assert.ok(bp.list.some((b) => b.block === "minecraft:oak_stairs[facing=north]"));
+  assert.throws(() => S.toBlueprint({ size: [60, 5, 5], blocks: [] }), /too big/);
+});
+
+test("lessons - walk failures become hotspots, not model-written lessons", async () => {
+  const L = new Lessons(null, "mock");
+  await L.learn({ npc: null, type: "walk", label: "reach a spot at -54 69 30", reason: "no path" });
+  await L.learn({ npc: null, type: "walk", label: "reach a spot at -55 69 31", reason: "no path" });
+  assert.equal(L.data.lessons.length, 0, "no text lessons for walking");
+  assert.equal(Object.values(L.data.hotspots)[0].count, 2, "nearby failures share a hotspot");
+  assert.equal(L.data.stats.walk.failed, 2);
+  assert.match(L.summary(), /hardest places to reach: -54 69 30/);
+  // distill accepts the library factory the town context registers
+  let upserts = 0;
+  const lib = { get: () => null, upsert: async () => { upserts++; } };
+  L.add({ type: "farm", text: "When the gate is shut, open it." }); L.add({ type: "farm", text: "When the gate is shut, open it!" }); L.add({ type: "farm", text: "When the gate is shut, open it." });
+  assert.ok((await L.distill(() => lib)) > 0 && upserts === 1, "distill works with a factory");
+});
+
+test("bedSpot - a bed goes inside the house, against a wall, never outside or in front of the stairs", () => {
+  const cells = house();
+  const get = getter(cells);
+  const spot = fp.bedSpot(get, { x: 6, y: 1, z: 6 });
+  assert.ok(spot, "found a spot");
+  for (const p of [spot.foot, spot.head]) {
+    assert.ok(p.x >= 1 && p.x <= 10 && p.z >= 1 && p.z <= 10, `inside the walls: ${JSON.stringify(p)}`);
+    assert.ok(p.y === 1 || p.y === 7, "on a floor");
+    assert.ok(!(p.x >= 2 && p.x <= 5 && p.z >= 3 && p.z <= 9 && p.y === 1), "not at the stairs");
+    assert.ok(!(Math.abs(p.x - 6) <= 2 && p.z <= 2), "not by the door");
+  }
+  // a roofless yard never gets a bed
+  const yard = new Map();
+  for (let x = 0; x <= 11; x++) for (let z = 0; z <= 11; z++) yard.set(`${x},0,${z}`, "minecraft:grass_block");
+  assert.equal(fp.bedSpot(getter(yard), { x: 6, y: 1, z: 6 }), null, "no bed in the open");
+});

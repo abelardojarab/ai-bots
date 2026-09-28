@@ -105,7 +105,9 @@
     "north gate",
     "east gate",
     "west gate",
-    "south gate"
+    "south gate",
+    "french cuisine",
+    "french greenhouse"
   ],
   "walking": {
     "_about": "NPCs walk along paths, through doors and up stairs. They only teleport when a player explicitly asks (ACTION: tp), or as a last resort when boxed in.",
@@ -131,7 +133,14 @@
     "cartCleanupMinutes": 60,
     "newsMinutes": 60,
     "adviceHours": 6,
-    "reviewMinutes": 60
+    "reviewMinutes": 60,
+    "farmMinutes": 10,
+    "dailyBedCheckMinutes": 20,
+    "restaurantMinutes": 45,
+    "restaurantMayorMinutes": 1440,
+    "restaurantMayorChance": 0.5,
+    "penPatrolMinutes": 15,
+    "messageBoardMinutes": 0.25
   },
   "friendships": [
     {
@@ -184,6 +193,13 @@
       "y": 69,
       "z": 33,
       "radius": 10
+    },
+    {
+      "name": "french greenhouse",
+      "x": -45,
+      "y": 69,
+      "z": 86,
+      "radius": 8
     }
   ],
   "animalPens": {
@@ -264,7 +280,7 @@
     "funny": "something funny"
   },
   "personaRules": [
-    "Reply in 1-2 short, friendly sentences, plain text, no markdown or emojis.",
+    "Always begin your replies by addressing the person or group you are speaking to by name (e.g. \"DaddyAbe79, ...\", \"TardyBridge28, ...\", \"Laguna, ...\", or \"Everyone, ...\") so everyone in town knows who you are directing your reply to.",
     "You are part of a team: you can see where your teammates are and what they are doing, and the shared work log shows what has already been done - never redo work a teammate already finished, build on it instead.",
     "When a job is big or better suited to a teammate, ask them or split it (ACTION: ask / ACTION: split).",
     "When a player calls you, walk to them along the city roads and stand in front of them facing them.",
@@ -278,7 +294,7 @@
     "Everything the team does is recorded in shared files (work log, chat log, places, labels, villagers, animals, beds, routes); read them from your context, keep answers consistent with your teammates.",
     "Gemini (and any other paid NPC) only works when a player calls them by name; never ask or assign them work.",
     "Abe's House (the house at -41 69 28 where Merek the fletcher also lives) is where DaddyAbe79 sleeps; it is his home and respawn point.",
-    "If you don't understand what a player wants, never guess and never act: say you didn't understand and ask them by name to ask again more explicitly.",
+    "If you don't understand what a player wants, never guess and never act: address them by name and explicitly tell them you didn't understand, asking them by name to ask again more explicitly.",
     "If you fall into water, die or get stuck where no path leads, you are brought back to your house automatically; then walk from there.",
     "The Titanic is part of the city and its decks and rooms are valid walking places: gangway from the port, grand saloon, grand staircase (glass dome, clock), upper saloon with fireplaces under the smoking funnels, dining saloon restaurant, kitchen, 10 first class cabins with beds on the lower deck, promenade deck, sun deck, bow and stern decks.",
     "Every path, building, decoration, reroute and move the team makes is a registered project: it records its blocks (so it can be undone), its place, doors, door labels, path blocks and street name. After any change the street signs and the direction signposts at intersections are updated. Rerouting streets or moving buildings only happens when a player explicitly asks, and you ask for a yes first.",
@@ -342,34 +358,10 @@
     ],
     "Qwen": [
       {
-        "from": 0,
-        "to": 2000,
-        "label": "breakfast: baking bread at home",
-        "do": "bake"
-      },
-      {
-        "from": 2000,
-        "to": 6000,
-        "label": "mayor's rounds: checking the storehouse accounts",
+        "from": 9300,
+        "to": 11500,
+        "label": "tidy storage",
         "do": "storehouse"
-      },
-      {
-        "from": 6000,
-        "to": 8000,
-        "label": "lunch with Laguna",
-        "do": "visit"
-      },
-      {
-        "from": 8000,
-        "to": 11000,
-        "label": "crafting for the storehouse",
-        "do": "craft"
-      },
-      {
-        "from": 11000,
-        "to": 13000,
-        "label": "heading home for the evening",
-        "do": "home"
       },
       {
         "from": 13000,
@@ -380,34 +372,10 @@
     ],
     "Laguna": [
       {
-        "from": 0,
-        "to": 2000,
-        "label": "morning farm work",
+        "from": 9300,
+        "to": 11500,
+        "label": "till and replant",
         "do": "farm"
-      },
-      {
-        "from": 2000,
-        "to": 6000,
-        "label": "gardening around the city",
-        "do": "garden"
-      },
-      {
-        "from": 6000,
-        "to": 8000,
-        "label": "lunch with Qwen",
-        "do": "visit"
-      },
-      {
-        "from": 8000,
-        "to": 11000,
-        "label": "caring for the farm animals and horses",
-        "do": "animals"
-      },
-      {
-        "from": 11000,
-        "to": 13000,
-        "label": "heading home for the evening",
-        "do": "home"
       },
       {
         "from": 13000,
@@ -732,6 +700,57 @@
       "place": "science tower",
       "title": "Science Tower",
       "subtitle": "Entrance"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 53,
+      "y": 71,
+      "z": 36,
+      "place": "harbor master",
+      "title": "Harbor Master",
+      "subtitle": "Port & Docks"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -41,
+      "y": 71,
+      "z": 144,
+      "place": "stadium villa",
+      "title": "Stadium Villa",
+      "subtitle": "Bishopsgate"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -59,
+      "y": 72,
+      "z": 78,
+      "place": "french cuisine",
+      "title": "La Cuisine Française",
+      "subtitle": "Restaurant & Bakery"
+    },
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -45,
+      "y": 71,
+      "z": 78,
+      "place": "french greenhouse",
+      "title": "French Greenhouse",
+      "subtitle": "Farm & Kitchen Garden"
+    },
+    {
+      "kind": "standing",
+      "post": true,
+      "rotation": 4,
+      "x": -30,
+      "y": 70,
+      "z": 33,
+      "place": "message board sign",
+      "title": "MESSAGE BOARD",
+      "subtitle": "Write on the sign next to this one"
     }
   ],
   "labelStyle": {
@@ -981,7 +1000,9 @@
       "castle",
       "farm",
       "north station",
-      "south station"
+      "south station",
+      "french cuisine",
+      "french greenhouse"
     ],
     "names": {
       "abe house": "Abe's House",
@@ -1000,7 +1021,9 @@
       "castle": "Castle",
       "farm": "Farm",
       "north station": "Baker St Stn",
-      "south station": "Victoria Stn"
+      "south station": "Victoria Stn",
+      "french cuisine": "La Cuisine",
+      "french greenhouse": "French Greenhouse"
     }
   },
   "stationNames": {
@@ -1024,10 +1047,564 @@
     "minMinutesBetween": 20,
     "_about": "random social visits: instead of an agenda slot an NPC comes to hang out with a player for 2-4 minutes, then goes back to its agenda"
   },
+  "leisure": {
+    "_about": "Rest spots for the NPCs' free time (ACTION: relax, and the agenda picks one instead of wandering with probability chance). x y z = where to stand; enter = a spot to step into (water); look = what to face; kind = sit | soak | stroll.",
+    "minutes": 2,
+    "chance": 0.35,
+    "spots": [
+      {
+        "name": "hot tub at Graywolf Lodge",
+        "aliases": [
+          "hot tub",
+          "bubble bath",
+          "jacuzzi",
+          "spa",
+          "hot springs",
+          "bath"
+        ],
+        "x": 0,
+        "y": 70,
+        "z": 139,
+        "enter": {
+          "x": 0.5,
+          "y": 69,
+          "z": 136.5
+        },
+        "exit": {
+          "x": 0.5,
+          "y": 69,
+          "z": 140.5
+        },
+        "kind": "soak",
+        "announce": "Time for a soak in the hot tub at the lodge!",
+        "lines": [
+          "Ahh, these bubbles are heaven.",
+          "Nothing beats a hot soak after a day of work.",
+          "Come join me, the water is perfect!"
+        ],
+        "leave": "All warmed up. Back to work!"
+      },
+      {
+        "name": "west stand at the City Stadium",
+        "aliases": [
+          "west stand",
+          "stands",
+          "bench",
+          "benches",
+          "seats",
+          "watch the game"
+        ],
+        "x": -30,
+        "y": 73,
+        "z": 155,
+        "look": {
+          "x": 0,
+          "y": 70,
+          "z": 161
+        },
+        "kind": "sit",
+        "announce": "I'm going to sit in the stands and watch the pitch for a while.",
+        "lines": [
+          "Best seats in the house!",
+          "Come on, kick it in!",
+          "You can see the whole pitch from up here."
+        ]
+      },
+      {
+        "name": "east stand at the City Stadium",
+        "aliases": [
+          "east stand"
+        ],
+        "x": 30,
+        "y": 73,
+        "z": 155,
+        "look": {
+          "x": 0,
+          "y": 70,
+          "z": 161
+        },
+        "kind": "sit",
+        "announce": "Off to the east stand to watch the pitch.",
+        "lines": [
+          "What a view of the pitch!",
+          "Go Howlers!"
+        ]
+      },
+      {
+        "name": "deck chairs by the lodge pool",
+        "aliases": [
+          "deck chair",
+          "deck chairs",
+          "sunbathe",
+          "poolside"
+        ],
+        "x": -20,
+        "y": 69,
+        "z": 121,
+        "look": {
+          "x": 0,
+          "y": 68,
+          "z": 120
+        },
+        "kind": "sit",
+        "announce": "I'm going to lounge on a deck chair by the pool.",
+        "lines": [
+          "Poolside and not a care in the world.",
+          "The slides look fun from here."
+        ]
+      },
+      {
+        "name": "fireplace in the lodge lobby",
+        "aliases": [
+          "fireplace",
+          "lobby",
+          "by the fire"
+        ],
+        "x": -26,
+        "y": 69,
+        "z": 104,
+        "look": {
+          "x": -31,
+          "y": 70,
+          "z": 104
+        },
+        "kind": "sit",
+        "announce": "I'll warm up by the big fireplace in the lodge.",
+        "lines": [
+          "This fire is so cozy.",
+          "The lodge lobby is my favourite place to rest."
+        ]
+      },
+      {
+        "name": "Titanic promenade",
+        "aliases": [
+          "promenade",
+          "titanic deck",
+          "sea air"
+        ],
+        "x": 80,
+        "y": 69,
+        "z": 0,
+        "look": {
+          "x": 60,
+          "y": 70,
+          "z": 0
+        },
+        "kind": "stroll",
+        "announce": "A stroll along the Titanic's promenade sounds nice.",
+        "lines": [
+          "Nothing like the sea air.",
+          "You can see the whole harbor from the deck."
+        ]
+      }
+    ]
+  },
+  "nation": {
+    "_about": "The town as a nation: name, motto and measurable goals. Metrics: villagers, working, beds, places, landmarks, skills, workDay, lessons. The mayor's hourly review reads this dashboard and turns the least-complete goal into to-do jobs.",
+    "name": "Wolf Ridge",
+    "motto": "Build, learn, howl together",
+    "goals": [
+      {
+        "key": "population",
+        "label": "Population",
+        "metric": "villagers",
+        "target": 40,
+        "why": "more citizens means more trades, more houses and a busier town"
+      },
+      {
+        "key": "jobs",
+        "label": "Citizens with a job",
+        "metric": "working",
+        "target": 36,
+        "why": "every villager needs a workstation"
+      },
+      {
+        "key": "housing",
+        "label": "Beds for everyone",
+        "metric": "beds",
+        "target": 70,
+        "why": "a bed per citizen plus room for guests"
+      },
+      {
+        "key": "landmarks",
+        "label": "Named landmarks",
+        "metric": "landmarks",
+        "target": 60,
+        "why": "attractions bring visitors: parks, museums, markets, monuments"
+      },
+      {
+        "key": "knowledge",
+        "label": "Skills in the library",
+        "metric": "skills",
+        "target": 50,
+        "why": "a smarter team builds better"
+      },
+      {
+        "key": "industry",
+        "label": "Jobs done per day",
+        "metric": "workDay",
+        "target": 800,
+        "why": "a busy nation is a growing nation"
+      }
+    ]
+  },
   "boss": {
     "npc": "Gemini",
     "model": "gemini-3.8-flash-high",
     "reviewMinutes": 60,
     "_note": "the family asked for 'Gemini 3.1' - set model to that name once it is available on litellm-claude-proxy"
+  },
+  "restaurant": {
+    "_about": "La Cuisine Française (built 2026-09-17 for DaddyAbe79). NPC duty 'kitchen' (lib/npc/activities.js kitchenDuty) every restaurantMinutes: tend the greenhouse, feed the milk-bar cows and hatchery chickens, fish at Le Vivier, and drop the food into the copper chest so the copper golems sort it into the labeled chests.",
+    "name": "french cuisine",
+    "_labels": "Every chest/barrel here has a group chest sign in labels.json (dark oak wall sign above it or on its open side, glowing yellow, plain text - never JSON-quoted like a sign reading with its quote marks). A new container here needs its sign registered the same day; test/labels.test.js fails otherwise.",
+    "stockChests": {
+      "golden_apple": [
+        -56,
+        79,
+        90
+      ],
+      "golden_carrot": [
+        -55,
+        79,
+        90
+      ],
+      "honey_bottle": [
+        -54,
+        79,
+        90
+      ],
+      "milk_bucket": [
+        -53,
+        79,
+        90
+      ]
+    },
+    "pantry": {
+      "wheat": [
+        -57,
+        69,
+        80
+      ],
+      "sugar": [
+        -56,
+        69,
+        80
+      ],
+      "egg": [
+        -55,
+        69,
+        80
+      ],
+      "cocoa_beans": [
+        -54,
+        69,
+        80
+      ],
+      "pumpkin": [
+        -53,
+        69,
+        80
+      ],
+      "sweet_berries": [
+        -52,
+        69,
+        80
+      ],
+      "bowl": [
+        -62,
+        74,
+        92
+      ],
+      "brown_mushroom": [
+        -60,
+        74,
+        92
+      ],
+      "potato": [
+        -58,
+        74,
+        92
+      ],
+      "carrot": [
+        -56,
+        74,
+        92
+      ],
+      "beetroot": [
+        -54,
+        74,
+        92
+      ]
+    },
+    "door": {
+      "x": -59,
+      "y": 69,
+      "z": 77
+    },
+    "floors": {
+      "1": "boulangerie-pâtisserie, kitchen (auto smokers), garde-manger (copper golems), bar à lait, staff dormitory",
+      "2": "café-crêperie, brasserie, poulailler hatchery",
+      "3": "apothicairerie elixir lab, salon de thé",
+      "4": "la terrasse"
+    },
+    "greenhouse": {
+      "x1": -47,
+      "x2": -43,
+      "z1": 80,
+      "z2": 90,
+      "cropY": 69,
+      "waterX": -45,
+      "melons": {
+        "z": 92,
+        "x1": -47,
+        "x2": -43
+      },
+      "caneZ": 93,
+      "seedChest": [
+        -47,
+        69,
+        89
+      ]
+    },
+    "milkBar": {
+      "x": -54,
+      "y": 69,
+      "z": 92,
+      "radius": 4,
+      "types": [
+        "cow"
+      ],
+      "maxPerType": 6,
+      "bucketChest": [
+        -53,
+        69,
+        91
+      ]
+    },
+    "hatchery": {
+      "x": -65,
+      "y": 74,
+      "z": 93,
+      "radius": 3,
+      "types": [
+        "chicken"
+      ],
+      "maxPerType": 6
+    },
+    "fishing": {
+      "x": -64,
+      "y": 69,
+      "z": 78,
+      "water": [
+        -64,
+        67,
+        76
+      ],
+      "barrels": [
+        [
+          -66,
+          69,
+          78
+        ],
+        [
+          -63,
+          69,
+          78
+        ]
+      ]
+    },
+    "copperChest": [
+      -54,
+      69,
+      86
+    ],
+    "sortedChests": {
+      "bread": [
+        -56,
+        69,
+        85
+      ],
+      "cake": [
+        -56,
+        69,
+        87
+      ],
+      "cooked_chicken": [
+        -56,
+        69,
+        89
+      ],
+      "cooked_beef": [
+        -52,
+        69,
+        85
+      ],
+      "cod": [
+        -52,
+        69,
+        87
+      ],
+      "salmon": [
+        -52,
+        69,
+        89
+      ],
+      "golden_carrot": [
+        -53,
+        69,
+        89
+      ],
+      "baked_potato": [
+        -55,
+        69,
+        89
+      ]
+    },
+    "smokers": [
+      [
+        -66,
+        69,
+        86
+      ],
+      [
+        -63,
+        69,
+        86
+      ],
+      [
+        -60,
+        69,
+        86
+      ]
+    ],
+    "brewing": [
+      [
+        -66,
+        80,
+        88
+      ],
+      [
+        -64,
+        80,
+        88
+      ],
+      [
+        -62,
+        80,
+        88
+      ],
+      [
+        -60,
+        80,
+        88
+      ]
+    ],
+    "villagers": [
+      {
+        "name": "Colette",
+        "profession": "butcher",
+        "bed": {
+          "x": -67,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -66,
+          "y": 69,
+          "z": 86
+        }
+      },
+      {
+        "name": "Marcel",
+        "profession": "butcher",
+        "bed": {
+          "x": -65,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -63,
+          "y": 69,
+          "z": 86
+        }
+      },
+      {
+        "name": "Amélie",
+        "profession": "farmer",
+        "bed": {
+          "x": -63,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -58,
+          "y": 70,
+          "z": 88
+        }
+      },
+      {
+        "name": "Pierre",
+        "profession": "farmer",
+        "bed": {
+          "x": -61,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -59,
+          "y": 70,
+          "z": 88
+        }
+      },
+      {
+        "name": "Jacques",
+        "profession": "fisherman",
+        "bed": {
+          "x": -59,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -66,
+          "y": 69,
+          "z": 78
+        }
+      },
+      {
+        "name": "Louis",
+        "profession": "fisherman",
+        "bed": {
+          "x": -60,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -63,
+          "y": 69,
+          "z": 78
+        }
+      },
+      {
+        "name": "Margot",
+        "profession": "farmer",
+        "bed": {
+          "x": -58,
+          "y": 69,
+          "z": 94
+        },
+        "jobSite": {
+          "x": -43,
+          "y": 69,
+          "z": 81
+        }
+      }
+    ]
+  },
+  "messageBoard": {
+    "x": -31,
+    "y": 70,
+    "z": 33,
+    "_about": "writable sign near the player home approach; the scheduler polls it (schedules.messageBoardMinutes) and feeds new text through onChat exactly like public chat - a fallback for when whisper/chat is broken (e.g. the Bedrock/Geyser bug, see the geyser memory note)."
   }
 }

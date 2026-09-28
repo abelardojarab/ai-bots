@@ -1,0 +1,19 @@
+{
+ "name": "snowy_temple_1",
+ "source": "vanilla Minecraft village template (snowy)",
+ "format": "nbt",
+ "style": "village (snowy)",
+ "size": [
+  10,
+  14,
+  7
+ ],
+ "blocks": 339,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 94/94 spots reachable; floor 2 (y 1): 19/19 spots reachable; floor 3 (y 3): 1/19 spots reachable. Ways up: stairs floor y1->y3 from 8 2 4 to 8 2 4; stairs floor y1->y3 from 8 2 2 to 8 2 2; stairs floor y1->y3 from 6 2 3 to 6 2 3. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.159Z"
+}

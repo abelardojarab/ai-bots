@@ -1,0 +1,20 @@
+{
+ "name": "taiga_fisher_cottage_1",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  10,
+  8,
+  12
+ ],
+ "blocks": 356,
+ "dropped": {
+  "water": 28,
+  "jigsaw": 5
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 104/104 spots reachable; floor 2 (y 1): 50/50 spots reachable; floor 3 (y 2): 35/40 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.199Z"
+}

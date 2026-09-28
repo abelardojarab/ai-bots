@@ -1,0 +1,19 @@
+{
+ "name": "desert_medium_house_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  6,
+  6,
+  7
+ ],
+ "blocks": 156,
+ "dropped": {
+  "jigsaw": 3
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 70/70 spots reachable; floor 2 (y 1): 14/14 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.628Z"
+}

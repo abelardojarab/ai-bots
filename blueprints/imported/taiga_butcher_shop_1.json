@@ -1,0 +1,19 @@
+{
+ "name": "taiga_butcher_shop_1",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  11,
+  7,
+  9
+ ],
+ "blocks": 314,
+ "dropped": {
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 125/125 spots reachable; floor 2 (y 1): 34/34 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.187Z"
+}

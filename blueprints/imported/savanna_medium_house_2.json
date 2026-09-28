@@ -1,0 +1,20 @@
+{
+ "name": "savanna_medium_house_2",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  10,
+  8,
+  11
+ ],
+ "blocks": 255,
+ "dropped": {
+  "water": 1,
+  "jigsaw": 4
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 154/154 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.988Z"
+}

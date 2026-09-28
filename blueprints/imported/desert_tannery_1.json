@@ -1,0 +1,21 @@
+{
+ "name": "desert_tannery_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  7,
+  10,
+  6
+ ],
+ "blocks": 276,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 68/68 spots reachable; floor 2 (y 2): 0/17 spots reachable. Ways up: none. Problems: floor 2 (feet y 2) cannot be walked to from the entrance.",
+ "problems": [
+  "floor 2 (feet y 2) cannot be walked to from the entrance"
+ ],
+ "at": "2026-09-27T23:54:14.675Z"
+}

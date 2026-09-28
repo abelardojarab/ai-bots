@@ -1,0 +1,19 @@
+{
+ "name": "plains_medium_house_1",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  13,
+  8,
+  11
+ ],
+ "blocks": 527,
+ "dropped": {
+  "jigsaw": 4
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 164/164 spots reachable; floor 2 (y 2): 43/43 spots reachable. Ways up: stairs floor y0->y2 from 0 1 4 to 0 1 4; stairs floor y0->y2 from 4 1 7 to 4 1 7; stairs floor y0->y2 from 6 1 6 to 6 1 6. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.806Z"
+}

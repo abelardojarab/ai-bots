@@ -1,0 +1,20 @@
+{
+ "name": "savanna_animal_pen_2",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  13,
+  7,
+  12
+ ],
+ "blocks": 318,
+ "dropped": {
+  "water": 3,
+  "jigsaw": 6
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 159/159 spots reachable. Ways up: stairs floor y0->y2 from 0 1 2 to 0 1 2; stairs floor y0->y2 from 1 1 10 to 1 1 10. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.923Z"
+}

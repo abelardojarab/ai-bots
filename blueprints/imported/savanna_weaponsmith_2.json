@@ -1,0 +1,20 @@
+{
+ "name": "savanna_weaponsmith_2",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  9,
+  7,
+  13
+ ],
+ "blocks": 378,
+ "dropped": {
+  "lava": 1,
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 148/148 spots reachable; floor 2 (y 2): 36/36 spots reachable. Ways up: stairs floor y0->y2 from 0 1 6 to 0 1 6. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.059Z"
+}

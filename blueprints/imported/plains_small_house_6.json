@@ -1,0 +1,19 @@
+{
+ "name": "plains_small_house_6",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  7,
+  7,
+  7
+ ],
+ "blocks": 145,
+ "dropped": {
+  "jigsaw": 2
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 95/95 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.855Z"
+}

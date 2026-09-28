@@ -2165,6 +2165,44 @@
         "x": 25,
         "y": 81,
         "z": 112
+      },
+      "hot tub": {
+        "x": 0,
+        "y": 70,
+        "z": 139,
+        "aliases": [
+          "bubble bath",
+          "spa",
+          "jacuzzi",
+          "hot springs"
+        ]
+      },
+      "lobby fireplace": {
+        "x": -26,
+        "y": 69,
+        "z": 104,
+        "aliases": [
+          "fireplace",
+          "lobby"
+        ]
+      },
+      "snack bar": {
+        "x": -22,
+        "y": 69,
+        "z": 137,
+        "aliases": [
+          "wolf den",
+          "tiki bar"
+        ]
+      },
+      "play fort": {
+        "x": 22,
+        "y": 69,
+        "z": 131,
+        "aliases": [
+          "fort",
+          "splash pad"
+        ]
       }
     }
   },
@@ -2214,6 +2252,68 @@
         "x": 0,
         "y": 69,
         "z": 175
+      },
+      "west stand": {
+        "x": -30,
+        "y": 73,
+        "z": 155,
+        "aliases": [
+          "stands",
+          "benches",
+          "west stands"
+        ],
+        "via": [
+          {
+            "x": -25,
+            "y": 69,
+            "z": 155
+          },
+          {
+            "x": -27,
+            "y": 70,
+            "z": 155
+          },
+          {
+            "x": -28,
+            "y": 71,
+            "z": 155
+          },
+          {
+            "x": -29,
+            "y": 72,
+            "z": 155
+          }
+        ]
+      },
+      "east stand": {
+        "x": 30,
+        "y": 73,
+        "z": 155,
+        "aliases": [
+          "east stands"
+        ],
+        "via": [
+          {
+            "x": 25,
+            "y": 69,
+            "z": 155
+          },
+          {
+            "x": 27,
+            "y": 70,
+            "z": 155
+          },
+          {
+            "x": 28,
+            "y": 71,
+            "z": 155
+          },
+          {
+            "x": 29,
+            "y": 72,
+            "z": 155
+          }
+        ]
       }
     }
   },

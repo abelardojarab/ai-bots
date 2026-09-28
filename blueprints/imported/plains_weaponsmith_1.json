@@ -1,0 +1,20 @@
+{
+ "name": "plains_weaponsmith_1",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  9,
+  8,
+  11
+ ],
+ "blocks": 347,
+ "dropped": {
+  "lava": 2,
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 123/123 spots reachable; floor 2 (y 1): 33/35 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.909Z"
+}

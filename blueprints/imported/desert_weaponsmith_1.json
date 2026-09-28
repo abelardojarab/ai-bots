@@ -1,0 +1,20 @@
+{
+ "name": "desert_weaponsmith_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  10,
+  6,
+  7
+ ],
+ "blocks": 259,
+ "dropped": {
+  "lava": 2,
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 91/91 spots reachable; floor 2 (y 1): 21/21 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.703Z"
+}

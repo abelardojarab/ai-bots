@@ -1,0 +1,20 @@
+{
+ "name": "savanna_shepherd_1",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  13,
+  14,
+  11
+ ],
+ "blocks": 447,
+ "dropped": {
+  "water": 8,
+  "jigsaw": 3
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 112/112 spots reachable; floor 2 (y 2): 86/86 spots reachable. Ways up: stairs floor y0->y2 from 0 1 0 to 0 1 1; stairs floor y0->y2 from 7 1 4 to 9 1 2; stairs floor y0->y2 from 10 1 8 to 10 1 8. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.997Z"
+}

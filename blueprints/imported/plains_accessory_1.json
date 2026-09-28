@@ -1,0 +1,19 @@
+{
+ "name": "plains_accessory_1",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  3,
+  2,
+  5
+ ],
+ "blocks": 14,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 52/52 spots reachable; floor 2 (y 1): 11/11 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.704Z"
+}

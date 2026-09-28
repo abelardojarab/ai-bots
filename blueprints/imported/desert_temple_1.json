@@ -1,0 +1,21 @@
+{
+ "name": "desert_temple_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  11,
+  7,
+  10
+ ],
+ "blocks": 353,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 118/118 spots reachable; floor 2 (y 1): 0/52 spots reachable. Ways up: none. Problems: floor 2 (feet y 1) cannot be walked to from the entrance.",
+ "problems": [
+  "floor 2 (feet y 1) cannot be walked to from the entrance"
+ ],
+ "at": "2026-09-27T23:54:14.682Z"
+}

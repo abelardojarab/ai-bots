@@ -1,0 +1,19 @@
+{
+ "name": "desert_small_house_6",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  6,
+  18,
+  5
+ ],
+ "blocks": 323,
+ "dropped": {
+  "jigsaw": 2
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 61/61 spots reachable; floor 2 (y 16): 13/13 spots reachable. Ways up: stairs floor y0->y16 from 0 1 0 to 4 15 2. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.664Z"
+}

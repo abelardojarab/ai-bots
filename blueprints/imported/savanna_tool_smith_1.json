@@ -1,0 +1,19 @@
+{
+ "name": "savanna_tool_smith_1",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  7,
+  7,
+  11
+ ],
+ "blocks": 242,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 88/88 spots reachable; floor 2 (y 1): 61/61 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.048Z"
+}

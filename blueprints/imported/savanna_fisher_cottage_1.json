@@ -1,0 +1,20 @@
+{
+ "name": "savanna_fisher_cottage_1",
+ "source": "vanilla Minecraft village template (savanna)",
+ "format": "nbt",
+ "style": "village (savanna)",
+ "size": [
+  8,
+  11,
+  9
+ ],
+ "blocks": 263,
+ "dropped": {
+  "water": 15,
+  "jigsaw": 4
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 99/99 spots reachable; floor 2 (y 2): 21/23 spots reachable. Ways up: stairs floor y0->y2 from 6 1 8 to 5 1 7; stairs floor y0->y2 from 0 1 7 to 0 1 7. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.953Z"
+}

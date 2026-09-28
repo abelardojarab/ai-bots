@@ -1,0 +1,21 @@
+{
+ "name": "desert_tool_smith_1",
+ "source": "vanilla Minecraft village template (desert)",
+ "format": "nbt",
+ "style": "village (desert)",
+ "size": [
+  9,
+  9,
+  9
+ ],
+ "blocks": 418,
+ "dropped": {
+  "jigsaw": 1
+ },
+ "floors": 1,
+ "floorPlan": "1 floor(s) - floor 1 (y 0): 88/88 spots reachable. Ways up: none. Problems: stair step at 5 2 6 has smooth_sandstone_slab where your head goes stepping up.",
+ "problems": [
+  "stair step at 5 2 6 has smooth_sandstone_slab where your head goes stepping up"
+ ],
+ "at": "2026-09-27T23:54:14.698Z"
+}

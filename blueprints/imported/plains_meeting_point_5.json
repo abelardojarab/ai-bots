@@ -1,0 +1,19 @@
+{
+ "name": "plains_meeting_point_5",
+ "source": "vanilla Minecraft village template (plains)",
+ "format": "nbt",
+ "style": "village (plains)",
+ "size": [
+  10,
+  6,
+  11
+ ],
+ "blocks": 208,
+ "dropped": {
+  "jigsaw": 4
+ },
+ "floors": 2,
+ "floorPlan": "2 floor(s) - floor 1 (y 0): 103/103 spots reachable; floor 2 (y 1): 86/86 spots reachable. Ways up: none. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:14.824Z"
+}

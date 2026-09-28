@@ -1,0 +1,19 @@
+{
+ "name": "taiga_medium_house_1",
+ "source": "vanilla Minecraft village template (taiga)",
+ "format": "nbt",
+ "style": "village (taiga)",
+ "size": [
+  8,
+  11,
+  7
+ ],
+ "blocks": 282,
+ "dropped": {
+  "jigsaw": 3
+ },
+ "floors": 3,
+ "floorPlan": "3 floor(s) - floor 1 (y 0): 80/80 spots reachable; floor 2 (y 2): 19/19 spots reachable; floor 3 (y 3): 19/19 spots reachable. Ways up: stairs floor y0->y2 from 2 1 6 to 2 1 5. No problems found.",
+ "problems": [],
+ "at": "2026-09-27T23:54:15.228Z"
+}
