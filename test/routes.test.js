@@ -1,0 +1,49 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { Routes } = require("../lib/routes");
+
+// A 5x5 grid at y 69 with a roof (y 74) over the two columns next to the bot, like the cells beside a doorway.
+function gridWithRoof() {
+  const r = Object.create(Routes.prototype);
+  const w = 5, h = 5;
+  const y = new Int16Array(w * h).fill(69), cost = new Float32Array(w * h).fill(1);
+  for (let z = 0; z < h; z++) for (const x of [1, 2]) y[z * w + x] = 74;
+  for (let z = 0; z < h; z++) cost[z * w + 0] = 0;   // the bot's own column (the doorway and the wall) is not walkable
+  r.grid = { x1: 0, x2: w - 1, z1: 0, z2: h - 1, w, h, y, cost };
+  return r;
+}
+
+test("Routes - nearestWalkable prefers a cell at the bot's height over a closer roof", () => {
+  const r = gridWithRoof();
+  const cell = r.nearestWalkable(0, 2, 6, 69);
+  assert.deepEqual(cell, { x: 3, z: 2 }, "the ground cell three blocks away, not the roof next to the bot");
+});
+
+test("Routes - nearestWalkable without a height keeps the nearest cell", () => {
+  const r = gridWithRoof();
+  const cell = r.nearestWalkable(0, 2, 6);
+  assert.deepEqual(cell, { x: 1, z: 2 });
+});
+
+test("Routes - no diagonal step past a corner at another height", () => {
+  const r = Object.create(Routes.prototype);
+  r.team = { behaviors: { walking: { waypointEvery: 6 } } };
+  // 3x3 at y 69; both corners of the diagonal (0,0) -> (1,1) are a bench one block up: walkable, but not at this height
+  const w = 3, h = 3, y = new Int16Array(w * h).fill(69), cost = new Float32Array(w * h).fill(1);
+  y[0 * w + 1] = 70; y[1 * w + 0] = 70;
+  r.grid = { x1: 0, x2: w - 1, z1: 0, z2: h - 1, w, h, y, cost };
+  const p = r.plan({ x: 0, y: 69, z: 0 }, { x: 1, y: 69, z: 1 });
+  assert.ok(p, "a plan exists");
+  assert.ok(p.cells.length > 2, "it goes around (over the bench) instead of squeezing diagonally");
+});
+
+test("Routes - a wooden door is walkable in the grid, an iron door is not", () => {
+  const r = Object.create(Routes.prototype);
+  const world = (door) => (x, y, z) => {
+    if (y === 68) return { name: "stone", boundingBox: "block" };
+    if (y === 69 || y === 70) return { name: door, boundingBox: "block" };
+    return { name: "stone_bricks", boundingBox: "block" };   // the wall above the door, then the roof
+  };
+  assert.equal(r.cellAt(world("oak_door"), 0, 0).y, 69, "through the oak door at floor level");
+  assert.notEqual(r.cellAt(world("iron_door"), 0, 0).y, 69, "an iron door needs a button: not a way through");
+});
