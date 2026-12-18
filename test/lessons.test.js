@@ -13,9 +13,11 @@ test("Lessons - add, dedupe, relevance and stats", async () => {
   assert.ok(rel.length >= 1 && /farm/.test(rel[0]), "type match ranks first");
   L.outcome("farm", true); L.outcome("farm", false);
   assert.match(L.statsText(), /farm: 1 ok \/ 1 failed/);
-  // learn() without an LLM still stores a fallback lesson
+  // learn() without an LLM has no lesson to store (a generic one is noise in every prompt) but counts the failure
+  const before = L.data.lessons.length;
   const l = await L.learn({ npc: null, type: "play", label: "rode the Wolf Slide", reason: "did not reach the pool" });
-  assert.match(l.text, /^When /);
+  assert.equal(l, null);
+  assert.equal(L.data.lessons.length, before);
   assert.equal(L.data.stats.play.failed, 1);
 });
 
