@@ -29,6 +29,13 @@ test("doorBetween - detects when a doorway separates NPC from destination", () =
   assert.equal(movementMethods.doorBetween(door, farAway, targetInside), false, "distant door should be ignored");
 });
 
+test("doorBetween - a door beside the way is not passed", () => {
+  // The hut door by Qwen's house faces east at (-33, 69, 33); walking along z 37 crosses the hut's wall, not its door.
+  const door = { x: -33, y: 69, z: 33, facing: "east" };
+  assert.equal(movementMethods.doorBetween(door, { x: -39.5, y: 69, z: 37.5 }, { x: -29, y: 69, z: 37 }), false);
+  assert.equal(movementMethods.doorBetween(door, { x: -36.5, y: 69, z: 33.5 }, { x: -31, y: 69, z: 34 }), true);
+});
+
 test("behindOf - calculates position directly behind entity", () => {
   // yaw 0 = facing south (positive Z in Minecraft coordinates)
   // Behind should be in the opposite direction (negative Z)
