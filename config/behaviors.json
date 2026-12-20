@@ -140,7 +140,9 @@
     "restaurantMayorMinutes": 1440,
     "restaurantMayorChance": 0.5,
     "penPatrolMinutes": 15,
-    "messageBoardMinutes": 0.25
+    "messageBoardMinutes": 0.25,
+    "reviewOfflineMinutes": 180,
+    "lightningRodMinutes": 360
   },
   "friendships": [
     {
@@ -213,7 +215,12 @@
       "sheep",
       "pig",
       "chicken"
-    ]
+    ],
+    "standAt": {
+      "x": -57,
+      "y": 69,
+      "z": 2
+    }
   },
   "stable": {
     "x": -60,
@@ -358,10 +365,16 @@
     ],
     "Qwen": [
       {
-        "from": 9300,
-        "to": 11500,
-        "label": "tidy storage",
-        "do": "storehouse"
+        "from": 0,
+        "to": 4000,
+        "label": "safety & rod rounds",
+        "do": "rounds"
+      },
+      {
+        "from": 4000,
+        "to": 8500,
+        "label": "craft stations & gear",
+        "do": "craft"
       },
       {
         "from": 13000,
@@ -372,10 +385,16 @@
     ],
     "Laguna": [
       {
-        "from": 9300,
-        "to": 11500,
-        "label": "till and replant",
-        "do": "farm"
+        "from": 0,
+        "to": 4000,
+        "label": "path & hole patrol",
+        "do": "rounds"
+      },
+      {
+        "from": 4000,
+        "to": 9000,
+        "label": "smelters & ore sorting",
+        "do": "storehouse"
       },
       {
         "from": 13000,
@@ -1380,7 +1399,12 @@
         -53,
         69,
         91
-      ]
+      ],
+      "standAt": {
+        "x": -54,
+        "y": 69,
+        "z": 89
+      }
     },
     "hatchery": {
       "x": -65,
@@ -1390,7 +1414,12 @@
       "types": [
         "chicken"
       ],
-      "maxPerType": 6
+      "maxPerType": 6,
+      "standAt": {
+        "x": -65,
+        "y": 74,
+        "z": 91
+      }
     },
     "fishing": {
       "x": -64,
@@ -1412,7 +1441,12 @@
           69,
           78
         ]
-      ]
+      ],
+      "standAt": {
+        "x": -60,
+        "y": 69,
+        "z": 77
+      }
     },
     "copperChest": [
       -54,
@@ -1599,12 +1633,52 @@
           "z": 81
         }
       }
-    ]
+    ],
+    "_standAt": "standAt = where an NPC stands for a pen or the pond (reachable, outside the fence). Checked against the blocks on 2026-12-03; the cow pen gate is blocked by a chest on the inside, the pond is fenced."
   },
   "messageBoard": {
     "x": -31,
     "y": 70,
     "z": 33,
     "_about": "writable sign near the player home approach; the scheduler polls it (schedules.messageBoardMinutes) and feeds new text through onChat exactly like public chat - a fallback for when whisper/chat is broken (e.g. the Bedrock/Geyser bug, see the geyser memory note)."
-  }
+  },
+  "mining": {
+    "_about": "Branch mine for 'mine' trips: a 1x2 tunnel at deepslate level running from x,y,z in dir, outside the city. Progress is in mining.json.",
+    "x": -260,
+    "y": -54,
+    "z": 60,
+    "dir": "west",
+    "blocksPerTrip": 32,
+    "torchEvery": 8
+  },
+  "lightning": {
+    "_about": "Lightning rods go on the highest roof within 6 blocks of each spot; 4 rods cover the city (a strike looks for a rod within 128 blocks). Checked every schedules.lightningRodMinutes.",
+    "rods": [
+      {
+        "x": -103,
+        "z": 30
+      },
+      {
+        "x": 31,
+        "z": 30
+      },
+      {
+        "x": -103,
+        "z": 141
+      },
+      {
+        "x": 31,
+        "z": 141
+      }
+    ]
+  },
+  "studyTopics": [
+    "planning a new residential district for a growing village",
+    "automatic crop farms",
+    "automatic smelting with furnaces and hoppers",
+    "lightning rods to protect villagers from turning into witches",
+    "branch mining for diamonds at deepslate level",
+    "iron golem farms",
+    "villager breeding and job sites"
+  ]
 }
