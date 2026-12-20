@@ -1,0 +1,39 @@
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { stationSpot } = require("../lib/stations");
+
+// a tiny world: stone floor at y 68 everywhere, air above, plus whatever `extra` says
+function world(extra = {}) {
+  const at = (x, y, z) => extra[`${x},${y},${z}`] ?? (y <= 68 ? "minecraft:stone" : "minecraft:air");
+  const TAGS = { "#minecraft:air": /^minecraft:air$/, "#minecraft:doors": /_door$/, "#minecraft:beds": /_bed$/, "#minecraft:slabs": /_slab$/,
+    "#minecraft:stairs": /_stairs$/, "#minecraft:wool_carpets": /_carpet$/, "#minecraft:leaves": /_leaves$/ };
+  return async (what, x, y, z) => (TAGS[what] ? TAGS[what].test(at(x, y, z)) : at(x, y, z) === what);
+}
+
+test("the workstation goes near the bed, not beside it", async () => {
+  const s = await stationSpot({ x: 0, y: 69, z: 0 }, world({ "0,69,0": "minecraft:red_bed" }));
+  assert.ok(s && Math.max(Math.abs(s.x), Math.abs(s.z)) === 2, JSON.stringify(s));
+});
+
+test("never in or next to water, nor on a path", async () => {
+  const extra = { "0,69,0": "minecraft:red_bed" };
+  for (let x = -4; x <= 4; x++) for (let z = -4; z <= 4; z++) if (Math.abs(x) + Math.abs(z) > 0 && Math.max(Math.abs(x), Math.abs(z)) <= 3) extra[`${x},68,${z}`] = "minecraft:water";
+  extra["4,68,0"] = "minecraft:dirt_path";
+  const s = await stationSpot({ x: 0, y: 69, z: 0 }, world(extra));
+  assert.ok(s, "a dry spot exists at the edge");
+  const wet = [[0, -1, 0], [1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]].some(([a, b, c]) => extra[`${s.x + a},${s.y + b},${s.z + c}`] === "minecraft:water");
+  assert.ok(!wet, JSON.stringify(s));
+  assert.notDeepEqual([s.x, s.z], [4, 0]);
+});
+
+test("no home, no workstation", async () => {
+  assert.equal(await stationSpot(null, world()), null);
+});
+
+test("a station already at home is reused, not doubled", async () => {
+  const { existingStation } = require("../lib/stations");
+  const w = world({ "0,69,0": "minecraft:red_bed", "2,69,1": "minecraft:cartography_table" });
+  const s = await existingStation({ x: 0, y: 69, z: 0 }, "minecraft:cartography_table", w);
+  assert.deepEqual([s.x, s.y, s.z], [2, 69, 1]);
+  assert.equal(await existingStation({ x: 0, y: 69, z: 0 }, "minecraft:loom", w), null);
+});
