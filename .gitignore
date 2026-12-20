@@ -9,3 +9,4 @@ usage.jsonl
 *.bak-*
 *.bak
 tmp_scan/
+backups/
