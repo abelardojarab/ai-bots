@@ -373,7 +373,7 @@
       {
         "from": 4000,
         "to": 8500,
-        "label": "craft stations & redstone",
+        "label": "smelter & redstone craft",
         "do": "craft"
       },
       {
@@ -393,19 +393,19 @@
       {
         "from": 0,
         "to": 4000,
-        "label": "town & villager rounds",
+        "label": "villager & job rounds",
         "do": "rounds"
       },
       {
         "from": 4000,
         "to": 8500,
-        "label": "smelters & ore sorting",
+        "label": "ore sorting & smelting",
         "do": "storehouse"
       },
       {
         "from": 8500,
         "to": 12500,
-        "label": "craft mine gear & blocks",
+        "label": "craft stations & sticks",
         "do": "craft"
       },
       {
