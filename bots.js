@@ -2,6 +2,7 @@
 // Connects via ViaProxy (26.1 -> 26.2 server), coordinates team subsystems, and manages bot lifecycles.
 const fs = require("fs");
 const path = require("path");
+const dns = require("dns");
 const mineflayer = require("mineflayer");
 const { pathfinder, Movements, goals } = require("mineflayer-pathfinder");
 let pvpPlugin = null, collectBlockPlugin = null;
@@ -28,7 +29,8 @@ const BOTS = JSON.parse(fs.readFileSync(path.join(__dirname, "config", "npcs.jso
   llm: { npc: n.name, url: n.llm.url, model: n.llm.model, extraBody: n.llm.extraBody, headers: n.llm.authSecret ? { Authorization: `Bearer ${SECRETS[n.llm.authSecret]}` } : {} },
 }));
 const BOT_NAMES = new Set(BOTS.map((b) => b.name.toLowerCase()));
-const HUMAN_EXCLUDE = new Set(["surveyor"]);
+// helper bots that are not people: no operator rights, no NPC replies (botbuilder: the Minecraft MCP)
+const HUMAN_EXCLUDE = new Set(["surveyor", "botbuilder"]);
 const HOSTILE_GROUPS = [
   "#minecraft:undead", "minecraft:creeper", "minecraft:spider", "minecraft:cave_spider", "minecraft:witch",
   "minecraft:slime", "#minecraft:illager", "minecraft:vex", "minecraft:ravager", "minecraft:silverfish",
@@ -681,6 +683,55 @@ setInterval(async () => {
     if (pending.length && mayorBot) setTimeout(() => mayorBot.say(`Welcome back, ${h}! I have ${pending.length} project proposal(s) waiting for your OK: ${pending.map((i) => `#${i.id} ${i.text}`).join("; ")}. Say "approve #N" to start one.`).catch(() => {}), 8000);
   }
 }, 4000);
+
+// BotBuilder (the Minecraft MCP) is an operator (level 2 in ops.json). The server runs in
+// offline mode, so anyone could take the name: it must log in through ViaProxy, which only
+// this machine and the stack can reach. Any other BotBuilder login is kicked at once, and so
+// is one whose address cannot be read (log-ips=false, a new log format): the check fails
+// closed. It needs log-ips=true in server.properties, and runs only while ai-bots runs.
+const MCP_BOT = "BotBuilder";
+const SERVER_LOG = "/mclogs/latest.log";
+const mcpLogin = new RegExp(`^\\[\\d\\d:\\d\\d:\\d\\d\\] \\[Server thread/INFO\\]: ${MCP_BOT}\\[(.*)\\] logged in`);
+// A join with no verified login line just before it (the login line's wording changed) is
+// kicked too.
+const mcpJoined = new RegExp(`^\\[\\d\\d:\\d\\d:\\d\\d\\] \\[Server thread/INFO\\]: ${MCP_BOT} joined the game`);
+let mcpVerified = false;
+// "/172.19.0.17:58910" -> "172.19.0.17"; "/[fd00::5]:1" -> "fd00::5"; anything else -> null
+function loginAddress(peer) {
+  const m = peer.match(/^\/(?:\[([0-9a-fA-F:.]+)\]|([0-9.]+)):\d+$/);
+  return m ? (m[1] ?? m[2]) : null;
+}
+let serverLogOffset = null;
+setInterval(async () => {
+  let size;
+  try { size = fs.statSync(SERVER_LOG).size; } catch { return; }
+  if (serverLogOffset === null || size < serverLogOffset) serverLogOffset = serverLogOffset === null ? size : 0;
+  if (size === serverLogOffset) return;
+  const fd = fs.openSync(SERVER_LOG, "r");
+  const buf = Buffer.alloc(size - serverLogOffset);
+  fs.readSync(fd, buf, 0, buf.length, serverLogOffset);
+  fs.closeSync(fd);
+  serverLogOffset = size;
+  for (const line of buf.toString("utf8").split("\n")) {
+    if (mcpJoined.test(line)) {
+      if (!mcpVerified) {
+        await rcon(`kick ${MCP_BOT} This name is reserved for the Minecraft MCP`).catch(() => {});
+        log("guard", `kicked ${MCP_BOT}: joined without a login line from ViaProxy`);
+      }
+      mcpVerified = false;
+      continue;
+    }
+    const m = line.match(mcpLogin);
+    if (!m) continue;
+    mcpVerified = false;
+    const from = loginAddress(m[1]);
+    let via = null;
+    try { via = (await dns.promises.lookup("viaproxy")).address; } catch {}
+    if (from && via && from === via) { mcpVerified = true; log("guard", `${MCP_BOT} logged in through ViaProxy (${via})`); continue; }
+    await rcon(`kick ${MCP_BOT} This name is reserved for the Minecraft MCP`).catch(() => {});
+    log("guard", `kicked ${MCP_BOT}: logged in from ${from ?? `unreadable "${m[1]}"`}, not ViaProxy (${via ?? "unresolved"})`);
+  }
+}, 500);
 
 // Guardian loop
 const guardCooldown = new Map();
