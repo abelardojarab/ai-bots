@@ -50,3 +50,11 @@ test("LONDON street pool - contains expected Sherlock Holmes / historic London s
   assert.ok(LONDON.includes("Montague Street"));
   assert.ok(LONDON.length >= 40);
 });
+
+test("signpost names fit on a sign line next to the arrow", () => {
+  const { fitName } = require("../lib/cityworks");
+  assert.equal(fitName("Titanic"), "Titanic");
+  assert.equal(fitName("French Greenhouse"), "F. Greenhouse");
+  assert.equal(fitName("The Hall of Records"), "Hall Records");
+  for (const n of ["Stadium Village Lightning Tower", "Supercalifragilistic"]) assert.ok(fitName(n).length <= 13);
+});
