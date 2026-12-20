@@ -110,6 +110,12 @@ class AiBot {
     moves.canDig = false;
     moves.allow1by1towers = false;
     moves.allowParkour = true;
+    // Plan through wooden doors: doorAssist (every 350 ms) opens a closed one in front of a walking bot. The pathfinder
+    // took every door for a wall, open or not, so a bed or a room behind a door upstairs had no path and the NPC
+    // teleported. Its own door opening (canOpenDoors) stays off: it clicks doors that are already open shut again.
+    const doorIds = new Set(Object.values(bot.registry.blocksByName).filter((b) => /_door$/.test(b.name) && b.name !== "iron_door").map((b) => b.id));
+    const getBlock = moves.getBlock.bind(moves);
+    moves.getBlock = (pos, dx, dy, dz) => { const b = getBlock(pos, dx, dy, dz); if (doorIds.has(b.type)) { b.safe = true; b.physical = false; } return b; };
     bot.pathfinder.setMovements(moves);
 
     const n = this.name, team = `ai_${n.toLowerCase()}`;
