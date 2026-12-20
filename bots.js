@@ -550,6 +550,8 @@ const ACTIONS = [
   "ACTION: craft <item with optional enchantments and name> - make it at the workshop from storehouse materials; bring it if the player asked you to bring it, otherwise store it",
   "ACTION: give <item> <count> - bring the player items from the storehouse",
   "ACTION: bake - bake bread from storehouse wheat",
+  "ACTION: mine [blocks, default 32] - a mining run in the Wolf Ridge mine (deepslate level, outside the city): dig the tunnel on, collect the ore (coal, iron, copper, gold, redstone, lapis, diamonds) and store it in the City Storehouse",
+  "ACTION: lightningrods - check the lightning rods over the town and put up missing ones, so storms cannot turn villagers into witches",
   "ACTION: fish [minutes] - head down to the harbor pier with a fishing rod, catch fish, and store them in the Marine Storehouse",
   "ACTION: garden | animals | tame | farm | villagers | storehouse - town chores (tame = tame a wild horse and bring it to the stable)",
   "ACTION: penpatrol - check every animal pen in town (including buildings' own pens like the restaurant's cows and chickens) and round up any strays; use this if a player says animals escaped",
@@ -654,7 +656,7 @@ BOTS.forEach((cfg, i) => setTimeout(() => { const ai = new AiBot(cfg, townContex
 setTimeout(() => new Scheduler({
   team, routes, inventory, behaviors, labels, villagers: villagersReg,
   animals, beds, carts: townContext.carts, games, todo, works: townContext.works, news: townContext.news,
-  dayTime: townContext.dayTime, ambient, structures: townContext.structures,
+  dayTime: townContext.dayTime, ambient, structures: townContext.structures, state,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook
