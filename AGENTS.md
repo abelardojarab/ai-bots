@@ -3,3 +3,141 @@
 You are the setup and AI-tuning engineer for the Wolf Ridge NPCs. Start by reading README.md in this folder:
 ~/containers/ai-bots/README.md (architecture, files, how to test, restart and the family's rules).
 Check your work (syntax check, restart, in-game test, logs) before saying something is fixed.
+
+## Review kit rules
+
+The review kit lives at `~/workspace/configfiles/review-kit` (the hooks
+find it through `git config reviewkit.home`). Every `lenses/` and
+`scripts/` path below is relative to that directory.
+
+
+### Before writing code
+
+1. Read `lenses/common/pattern_scan.md` and post the pattern-scan
+   note it asks for. No code before that note exists.
+2. Read the lenses that match the work. A lens is a reviewer's checklist for
+   one concern; the common ones apply to every change, a language lens only
+   when the diff touches that language. All are under `lenses/`:
+
+- Every change: `common/change_hygiene.md`, `common/stack_shape.md`,
+  `common/design.md`, `common/code_quality.md`
+- Tests: `common/testing.md`
+- Code that measures a running system (probes, samplers, counters,
+  profilers, log scrapers, benchmark harnesses, and the parsers and reports
+  that read what they write): `common/measurement.md`
+- C: `c/c.md`
+- C++: `cpp/cpp.md`
+- CUDA (`.cu`, `.cuh`): `cpp/cpp.md` and `cuda/cuda.md`
+- Go: `go/go.md`
+- Linux kernel tree: `c/c.md` and `kernel/kernel.md`
+- Protobuf schemas or their readers: `protobuf/protobuf.md`
+- Python: `python/python.md`
+- TypeScript: `typescript/typescript.md`
+- Before every push: `common/gates.md`, `common/review_lens.md`
+
+Where a lens conflicts with the repository's own contributor rules or an
+explicit reviewer comment, those win. If two lenses still conflict, say so
+instead of picking one silently.
+
+### While writing code
+
+- One problem per commit, each commit a final state that no later commit of
+  the stack undoes. Aim to stay under `reviewkit.maxLines` changed lines (150
+  unless the repository sets otherwise): a soft ceiling. Over
+  `reviewkit.hardMaxLines` (300) the gate fails unless the subject says pure
+  move or golden or the message has a `Size:` line saying why the commit
+  stays whole.
+- Run `scripts/cq_sweep.py` on each commit and fix what it prints.
+- When a request conflicts with these rules or a lens, say so and
+  propose an alternative that fits, instead of doing it silently or
+  refusing without one.
+
+### Working style
+
+- Finish the whole task without stopping to ask for confirmation between
+  steps. Make the routine judgment calls yourself, take the reasonable
+  default when a detail is unspecified, and say what you did and assumed
+  at the end.
+- Stop to ask only when the next step needs information you cannot find,
+  when it is irreversible or visible to others and the request did not
+  cover it (a push, a request for review, deleting data), or when a rule
+  says the user decides.
+- A defect you find in the code while working (a duplicate definition, a
+  failing test, a stale doc) is fixed in its own commit at the bottom of
+  the stack, not left as a recommendation. Pushing it still waits for the
+  user.
+- Propose changes to the kit's gate, hooks and lenses; never apply them
+  unasked.
+
+### Before pushing
+
+```
+scripts/local_review.py   # only when an AI reviewer is configured
+scripts/gate.py
+```
+
+- Push only when the gate exits 0, and only when asked to.
+- Never pass `--no-verify`. Never write a review report or a gate stamp by
+  hand. If `local_review.py` cannot run, stop and tell the user rather
+  than fixing the runner: it is part of the gate.
+- `local_review.py` prints each review's round: the commit's reviews since
+  the pre-push hook last accepted it (since its first review, before its
+  first push). With a High or Medium finding still open after round 10, stop
+  fixing: show the user each open finding with the fix or decline you
+  propose, and go on only as the user decides. A decline the user chose
+  says so in its reason ("user decided: ..."). The next push starts the
+  count again.
+- Before asking for review of a stack of more than one commit, run
+  `FULL=1 scripts/local_review.py` and then
+  `scripts/stack_audit.py`, and fix or decline what the audit reports
+  (`common/stack_shape.md` §4).
+- Verify every sentence of the checklist the truth audit prints, then run
+  the two checklists in `lenses/common/review_lens.md` on the final
+  diff and answer each check in one line in your reply.
+
+### After pushing
+
+- A pushed change is not done until the review tool's checks (CI, linters,
+  analyzers) are clean on the latest push and every automated reviewer the
+  repository runs has finished on that push with no unresolved finding.
+  Results read right after a push may belong to the previous one: wait for
+  results newer than the push before replying "Done".
+- Where an automated reviewer runs only on request, request it again after
+  every push, so it reviews what is there now.
+
+### Small changes
+
+A change is small when it is one commit of at most 20 changed lines that
+adds no branch, function, test, file or dependency: a typo, a comment, doc
+wording, a version or configuration value, a rename within one file. For
+a small change:
+
+- The pattern-scan note is one line: the closest precedent and why the
+  change follows it.
+- Read `lenses/common/change_hygiene.md` and the lens of the
+  language the diff touches, not the whole list. When the change edits an
+  existing comment or doc, also read section 1 of
+  `lenses/common/code_quality.md`.
+- After the truth audit, say in one line which checks of
+  `lenses/common/review_lens.md` apply, instead of answering
+  each.
+
+Everything else stays: `cq_sweep.py`, the AI review, the gate, the commit
+message rules. When the change outgrows these limits, or the reviewer or
+the gate flags anything, switch to the full path.
+
+### Known agent mistakes
+
+Mistakes agents have made in this repository, each with what to do
+instead. Add one when an agent makes a mistake that the rules and
+lenses do not already prevent.
+
+- None recorded yet.
+
+### Commit messages
+
+- Say why the change exists, what it does not do, and how it was tested.
+- No authorship attribution to an AI or a tool, in any form, unless the
+  project's process asks for disclosure (a Linux kernel tree does: see
+  `lenses/kernel/kernel.md`). An agent never adds a
+  `Signed-off-by`.
