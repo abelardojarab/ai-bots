@@ -996,13 +996,13 @@
       "name": "mining",
       "slug": "mining",
       "file": "mining.md",
-      "note": "## Mining Skill Note (v3) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe, minecraft:netherite_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch, minecraft:lantern - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding, minecraft:chest **Approach:** 1. Surface exploration: Identify exposed ore deposits and terrain features 2. Strip mining: Clear overburden in layers, c",
-      "summary": "## Mining Skill Note (v3) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla B",
-      "version": 3,
+      "note": "## Mining Skill Note (v4) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe, minecraft:netherite_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch, minecraft:lantern, minecraft:shroomlight - Storage: minecraft:chest, minecraft:barrel, minecraft:ender_chest - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding **Proportions (by occurrence):** Common: Coal/Iron (40%), Cop",
+      "summary": "## Mining Skill Note (v4) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla B",
+      "version": 4,
       "learnedBy": "Laguna",
       "updatedBy": "Laguna",
       "created": "2026-12-09T17:05:24.448Z",
-      "updated": "2026-12-18T08:47:32.976Z",
+      "updated": "2026-12-20T16:48:31.237Z",
       "sources": [
         "https://www.miningstockeducation.com/wp-content/uploads/2018/11/Introduction-to-mining.pdf",
         "https://minecraft.how/mcp",
@@ -1011,7 +1011,8 @@
         "https://en.m.wikipedia.org/wiki/Mining",
         "https://www.britannica.com/technology/mining",
         "https://en.wikipedia.org/wiki/Mining",
-        "https://education.nationalgeographic.org/resource/mining/"
+        "https://education.nationalgeographic.org/resource/mining/",
+        "https://gamerant.com/minecraft-ender-chest/"
       ],
       "uses": 0,
       "history": [
@@ -1024,6 +1025,11 @@
           "version": 2,
           "by": "Laguna",
           "note": "## Mining Skill Note (v2) **Purpose:** Extracts ores (coal, iron, copper, lapis, redstone, diamond, emerald) for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding -"
+        },
+        {
+          "version": 3,
+          "by": "Laguna",
+          "note": "## Mining Skill Note (v3) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe, minecraft:netherite_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch, minecraft:lantern - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding, minecraft:chest **Approach:** 1. Surface exploration: Identify exposed ore deposits and terrain features 2. Strip mining: Clear overburden in layers, c"
         }
       ]
     },
@@ -1156,17 +1162,19 @@
       "name": "automatic crop farms",
       "slug": "automatic-crop-farms",
       "file": "automatic-crop-farms.md",
-      "note": "AUTO CROP FARM (v3) Purpose: Automatic wheat harvest via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bricks (244) - minecraft:mossy_stone_bricks (30) - minecraft:cracked_stone_bricks (21) - minecraft:chiseled_stone_bricks (19) - minecraft:glass_pane (54) - minecraft:farmland (36) - minecraft:wheat (36) - minecraft:dispenser (3) - minecraft:observer (1) - minecraft:redstone_wire (10) - minecraft:redstone_repeater (1) - minecraft:hopper (9) - minecraft:chest (8) - minecraft:water (9) - minecraft:lantern (9) - minecraft:barrel (1) - minecraft:spruce_door (1) - minecraft:lever (1) - minecraft:stone_brick_slab (29) - minecraft:stone_brick_wall (5) - minecraft:stone_brick_stairs (4) - minecraft:hay_bale (2) - minecraft:gravel (3) - minecraft:cobblestone (8) - minecraft:stone (2) Note: Fixed \"compoter\" to \"composter\" if included, but research list omits it for total 548. Added minecraft:lever. Steps: 1. Build 9x4 farmland grid (36 tiles) ",
-      "summary": "AUTO CROP FARM (v3) Purpose: Automatic wheat harvest via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bric",
-      "version": 3,
+      "note": "AUTO CROP FARM (v4) Purpose: Auto-wheat via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bricks (244) - minecraft:glass_pane (54) - minecraft:farmland (36) - minecraft:wheat (36) - minecraft:mossy_stone_bricks (30) - minecraft:stone_brick_slab (29) - minecraft:cracked_stone_bricks (21) - minecraft:chiseled_stone_bricks (19) - minecraft:redstone_wire (10) - minecraft:hopper (9) - minecraft:lantern (9) - minecraft:water (9) - minecraft:chest (8) - minecraft:cobblestone (8) - minecraft:stone_brick_wall (5) - minecraft:stone_brick_stairs (4) - minecraft:dispenser (3) - minecraft:gravel (3) - minecraft:stone (2) - minecraft:hay_bale (2) - minecraft:barrel (1) - minecraft:composter (1) - minecraft:lever (1) - minecraft:observer (1) - minecraft:redstone_repeater (1) - minecraft:spruce_door (1) Steps: 1. Build 9x4 farmland grid (36 tiles) with wheat. 2. Install water trench in front; place hoppers under trench leading to 8 chests and 1 barr",
+      "summary": "AUTO CROP FARM (v4) Purpose: Auto-wheat via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bricks (244) - mi",
+      "version": 4,
       "learnedBy": "Laguna",
       "updatedBy": "Qwen",
       "created": "2026-12-18T21:24:49.559Z",
-      "updated": "2026-12-18T23:26:04.040Z",
+      "updated": "2026-12-20T17:15:07.495Z",
       "sources": [
         "https://learn.microsoft.com/en-us/answers/questions/6084696/can-windows-automatically-update-my-computer",
         "https://x-builds.tech/build/auto-crop-harvester",
-        "https://learn.microsoft.com/en-us/answers/questions/2338315/article-how-to-change-autoplay-settings-in-windows"
+        "https://learn.microsoft.com/en-us/answers/questions/2338315/article-how-to-change-autoplay-settings-in-windows",
+        "https://www.merriam-webster.com/dictionary/automatic",
+        "https://automattic.com/"
       ],
       "uses": 0,
       "history": [
@@ -1179,6 +1187,11 @@
           "version": 2,
           "by": "Qwen",
           "note": "AUTO CROP FARM NOTE (v2) Purpose: Auto wheat harvest via water flush. 10x8x17 (WxHxD). Palette: - minecraft:stone_bricks (x244) - minecraft:mossy_stone_bricks (x30) - minecraft:cracked_stone_bricks (x21) - minecraft:chiseled_stone_bricks (x19) - minecraft:glass_pane (x54) - minecraft:farmland (x36) - minecraft:wheat (x36) - minecraft:dispenser (x3) - minecraft:observer (x1) - minecraft:redstone_wire (x10) - minecraft:redstone_repeater (x1) - minecraft:hopper (x9) - minecraft:chest (x8) - minecraft:water (x9) - minecraft:lantern (x9) - minecraft:barrel (x1) - minecraft:spruce_door (x1) - minecraft:compoter (x1) - minecraft:stone_brick_slab (x29) - minecraft:stone_brick_wall (x5) - minecraft:stone_brick_stairs (x4) - minecraft:hay_bale (x2) - minecraft:gravel (x3) - minecraft:cobblestone (x8) - minecraft:stone (x2) Steps: 1. Build 9x4 farmland grid (36 tiles) on stone brick base. 2. Dig water trench in front of field; place 9 hoppers in trench floor feeding into chest row. 3. Place 3 dis"
+        },
+        {
+          "version": 3,
+          "by": "Qwen",
+          "note": "AUTO CROP FARM (v3) Purpose: Automatic wheat harvest via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bricks (244) - minecraft:mossy_stone_bricks (30) - minecraft:cracked_stone_bricks (21) - minecraft:chiseled_stone_bricks (19) - minecraft:glass_pane (54) - minecraft:farmland (36) - minecraft:wheat (36) - minecraft:dispenser (3) - minecraft:observer (1) - minecraft:redstone_wire (10) - minecraft:redstone_repeater (1) - minecraft:hopper (9) - minecraft:chest (8) - minecraft:water (9) - minecraft:lantern (9) - minecraft:barrel (1) - minecraft:spruce_door (1) - minecraft:lever (1) - minecraft:stone_brick_slab (29) - minecraft:stone_brick_wall (5) - minecraft:stone_brick_stairs (4) - minecraft:hay_bale (2) - minecraft:gravel (3) - minecraft:cobblestone (8) - minecraft:stone (2) Note: Fixed \"compoter\" to \"composter\" if included, but research list omits it for total 548. Added minecraft:lever. Steps: 1. Build 9x4 farmland grid (36 tiles) "
         }
       ]
     },
@@ -1186,19 +1199,26 @@
       "name": "villager breeding",
       "slug": "villager-breeding",
       "file": "villager-breeding.md",
-      "note": "VILLAGER BREEDING: KEY SKILLS FACTS: - Requires 2 adult villagers + 1 available bed. - Needs to be \"willing\" (recently fed 3x Wheat, Beetroots, or Carrots). - Breeding takes time (approx. 5 mins). - Baby inherits job if bed is claimed by a working villager. PROPORTIONS: - Keep 2:1 ratio of Villagers to Beds. - Minimum 2 Beds per breeding pair + 1 spare for babies. - Enclosure size: 2x2 minimum, 4x4 recommended for safety. PALETTE (vanilla:ids): - minecraft:bed - minecraft:brick_stairs (for containment) - minecraft:glass (for viewing) - minecraft:composter (optional, for food source) - minecraft:carrots / minecraft:wheat (feeding) STEPS: 1. Build a secure 4x4 area with brick_stairs walls. 2. Place 3 beds inside (minimum). 3. Bring in 2 adult villagers (unemployed or any job). 4. Give each villager 3 carrots (or wheat/beetroots) to make them willing (green hearts). 5. Ensure no pillagers/raiders are nearby (reputation check). 6. Wait for baby villager to spawn. 7. Move baby out if space ",
-      "summary": "VILLAGER BREEDING: KEY SKILLS FACTS: - Requires 2 adult villagers + 1 available bed. - Needs to be \"willing\" (recently fed 3x Wheat, Beetroots, or Carrots). - B",
-      "version": 1,
+      "note": "VILLAGER BREEDING (v2) FACTS: Requires 2 adults, 1 spare bed (total 3+ per pair), and \"willingness\" via feeding. Babies do NOT inherit profession; they start unemployed until claiming a job site block. PROPORTIONS: 1 spare bed per 2 villagers. Enclosure: 10x10 min for flow. 2x2 is too small (pathing issues). PALETTE: - minecraft:bed - minecraft:glass (sightlines/pathing) - minecraft:composter (optional) - minecraft:wheat, minecraft:beetroot, minecraft:carrot - minecraft:barrier (to prevent wandering out) STEPS: 1. Build 10x10 room with 1-block high glass walls. 2. Place beds (3 min). Ensure beds have distinct night sky (no ceiling blocks above). 3. Place 2 adult villagers inside. 4. Feed each 3 items (Wheat=4 food, Carrot/Beetroot=3). Use 3x Wheat for 12 food total to trigger heart particles. 5. Wait for baby. If none, check if beds are claimed by other villagers or if they are panicking (zombies/raiders). 6. Baby appears as small villager. Move it to a new room with a job site block t",
+      "summary": "VILLAGER BREEDING (v2) FACTS: Requires 2 adults, 1 spare bed (total 3+ per pair), and \"willingness\" via feeding. Babies do NOT inherit profession; they start un",
+      "version": 2,
       "learnedBy": "Qwen",
       "updatedBy": "Qwen",
       "created": "2026-12-19T01:40:11.646Z",
-      "updated": "2026-12-19T01:40:11.646Z",
+      "updated": "2026-12-20T16:44:18.833Z",
       "sources": [
         "https://minecraft.fandom.com/wiki/Villager",
         "http://www.minecraftforum.net/comments/8447872",
         "https://minecraft.wiki/w/Villager"
       ],
-      "uses": 0
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "VILLAGER BREEDING: KEY SKILLS FACTS: - Requires 2 adult villagers + 1 available bed. - Needs to be \"willing\" (recently fed 3x Wheat, Beetroots, or Carrots). - Breeding takes time (approx. 5 mins). - Baby inherits job if bed is claimed by a working villager. PROPORTIONS: - Keep 2:1 ratio of Villagers to Beds. - Minimum 2 Beds per breeding pair + 1 spare for babies. - Enclosure size: 2x2 minimum, 4x4 recommended for safety. PALETTE (vanilla:ids): - minecraft:bed - minecraft:brick_stairs (for containment) - minecraft:glass (for viewing) - minecraft:composter (optional, for food source) - minecraft:carrots / minecraft:wheat (feeding) STEPS: 1. Build a secure 4x4 area with brick_stairs walls. 2. Place 3 beds inside (minimum). 3. Bring in 2 adult villagers (unemployed or any job). 4. Give each villager 3 carrots (or wheat/beetroots) to make them willing (green hearts). 5. Ensure no pillagers/raiders are nearby (reputation check). 6. Wait for baby villager to spawn. 7. Move baby out if space "
+        }
+      ]
     },
     "iron-golem-farms": {
       "name": "iron golem farms",

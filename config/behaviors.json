@@ -373,8 +373,14 @@
       {
         "from": 4000,
         "to": 8500,
-        "label": "craft stations & gear",
+        "label": "craft stations & redstone",
         "do": "craft"
+      },
+      {
+        "from": 8500,
+        "to": 12500,
+        "label": "organize storehouse",
+        "do": "storehouse"
       },
       {
         "from": 13000,
@@ -387,14 +393,20 @@
       {
         "from": 0,
         "to": 4000,
-        "label": "path & hole patrol",
+        "label": "town & villager rounds",
         "do": "rounds"
       },
       {
         "from": 4000,
-        "to": 9000,
+        "to": 8500,
         "label": "smelters & ore sorting",
         "do": "storehouse"
+      },
+      {
+        "from": 8500,
+        "to": 12500,
+        "label": "craft mine gear & blocks",
+        "do": "craft"
       },
       {
         "from": 13000,
