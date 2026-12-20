@@ -59,6 +59,12 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - control: reconnect <npc>, and restart bots (needs a player's yes)
   - It has no shell and no host access: arbitrary bash/python, host services and nvidia-smi were deliberately not given to the NPCs (they are chat-driven and read the web).
 - **Shared files and contention:** all NPCs run in one Node process. Read-change-write on shared JSON must use `updateJSON(file, fallback, fn)` / `withLock(key, fn)` from `lib/core.js` (as done for paths.json, doors.json and skills/index.json). Writes are atomic (tmp file + rename).
+- **Local data (not in git):** the town's state lives in JSON files at the top level (`projects.json`, `todo.json`, `labels.json`, `places.json`, `villagers.json` and the others listed in `.gitignore`) and in `skills/`. The bots rewrite them while they run, so they are not tracked.
+  - The files on this machine are the only current copy. Back them up before risky work: `tar czf backups/town-data-$(date +%F).tgz --exclude='package*.json' *.json skills`.
+  - Git overwrites ignored files without asking. A checkout, rebase or bisect onto a commit older than the one that stopped tracking them replaces them with old copies, and coming back deletes them. Do history work in a separate `git worktree`, or back up first.
+  - Their last tracked state is commit f031ec7. To restore one file, stop the bots, then `git show f031ec7:places.json > places.json.tmp && mv places.json.tmp places.json`.
+  - A fresh clone starts with none of them, and the modules that read them start with no data.
+  - `config/` stays tracked, but the bots can edit it (`SET:`/`WRITE:`). Commit their changes or revert them before pushing.
 - `lib/todo.js`: shared to-do list (`todo.json`). `lib/chatlog.js`: shared chat history (`chatlog.json`, bounded).
 - `config/npcs.json`: the NPCs (model, roles, pet). Add `paid: true` for costly models.
 - `config/behaviors.json`: all shared rules and settings:

@@ -10,3 +10,55 @@ usage.jsonl
 *.bak
 tmp_scan/
 backups/
+
+# Local data (see README.md, "Local data"): the town's state, which the bots
+# rewrite while they run. Add each new file the bots write at the top level here.
+/animals.json
+/beds.json
+/chatlog.json
+/doors.json
+/fixtures.json
+/inventory.json
+/labels.json
+/lessons.json
+/mining.json
+/news.json
+/paths.json
+/places.json
+/projects.json
+/reflections.json
+/routes.json
+/routes_learned.json
+/signposts.json
+/state.json
+/streets.json
+/structures.json
+/team_state.json
+/todo.json
+/undo_Gemini.json
+/undo_Laguna.json
+/undo_Qwen.json
+/villagers.json
+/walkgrid.json
+/work.json
+
+# The bots' skill library: notes the NPCs write and rewrite as they learn.
+/skills/
+
+# Output of one-off scan and probe scripts.
+/coast.json
+/dark2.json
+/mansion_scan.json
+/probe.json
+/scan3d.json
+/scout.json
+/survey.json
+/probe_pens.json
+/roofrepair_undo.json
+/scan_bridge.json
+/scan_harbor.json
+/scan_mansion.json
+/scan_ship3.json
+/scan_titanic.json
+/scan_titanic2.json
+/scan_village.json
