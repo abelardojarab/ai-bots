@@ -11,7 +11,7 @@ test("CityWorks - project lifecycle and query matching", () => {
     labels: { data: { labels: [] }, save: () => {} },
   });
 
-  const works = new CityWorks(mockCtx);
+  const works = new CityWorks(mockCtx, "mock");
   // Reset in-memory test data
   works.data = { nextId: 100, projects: [] };
 
