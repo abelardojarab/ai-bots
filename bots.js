@@ -572,7 +572,7 @@ const ACTIONS = [
   "ACTION: reroute <street name | this street> [via here | via <place>] - take up a street and lay it a new way (asks first)",
   "ACTION: move <building> to <place | here> - move a building we built, with its doors, labels and path (asks first)",
   "ACTION: signposts - refresh street names, street signs and the direction signposts at intersections",
-  "ACTION: todo <add X | list | work on | X done | cancel X> - the shared to-do list",
+  "ACTION: todo <add X | list | work on | X done | cancel X | approve X> - the shared to-do list (approve #N starts a project the mayor proposed)",
   "ACTION: news [write | give] - Villager News: tell the latest Wolf Ridge Gazette headlines and give the player a copy (write = publish a fresh issue)",
   "ACTION: recoverbed - reclaim your house bed from squatting villagers and ensure it is reserved for you",
   "ACTION: recoverbees - repopulate the storehouse apiary beehives with active bees so honey is produced",
@@ -676,6 +676,9 @@ setInterval(async () => {
     const mode = cfg.gamemode?.[h];
     if (mode) await rcon(`gamemode ${mode} ${h}`);
     log("join", `${h}: operator${mode ? `, ${mode} mode` : ""}`);
+    const pending = todo.data.items.filter((i) => i.status === "proposed");
+    const mayorBot = aiBots.find((b) => b.name === behaviors.roles?.mayor && b.bot?.entity);
+    if (pending.length && mayorBot) setTimeout(() => mayorBot.say(`Welcome back, ${h}! I have ${pending.length} project proposal(s) waiting for your OK: ${pending.map((i) => `#${i.id} ${i.text}`).join("; ")}. Say "approve #N" to start one.`).catch(() => {}), 8000);
   }
 }, 4000);
 
