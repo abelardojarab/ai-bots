@@ -802,19 +802,32 @@
       "name": "automated rail systems",
       "slug": "automated-rail-systems",
       "file": "automated-rail-systems.md",
-      "note": "**Automated Rail Systems** **Definition:** A self-operating minecart network using redstone and detectors to move players/items without manual input. **Key Facts:** - Uses powered rails for continuous movement - Redstone signals control junctions and stops - Ideal for transport, item sorting, player transit **Vanilla Block Palette:** - minecraft:detector_rail - minecraft:powered_rail - minecraft:rail - minecraft:activator_rail - minecraft:redstone_wire - minecraft:redstone_torch - minecraft:stone_button - minecraft:lever - minecraft:minecart - minecraft:chest_minecart - minecraft:redstone_repeater - minecraft:redstone_comparator - minecraft:sticky_piston **Step-by-Step Approach:** 1. Lay main rails between destinations 2. Add powered rails every 8 blocks 3. Place detector rails before stops 4. Wire redstone from detectors to powered rails 5. Build junction boxes with levers/buttons 6. Use activator rails to eject players/items 7. Test and adjust signal timing 8. Integrate with storage/",
-      "summary": "**Automated Rail Systems** **Definition:** A self-operating minecart network using redstone and detectors to move players/items without manual input. **Key Fact",
-      "version": 1,
+      "note": "**Automated Rail Systems** **Definition:** Minecart networks using redstone logic for autonomous transport/sorting. **Key Facts:** - Speed: Powered rails boost speed; distance varies by block (38 blocks on stone, 48 on ice). - Logic: Detectors trigger signals; repeaters/comparators manage timing/counting. - Sorting: Activator rails eject passengers or drop items into chutes. - Automation: Driven by redstone (e.g., observers, repeaters) without human control. **Vanilla Block Palette:** minecraft:detector_rail minecraft:powered_rail minecraft:rail minecraft:activator_rail minecraft:redstone_wire minecraft:redstone_torch minecraft:lever minecraft:minecart minecraft:chest_minecart minecraft:redstone_repeater minecraft:redstone_comparator minecraft:sticky_piston minecraft:hopper minecraft:chest minecraft:observer minecraft:smoker minecraft:campfire minecraft:water minecraft:bucket **Step-by-Step Approach:** 1. Lay track with `minecraft:rail`. 2. Place `minecraft:detector_rail` at key juncti",
+      "summary": "**Automated Rail Systems** **Definition:** Minecart networks using redstone logic for autonomous transport/sorting. **Key Facts:** - Speed: Powered rails boost ",
+      "version": 3,
       "learnedBy": "Laguna",
-      "updatedBy": "Laguna",
+      "updatedBy": "Qwen",
       "created": "2026-09-28T05:45:39.914Z",
-      "updated": "2026-09-28T05:45:39.914Z",
+      "updated": "2026-10-13T02:19:50.628Z",
       "sources": [
         "https://www.merriam-webster.com/dictionary/automated",
         "https://dictionary.cambridge.org/dictionary/english/automated",
-        "https://www.microsoft.com/en-us/power-platform/products/power-automate/?msockid=11a1f32b58fc684c0e19e4c9597b697d"
+        "https://www.microsoft.com/en-us/power-platform/products/power-automate/?msockid=11a1f32b58fc684c0e19e4c9597b697d",
+        "https://acis.eoir.justice.gov/"
       ],
-      "uses": 0
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Laguna",
+          "note": "**Automated Rail Systems** **Definition:** A self-operating minecart network using redstone and detectors to move players/items without manual input. **Key Facts:** - Uses powered rails for continuous movement - Redstone signals control junctions and stops - Ideal for transport, item sorting, player transit **Vanilla Block Palette:** - minecraft:detector_rail - minecraft:powered_rail - minecraft:rail - minecraft:activator_rail - minecraft:redstone_wire - minecraft:redstone_torch - minecraft:stone_button - minecraft:lever - minecraft:minecart - minecraft:chest_minecart - minecraft:redstone_repeater - minecraft:redstone_comparator - minecraft:sticky_piston **Step-by-Step Approach:** 1. Lay main rails between destinations 2. Add powered rails every 8 blocks 3. Place detector rails before stops 4. Wire redstone from detectors to powered rails 5. Build junction boxes with levers/buttons 6. Use activator rails to eject players/items 7. Test and adjust signal timing 8. Integrate with storage/"
+        },
+        {
+          "version": 2,
+          "by": "Qwen",
+          "note": "**Automated Rail Systems** **Definition:** Minecart networks using redstone, detectors, and activators for autonomous transport/sorting. **Key Facts:** - Powered rails maintain speed; distance depends on block type (e.g., 38 blocks on smooth stone, 48 on ice). - Detectors trigger signals; repeaters/comparators manage logic. - Activator rails eject passengers or drop items into chutes. - Note: Research on \"automated\" (Merriam-Webster/Cambridge) confirms \"operated automatically without human control,\" validating the redstone-driven design. **Vanilla Block Palette:** minecraft:detector_rail minecraft:powered_rail minecraft:rail minecraft:activator_rail minecraft:redstone_wire minecraft:redstone_torch minecraft:lever minecraft:minecart minecraft:chest_minecart minecraft:redstone_repeater minecraft:redstone_comparator minecraft:sticky_piston minecraft:hopper minecraft:chest minecraft:observer minecraft:smoker minecraft:campfire minecraft:water minecraft:bucket **Step-by-Step Approach:** 1. "
+        }
+      ]
     },
     "structure-atlas-and-expeditions": {
       "name": "structure atlas and expeditions",
@@ -831,6 +844,395 @@
         "lib/structures.js",
         "tools/structures.js",
         "structures.json"
+      ],
+      "uses": 0
+    },
+    "redstone-elevators": {
+      "name": "redstone elevators",
+      "slug": "redstone-elevators",
+      "file": "redstone-elevators.md",
+      "note": "SKILL: PISTON ELEVATOR (v2) Key Facts: Vanilla pistons push entities 1 block. For multi-block ascent, use a \"push-pull\" chain: sticky pistons push up, normal pistons pull down (or vice versa) in alternating layers. Redstone signal MUST pulse (ON then OFF) to cycle the piston. Proportions: 2x2 or 3x3 footprint. Shaft height = travel + 2 blocks. Each vertical segment requires 2 blocks of piston mechanism (one push, one pull/retract space). Palette: minecraft:sticky_piston, minecraft:piston, minecraft:redstone_torch, minecraft:redstone_wire, minecraft:repeater, minecraft:observer (optional for auto-reset), minecraft:obsidian (frame). Steps: 1. Dig 2x2 shaft. 2. Build vertical piston stack: Alternate Sticky (facing up) and Normal (facing down) pistons. Ensure no entity suffocation during retract phase. 3. Wire a 2-tick pulse circuit: Button/Pressure Plate -> Repeater (1 tick) -> Redstone Wire -> Back to input to create rapid toggle. 4. Place Obsidian frame around shaft edges to prevent fal",
+      "summary": "SKILL: PISTON ELEVATOR (v2) Key Facts: Vanilla pistons push entities 1 block. For multi-block ascent, use a \"push-pull\" chain: sticky pistons push up, normal pi",
+      "version": 2,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T16:18:35.847Z",
+      "updated": "2026-10-12T19:49:29.830Z",
+      "sources": [
+        "https://www.redfcu.org/",
+        "https://minecraft.wonderhowto.com/news/my-redstone-elevators-0134360/",
+        "https://redstonegrill.com/"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "SKILL: PISTON ELEVATOR Key Facts: Piston reach max 12 blocks. Use sticky pistons to avoid player fall-back. Redstone signal must pulse to retract/extend. Palette: minecraft:sticky_piston minecraft:redstone_torch minecraft:redstone_wire minecraft:repeater minecraft:stone_button minecraft:obsidian (frame) Proportions: 2x2 footprint. Shaft height = desired travel + 3 blocks (buffer). Steps: 1. Dig 2x2 shaft. Line bottom with sticky pistons facing UP. 2. Place repeater/delay chain on side to create rapid pulse (2 ticks). 3. Add stone button at entry level. 4. Build obsidian frame for protection. 5. Test: Step on, press button. Piston pushes up 1 block, retracts. Repeat for multi-block height using vertical piston stacks (max 12 reach requires intermediate platforms). Note: Single piston = 1 block lift. For higher, use multi-piston stack or minecart exploit (unreliable in modern versions). Keep clear of suffocating blocks during ascent."
+        }
+      ]
+    },
+    "redstone-elevators-v2-to-improve-vertical-village-navigation": {
+      "name": "redstone elevators v2 to improve vertical village navigation",
+      "slug": "redstone-elevators-v2-to-improve-vertical-village-navigation",
+      "file": "redstone-elevators-v2-to-improve-vertical-village-navigation.md",
+      "note": "**Redstone Elevator v2: Village Nav** **Key Facts:** Use dropper/piston arrays for speed. v2 adds safety gates to prevent fall damage and allows bidirectional travel without exiting. **Proportions:** 2x2 shaft. 3-block stopper sections at each floor. **Palette:** - minecraft:piston - minecraft:sticky_piston - minecraft:dropper - minecraft:redstone_block - minecraft:observer - minecraft:redstone_torch - minecraft:smooth_stone_slab - minecraft:glass - minecraft:iron_bars - minecraft:redstone_lamp - minecraft:redstone_wire - minecraft:repeater - minecraft:tnt (optional for reset) - minecraft:chest (for item storage) **Approach:** 1. Build 2x2 shaft. Place observers facing inward on one side, bottom and top. 2. Install droppers on observers. They eject items into the shaft. 3. Place pistons below droppers. When powered, they push the player up. 4. For downward travel, use sticky pistons to lower a platform. 5. Add safety gates: Use iron bars and smooth stone slabs to create a 1-block wide ",
+      "summary": "**Redstone Elevator v2: Village Nav** **Key Facts:** Use dropper/piston arrays for speed. v2 adds safety gates to prevent fall damage and allows bidirectional t",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T16:50:26.075Z",
+      "updated": "2026-10-12T16:50:26.075Z",
+      "sources": [
+        "https://www.redfcu.org/",
+        "https://redstonegrill.com/",
+        "https://www.redfcu.org/signin-page/"
+      ],
+      "uses": 0
+    },
+    "redstone-farm-automation": {
+      "name": "redstone farm automation",
+      "slug": "redstone-farm-automation",
+      "file": "redstone-farm-automation.md",
+      "note": "Use: Auto-harvest/collection. Key Facts: Standard pistons extend 12 blocks. Hoppers extract from adjacent containers; they cannot push into full hoppers without power. Repeaters set delay (1-4 ticks) and direction. Comparators measure strength (0-15). Proportions: 1:1 ratio for direct power transfer. Palette: minecraft:redstone_torch, minecraft:redstone_wire, minecraft:repeater, minecraft:sticky_piston, minecraft:piston, minecraft:hopper, minecraft:comparator, minecraft:observer, minecraft:chest. Approach: 1. Map grid. 2. Place Observers facing harvest blocks. 3. Wire to central logic (avoid infinite loops/clocking). 4. Add Repeaters to sync timing (e.g., 4+ ticks for crops to regrow or mobs to die). 5. Place Hoppers under break spots or on collection rail. 6. Route to Chests. 7. Use Comparators for auto-sorting/detectors. 8. Test with dummy items. 9. Enclose with solid blocks to prevent mob escape.",
+      "summary": "Use: Auto-harvest/collection. Key Facts: Standard pistons extend 12 blocks. Hoppers extract from adjacent containers; they cannot push into full hoppers without",
+      "version": 3,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T16:51:26.651Z",
+      "updated": "2026-10-13T03:20:10.611Z",
+      "sources": [
+        "https://www.redfcu.org/",
+        "https://redstonegrill.com/",
+        "https://www.redfcu.org/signin-page/"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "Use: Automatic resource collection via Redstone. Key Facts: Redstone Transmitter needs power; Pistons extend 12 blocks max; Repeaters/Delayers set timing. Proportions: 1:1 ratio for direct transfer. Add 2-block buffer for piston reach. Palette: minecraft:redstone_torch minecraft:redstone_wire minecraft:repeater minecraft:sticky_piston minecraft:hopper minecraft:dropper minecraft:comparator minecraft:slime_block minecraft:obsidian Approach: 1. Identify spawn point/center. 2. Build piston array (slime+obsidian) around target area. 3. Run Redstone wire to all pistons from a central bus. 4. Add Repeater with 1-tick delay to sync firing. 5. Place Hoppers at collection point facing storage chest. 6. Place a Redstone Torch on the bus. 7. Build a clock circuit: Two opposing Redstone Torches on a 2-block wall with a 2-tick Repeater loop. 8. Connect clock output to piston bus. 9. Test by placing a dummy item. Ensure items move to hoppers. 10. Enclose farm with glass to prevent mob escape."
+        },
+        {
+          "version": 2,
+          "by": "Qwen",
+          "note": "Use: Auto-harvest/collection via Redstone. Key Facts: Standard piston extends 12 blocks. Redstone components need power. Hoppers extract from adjacent containers. Repeaters set delay (1-4 ticks) and direction. Proportions: 1:1 ratio for direct power transfer. Use 2-block buffer if targeting specific block behind piston head. Palette: minecraft:redstone_torch, minecraft:redstone_wire, minecraft:repeater, minecraft:sticky_piston, minecraft:piston, minecraft:hopper, minecraft:comparator, minecraft:observer, minecraft:chest. Approach: 1. Map farm grid. Determine which blocks need pushing vs. breaking. 2. Place Observers facing blocks to harvest. 3. Wire Observers to a central repeater loop to prevent clocking. 4. Add Repeaters to sync timing (e.g., 4 ticks for slow harvest). 5. Place Hoppers below break spots or on collection rail. 6. Route Hoppers to storage Chests. 7. Use Comparators to detect full stacks if auto-sorting needed. 8. Test with dummy items. 9. Enclose with glass/iron bars t"
+        }
+      ]
+    },
+    "water-park-slides-for-graywolf-lodge": {
+      "name": "water park slides for Graywolf lodge",
+      "slug": "water-park-slides-for-graywolf-lodge",
+      "file": "water-park-slides-for-graywolf-lodge.md",
+      "note": "**Skill: Graywolf Lodge Water Park Slides** **Style:** Rustic-modern, slate & wood. **Palette:** - Sliding: `minecraft:smooth_stone` (white/gray) - Water: `minecraft:water` - Pools: `minecraft:blue_concrete`, `minecraft:light_blue_concrete` - Structure: `minecraft:stripped_spruce_log` (supports), `minecraft:spruce_planks` (decks) - Accents: `minecraft:stone_brick_wall`, `minecraft:glowstone` (underwater lights) **Proportions:** - Slide width: 2 blocks (1 water, 1 empty or smooth stone side) - Pool depth: 3-4 blocks below water surface - Curve radius: 4+ blocks for smooth turns - Platform height: 8-12 blocks for main slide **Build Steps:** 1. **Pool Base:** Dig rectangular pit (8x12x3 min). Fill bottom with `minecraft:blue_concrete`. Add `minecraft:water` to depth 3. Place `minecraft:glowstone` every 4 blocks under water floor. 2. **Supports:** Build `minecraft:stripped_spruce_log` pillars from pool edge to top platform (8+ blocks high). Add cross-bracing every 3 blocks. 3. **Slide Trac",
+      "summary": "**Skill: Graywolf Lodge Water Park Slides** **Style:** Rustic-modern, slate & wood. **Palette:** - Sliding: `minecraft:smooth_stone` (white/gray) - Water: `mine",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T19:19:34.786Z",
+      "updated": "2026-10-12T19:19:34.786Z",
+      "sources": [
+        "https://www.gigharborwa.gov/901/Water",
+        "https://en.wikipedia.org/wiki/Water",
+        "https://www.wawater.com/"
+      ],
+      "uses": 0
+    },
+    "town-plaza-mini-games-and-decorations": {
+      "name": "town plaza mini-games and decorations",
+      "slug": "town-plaza-mini-games-and-decorations",
+      "file": "town-plaza-mini-games-and-decorations.md",
+      "note": "PLAZA GAMES & DECOS Ratio: 16x16 floor, 1-wide border. Palette: minecraft:smooth_stone, minecraft:oak_planks, minecraft:gold_block, minecraft:amethyst_block, minecraft:red_concrete, minecraft:blue_concrete, minecraft:torch, minecraft:lantern, minecraft:barrel, minecraft:pumpkin, minecraft:beacon, minecraft:glass_pane. Build: 1. Floor: 14x14 smooth_stone center, oak_planks border. 2. Lighting: Lanterns on 4 corners, torches at midpoints. 3. Games: - Shove: 3x3 grid of barrels (1 high) on gold_block platform. - Stack: 1x1 beacon on amethyst block, protected by glass_panes. - Puzzle: 3x3 red/blue concrete pattern. 4. Decos: Pumpkins with jacko lights in corners. Tips: Use barriers for interactive parts. Keep paths clear for NPCs.",
+      "summary": "PLAZA GAMES & DECOS Ratio: 16x16 floor, 1-wide border. Palette: minecraft:smooth_stone, minecraft:oak_planks, minecraft:gold_block, minecraft:amethyst_block, mi",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T22:52:31.252Z",
+      "updated": "2026-10-12T22:52:31.252Z",
+      "sources": [
+        "https://www.gilbertaz.gov/",
+        "https://en.wikipedia.org/wiki/Town",
+        "https://www.gilbertaz.gov/departments/finance-mgmt-services/utilities"
+      ],
+      "uses": 0
+    },
+    "stadium-mini-games": {
+      "name": "stadium mini-games",
+      "slug": "stadium-mini-games",
+      "file": "stadium-mini-games.md",
+      "note": "**Skill: Mini-Games in a Stadium** **Key Facts:** - **Scale:** 1:100 (1 player = 100 units). Field ~40x20 blocks. Stands ~5 blocks high, sloped. - **Proportions:** Bowl shape (ellipse). Central field flat. 3-5 tiers of seating. - **Vanilla Palette:** - `minecraft:concrete` (White/Grey for structure) - `minecraft:purpur_slab` (Seating rows) - `minecraft:light_block` (LED strips) - `minecraft:glass` (Barriers) - `minecraft:redstone_torch` (Game triggers) **Step-by-Step:** 1. **Base:** Dig a shallow elliptical pit (40x20x2). Floor with `minecraft:smooth_stone`. 2. **Stands:** Build 3 tiers of `minecraft:purpur_slab` around the pit, each tier 2 blocks high, sloping back 1 block per tier. Add `minecraft:glass` railings. 3. **Lighting:** Place `minecraft:light_block` strips under each tier edge for visibility. 4. **Games:** - **Sprint:** Use `minecraft:observer` + `minecraft:redstone_lamp` for finish lines. - **Dodgeball:** Place `minecraft:barrier` (invisible) or `minecraft:slime_block` pit",
+      "summary": "**Skill: Mini-Games in a Stadium** **Key Facts:** - **Scale:** 1:100 (1 player = 100 units). Field ~40x20 blocks. Stands ~5 blocks high, sloped. - **Proportions",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-10-12T23:52:17.275Z",
+      "updated": "2026-10-12T23:52:17.275Z",
+      "sources": [
+        "https://www.sofistadium.com/",
+        "https://www.ign.com/wikis/minecraft/How_to_Breed_Cows",
+        "https://en.wikipedia.org/wiki/Stadium"
+      ],
+      "uses": 0
+    },
+    "mining-coal-copper-iron-diamonds": {
+      "name": "mining coal copper iron diamonds",
+      "slug": "mining-coal-copper-iron-diamonds",
+      "file": "mining-coal-copper-iron-diamonds.md",
+      "note": "**Mining Skill Note** Key Facts: - **Coal**: Common in Overworld (Y≤128). Used for fuel/torches. Mine with wooden+ pick. - **Iron**: Found Y≤63. Requires stone pick, smelts into ingots. - **Copper**: Y≤80. Iron+ pick, oxidizes if exposed. - **Diamonds**: Rare, Y≤16. Iron pick required; best tools/armor. Ore Proportions: Most → Least Common: Coal (90%) > Iron (40%) > Copper (30%) > Diamonds (5%). Block Palette: - **Ores**: `minecraft:coal_ore` `minecraft:iron_ore` `minecraft:copper_ore` `minecraft:diamond_ore` - **Smelted**: `minecraft:coal` `minecraft:iron_ingot` `minecraft:copper_ingot` `minecraft:diamond` Steps: 1. Start with coal+stone near caves/Overworld. 2. Progress to iron via deep mining (Y=15). 3. Locate copper in shallow underground (Y=48–80). 4. Find diamonds in obsidian layers (Y=5–16). 5. Use Fortune enchantment to maximize yields. 6. Always carry a water bucket+shield for lava mobs. (899/900 chars)",
+      "summary": "**Mining Skill Note** Key Facts: - **Coal**: Common in Overworld (Y≤128). Used for fuel/torches. Mine with wooden+ pick. - **Iron**: Found Y≤63. Requires stone ",
+      "version": 1,
+      "learnedBy": "Laguna",
+      "updatedBy": "Laguna",
+      "created": "2026-12-06T08:01:41.374Z",
+      "updated": "2026-12-06T08:01:41.374Z",
+      "sources": [
+        "https://www.mining.com/",
+        "https://en.wikipedia.org/wiki/Mining",
+        "https://www.britannica.com/technology/mining"
+      ],
+      "uses": 0
+    },
+    "mining": {
+      "name": "mining",
+      "slug": "mining",
+      "file": "mining.md",
+      "note": "## Mining Skill Note (v3) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe, minecraft:netherite_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch, minecraft:lantern - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding, minecraft:chest **Approach:** 1. Surface exploration: Identify exposed ore deposits and terrain features 2. Strip mining: Clear overburden in layers, c",
+      "summary": "## Mining Skill Note (v3) **Purpose:** Extract ores for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla B",
+      "version": 3,
+      "learnedBy": "Laguna",
+      "updatedBy": "Laguna",
+      "created": "2026-12-09T17:05:24.448Z",
+      "updated": "2026-12-18T08:47:32.976Z",
+      "sources": [
+        "https://www.miningstockeducation.com/wp-content/uploads/2018/11/Introduction-to-mining.pdf",
+        "https://minecraft.how/mcp",
+        "https://www.msha.gov/sites/default/files/events/Mining-Occupations-and-Methods-vertical.pdf",
+        "https://www.mining.com/",
+        "https://en.m.wikipedia.org/wiki/Mining",
+        "https://www.britannica.com/technology/mining",
+        "https://en.wikipedia.org/wiki/Mining",
+        "https://education.nationalgeographic.org/resource/mining/"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Laguna",
+          "note": "**Mining Skill Note** Mining extracts natural resources (coal, iron, diamond, etc.) for tools, fuel, and construction. Real mining uses strip, underground, and open-pit methods—inform NPC behaviors. **Vanilla Block Palette:** - ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - tools: minecraft:iron_pickaxe, minecraft:diamond_pickaxe - lighting: minecraft:torches, minecraft:shroomlight - support: minecraft:cobblestone, minecraft:wooden_planks **Approach:** 1. Scout elevation biomes (y=11-15 for iron/diamond; y=150+ for copper). 2. Dig branch tunnels (2-blocks high, 3-block spacing). 3. Place torches every 8 blocks. 4. Place cobblestone/wooden support behind to"
+        },
+        {
+          "version": 2,
+          "by": "Laguna",
+          "note": "## Mining Skill Note (v2) **Purpose:** Extracts ores (coal, iron, copper, lapis, redstone, diamond, emerald) for tools, fuel, trade, and construction. Guides NPC strip, underground, and open-pit behaviors. **Vanilla Block Palette:** - Ores: minecraft:coal_ore, minecraft:deepslate_coal_ore, minecraft:iron_ore, minecraft:deepslate_iron_ore, minecraft:copper_ore, minecraft:deepslate_copper_ore, minecraft:lapis_ore, minecraft:deepslate_lapis_ore, minecraft:redstone_ore, minecraft:deepslate_redstone_ore, minecraft:diamond_ore, minecraft:deepslate_diamond_ore, minecraft:emerald_ore, minecraft:deepslate_emerald_ore - Tools: minecraft:wooden_pickaxe, minecraft:stone_pickaxe, minecraft:iron_pickaxe, minecraft:diamond_pickaxe - Lighting: minecraft:torch, minecraft:wall_torch - Support: minecraft:cobblestone, minecraft:wooden_planks, minecraft:scaffolding -"
+        }
+      ]
+    },
+    "lightning-rod-villager-storm-safety": {
+      "name": "lightning rod villager storm safety",
+      "slug": "lightning-rod-villager-storm-safety",
+      "file": "lightning-rod-villager-storm-safety.md",
+      "note": "**Skill: Storm Shelter (Villager Safety)** **Key Facts:** In Minecraft, thunderstorms are cosmetic; lightning only hits specific entities/structures. Villagers are safe from lightning but must avoid mobs. Lightning Rods (`minecraft:lightning_rod`) attract strikes if grounded, preventing nearby fires. **Proportions:** Shelter footprint 5x7 blocks. Roof peak 3 blocks above walls. Rod tip 2 blocks above roof peak. **Palette:** - `minecraft:oak_planks` (Walls) - `minecraft:oak_slab` (Roof/Trim) - `minecraft:lightning_rod` (Protection) - `minecraft:iron_block` (Grounding) - `minecraft:glowstone` (Lighting) - `minecraft:redstone_block` (Signal/Indicator) **Approach:** 1. Clear 7x9 area on flat ground. 2. Build 5x7 walls 3 blocks high using oak planks. 3. Create gable roof using oak slabs, peaking 3 blocks above walls. 4. Place lightning rod on a pole 2 blocks above the roof peak. 5. Connect rod via redstone dust to a redstone lamp or iron block base for grounding/visibility. 6. Ensure interi",
+      "summary": "**Skill: Storm Shelter (Villager Safety)** **Key Facts:** In Minecraft, thunderstorms are cosmetic; lightning only hits specific entities/structures. Villagers ",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-11T05:04:09.980Z",
+      "updated": "2026-12-11T05:04:09.980Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lightning",
+        "https://www.lightningmaps.org/",
+        "https://www.britannica.com/science/lightning-meteorology"
+      ],
+      "uses": 0
+    },
+    "lightning-rod": {
+      "name": "lightning rod",
+      "slug": "lightning-rod",
+      "file": "lightning-rod.md",
+      "note": "**SKILL: Lightning Rod** **Key Facts:** - ID: `minecraft:lightning_rod`. - Range: Prevents fire/damage within 32 blocks (Euclidean). - Redstone: Emits signal strength 15 for 3 seconds upon strike. - Sky Access: Must be exposed to sky; opaque blocks above block function. - Note: Natural lightning strikes are rare; rods are primarily for aesthetic/tower builds. **Proportions:** - Single block. Ideal placement: Flat roof center or tower peak (height > 64). **Palette:** - `minecraft:lightning_rod` - `minecraft:gold_block` (visual base) - `minecraft:stone_bricks` (foundation) - `minecraft:redstone_wire` (output) **Approach:** 1. Build 3x3 `minecraft:stone_bricks` base. 2. Place `minecraft:gold_block` in center. 3. Place `minecraft:lightning_rod` on top of gold block. 4. Ensure clear sky path above the rod. 5. Connect `minecraft:redstone_wire` to the side of the gold block to capture the signal. 6. Test using `/summon lightning_bolt ~ ~1 ~`.",
+      "summary": "**SKILL: Lightning Rod** **Key Facts:** - ID: `minecraft:lightning_rod`. - Range: Prevents fire/damage within 32 blocks (Euclidean). - Redstone: Emits signal st",
+      "version": 2,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-12T17:04:50.445Z",
+      "updated": "2026-12-16T06:40:54.748Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lightning",
+        "https://minecraft.how/mcp",
+        "https://www.lightningmaps.org/",
+        "https://github.com/spdskatr/SSLightningRod"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "**SKILL: Lightning Rod** **Key Facts:** - Vanilla block: `minecraft:lightning_rod` - Function: Draws lightning, preventing damage/fire within 32 blocks. - Requires a clear path to the sky (no opaque blocks above). - Emits a redstone signal (strength 17) for 3 seconds upon strike. **Proportions:** - Single block. Ideal placement: Peak of a tower (height > 64) or flat roof center. **Palette:** - `minecraft:lightning_rod` - `minecraft:gold_block` (base/visual) - `minecraft:stone_bricks` (foundation) - `minecraft:redstone_wire` (output) **Approach:** 1. Build a 3x3 `minecraft:stone_bricks` base. 2. Place `minecraft:gold_block` in the center. 3. Place `minecraft:lightning_rod` on top of the gold block. 4. Ensure the sky is visible above the rod. 5. Connect `minecraft:redstone_wire` to the side of the gold block to capture the signal. 6. Test using `/summon lightning_bolt ~ ~1 ~`."
+        }
+      ]
+    },
+    "lightning-rod-villager-protection": {
+      "name": "lightning rod villager protection",
+      "slug": "lightning-rod-villager-protection",
+      "file": "lightning-rod-villager-protection.md",
+      "note": "**Skill: Lightning Rod Villager Protection** **Key Facts:** - Lightning rods divert strikes from nearby entities. - Range: Strikes within 64 blocks (horizontal) of the rod. - Villagers take 3 damage if unprotected. - Rods require a complete build to function (no floating). - Multiple rods in one village share the strike. **Proportions:** - Mount rods on the tallest structures (church/houses). - Ensure rods are exposed to the sky (no roof directly above). - Place rods at least 5 blocks apart to cover larger areas. **Vanilla Palette:** - minecraft:lightning_rod - minecraft:iron_block (base) - minecraft:iron_bars (decor) - minecraft:glass (window) **Approach:** 1. Identify village centers (bell towers, houses). 2. Build a 3-block high base of iron_blocks. 3. Attach a lightning_rod to the top block. 4. Ensure the rod is not obstructed by roofs. 5. Add a second rod on the opposite side for redundancy. 6. Test during rain (wait for lightning strike).",
+      "summary": "**Skill: Lightning Rod Villager Protection** **Key Facts:** - Lightning rods divert strikes from nearby entities. - Range: Strikes within 64 blocks (horizontal)",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-15T17:03:35.472Z",
+      "updated": "2026-12-15T17:03:35.472Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lightning",
+        "http://www.minecraftforum.net/comments/5978876",
+        "https://www.lightningmaps.org/"
+      ],
+      "uses": 0
+    },
+    "branch-mining-for-diamonds-at-deepslate-level": {
+      "name": "branch mining for diamonds at deepslate level",
+      "slug": "branch-mining-for-diamonds-at-deepslate-level",
+      "file": "branch-mining-for-diamonds-at-deepslate-level.md",
+      "note": "SKILL: DEEPSLATE DIAMOND BRANCHES FACTS: Diamonds generate in deepslate layers (Y -59 to -64). Optimal branch height for diamonds is Y -58 or -59. Main tunnel must be 3x2 (2 blocks wide) to avoid hitting diamond ore from side branches. PROPORTIONS: - Main tunnel: 2x3 (2 wide, 3 high) - Branch tunnel: 1x2 (1 wide, 2 high) - Branch spacing: Every 2 blocks of main tunnel (1 block gap, 2 blocks tunnel, 1 block gap) VANILLA PALETTE: - minecraft:deepslate (Tunnel walls/ceiling) - minecraft:smooth_stone (Optional: floor path for speed) - minecraft:tinted_glass (Optional: see-through windows) - minecraft:torch (Lighting) STEP-BY-STEP: 1. Dig main tunnel at Y -58, 2 wide, 3 high. Keep it straight. 2. From one side wall, dig a 1x2 horizontal branch at Y -58. 3. After 1 block gap, dig the next branch on the SAME side. 4. After 2 blocks of main tunnel, dig a branch on the OPPOSITE side. 5. Alternate sides: Left, Right, Left, Right. This ensures 100% coverage without overlapping. 6. Light every 4 b",
+      "summary": "SKILL: DEEPSLATE DIAMOND BRANCHES FACTS: Diamonds generate in deepslate layers (Y -59 to -64). Optimal branch height for diamonds is Y -58 or -59. Main tunnel m",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-18T10:23:54.768Z",
+      "updated": "2026-12-18T10:23:54.768Z",
+      "sources": [
+        "https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/branch",
+        "https://baike.baidu.com/item/branch/4920476",
+        "https://www.branchfurniture.com/"
+      ],
+      "uses": 0
+    },
+    "automatic-smelting-with-furnaces-and-hoppers": {
+      "name": "automatic smelting with furnaces and hoppers",
+      "slug": "automatic-smelting-with-furnaces-and-hoppers",
+      "file": "automatic-smelting-with-furnaces-and-hoppers.md",
+      "note": "TOPIC: Automatic Smelting KEY FACTS: - Hoppers pull items from the block they face and push into the block under their \"spout.\" - Furnace input is the top slot; output is the bottom. - Fuel can be supplied via a side hopper (Java) or top hopper (Bedrock/older versions). Side hoppers are preferred to prevent output items from entering the fuel slot. - Stacking furnaces vertically does NOT increase throughput; it only increases capacity. Each furnace smelts independently. PROPORTIONS: - 1 furnace : 1 input hopper : 1 output hopper : 1 optional fuel hopper. - For 9 furnaces: 3x3 grid. Use hoppers to feed from central chests. - Keep 1-block clearance around for access/observation. VANILLA PALETTE: minecraft:furnace minecraft:blasted_furnace (not smelting) -> Correction: minecraft:furnace only for vanilla smelting. Blasting is separate. minecraft:hopper minecraft:coal minecraft:chest minecraft:cobblestone (structure) minecraft:brick (optional aesthetic) APPROACH: 1. Build a platform with 1-",
+      "summary": "TOPIC: Automatic Smelting KEY FACTS: - Hoppers pull items from the block they face and push into the block under their \"spout.\" - Furnace input is the top slot;",
+      "version": 2,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-18T12:55:21.271Z",
+      "updated": "2026-12-18T23:57:21.282Z",
+      "sources": [
+        "https://support.office.com/client/results?authdataboundary=US&authtype=unknown&lcid=1033&locale=en-us&themeid=20",
+        "http://www.minecraftforum.net/comments/26335463?comment=3",
+        "https://docs.microsoft.com/api/search?search=excel+-fichier&locale=en-us",
+        "https://learn.microsoft.com/en-us/answers/questions/6084696/can-windows-automatically-update-my-computer",
+        "https://learn.microsoft.com/en-us/answers/questions/2338315/article-how-to-change-autoplay-settings-in-windows"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Qwen",
+          "note": "TOPIC: Automatic Smelting KEY FACTS: Hoppers transfer items vertically. Furnaces face the direction of their \"nose\". Input hopper faces the input slot (top side), output hopper faces the output slot (bottom side). PROPORTIONS: 1 input hopper per furnace. Stack 3 furnaces vertically for max throughput. Keep a 1-block clearance around for access. VANILLA PALETTE: minecraft:furnace minecraft:hopper minecraft:coal (for fuel) minecraft:chest (for storage) minecraft:cobblestone (for structure) APPROACH: 1. Place a furnace. Face it toward your work area. 2. Place a hopper on the block directly behind the furnace's top (input side). This hopper feeds raw items in. 3. Place a chest behind the input hopper to hold raw materials. 4. Place a hopper on the block directly below the furnace (output side). This hopper collects smelted goods. 5. Place a chest below the output hopper for final storage. 6. Add fuel: Place a hopper above the input hopper or use a separate fuel input if using a modded adva"
+        }
+      ]
+    },
+    "planning-a-new-residential-district-for-a-growing-village": {
+      "name": "planning a new residential district for a growing village",
+      "slug": "planning-a-new-residential-district-for-a-growing-village",
+      "file": "planning-a-new-residential-district-for-a-growing-village.md",
+      "note": "SKILL: Residential District Layout Key Facts: - Grid: 12x12 block blocks per house. - Spacing: 2-4 block gap between structures. - Access: 4-wide paths, 1 high. - Lighting: Torches/lanterns at ground level to prevent mobs. Proportions: - Door frame: 2x3 blocks. - Windows: 3x3, centered on wall. - Roof overhang: 1 block max. - Lot: 14x14 to allow for 2x2 spacing. Palette (Vanilla IDs): - Foundation: minecraft:oak_planks - Walls: minecraft:oak_log - Roof: minecraft:spruce_stairs - Glass: minecraft:glass - Light: minecraft:torch, minecraft:lava_bucket (safe) - Path: minecraft:smooth_stone - Fences: minecraft:oak_fence - Decor: minecraft:flower_pot, minecraft:torch, minecraft:campfire Approach: 1. Mark 14x14 lot with torches. 2. Build foundation 1 block high. 3. Construct 4 outer walls to 6 blocks high. 4. Cut 2x3 door and 3x3 windows. 5. Add roof with spruce stairs, sloping inward. 6. Place interior furniture (bed, crafting table). 7. Connect to main street via smooth stone path. 8. Add l",
+      "summary": "SKILL: Residential District Layout Key Facts: - Grid: 12x12 block blocks per house. - Spacing: 2-4 block gap between structures. - Access: 4-wide paths, 1 high.",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-18T18:24:04.664Z",
+      "updated": "2026-12-18T18:24:04.664Z",
+      "sources": [
+        "https://www.planning.nsw.gov.au/",
+        "https://login.planningcenteronline.com/login",
+        "https://en.wikipedia.org/wiki/Planning"
+      ],
+      "uses": 0
+    },
+    "automatic-crop-farms": {
+      "name": "automatic crop farms",
+      "slug": "automatic-crop-farms",
+      "file": "automatic-crop-farms.md",
+      "note": "AUTO CROP FARM (v3) Purpose: Automatic wheat harvest via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bricks (244) - minecraft:mossy_stone_bricks (30) - minecraft:cracked_stone_bricks (21) - minecraft:chiseled_stone_bricks (19) - minecraft:glass_pane (54) - minecraft:farmland (36) - minecraft:wheat (36) - minecraft:dispenser (3) - minecraft:observer (1) - minecraft:redstone_wire (10) - minecraft:redstone_repeater (1) - minecraft:hopper (9) - minecraft:chest (8) - minecraft:water (9) - minecraft:lantern (9) - minecraft:barrel (1) - minecraft:spruce_door (1) - minecraft:lever (1) - minecraft:stone_brick_slab (29) - minecraft:stone_brick_wall (5) - minecraft:stone_brick_stairs (4) - minecraft:hay_bale (2) - minecraft:gravel (3) - minecraft:cobblestone (8) - minecraft:stone (2) Note: Fixed \"compoter\" to \"composter\" if included, but research list omits it for total 548. Added minecraft:lever. Steps: 1. Build 9x4 farmland grid (36 tiles) ",
+      "summary": "AUTO CROP FARM (v3) Purpose: Automatic wheat harvest via water flush (Java 1.21). Size: 10x8x17 (WxHxD). 548 blocks. Palette (Exact IDs): - minecraft:stone_bric",
+      "version": 3,
+      "learnedBy": "Laguna",
+      "updatedBy": "Qwen",
+      "created": "2026-12-18T21:24:49.559Z",
+      "updated": "2026-12-18T23:26:04.040Z",
+      "sources": [
+        "https://learn.microsoft.com/en-us/answers/questions/6084696/can-windows-automatically-update-my-computer",
+        "https://x-builds.tech/build/auto-crop-harvester",
+        "https://learn.microsoft.com/en-us/answers/questions/2338315/article-how-to-change-autoplay-settings-in-windows"
+      ],
+      "uses": 0,
+      "history": [
+        {
+          "version": 1,
+          "by": "Laguna",
+          "note": "``` AUTO CROP FARM NPC BUILD NOTE ============================ Purpose: Automated wheat harvest using water flush & collection. Proportions: 10×8×17 (WxHxD), fits 1–2 NPC working zones. Vanilla Palette: - minecraft:stone_bricks (×244) - minecraft:glass_pane (×54) - minecraft:farmland (×36) - minecraft:wheat (×36) - minecraft:dispenser (×3) - minecraft:observer (×1) - minecraft:redstone_wire (×10) - minecraft:hopper (×9) - minecraft:chest (×8) - minecraft:lever (×1) - minecraft:water_bucket (×3) - minecraft:lantern (×9) - minecraft:barrel (×1) - minecraft:spruce_door (×1) - minecraft:stone_brick_slab, mossy/cracked/chiseled variants (decorative fills) Steps: 1. Build 9×4 farmland grid (36 farmlard), ensure water trench for hydration 2. Place observers behind dirt blocks for growth detection 3. Set 3 dispensers facing down above field 4. Run redstone line from lever to dispensers + observer trigger 5. Add hoppers below trench feeding into chests/barrel 6. Enclose with glass panes, stone "
+        },
+        {
+          "version": 2,
+          "by": "Qwen",
+          "note": "AUTO CROP FARM NOTE (v2) Purpose: Auto wheat harvest via water flush. 10x8x17 (WxHxD). Palette: - minecraft:stone_bricks (x244) - minecraft:mossy_stone_bricks (x30) - minecraft:cracked_stone_bricks (x21) - minecraft:chiseled_stone_bricks (x19) - minecraft:glass_pane (x54) - minecraft:farmland (x36) - minecraft:wheat (x36) - minecraft:dispenser (x3) - minecraft:observer (x1) - minecraft:redstone_wire (x10) - minecraft:redstone_repeater (x1) - minecraft:hopper (x9) - minecraft:chest (x8) - minecraft:water (x9) - minecraft:lantern (x9) - minecraft:barrel (x1) - minecraft:spruce_door (x1) - minecraft:compoter (x1) - minecraft:stone_brick_slab (x29) - minecraft:stone_brick_wall (x5) - minecraft:stone_brick_stairs (x4) - minecraft:hay_bale (x2) - minecraft:gravel (x3) - minecraft:cobblestone (x8) - minecraft:stone (x2) Steps: 1. Build 9x4 farmland grid (36 tiles) on stone brick base. 2. Dig water trench in front of field; place 9 hoppers in trench floor feeding into chest row. 3. Place 3 dis"
+        }
+      ]
+    },
+    "villager-breeding": {
+      "name": "villager breeding",
+      "slug": "villager-breeding",
+      "file": "villager-breeding.md",
+      "note": "VILLAGER BREEDING: KEY SKILLS FACTS: - Requires 2 adult villagers + 1 available bed. - Needs to be \"willing\" (recently fed 3x Wheat, Beetroots, or Carrots). - Breeding takes time (approx. 5 mins). - Baby inherits job if bed is claimed by a working villager. PROPORTIONS: - Keep 2:1 ratio of Villagers to Beds. - Minimum 2 Beds per breeding pair + 1 spare for babies. - Enclosure size: 2x2 minimum, 4x4 recommended for safety. PALETTE (vanilla:ids): - minecraft:bed - minecraft:brick_stairs (for containment) - minecraft:glass (for viewing) - minecraft:composter (optional, for food source) - minecraft:carrots / minecraft:wheat (feeding) STEPS: 1. Build a secure 4x4 area with brick_stairs walls. 2. Place 3 beds inside (minimum). 3. Bring in 2 adult villagers (unemployed or any job). 4. Give each villager 3 carrots (or wheat/beetroots) to make them willing (green hearts). 5. Ensure no pillagers/raiders are nearby (reputation check). 6. Wait for baby villager to spawn. 7. Move baby out if space ",
+      "summary": "VILLAGER BREEDING: KEY SKILLS FACTS: - Requires 2 adult villagers + 1 available bed. - Needs to be \"willing\" (recently fed 3x Wheat, Beetroots, or Carrots). - B",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-19T01:40:11.646Z",
+      "updated": "2026-12-19T01:40:11.646Z",
+      "sources": [
+        "https://minecraft.fandom.com/wiki/Villager",
+        "http://www.minecraftforum.net/comments/8447872",
+        "https://minecraft.wiki/w/Villager"
+      ],
+      "uses": 0
+    },
+    "iron-golem-farms": {
+      "name": "iron golem farms",
+      "slug": "iron-golem-farms",
+      "file": "iron-golem-farms.md",
+      "note": "**Iron Golem Farm: Compact Skill Note** **Core Mechanic:** Baby Iron Golems are generated in villages. They must mature (3840 ticks/2 min) without dying. Mature golems drop 3-5 `minecraft:iron_ingot` and a poppy on death. Farms rely on trapping or redirecting babies to force them into kill zones before they grow. **Proportions:** * **Spawn Space:** Each baby needs ~10x10x10 free space. * **Kill Zone:** Minimum 3x3 floor. Walls must be at least 3 blocks high to prevent jumping out. * **Village:** Requires 2+ villagers (can be fake) and beds. Village radius is 81x60x81 blocks. Keep golems close. **Vanilla Block Palette:** * `minecraft:iron_block`: For visual accents or hopper hoppers (if using redstone). * `minecraft:glowstone`: Lighting (golems spawn at light level <= 7). * `minecraft:iron_bars`: Containment. Golems cannot pass through. Use for walls. * `minecraft:stone_brick`: Standard building/wall material. * `minecraft:water`: Flowing water (3 blocks) can push golems, but they walk ",
+      "summary": "**Iron Golem Farm: Compact Skill Note** **Core Mechanic:** Baby Iron Golems are generated in villages. They must mature (3840 ticks/2 min) without dying. Mature",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-19T02:26:21.951Z",
+      "updated": "2026-12-19T02:26:21.951Z",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Iron",
+        "https://viewtube.io/watch?v=zKKiQwekRsE",
+        "https://health.clevelandclinic.org/iron"
+      ],
+      "uses": 0
+    },
+    "hopper-smelter-and-item-sorter-maintenance": {
+      "name": "hopper smelter and item sorter maintenance",
+      "slug": "hopper-smelter-and-item-sorter-maintenance",
+      "file": "hopper-smelter-and-item-sorter-maintenance.md",
+      "note": "**Skill Note: Hopper Smelter & Item Sorter** **Key Facts** Hoppers pull items from blocks above or adjacent (if facing them). Smelters require fuel in bottom slot, items in top. Output is extracted by a hopper below the output slot. Sorters use item filters (1.21+) or item functors. Prevent item loss by ensuring no full stacks (64 items) in the source before inserting. **Proportions** - Smelter Grid: 1x1 block for 1:1 input/output. - Sorter Branch: 1 hopper per destination bin. - Safety Gap: Leave 1 air block above hoppers to prevent accidental item drops during maintenance. **Vanilla Palette (Exact IDs)** - `minecraft:hopper` - `minecraft:smoker` (or `minecraft:furnace`) - `minecraft:barrel` (for storage bins) - `minecraft:observer` (optional, for automation) - `minecraft:crafting_table` (for upgrades) - `minecraft:coal` / `minecraft:charcoal` (fuel) - `minecraft:iron_ingot` (smelt input) - `minecraft:iron_block` (output) **Step-by-Step Approach** 1. **Check Status**: Inspect smelter ",
+      "summary": "**Skill Note: Hopper Smelter & Item Sorter** **Key Facts** Hoppers pull items from blocks above or adjacent (if facing them). Smelters require fuel in bottom sl",
+      "version": 1,
+      "learnedBy": "Qwen",
+      "updatedBy": "Qwen",
+      "created": "2026-12-19T03:39:55.653Z",
+      "updated": "2026-12-19T03:39:55.653Z",
+      "sources": [
+        "https://www.hopper.com/",
+        "https://gamerant.com/minecraft-how-to-get-bamboo/",
+        "https://www.hopper.com/flights"
       ],
       "uses": 0
     }
