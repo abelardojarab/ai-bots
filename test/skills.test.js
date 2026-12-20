@@ -9,7 +9,7 @@ test("Skills - indexing and keyword relevance lookup", () => {
     "building a lighthouse": "Coastal beacon tower with red and white rings.",
   };
 
-  const skills = new Skills(builtins, {});
+  const skills = new Skills(builtins, {}, "mock");   // in-memory: never read or touch the live skills/ library
 
   // 1. Exact or slug retrieval
   const titanic = skills.get("titanic ship");
@@ -57,4 +57,13 @@ test("Skills - curates summary to MAX_ACTIVE_PROMPT_SKILLS", () => {
   const summary = skills.summary(8);
   const entries = summary.split(" | ");
   assert.ok(entries.length <= 8, `summary should contain at most 8 active skills, got ${entries.length}`);
+});
+
+test("Skills - summary ranks often-used skills above slightly newer unused ones", () => {
+  const skills = new Skills({ "old favourite": "used a lot", "new idea": "never used" }, {}, "mock");
+  const idx = skills.index();
+  idx.skills["old-favourite"].uses = 10;
+  idx.skills["old-favourite"].updated = new Date(Date.now() - 3 * 86400000).toISOString();
+  skills.saveIndex(idx);
+  assert.ok(skills.summary(1).startsWith("old favourite"));
 });
