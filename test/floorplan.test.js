@@ -106,3 +106,29 @@ test("bedSpot - a bed goes inside the house, against a wall, never outside or in
   for (let x = 0; x <= 11; x++) for (let z = 0; z <= 11; z++) yard.set(`${x},0,${z}`, "minecraft:grass_block");
   assert.equal(fp.bedSpot(getter(yard), { x: 6, y: 1, z: 6 }), null, "no bed in the open");
 });
+
+test("groundDesign - lowers a lifted design, drops loose blocks and props up a ramp in mid-air", () => {
+  const cells = new Map();
+  const set = (x, y, z, b) => cells.set(`${x},${y},${z}`, b);
+  for (let x = 0; x < 3; x++) for (let z = 0; z < 3; z++) set(x, 2, z, "minecraft:stone_bricks");   // a pad drawn 2 up
+  set(9, 9, 9, "minecraft:lantern");                                                                 // touches nothing
+  for (let s = 0; s < 8; s++) set(1, 2 + s, 3 + s, "minecraft:oak_stairs[facing=south]");          // a ramp off the pad's edge
+  for (let s = 0; s < 8; s++) set(1, 3 + s, 3 + s, "minecraft:oak_planks");                         // stepped: joined by faces
+  const g = fp.groundDesign(cells);
+  assert.equal(g.lowered, 2);
+  assert.equal(g.dropped, 1, "the loose lantern is dropped");
+  assert.equal(cells.get("0,0,0"), "minecraft:stone_bricks", "the pad is on the ground now");
+  assert.equal(cells.has("9,7,9"), false);
+  // the ramp's top step (y 7 at z 10) is far from the pad: it gets a solid underside of planks
+  assert.equal(cells.get("1,0,10"), "minecraft:oak_planks");
+  // a step next to the pad stays a cantilever
+  assert.equal(cells.has("1,0,4"), false);
+  assert.ok(g.filled > 0);
+});
+
+test("foundationBlock - a solid block that matches the design", () => {
+  assert.equal(fp.foundationBlock("minecraft:oak_stairs[facing=north]"), "minecraft:oak_planks");
+  assert.equal(fp.foundationBlock("minecraft:stone_brick_slab[type=bottom]"), "minecraft:stone_bricks");
+  assert.equal(fp.foundationBlock("minecraft:lantern"), "minecraft:stone_bricks");
+  assert.equal(fp.foundationBlock("minecraft:iron_block"), "minecraft:iron_block");
+});
