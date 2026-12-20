@@ -713,7 +713,16 @@ setInterval(async () => {
         rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:air`).catch(() => {});
       }, 4000);
     }
-    for (const g of found) log("guard", "kill", g, (await rcon(`execute at ${player} run kill @e[type=${g},distance=..14]`)) ?? "(no reply)");
+    for (const g of found) {
+      const out = (await rcon(`execute at ${player} run kill @e[type=${g},distance=..14]`)) ?? "(no reply)";
+      log("guard", "kill", g, out);
+      // a witch with a name was one of our villagers, struck by lightning: tell the mayor (it reads recent work)
+      const who = g === "minecraft:witch" && out.match(/Killed (?!Witch\b)([A-Z][\w ]+)/)?.[1];
+      if (who) {
+        team.addWork({ by: "guard", type: "witch", label: `villager ${who} had been turned into a witch by lightning (killed near ${player}) - check the lightning rods`, status: "done" });
+        villagersReg.respawn(who, "turned into a witch by lightning").then((r) => { if (r) rcon(`tellraw @a {"text":"${who} the ${r.profession} is back at work - the witch is gone.","color":"green"}`).catch(() => {}); }).catch((e) => log("villagers", "respawn failed:", e.message));
+      }
+    }
     await rcon(`execute at ${player} run playsound minecraft:entity.player.attack.sweep player @a ~ ~ ~ 1 1`);
     if (Date.now() - (hero.lastGuardSay ?? 0) > 60000) {
       hero.lastGuardSay = Date.now();
