@@ -1,0 +1,24 @@
+{
+  "length": 2672,
+  "trips": 107,
+  "totals": {
+    "redstone": 512,
+    "raw_iron": 34,
+    "diamond": 47,
+    "raw_gold": 54,
+    "lapis_lazuli": 66,
+    "raw_copper": 36
+  },
+  "last": {
+    "at": "2026-12-20T17:49:37.775Z",
+    "by": "Laguna",
+    "dug": 64,
+    "got": {
+      "redstone": 36,
+      "diamond": 2,
+      "lapis_lazuli": 18
+    },
+    "sealed": 0
+  },
+  "upperLength": 64
+}

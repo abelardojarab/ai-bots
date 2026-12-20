@@ -197,6 +197,70 @@
       "x2": 108,
       "z1": 43,
       "z2": 75
+    },
+    {
+      "by": "Qwen",
+      "style": "Oak Staircase",
+      "undoLabel": "Oak Staircase",
+      "site": {
+        "x": 37,
+        "y": 69,
+        "z": 66
+      },
+      "x1": 39,
+      "x2": 41,
+      "z1": 66,
+      "z2": 106,
+      "done": true,
+      "project": 105
+    },
+    {
+      "by": "Qwen",
+      "style": "Villager Compost Station",
+      "undoLabel": "Villager Compost Station",
+      "site": {
+        "x": -68,
+        "y": 69,
+        "z": 125
+      },
+      "x1": -68,
+      "x2": -61,
+      "z1": 125,
+      "z2": 132,
+      "done": true,
+      "project": 106
+    },
+    {
+      "by": "Qwen",
+      "style": "Lightning Rod",
+      "undoLabel": "Lightning Rod",
+      "site": {
+        "x": 15,
+        "y": 69,
+        "z": 90
+      },
+      "x1": 15,
+      "x2": 17,
+      "z1": 90,
+      "z2": 91,
+      "done": true,
+      "project": 112
+    },
+    {
+      "by": "Qwen",
+      "style": "Stadium Village Lightning Tower",
+      "undoLabel": "Stadium Village Lightning Tower",
+      "site": {
+        "x": -23,
+        "y": 70,
+        "z": 22
+      },
+      "x1": -6,
+      "x2": -1,
+      "z1": 39,
+      "z2": 44,
+      "done": true,
+      "project": 113
     }
   ],
   "farmCenter": {

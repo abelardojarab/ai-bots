@@ -647,10 +647,10 @@
     ]
   },
   "aiden's house": {
-    "x": -56,
-    "y": 70,
-    "z": 151,
-    "desc": "sign: → Aiden's House",
+    "x": -82,
+    "y": 71,
+    "z": 153,
+    "desc": "sign: Aiden's House",
     "source": "sign"
   },
   "fisherman lives here": {
@@ -1285,7 +1285,7 @@
     "source": "sign"
   },
   "hamond's house shepherd": {
-    "x": -58,
+    "x": -60,
     "y": 71,
     "z": 175,
     "desc": "sign: Hamond's House / Shepherd",
@@ -1377,9 +1377,9 @@
     "source": "sign"
   },
   "bond street": {
-    "x": -9,
+    "x": -44,
     "y": 70,
-    "z": 18,
+    "z": 76,
     "desc": "sign: Bond Street",
     "source": "sign"
   },
@@ -1391,9 +1391,9 @@
     "source": "sign"
   },
   "brixton road": {
-    "x": 38,
+    "x": 31,
     "y": 70,
-    "z": 24,
+    "z": 30,
     "desc": "sign: Brixton Road",
     "source": "sign"
   },
@@ -1405,9 +1405,9 @@
     "source": "sign"
   },
   "lauriston gardens": {
-    "x": -55,
+    "x": -49,
     "y": 70,
-    "z": 32,
+    "z": 36,
     "desc": "sign: Lauriston / Gardens",
     "source": "sign"
   },
@@ -1419,17 +1419,17 @@
     "source": "sign"
   },
   "qwen's house  gemini's home": {
-    "x": -43,
+    "x": -42,
     "y": 71,
-    "z": 36,
-    "desc": "sign: ← Qwen's House / ← Gemini's Home / ← Baker St Stn / ← Plaza",
+    "z": 39,
+    "desc": "sign: ← Qwen's House / ← Gemini's Home / ← Plaza / ← Baker St Stn",
     "source": "sign"
   },
   "stadium  aiden's house": {
-    "x": -30,
+    "x": -39,
     "y": 71,
-    "z": -3,
-    "desc": "sign: → Stadium / → Aiden's House / → Victoria Stn",
+    "z": 74,
+    "desc": "sign: → Stadium / → Aiden's House / → Laguna's Home / → Aquarium",
     "source": "sign"
   },
   "castle  plaza": {
@@ -1440,73 +1440,73 @@
     "source": "sign"
   },
   "laguna's home  titanic": {
-    "x": 27,
+    "x": -27,
     "y": 71,
-    "z": 4,
-    "desc": "sign: ← Laguna's Home / ← Titanic / ← La Cuisine / ← Water Park",
+    "z": 57,
+    "desc": "sign: ↗ Laguna's Home / ↗ Titanic / ↙ La Cuisine / ↙ Water Park",
     "source": "sign"
   },
   "aiden's house  laguna's home": {
     "x": -39,
     "y": 71,
-    "z": 74,
+    "z": 78,
     "desc": "sign: → Aiden's House / → Laguna's Home / → Aquarium / → Victoria Stn",
     "source": "sign"
   },
   "water park  storehouse": {
-    "x": -3,
+    "x": -39,
     "y": 71,
-    "z": 19,
-    "desc": "sign: ↓ Water Park / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
+    "z": 63,
+    "desc": "sign: → Water Park / → Storehouse / → Stadium / → Aiden's House",
     "source": "sign"
   },
   "titanic  water park": {
-    "x": -38,
+    "x": -60,
     "y": 71,
-    "z": 75,
-    "desc": "sign: ↑ Titanic / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "z": -2,
+    "desc": "sign: ↑ Titanic / ↑ Water Park / ↑ Storehouse / ↑ Aquarium",
     "source": "sign"
   },
   "victoria stn  baker st stn": {
-    "x": -18,
+    "x": -15,
     "y": 71,
-    "z": 18,
+    "z": 17,
     "desc": "sign: → Victoria Stn / ↙ Baker St Stn / ↙ Castle",
     "source": "sign"
   },
   "aquarium  qwen's house": {
-    "x": -14,
+    "x": -13,
     "y": 71,
     "z": 25,
-    "desc": "sign: ↓ Aquarium / ← Qwen's House / ← Abe's House / ← Farm",
+    "desc": "sign: ↘ Aquarium / ↖ Qwen's House / ↖ Abe's House / ↖ Watchtower",
     "source": "sign"
   },
   "plaza  science tower": {
-    "x": -2,
+    "x": 23,
     "y": 71,
-    "z": 18,
-    "desc": "sign: ↖ Plaza / ↖ Science Tower / ↖ Laguna's Home / ↖ Titanic",
+    "z": 45,
+    "desc": "sign: ↖ Plaza / ↖ Science Tower / ↖ Gemini's Home / ↖ Titanic",
     "source": "sign"
   },
   "storehouse  stadium": {
-    "x": -29,
+    "x": -15,
     "y": 71,
-    "z": 54,
-    "desc": "sign: ↘ Storehouse / ↘ Stadium / ↘ Aiden's House / ↘ Aquarium",
+    "z": 25,
+    "desc": "sign: ↘ Storehouse / ↘ Stadium / ↘ Aiden's House / ↘ Victoria Stn",
     "source": "sign"
   },
   "baker st stn  castle": {
-    "x": 22,
+    "x": 28,
     "y": 71,
-    "z": 45,
-    "desc": "sign: ↙ Baker St Stn / ↙ Castle / ↙ Abe's House / ↙ Farm",
+    "z": 24,
+    "desc": "sign: ← Baker St Stn / ← Castle / ← Abe's House / ← Watchtower",
     "source": "sign"
   },
   "aquarium  water park": {
-    "x": -3,
+    "x": 23,
     "y": 71,
-    "z": 18,
-    "desc": "sign: ← Aquarium / ← Water Park / ↑ Gemini's Home / ↑ Qwen's House",
+    "z": 43,
+    "desc": "sign: ↑ Aquarium / ↑ Water Park / ↑ F. Greenhouse / ↑ Storehouse",
     "source": "sign"
   },
   "titanic  storehouse": {
@@ -1524,10 +1524,10 @@
     "source": "sign"
   },
   "aiden's house  victoria stn": {
-    "x": -24,
-    "y": 71,
-    "z": 34,
-    "desc": "sign: → Aiden's House / → Victoria Stn / ↓ Abe's House / ↓ Farm",
+    "x": 37,
+    "y": 70,
+    "z": 23,
+    "desc": "sign: → Aiden's House / → Victoria Stn",
     "source": "sign"
   },
   "gemini's home  qwen's house": {
@@ -1563,65 +1563,65 @@
     "source": "sign"
   },
   "victoria stn  farm": {
-    "x": -22,
-    "y": 71,
-    "z": 34,
-    "desc": "sign: → Victoria Stn / ↓ Farm / ↓ Abe's House",
+    "x": -47,
+    "y": 70,
+    "z": -4,
+    "desc": "sign: ← Victoria Stn / ↑ Farm",
     "source": "sign"
   },
   "gemini's home  baker st stn": {
-    "x": -23,
-    "y": 71,
-    "z": 33,
-    "desc": "sign: ↓ Gemini's Home / ↓ Baker St Stn / ↓ Plaza / ↓ Castle",
+    "x": -14,
+    "y": 70,
+    "z": 24,
+    "desc": "sign: ↘ Gemini's Home / ↘ Baker St Stn / ↘ Castle",
     "source": "sign"
   },
   "science tower  laguna's home": {
-    "x": -22,
+    "x": -38,
     "y": 71,
-    "z": 34,
-    "desc": "sign: → Science Tower / → Laguna's Home / → Titanic / → Aquarium",
+    "z": 64,
+    "desc": "sign: ↗ Science Tower / ↗ Laguna's Home / ↗ Titanic / ↓ F. Greenhouse",
     "source": "sign"
   },
   "storehouse  laguna's home": {
-    "x": -43,
+    "x": -44,
     "y": 71,
-    "z": 38,
-    "desc": "sign: → Storehouse / → Laguna's Home / → Titanic / → Stadium",
+    "z": 33,
+    "desc": "sign: ↘ Storehouse / ↘ Laguna's Home / ↘ Titanic / ↘ Stadium",
     "source": "sign"
   },
   "abe's house  qwen's house": {
-    "x": -43,
+    "x": -57,
     "y": 71,
-    "z": 33,
-    "desc": "sign: ↙ Abe's House / ← Qwen's House / ← Gemini's Home / ← Baker St Stn",
+    "z": 35,
+    "desc": "sign: ↖ Abe's House / ↖ Qwen's House / ↖ Gemini's Home / ↖ Plaza",
     "source": "sign"
   },
   "covent garden": {
     "x": -17,
     "y": 70,
-    "z": 25,
+    "z": 35,
     "desc": "sign: Covent Garden",
     "source": "sign"
   },
   "aiden's house  aquarium": {
-    "x": -44,
-    "y": 71,
-    "z": 37,
-    "desc": "sign: ↑ Aiden's House / ↑ Aquarium / ↑ Victoria Stn / ↓ Farm",
+    "x": -65,
+    "y": 70,
+    "z": 13,
+    "desc": "sign: ↖ Aiden's House / ↖ Aquarium / ↖ Victoria Stn",
     "source": "sign"
   },
   "lambeth walk": {
-    "x": -49,
+    "x": -53,
     "y": 70,
-    "z": 37,
+    "z": 28,
     "desc": "sign: Lambeth Walk",
     "source": "sign"
   },
   "cavendish square": {
-    "x": -63,
+    "x": -45,
     "y": 70,
-    "z": 20,
+    "z": 35,
     "desc": "sign: Cavendish / Square",
     "source": "sign"
   },
@@ -1654,45 +1654,45 @@
     "source": "sign"
   },
   "laguna's home  water park": {
-    "x": -59,
+    "x": 18,
     "y": 71,
-    "z": -1,
-    "desc": "sign: → Laguna's Home / → Water Park / → Titanic / → Storehouse",
+    "z": 58,
+    "desc": "sign: ↗ Laguna's Home / ↓ Water Park / ↓ Storehouse / ↓ La Cuisine",
     "source": "sign"
   },
   "farm  plaza": {
-    "x": -58,
+    "x": -37,
     "y": 71,
-    "z": -2,
-    "desc": "sign: ↓ Farm / ↓ Plaza / ↓ Science Tower / ↓ Abe's House",
+    "z": 74,
+    "desc": "sign: → Farm / → Plaza / → Baker St Stn / → Castle",
     "source": "sign"
   },
   "aquarium  stadium": {
-    "x": -48,
+    "x": -30,
     "y": 71,
     "z": -3,
-    "desc": "sign: ↑ Aquarium / ↑ Stadium / ↑ Aiden's House / ↑ Victoria Stn",
+    "desc": "sign: → Aquarium / → Stadium / → Aiden's House / → Victoria Stn",
     "source": "sign"
   },
   "castle  baker st stn": {
-    "x": -59,
+    "x": -64,
     "y": 71,
-    "z": -3,
-    "desc": "sign: ← Castle / ← Baker St Stn / ← Gemini's Home / ← Qwen's House",
+    "z": 14,
+    "desc": "sign: ↙ Castle / ↙ Baker St Stn / ↙ Gemini's Home / ↙ Plaza",
     "source": "sign"
   },
   "holborn": {
     "x": 18,
     "y": 70,
-    "z": 56,
+    "z": 75,
     "desc": "sign: Holborn",
     "source": "sign"
   },
   "science tower  plaza": {
-    "x": 23,
+    "x": 18,
     "y": 71,
-    "z": 44,
-    "desc": "sign: ↓ Science Tower / ↓ Plaza / ↓ Titanic / ↓ Gemini's Home",
+    "z": 52,
+    "desc": "sign: ↓ Science Tower / ↓ Plaza / ↓ Gemini's Home / ↓ Titanic",
     "source": "sign"
   },
   "abe's house  aquarium": {
@@ -1703,9 +1703,9 @@
     "source": "sign"
   },
   "qwen's house  baker st stn": {
-    "x": 21,
+    "x": 22,
     "y": 71,
-    "z": 56,
+    "z": 44,
     "desc": "sign: ↙ Qwen's House / ↙ Baker St Stn / ↙ Castle / ↙ Abe's House",
     "source": "sign"
   },
@@ -1717,10 +1717,10 @@
     "source": "sign"
   },
   "laguna's home  aquarium": {
-    "x": -38,
+    "x": -39,
     "y": 71,
-    "z": 95,
-    "desc": "sign: → Laguna's Home / → Aquarium / → Science Tower / → Titanic",
+    "z": 63,
+    "desc": "sign: → Laguna's Home / → Aquarium / → Victoria Stn / ↘ La Cuisine",
     "source": "sign"
   },
   "bloomsbury way": {
@@ -1752,9 +1752,9 @@
     "source": "sign"
   },
   "titanic  stadium": {
-    "x": -67,
+    "x": -38,
     "y": 71,
-    "z": 14,
+    "z": 30,
     "desc": "sign: ↗ Titanic / ↗ Stadium / ↗ Aiden's House / ↗ Aquarium",
     "source": "sign"
   },
@@ -1768,8 +1768,8 @@
   "storehouse  water park": {
     "x": -56,
     "y": 71,
-    "z": 141,
-    "desc": "sign: ↓ Storehouse / ↓ Water Park / ↓ La Cuisine Fr / ↓ Qwen's House",
+    "z": 144,
+    "desc": "sign: ↓ Storehouse / ↓ Water Park / ↓ La Cuisine / ↓ Qwen's House",
     "source": "sign"
   },
   "abe's house  titanic": {
@@ -1780,24 +1780,24 @@
     "source": "sign"
   },
   "laguna's home  farm": {
-    "x": -55,
+    "x": 27,
     "y": 71,
-    "z": 142,
-    "desc": "sign: → Laguna's Home / → Farm / → Aquarium / → Baker St Stn",
+    "z": 4,
+    "desc": "sign: ← Laguna's Home / ← Farm / ← F. Greenhouse / ← Titanic",
     "source": "sign"
   },
   "aiden's house  storehouse": {
     "x": -56,
     "y": 71,
     "z": 162,
-    "desc": "sign: ↓ Aiden's House / ↓ Storehouse / ↓ Water Park / ↓ La Cuisine Fr",
+    "desc": "sign: ↓ Aiden's House / ↓ Storehouse / ↓ French Greenh / ↓ Water Park",
     "source": "sign"
   },
   "gemini's home  laguna's home": {
-    "x": -55,
+    "x": -56,
     "y": 71,
-    "z": 145,
-    "desc": "sign: → Gemini's Home / → Laguna's Home / → Baker St Stn / → Plaza",
+    "z": 167,
+    "desc": "sign: ↑ Gemini's Home / ↑ Laguna's Home / ↑ Farm / ↑ Plaza",
     "source": "sign"
   },
   "aldersgate": {
@@ -1909,10 +1909,10 @@
     "source": "sign"
   },
   "plaza  castle": {
-    "x": -38,
+    "x": -56,
     "y": 71,
-    "z": 58,
-    "desc": "sign: ↘ Plaza / ↘ Castle / ↘ Farm / ↘ Science Tower",
+    "z": 146,
+    "desc": "sign: ↑ Plaza / ↑ Castle / ↑ Aquarium / ↑ Science Tower",
     "source": "sign"
   },
   "aquarium  aiden's house": {
@@ -1930,9 +1930,9 @@
     "source": "sign"
   },
   "aquarium  gemini's home": {
-    "x": -1,
+    "x": -5,
     "y": 71,
-    "z": 19,
+    "z": 16,
     "desc": "sign: ↙ Aquarium / ↑ Gemini's Home / ↑ Qwen's House / ↑ Baker St Stn",
     "source": "sign"
   },
@@ -1947,28 +1947,28 @@
     "x": -28,
     "y": 71,
     "z": -3,
-    "desc": "sign: ← Farm / ← Science Tower / ← La Cuisine Fr / ← Laguna's Home",
+    "desc": "sign: ← Farm / ← Science Tower / ← Laguna's Home / ← La Cuisine",
     "source": "sign"
   },
   "baker st stn  plaza": {
-    "x": -27,
+    "x": -37,
     "y": 71,
-    "z": 54,
-    "desc": "sign: ↘ Baker St Stn / ↘ Plaza / ↘ Castle / ↘ Science Tower",
+    "z": 97,
+    "desc": "sign: → Baker St Stn / → Plaza / → Castle / → Science Tower",
     "source": "sign"
   },
   "water park  laguna's home": {
-    "x": -66,
+    "x": -39,
     "y": 71,
-    "z": 15,
-    "desc": "sign: ↘ Water Park / ↘ Laguna's Home / ↘ Storehouse / ↘ Titanic",
+    "z": 94,
+    "desc": "sign: ↑ Water Park / ↑ Laguna's Home / ↑ Aquarium / → Storehouse",
     "source": "sign"
   },
   "plaza  farm": {
     "x": -37,
     "y": 71,
-    "z": 74,
-    "desc": "sign: → Plaza / → Farm / → Castle / → Science Tower",
+    "z": 94,
+    "desc": "sign: → Plaza / → Farm / → Baker St Stn / → Castle",
     "source": "sign"
   },
   "stadium  aquarium": {
@@ -1979,17 +1979,17 @@
     "source": "sign"
   },
   "laguna's home  science tower": {
-    "x": 22,
+    "x": -48,
     "y": 71,
-    "z": 55,
-    "desc": "sign: ↓ Laguna's Home / ↓ Science Tower / ↓ Plaza / ↓ Titanic",
+    "z": 76,
+    "desc": "sign: ↑ Laguna's Home / ↑ Science Tower / ↑ Aquarium / ↑ Titanic",
     "source": "sign"
   },
   "farm  abe's house": {
-    "x": -66,
+    "x": -65,
     "y": 71,
     "z": 13,
-    "desc": "sign: ↖ Farm / ↖ Abe's House / ↖ Qwen's House / ↖ Gemini's Home",
+    "desc": "sign: ↖ Farm / ↖ Abe's House / ↖ Qwen's House / ↖ Watchtower",
     "source": "sign"
   },
   "harbor master": {
@@ -2059,24 +2059,24 @@
     "source": "sign"
   },
   "farm  laguna's home": {
-    "x": -28,
+    "x": -56,
     "y": 71,
-    "z": -3,
-    "desc": "sign: ← Farm / ← Laguna's Home / ← Abe's House / ← Titanic",
+    "z": 143,
+    "desc": "sign: ↑ Farm / ↑ Laguna's Home / ↑ Plaza / ↑ Baker St Stn",
     "source": "sign"
   },
   "castle  aquarium": {
     "x": -57,
     "y": 71,
-    "z": 173,
+    "z": 142,
     "desc": "sign: ← Castle / ← Aquarium / ← Science Tower / ← Titanic",
     "source": "sign"
   },
   "gemini's home  farm": {
-    "x": -55,
+    "x": -56,
     "y": 71,
-    "z": 166,
-    "desc": "sign: → Gemini's Home / → Farm / → Laguna's Home / → Baker St Stn",
+    "z": 164,
+    "desc": "sign: ↑ Gemini's Home / ↑ Farm / ↑ Laguna's Home / ↑ Plaza",
     "source": "sign"
   },
   "stadium villa bishopsgate": {
@@ -2087,10 +2087,10 @@
     "source": "sign"
   },
   "science tower  farm": {
-    "x": -46,
+    "x": -22,
     "y": 71,
-    "z": -3,
-    "desc": "sign: ↓ Science Tower / ↓ Farm / ↓ Laguna's Home / ↓ Abe's House",
+    "z": 34,
+    "desc": "sign: → Science Tower / → Farm / → Laguna's Home / → Titanic",
     "source": "sign"
   },
   "gower street": {
@@ -2101,10 +2101,10 @@
     "source": "sign"
   },
   "laguna's home  storehouse": {
-    "x": -43,
+    "x": -66,
     "y": 71,
-    "z": 35,
-    "desc": "sign: → Laguna's Home / → Storehouse / → Titanic / → Stadium",
+    "z": 14,
+    "desc": "sign: ↗ Laguna's Home / ↗ Storehouse / ↗ Titanic / ↗ Stadium",
     "source": "sign"
   },
   "farm  castle": {
@@ -2117,8 +2117,8 @@
   "laguna's home  baker st stn": {
     "x": -56,
     "y": 71,
-    "z": 174,
-    "desc": "sign: ↑ Laguna's Home / ↑ Baker St Stn / ↑ Plaza / ↑ Farm",
+    "z": 178,
+    "desc": "sign: ↑ Laguna's Home / ↑ Baker St Stn / ↑ Plaza / ↑ Castle",
     "source": "sign"
   },
   "stumptown coffee": {
@@ -2221,38 +2221,38 @@
     ]
   },
   "abe's house  farm": {
-    "x": -46,
+    "x": -27,
     "y": 71,
-    "z": -3,
-    "desc": "sign: ↓ Abe's House / ↓ Farm / ↓ Science Tower / ↓ La Cuisine",
+    "z": 14,
+    "desc": "sign: ↙ Abe's House / ↙ Farm / ↙ Science Tower / ↙ Laguna's Home",
     "source": "sign"
   },
   "plaza  abe's house": {
-    "x": -58,
+    "x": -66,
     "y": 71,
-    "z": -2,
-    "desc": "sign: ↓ Plaza / ↓ Abe's House / ↓ Farm / ↓ Science Tower",
+    "z": 20,
+    "desc": "sign: ↘ Plaza / ↘ Abe's House / ↘ Farm / ↘ Science Tower",
     "source": "sign"
   },
   "castle  science tower": {
-    "x": 28,
+    "x": 18,
     "y": 71,
     "z": 3,
     "desc": "sign: ↑ Castle / ↑ Science Tower / ↑ Abe's House / ↑ Farm",
     "source": "sign"
   },
   "aquarium  victoria stn": {
-    "x": -45,
-    "y": 71,
-    "z": 32,
-    "desc": "sign: ↑ Aquarium / ↑ Victoria Stn / ↘ Farm",
+    "x": -38,
+    "y": 70,
+    "z": 62,
+    "desc": "sign: ↑ Aquarium / ↑ Victoria Stn / ↗ La Cuisine",
     "source": "sign"
   },
   "castle  abe's house": {
-    "x": -2,
+    "x": 28,
     "y": 71,
-    "z": 20,
-    "desc": "sign: ← Castle / ← Abe's House / ← Farm / ← La Cuisine Fr",
+    "z": 3,
+    "desc": "sign: ↑ Castle / ↑ Abe's House / ↑ Science Tower / ↑ Watchtower",
     "source": "sign"
   },
   "victoria stn  abe's house": {
@@ -2266,7 +2266,7 @@
     "x": -38,
     "y": 71,
     "z": 73,
-    "desc": "sign: ↓ Qwen's House / ↓ Abe's House / ↓ Gemini's Home / ↓ Baker St Stn",
+    "desc": "sign: ↓ Qwen's House / ↓ Abe's House / ↓ Watchtower / ↓ Gemini's Home",
     "source": "sign"
   },
   "wolf slide ride the flume": {
@@ -2286,15 +2286,15 @@
   "abe's house  gemini's home": {
     "x": -55,
     "y": 71,
-    "z": 142,
-    "desc": "sign: → Abe's House / → Gemini's Home / → Laguna's Home / → Baker St Stn",
+    "z": 145,
+    "desc": "sign: → Abe's House / → Gemini's Home / → Laguna's Home / → Farm",
     "source": "sign"
   },
   "science tower  titanic": {
-    "x": 23,
+    "x": -38,
     "y": 71,
-    "z": 44,
-    "desc": "sign: ↓ Science Tower / ↓ Titanic / ↑ Aquarium / ↑ Water Park",
+    "z": 75,
+    "desc": "sign: ↑ Science Tower / ↑ Titanic / ↓ Water Park / ↓ Storehouse",
     "source": "sign"
   },
   "wolf den cafe hot cocoa": {
@@ -2354,10 +2354,10 @@
     "source": "sign"
   },
   "laguna's home  plaza": {
-    "x": 22,
+    "x": -56,
     "y": 71,
-    "z": 55,
-    "desc": "sign: ↓ Laguna's Home / ↓ Plaza / ↓ Science Tower / ↓ Titanic",
+    "z": 164,
+    "desc": "sign: ↑ Laguna's Home / ↑ Plaza / ↑ Baker St Stn / ↑ Castle",
     "source": "sign"
   },
   "french cuisine": {
@@ -2599,10 +2599,10 @@
     "source": "sign"
   },
   "victoria stn": {
-    "x": 27,
+    "x": -3,
     "y": 70,
-    "z": 2,
-    "desc": "sign: → Victoria Stn",
+    "z": 6,
+    "desc": "sign: ↑ Victoria Stn",
     "source": "sign"
   },
   "la cuisine fr": {
@@ -2613,38 +2613,38 @@
     "source": "sign"
   },
   "aquarium  storehouse": {
-    "x": 26,
+    "x": -4,
     "y": 71,
-    "z": 3,
-    "desc": "sign: ↓ Aquarium / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
+    "z": 7,
+    "desc": "sign: → Aquarium / → Storehouse / → Stadium / → Aiden's House",
     "source": "sign"
   },
   "water park  qwen's house": {
-    "x": -50,
+    "x": -47,
     "y": 71,
     "z": 75,
     "desc": "sign: ← Water Park / ← Qwen's House / ← Storehouse / ← Abe's House",
     "source": "sign"
   },
   "science tower  aquarium": {
-    "x": -51,
+    "x": -48,
     "y": 71,
     "z": 76,
     "desc": "sign: ↑ Science Tower / ↑ Aquarium / ↑ Titanic / ↑ Victoria Stn",
     "source": "sign"
   },
   "castle  stadium": {
-    "x": -50,
+    "x": -47,
     "y": 71,
     "z": 77,
     "desc": "sign: → Castle / → Stadium / → Aiden's House / → Laguna's Home",
     "source": "sign"
   },
   "science tower  water park": {
-    "x": -66,
+    "x": -37,
     "y": 71,
-    "z": 15,
-    "desc": "sign: ↘ Science Tower / ↘ Water Park / ↘ Storehouse / ↘ Laguna's Home",
+    "z": 31,
+    "desc": "sign: ↘ Science Tower / ↘ Water Park / ↘ Laguna's Home / ↘ Storehouse",
     "source": "sign"
   },
   "northumberland ave": {
@@ -2662,9 +2662,9 @@
     "source": "sign"
   },
   "storehouse  aquarium": {
-    "x": -60,
+    "x": -48,
     "y": 71,
-    "z": -2,
+    "z": -3,
     "desc": "sign: ↑ Storehouse / ↑ Aquarium / ↑ Stadium / ↑ Aiden's House",
     "source": "sign"
   },
@@ -2676,10 +2676,10 @@
     "source": "sign"
   },
   "victoria stn  plaza": {
-    "x": 23,
+    "x": 29,
     "y": 71,
-    "z": 46,
-    "desc": "sign: ↓ Victoria Stn / ↖ Plaza / ↖ Gemini's Home / ↖ Qwen's House",
+    "z": 23,
+    "desc": "sign: ↖ Victoria Stn / ↑ Plaza / ↑ Gemini's Home / ↑ Qwen's House",
     "source": "sign"
   },
   "storehouse  la cuisine fr": {
@@ -2805,7 +2805,7 @@
   "aquarium  science tower": {
     "x": -57,
     "y": 71,
-    "z": 163,
+    "z": 166,
     "desc": "sign: ← Aquarium / ← Science Tower / ← Titanic / ↑ Stadium",
     "source": "sign"
   },
@@ -2845,23 +2845,23 @@
     "source": "sign"
   },
   "la cuisine  water park": {
-    "x": -23,
+    "x": 26,
     "y": 71,
-    "z": 35,
-    "desc": "sign: ↓ La Cuisine / ↓ Water Park / ↓ Storehouse / ↓ Stadium",
+    "z": 3,
+    "desc": "sign: ↓ La Cuisine / ↓ Water Park / ↓ Aquarium / ↓ Storehouse",
     "source": "sign"
   },
   "castle  la cuisine": {
-    "x": -42,
+    "x": -41,
     "y": 71,
-    "z": 37,
+    "z": 40,
     "desc": "sign: ↓ Castle / ↓ La Cuisine / ↓ Science Tower / ↓ Water Park",
     "source": "sign"
   },
   "la cuisine": {
     "x": -38,
     "y": 70,
-    "z": 73,
+    "z": 77,
     "desc": "sign: → La Cuisine",
     "source": "sign"
   },
@@ -2943,10 +2943,10 @@
     "source": "sign"
   },
   "la cuisine  qwen's house": {
-    "x": -38,
+    "x": -55,
     "y": 71,
-    "z": 93,
-    "desc": "sign: ↓ La Cuisine / ↓ Qwen's House / ↓ Abe's House / ↓ Gemini's Home",
+    "z": 163,
+    "desc": "sign: → La Cuisine / → Qwen's House / → Abe's House / → Watchtower",
     "source": "sign"
   },
   "raw food for the furnace": {
@@ -3017,6 +3017,419 @@
     "y": 75,
     "z": 92,
     "desc": "sign: Brasserie / Mushrooms",
+    "source": "sign"
+  },
+  "ingredients nether wart &": {
+    "x": -63,
+    "y": 82,
+    "z": 88,
+    "desc": "sign: Ingredients / nether wart & / glist. melon",
+    "source": "sign"
+  },
+  "blaze powder brewing fuel": {
+    "x": -62,
+    "y": 81,
+    "z": 90,
+    "desc": "sign: Blaze Powder / brewing fuel",
+    "source": "sign"
+  },
+  "golden apples": {
+    "x": -56,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: Golden Apples",
+    "source": "sign"
+  },
+  "golden carrots": {
+    "x": -55,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: Golden Carrots",
+    "source": "sign"
+  },
+  "honey bottles": {
+    "x": -54,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: Honey Bottles",
+    "source": "sign"
+  },
+  "milk buckets": {
+    "x": -53,
+    "y": 80,
+    "z": 90,
+    "desc": "sign: Milk Buckets",
+    "source": "sign"
+  },
+  "brasserie bowls": {
+    "x": -62,
+    "y": 75,
+    "z": 92,
+    "desc": "sign: Brasserie / Bowls",
+    "source": "sign"
+  },
+  "soccer north 0 - 1 south": {
+    "x": -4,
+    "y": 70,
+    "z": 145,
+    "desc": "sign: SOCCER / North 0 - 1 South / 4:43 left / goal: Laguna",
+    "source": "sign"
+  },
+  "woodland mansion": {
+    "x": -134,
+    "y": 90,
+    "z": 169,
+    "desc": "sign: Woodland / Mansion",
+    "source": "sign"
+  },
+  "aquarium  farm": {
+    "x": -51,
+    "y": 71,
+    "z": 76,
+    "desc": "sign: ↑ Aquarium / ↑ Farm / ↑ Titanic / ↑ Victoria Stn",
+    "source": "sign"
+  },
+  "aquarium  la cuisine": {
+    "x": -14,
+    "y": 71,
+    "z": 17,
+    "desc": "sign: ↓ Aquarium / ← La Cuisine / ← Water Park / ← Storehouse",
+    "source": "sign"
+  },
+  "farm  titanic": {
+    "x": -3,
+    "y": 71,
+    "z": 8,
+    "desc": "sign: ↓ Farm / ↓ Titanic / ↓ La Cuisine / ↓ Water Park",
+    "source": "sign"
+  },
+  "la cuisine  stadium": {
+    "x": 24,
+    "y": 71,
+    "z": 44,
+    "desc": "sign: ← La Cuisine / ← Stadium / ← Aiden's House / ← Victoria Stn",
+    "source": "sign"
+  },
+  "qwen's house  plaza": {
+    "x": -58,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↓ Qwen's House / ↓ Plaza / ↓ Abe's House / ↓ Watchtower",
+    "source": "sign"
+  },
+  "abe's house  science tower": {
+    "x": -33,
+    "y": 71,
+    "z": -5,
+    "desc": "sign: ↙ Abe's House / ↙ Science Tower / ↙ Laguna's Home / ↙ La Cuisine",
+    "source": "sign"
+  },
+  "science tower  la cuisine": {
+    "x": -28,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Science Tower / ← La Cuisine / ← Laguna's Home / ← Titanic",
+    "source": "sign"
+  },
+  "titanic  la cuisine": {
+    "x": -28,
+    "y": 71,
+    "z": 55,
+    "desc": "sign: ↗ Titanic / ↙ La Cuisine / ↙ Water Park / ↙ Storehouse",
+    "source": "sign"
+  },
+  "titanic  laguna's home": {
+    "x": 28,
+    "y": 71,
+    "z": 22,
+    "desc": "sign: ← Titanic / ↗ Laguna's Home / ↗ Aquarium / ↗ Water Park",
+    "source": "sign"
+  },
+  "farm  storehouse": {
+    "x": 27,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ Farm / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
+    "source": "sign"
+  },
+  "storehouse  farm": {
+    "x": -45,
+    "y": 71,
+    "z": 34,
+    "desc": "sign: → Storehouse / → Farm / → Laguna's Home / → Titanic",
+    "source": "sign"
+  },
+  "gemini's home  plaza": {
+    "x": -27,
+    "y": 71,
+    "z": 54,
+    "desc": "sign: ↘ Gemini's Home / ↘ Plaza / ↘ Baker St Stn / ↘ Castle",
+    "source": "sign"
+  },
+  "plaza  baker st stn": {
+    "x": -57,
+    "y": 71,
+    "z": 173,
+    "desc": "sign: ← Plaza / ← Baker St Stn / ← Castle / ← Aquarium",
+    "source": "sign"
+  },
+  "aquarium  titanic": {
+    "x": -51,
+    "y": 71,
+    "z": 76,
+    "desc": "sign: ↑ Aquarium / ↑ Titanic / ↑ Victoria Stn / ↓ La Cuisine",
+    "source": "sign"
+  },
+  "la cuisine  titanic": {
+    "x": -29,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: ↓ La Cuisine / ↓ Titanic / ↓ Water Park / ↓ Storehouse",
+    "source": "sign"
+  },
+  "laguna's home  la cuisine": {
+    "x": -47,
+    "y": 71,
+    "z": -2,
+    "desc": "sign: → Laguna's Home / → La Cuisine / → Titanic / → Water Park",
+    "source": "sign"
+  },
+  "farm  baker st stn": {
+    "x": -37,
+    "y": 71,
+    "z": 74,
+    "desc": "sign: → Farm / → Baker St Stn / → Castle / → Science Tower",
+    "source": "sign"
+  },
+  "science tower  gemini's home": {
+    "x": 23,
+    "y": 71,
+    "z": 42,
+    "desc": "sign: ↖ Science Tower / ↖ Gemini's Home / ↖ Titanic / ↖ Qwen's House",
+    "source": "sign"
+  },
+  "la cuisine  storehouse": {
+    "x": 30,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ La Cuisine / ↓ Storehouse / ↓ Stadium / ↓ Aiden's House",
+    "source": "sign"
+  },
+  "baker st stn  farm": {
+    "x": -37,
+    "y": 71,
+    "z": 63,
+    "desc": "sign: ↘ Baker St Stn / ↘ Farm / ↘ Castle / ↘ Science Tower",
+    "source": "sign"
+  },
+  "storehouse  titanic": {
+    "x": -57,
+    "y": 71,
+    "z": 22,
+    "desc": "sign: → Storehouse / → Titanic / → Stadium / → Aiden's House",
+    "source": "sign"
+  },
+  "la cuisine  science tower": {
+    "x": -56,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ La Cuisine / ↓ Science Tower / ↓ Water Park / ↓ Laguna's Home",
+    "source": "sign"
+  },
+  "farm  french greenh": {
+    "x": 30,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ Farm / ↓ French Greenh / ↓ La Cuisine / ↓ Storehouse",
+    "source": "sign"
+  },
+  "watchtower  farm": {
+    "x": 23,
+    "y": 70,
+    "z": 43,
+    "desc": "sign: ↘ Watchtower / ↘ Farm",
+    "source": "sign"
+  },
+  "french greenh  storehouse": {
+    "x": 17,
+    "y": 71,
+    "z": 53,
+    "desc": "sign: → French Greenh / → Storehouse / → La Cuisine / → Stadium",
+    "source": "sign"
+  },
+  "abe's house  watchtower": {
+    "x": -46,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ↓ Abe's House / ↓ Watchtower / ↓ Science Tower / ↓ F. Greenhouse",
+    "source": "sign"
+  },
+  "watchtower  science tower": {
+    "x": -28,
+    "y": 71,
+    "z": -3,
+    "desc": "sign: ← Watchtower / ← Science Tower / ← F. Greenhouse / ← Laguna's Home",
+    "source": "sign"
+  },
+  "french greenh  laguna's home": {
+    "x": -28,
+    "y": 71,
+    "z": 15,
+    "desc": "sign: ↘ French Greenh / ↘ Laguna's Home / ↘ La Cuisine / ↘ Titanic",
+    "source": "sign"
+  },
+  "science tower  french greenh": {
+    "x": -59,
+    "y": 71,
+    "z": 5,
+    "desc": "sign: → Science Tower / → French Greenh / → Laguna's Home / → La Cuisine",
+    "source": "sign"
+  },
+  "french greenh  la cuisine": {
+    "x": -69,
+    "y": 71,
+    "z": 19,
+    "desc": "sign: ↘ French Greenh / ↘ La Cuisine / ↘ Science Tower / ↘ Water Park",
+    "source": "sign"
+  },
+  "watchtower  gemini's home": {
+    "x": -37,
+    "y": 71,
+    "z": 94,
+    "desc": "sign: → Watchtower / → Gemini's Home / → Farm / → Plaza",
+    "source": "sign"
+  },
+  "castle  french greenh": {
+    "x": -44,
+    "y": 71,
+    "z": 30,
+    "desc": "sign: ↓ Castle / ↓ French Greenh / ↓ La Cuisine / ↓ Science Tower",
+    "source": "sign"
+  },
+  "victoria stn  french greenh": {
+    "x": -38,
+    "y": 70,
+    "z": 77,
+    "desc": "sign: ↑ Victoria Stn / → French Greenh / → La Cuisine",
+    "source": "sign"
+  },
+  "victoria stn  la cuisine": {
+    "x": -47,
+    "y": 70,
+    "z": 75,
+    "desc": "sign: ← Victoria Stn / ↘ La Cuisine",
+    "source": "sign"
+  },
+  "storehouse  french greenh": {
+    "x": -56,
+    "y": 71,
+    "z": 151,
+    "desc": "sign: ↓ Storehouse / ↓ French Greenh / ↓ Water Park / ↓ La Cuisine",
+    "source": "sign"
+  },
+  "stadium  victoria stn": {
+    "x": -56,
+    "y": 70,
+    "z": 151,
+    "desc": "sign: ↖ Stadium / ↖ Victoria Stn / → Aiden's House",
+    "source": "sign"
+  },
+  "water park  la cuisine": {
+    "x": -55,
+    "y": 71,
+    "z": 173,
+    "desc": "sign: → Water Park / → La Cuisine / → Qwen's House / → Abe's House",
+    "source": "sign"
+  },
+  "qwen's house  watchtower": {
+    "x": -55,
+    "y": 71,
+    "z": 22,
+    "desc": "sign: ← Qwen's House / ← Watchtower / ← Plaza / ← F. Greenhouse",
+    "source": "sign"
+  },
+  "stadium village lightning tower": {
+    "x": -4,
+    "y": 73,
+    "z": 45,
+    "desc": "sign: Stadium Village / Lightning Tower",
+    "source": "sign"
+  },
+  "villager compost station": {
+    "x": -65,
+    "y": 71,
+    "z": 133,
+    "desc": "sign: Villager / Compost Station",
+    "source": "sign"
+  },
+  "watchtower  aquarium": {
+    "x": 37,
+    "y": 71,
+    "z": 25,
+    "desc": "sign: ← Watchtower / ← Aquarium / ← Farm / ← Water Park",
+    "source": "sign"
+  },
+  "f greenhouse  la cuisine": {
+    "x": 36,
+    "y": 71,
+    "z": 24,
+    "desc": "sign: ↓ F. Greenhouse / ↓ La Cuisine / ↓ Storehouse / ↓ Stadium",
+    "source": "sign"
+  },
+  "titanic  plaza": {
+    "x": 37,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ← Titanic / → Plaza / → Laguna's Home / → Gemini's Home",
+    "source": "sign"
+  },
+  "farm  f greenhouse": {
+    "x": 27,
+    "y": 71,
+    "z": 23,
+    "desc": "sign: ↓ Farm / ↓ F. Greenhouse / ↓ La Cuisine / ↓ Storehouse",
+    "source": "sign"
+  },
+  "f greenhouse  storehouse": {
+    "x": 17,
+    "y": 71,
+    "z": 57,
+    "desc": "sign: → F. Greenhouse / → Storehouse / → La Cuisine / → Stadium",
+    "source": "sign"
+  },
+  "victoria stn  f greenhouse": {
+    "x": -38,
+    "y": 70,
+    "z": 73,
+    "desc": "sign: ↑ Victoria Stn / → F. Greenhouse / → La Cuisine",
+    "source": "sign"
+  },
+  "watchtower  qwen's house": {
+    "x": -37,
+    "y": 71,
+    "z": 29,
+    "desc": "sign: ← Watchtower / ↖ Qwen's House / ↖ Gemini's Home / ↖ Plaza",
+    "source": "sign"
+  },
+  "f greenhouse  laguna's home": {
+    "x": -28,
+    "y": 71,
+    "z": 9,
+    "desc": "sign: ↘ F. Greenhouse / ↘ Laguna's Home / ↘ La Cuisine / ↘ Titanic",
+    "source": "sign"
+  },
+  "science tower  f greenhouse": {
+    "x": -59,
+    "y": 71,
+    "z": -1,
+    "desc": "sign: → Science Tower / → F. Greenhouse / → Laguna's Home / → La Cuisine",
+    "source": "sign"
+  },
+  "storehouse  f greenhouse": {
+    "x": -56,
+    "y": 71,
+    "z": 141,
+    "desc": "sign: ↓ Storehouse / ↓ F. Greenhouse / ↓ Water Park / ↓ La Cuisine",
     "source": "sign"
   }
 }

@@ -8,7 +8,7 @@
       "owner": {
         "kind": "villager",
         "name": "Aldric",
-        "uuid": "f204a576-57f1-4214-96ad-c1b532886ce2"
+        "uuid": "83949789-e8c5-433c-bddd-5eab4b06a271"
       }
     },
     "20,69,23": {
@@ -16,7 +16,11 @@
       "y": 69,
       "z": 23,
       "house": "bertha house",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Bertha",
+        "uuid": "b4c11b2a-b089-414c-8b80-89af79b575a2"
+      }
     },
     "20,69,13": {
       "x": 20,
@@ -33,7 +37,7 @@
       "owner": {
         "kind": "villager",
         "name": "Jocelyn",
-        "uuid": "d75eebc6-6859-4bc1-bb98-17708dc53d54"
+        "uuid": "2f9fa3e7-7f78-47c5-b4af-1eb4d877250f"
       }
     },
     "4,69,13": {
@@ -44,7 +48,7 @@
       "owner": {
         "kind": "villager",
         "name": "Isolde",
-        "uuid": "d9a66fa1-49f9-4e94-807b-d4abebc51768"
+        "uuid": "aa29ec80-505c-4340-93f8-64faa9e85b91"
       },
       "color": "white"
     },
@@ -56,7 +60,7 @@
       "owner": {
         "kind": "villager",
         "name": "Edmund",
-        "uuid": "5bdf7e86-80f5-41d0-a946-4ec772833bfa"
+        "uuid": "99be0a12-d5a9-4e6a-874c-8eb5c89e5ac9"
       }
     },
     "36,69,-4": {
@@ -67,7 +71,7 @@
       "owner": {
         "kind": "villager",
         "name": "Freya",
-        "uuid": "ba6af62d-f2dd-4104-b43d-779424c35fba"
+        "uuid": "d413813e-2eed-4665-a957-c973af5b17d8"
       }
     },
     "36,69,13": {
@@ -78,7 +82,7 @@
       "owner": {
         "kind": "villager",
         "name": "Godfrey",
-        "uuid": "84f907fc-76fd-4f18-bf6f-c9d7b468bf5a"
+        "uuid": "b2b447c7-0c15-4bee-b407-4f6ea5a44df3"
       }
     },
     "20,69,-4": {
@@ -86,7 +90,11 @@
       "y": 69,
       "z": -4,
       "house": "hilda house",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Hilda",
+        "uuid": "9405a4c6-b2c2-4b3c-80fe-a5178b402ff6"
+      }
     },
     "28,69,-4": {
       "x": 28,
@@ -96,7 +104,7 @@
       "owner": {
         "kind": "villager",
         "name": "Ivo",
-        "uuid": "9ae2f8c4-f3bc-45a4-8365-3eb89fc167c5"
+        "uuid": "6404c60e-97f9-4f68-8b4d-a82b3b7e39ba"
       }
     },
     "12,69,-4": {
@@ -107,7 +115,7 @@
       "owner": {
         "kind": "villager",
         "name": "Juliana",
-        "uuid": "13468115-b20f-4850-875f-846954dc0de4"
+        "uuid": "22379e0f-8ead-4f2a-be58-0020cda50ad1"
       }
     },
     "-37,69,25": {
@@ -130,7 +138,7 @@
       "owner": {
         "kind": "villager",
         "name": "Quentin",
-        "uuid": "f8c33ac2-11fd-4f70-968e-296398fdf6b3"
+        "uuid": "74195fab-cb8d-4b7b-a186-9c772ec36c33"
       }
     },
     "12,69,23": {
@@ -141,7 +149,7 @@
       "owner": {
         "kind": "villager",
         "name": "Rowena",
-        "uuid": "16d67bc6-6189-4040-bcc6-b9ce4c2fd071"
+        "uuid": "72aa2942-4dfe-4082-bd6f-0516a6f76309"
       }
     },
     "-6,69,9": {
@@ -173,7 +181,7 @@
       "owner": {
         "kind": "villager",
         "name": "Yvaine",
-        "uuid": "10f3c037-2e71-4abf-bdac-6bdf587ba286"
+        "uuid": "12b54854-b07f-4267-be76-fadb819e1cc7"
       }
     },
     "-66,69,150": {
@@ -195,7 +203,7 @@
       "owner": {
         "kind": "villager",
         "name": "Conrad",
-        "uuid": "ce20df66-f109-4bd6-b59b-4f8155d4df32"
+        "uuid": "c7942c25-8363-45bf-a19a-0ada7fe76cee"
       }
     },
     "-66,69,164": {
@@ -308,7 +316,7 @@
       "owner": {
         "kind": "villager",
         "name": "Ulric",
-        "uuid": "8abf91e9-40ba-4ed3-866b-b85e7065984d"
+        "uuid": "50d1cd2e-32b2-4109-b711-c8bbe45ae52b"
       },
       "house": "qwen house"
     },
@@ -324,7 +332,11 @@
       "y": 69,
       "z": 47,
       "color": "white",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Dora",
+        "uuid": "567baa45-c7ef-4795-9a5d-3b31ab3b968f"
+      }
     },
     "-18,69,53": {
       "x": -18,
@@ -338,7 +350,11 @@
       "y": 76,
       "z": 43,
       "color": "green",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Merek",
+        "uuid": "d0ab73d7-013b-4cd7-80c3-d97eb54d8c74"
+      }
     },
     "-18,73,53": {
       "x": -18,
@@ -373,7 +389,7 @@
       "owner": {
         "kind": "villager",
         "name": "Nell",
-        "uuid": "cff49e1c-408c-4294-b73a-cc525d2a75cd"
+        "uuid": "3c5c84a0-bc37-4b88-b885-4a5a865dc9ac"
       },
       "house": "nell house"
     },
@@ -406,7 +422,7 @@
       "owner": {
         "kind": "villager",
         "name": "Kendrick",
-        "uuid": "b36b6d96-13c7-4585-892c-10ed80bd0712"
+        "uuid": "b2a147fd-653d-4245-bf22-894fab363901"
       },
       "house": "woodland mansion gatehouse"
     },
@@ -439,7 +455,7 @@
       "owner": {
         "kind": "villager",
         "name": "Petra",
-        "uuid": "d8682a0d-c68f-4bf3-a327-28a1a829b49a"
+        "uuid": "7e38bb82-116f-4e72-870b-05caaeb08087"
       },
       "house": "woodland mansion floor 2"
     },
@@ -450,7 +466,7 @@
       "owner": {
         "kind": "villager",
         "name": "Sewell",
-        "uuid": "4d0c5de7-bcec-4aeb-b8dc-048a0b7a25b2"
+        "uuid": "7ce8493e-125b-4503-aaca-2df7fe11f196"
       },
       "house": "woodland mansion floor 1"
     },
@@ -461,7 +477,7 @@
       "owner": {
         "kind": "villager",
         "name": "Wystan",
-        "uuid": "303c9811-0b21-4fef-841e-f1e1d8678b66"
+        "uuid": "c5ffe2c9-7450-4fd4-accd-bc5a2d7553d1"
       },
       "house": "woodland mansion floor 3"
     },
@@ -480,19 +496,31 @@
       "x": -110,
       "y": 69,
       "z": 149,
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Fulk",
+        "uuid": "27334cd0-ac8e-4a15-9847-38f41afd5f57"
+      }
     },
     "58,73,32": {
       "x": 58,
       "y": 73,
       "z": 32,
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Leofric",
+        "uuid": "53db7b61-4bda-4ac9-83a4-10f28e1a3ea6"
+      }
     },
     "56,73,32": {
       "x": 56,
       "y": 73,
       "z": 32,
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Matilda",
+        "uuid": "5f962e17-f947-4ac7-bc51-0036263d70e3"
+      }
     },
     "58,73,38": {
       "x": 58,
@@ -500,7 +528,11 @@
       "z": 38,
       "color": "blue",
       "house": "marine storehouse floor 2",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Cedric",
+        "uuid": "087161ce-bdc6-4daa-b1a1-1c4d6a4ebe27"
+      }
     },
     "56,73,38": {
       "x": 56,
@@ -508,7 +540,11 @@
       "z": 38,
       "color": "yellow",
       "house": "marine storehouse floor 2",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Vera",
+        "uuid": "647cd40e-19ea-4268-8f4a-948aa186103f"
+      }
     },
     "54,73,32": {
       "x": 54,
@@ -516,7 +552,11 @@
       "z": 32,
       "color": "brown",
       "house": "marine storehouse floor 2",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Mathew",
+        "uuid": "1cac939f-796e-4891-95f5-18d3b94cd2cf"
+      }
     },
     "57,73,34": {
       "x": 57,
@@ -530,7 +570,11 @@
       "y": 73,
       "z": 35,
       "color": "red",
-      "owner": null
+      "owner": {
+        "kind": "villager",
+        "name": "Odette",
+        "uuid": "1e436bff-af4d-467b-9dd2-f6000ac305e3"
+      }
     },
     "-50,82,43": {
       "x": -50,
@@ -560,7 +604,7 @@
       "owner": {
         "kind": "villager",
         "name": "Pierre",
-        "uuid": "c1f5155d-154a-4251-81fe-5d84ad03f0d2"
+        "uuid": "1fb8719a-0439-489b-a259-e32ba0b9f9bf"
       },
       "house": "staff dortoir"
     },
@@ -572,7 +616,7 @@
       "owner": {
         "kind": "villager",
         "name": "Jacques",
-        "uuid": "99ca95e8-b5b6-47fd-b9dc-19e104286c50"
+        "uuid": "d97518ba-270a-4956-b897-99114ccaf475"
       },
       "house": "staff dortoir"
     },
@@ -584,7 +628,7 @@
       "owner": {
         "kind": "villager",
         "name": "Louis",
-        "uuid": "5d9444ab-dd50-42fa-8cf7-ca48e3788a38"
+        "uuid": "b114e781-250e-4f77-bd34-143d75a549cc"
       },
       "house": "staff dortoir"
     },
@@ -596,7 +640,7 @@
       "owner": {
         "kind": "villager",
         "name": "Margot",
-        "uuid": "f433ed58-2789-4369-90e7-427f64f2f5dc"
+        "uuid": "7917f944-0a9a-431a-ac01-d1d0011bdb46"
       },
       "house": "staff dortoir"
     },
@@ -667,7 +711,7 @@
       "owner": {
         "kind": "villager",
         "name": "Colette",
-        "uuid": "c330ec7e-672c-4e25-8d22-d024f299266c"
+        "uuid": "be8d7201-44b4-48d8-a67e-069d10262142"
       }
     },
     "-64,69,91": {
@@ -741,6 +785,13 @@
         "name": "Vickey",
         "uuid": "2e458123-d8ed-4879-ac11-6d2591d0046e"
       }
+    },
+    "-11,69,57": {
+      "x": -11,
+      "y": 69,
+      "z": 57,
+      "color": "white",
+      "owner": null
     }
   },
   "events": []

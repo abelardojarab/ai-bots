@@ -1,5 +1,5 @@
 {
-  "at": "2026-09-27T23:47:59.599Z",
+  "at": "2026-12-20T15:22:00.771Z",
   "doors": [
     {
       "x": -135,
@@ -22,16 +22,16 @@
       "y": 69,
       "z": 153,
       "facing": "west",
-      "lower": "minecraft:dark_oak_door[powered=false,open=false,hinge=left,half=lower,facing=west]",
-      "upper": "minecraft:dark_oak_door[powered=false,open=false,hinge=left,half=upper,facing=west]"
+      "lower": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=lower,facing=west]",
+      "upper": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=upper,facing=west]"
     },
     {
       "x": -83,
       "y": 69,
       "z": 154,
       "facing": "west",
-      "lower": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=lower,facing=west]",
-      "upper": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=upper,facing=west]"
+      "lower": "minecraft:dark_oak_door[powered=false,open=false,hinge=left,half=lower,facing=west]",
+      "upper": "minecraft:dark_oak_door[powered=false,open=false,hinge=left,half=upper,facing=west]"
     },
     {
       "x": -59,
@@ -70,8 +70,8 @@
       "y": 69,
       "z": 61,
       "facing": "south",
-      "lower": "minecraft:oak_door[powered=false,open=true,hinge=right,half=lower,facing=south]",
-      "upper": "minecraft:oak_door[powered=false,open=true,hinge=right,half=upper,facing=south]"
+      "lower": "minecraft:oak_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:oak_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": -44,
@@ -94,8 +94,8 @@
       "y": 69,
       "z": 28,
       "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=north]"
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": -38,
@@ -110,16 +110,16 @@
       "y": 69,
       "z": 33,
       "facing": "east",
-      "lower": "minecraft:oak_door[powered=false,open=true,hinge=right,half=lower,facing=east]",
-      "upper": "minecraft:oak_door[powered=false,open=true,hinge=right,half=upper,facing=east]"
+      "lower": "minecraft:oak_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:oak_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
     },
     {
       "x": -30,
       "y": 70,
       "z": 39,
       "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=south]"
     },
     {
       "x": -29,
@@ -134,8 +134,8 @@
       "y": 70,
       "z": 17,
       "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=south]"
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": -25,
@@ -174,8 +174,8 @@
       "y": 69,
       "z": 58,
       "facing": "east",
-      "lower": "minecraft:oak_door[powered=false,open=true,hinge=right,half=lower,facing=east]",
-      "upper": "minecraft:oak_door[powered=false,open=true,hinge=right,half=upper,facing=east]"
+      "lower": "minecraft:oak_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:oak_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
     },
     {
       "x": -12,
@@ -214,32 +214,64 @@
       "y": 69,
       "z": 8,
       "facing": "east",
-      "lower": "minecraft:oak_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
-      "upper": "minecraft:oak_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
+      "lower": "minecraft:oak_door[powered=false,open=true,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:oak_door[powered=false,open=true,hinge=right,half=upper,facing=east]"
+    },
+    {
+      "x": -4,
+      "y": 71,
+      "z": 44,
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+    },
+    {
+      "x": -3,
+      "y": 71,
+      "z": 44,
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 6,
       "y": 69,
       "z": 1,
-      "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 6,
       "y": 69,
       "z": 8,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 6,
       "y": 69,
       "z": 18,
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
+    },
+    {
+      "x": -65,
+      "y": 69,
+      "z": 132,
       "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=upper,facing=north]"
+    },
+    {
+      "x": -64,
+      "y": 69,
+      "z": 132,
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": -60,
@@ -254,32 +286,32 @@
       "y": 69,
       "z": 79,
       "facing": "south",
-      "lower": "minecraft:birch_door[powered=false,open=true,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:birch_door[powered=false,open=true,hinge=left,half=upper,facing=south]"
+      "lower": "minecraft:birch_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
+      "upper": "minecraft:birch_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
     },
     {
       "x": -59,
       "y": 69,
       "z": 147,
-      "facing": "west",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=west]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=west]"
+      "facing": "east",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
     },
     {
       "x": -50,
       "y": 69,
       "z": 87,
       "facing": "east",
-      "lower": "minecraft:oak_door[powered=false,open=true,hinge=left,half=lower,facing=east]",
-      "upper": "minecraft:oak_door[powered=false,open=true,hinge=left,half=upper,facing=east]"
+      "lower": "minecraft:oak_door[powered=false,open=false,hinge=left,half=lower,facing=east]",
+      "upper": "minecraft:oak_door[powered=false,open=false,hinge=left,half=upper,facing=east]"
     },
     {
       "x": -50,
       "y": 69,
       "z": 147,
-      "facing": "east",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=east]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=east]"
+      "facing": "west",
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=west]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=west]"
     },
     {
       "x": -45,
@@ -293,33 +325,33 @@
       "x": -41,
       "y": 69,
       "z": 144,
-      "facing": "east",
-      "lower": "minecraft:dark_oak_door[powered=false,open=true,hinge=left,half=lower,facing=east]",
-      "upper": "minecraft:dark_oak_door[powered=false,open=true,hinge=left,half=upper,facing=east]"
+      "facing": "west",
+      "lower": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=lower,facing=west]",
+      "upper": "minecraft:dark_oak_door[powered=false,open=false,hinge=right,half=upper,facing=west]"
     },
     {
       "x": -59,
       "y": 69,
       "z": 161,
-      "facing": "west",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=lower,facing=west]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=upper,facing=west]"
+      "facing": "east",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
     },
     {
       "x": -59,
       "y": 69,
       "z": 175,
       "facing": "west",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=lower,facing=west]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=upper,facing=west]"
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=west]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=west]"
     },
     {
       "x": -50,
       "y": 69,
       "z": 169,
-      "facing": "east",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=east]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=east]"
+      "facing": "west",
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=west]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=west]"
     },
     {
       "x": -50,
@@ -333,73 +365,73 @@
       "x": 14,
       "y": 69,
       "z": 1,
-      "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 14,
       "y": 69,
       "z": 8,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 14,
       "y": 69,
       "z": 18,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 22,
       "y": 69,
       "z": 1,
-      "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 22,
       "y": 69,
       "z": 8,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 22,
       "y": 69,
       "z": 18,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 30,
       "y": 69,
       "z": 1,
-      "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 30,
       "y": 69,
       "z": 8,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 34,
       "y": 70,
       "z": 45,
       "facing": "south",
-      "lower": "minecraft:oak_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
-      "upper": "minecraft:oak_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
+      "lower": "minecraft:oak_door[powered=false,open=true,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:oak_door[powered=false,open=true,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 35,
@@ -413,33 +445,33 @@
       "x": 38,
       "y": 69,
       "z": 1,
-      "facing": "south",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=south]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=south]"
+      "facing": "north",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=north]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=north]"
     },
     {
       "x": 38,
       "y": 69,
       "z": 8,
-      "facing": "north",
-      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=north]",
-      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=north]"
+      "facing": "south",
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=south]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=south]"
     },
     {
       "x": 52,
       "y": 69,
       "z": 36,
       "facing": "east",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=lower,facing=east]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=left,half=upper,facing=east]"
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=lower,facing=east]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=left,half=upper,facing=east]"
     },
     {
       "x": 52,
       "y": 69,
       "z": 37,
       "facing": "east",
-      "lower": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=lower,facing=east]",
-      "upper": "minecraft:spruce_door[powered=false,open=true,hinge=right,half=upper,facing=east]"
+      "lower": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=lower,facing=east]",
+      "upper": "minecraft:spruce_door[powered=false,open=false,hinge=right,half=upper,facing=east]"
     },
     {
       "x": 83,

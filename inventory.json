@@ -5,7 +5,7 @@
       "where": "Food"
     },
     "bread": {
-      "count": 89,
+      "count": 2,
       "where": "Food"
     },
     "cooked_beef": {
@@ -65,19 +65,15 @@
       "where": "Crops & Seeds"
     },
     "poisonous_potato": {
-      "count": 48,
+      "count": 64,
       "where": "Crops & Seeds"
     },
     "beetroot": {
       "count": 64,
       "where": "Crops & Seeds"
     },
-    "honey_bottle": {
-      "count": 29,
-      "where": "Honey & Milk"
-    },
     "milk_bucket": {
-      "count": 50,
+      "count": 52,
       "where": "Honey & Milk"
     },
     "honeycomb": {
@@ -89,7 +85,7 @@
       "where": "Honey & Milk"
     },
     "white_wool": {
-      "count": 207,
+      "count": 2752,
       "where": "Animal Goods"
     },
     "leather": {
@@ -141,11 +137,11 @@
       "where": "Wood"
     },
     "oak_planks": {
-      "count": 122,
+      "count": 118,
       "where": "Wood"
     },
     "stick": {
-      "count": 128,
+      "count": 126,
       "where": "Wood"
     },
     "cobblestone": {
@@ -201,7 +197,7 @@
       "where": "Stone & Bricks"
     },
     "iron_ingot": {
-      "count": 129,
+      "count": 126,
       "where": "Ores & Ingots"
     },
     "gold_ingot": {
@@ -236,8 +232,20 @@
       "count": 64,
       "where": "Ores & Ingots"
     },
+    "raw_iron": {
+      "count": 34,
+      "where": "Ores & Ingots"
+    },
+    "raw_gold": {
+      "count": 54,
+      "where": "Ores & Ingots"
+    },
+    "raw_copper": {
+      "count": 36,
+      "where": "Ores & Ingots"
+    },
     "diamond": {
-      "count": 65,
+      "count": 112,
       "where": "Diamonds & Gems"
     },
     "emerald": {
@@ -245,7 +253,7 @@
       "where": "Diamonds & Gems"
     },
     "lapis_lazuli": {
-      "count": 64,
+      "count": 130,
       "where": "Diamonds & Gems"
     },
     "amethyst_shard": {
@@ -265,7 +273,7 @@
       "where": "Diamonds & Gems"
     },
     "redstone": {
-      "count": 193,
+      "count": 256,
       "where": "Redstone"
     },
     "repeater": {
@@ -365,7 +373,7 @@
       "where": "Redstone"
     },
     "iron_pickaxe": {
-      "count": 2,
+      "count": 3,
       "where": "Tools"
     },
     "diamond_pickaxe": {
@@ -557,15 +565,15 @@
       "where": "Misc"
     },
     "fletching_table": {
-      "count": 16,
+      "count": 14,
       "where": "Misc"
     },
     "lectern": {
-      "count": 16,
+      "count": 15,
       "where": "Misc"
     },
     "composter": {
-      "count": 16,
+      "count": 11,
       "where": "Misc"
     },
     "cartography_table": {
@@ -573,19 +581,19 @@
       "where": "Misc"
     },
     "smithing_table": {
-      "count": 16,
+      "count": 9,
       "where": "Misc"
     },
     "loom": {
-      "count": 16,
+      "count": 9,
       "where": "Misc"
     },
     "smoker": {
-      "count": 48,
+      "count": 45,
       "where": "Misc"
     },
     "barrel": {
-      "count": 16,
+      "count": 7,
       "where": "Misc"
     },
     "furnace": {
@@ -619,8 +627,12 @@
     "oak_fence_gate": {
       "count": 16,
       "where": "Misc"
+    },
+    "crafting_table": {
+      "count": 1,
+      "where": "Misc"
     }
   },
   "special": [],
-  "updated": "2026-09-28T07:45:09.297Z"
+  "updated": "2026-12-20T17:55:36.941Z"
 }
