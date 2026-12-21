@@ -41,6 +41,13 @@ test("CityWorks - project lifecycle and query matching", () => {
   // Fallback to latest by NPC
   const latestLaguna = works.find("", "Laguna");
   assert.equal(latestLaguna.id, 100);
+
+  // a repair round is undone only by name
+  const repair = works.recordJob({ name: "Laguna" }, { changes: [[0, 70, 0]],
+    label: "floating decorations", upkeep: true });
+  assert.equal(works.find("", "Laguna").id, 100);
+  assert.equal(works.find("", "Gemini").id, 101);
+  assert.equal(works.find("floating decorations", "Laguna"), repair);
 });
 
 test("LONDON street pool - contains expected Sherlock Holmes / historic London streets", () => {

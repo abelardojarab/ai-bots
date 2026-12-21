@@ -355,8 +355,10 @@ class AiBot {
   }
 
   // Block placement with doorway safety & undo tracking
-  beginJob(label) {
-    this.job = { label, changes: [], at: new Date().toISOString() };
+  // upkeep: a repair round, which a plain "undo" is never about: it
+  // leaves the undo file of the last real job alone (see endJob())
+  beginJob(label, upkeep = false) {
+    this.job = { label, changes: [], at: new Date().toISOString(), upkeep };
   }
 
   async place(x, y, z, block) {
@@ -377,6 +379,7 @@ class AiBot {
     if (this.scaffold) this.dropScaffold().catch(() => {});
     if (!this.job || !this.job.changes.length) { this.job = null; return; }
     try { this.ctx?.works?.recordJob(this, this.job); } catch (e) { log(this.name, "project record failed:", e.message); }
+    if (this.job.upkeep) { this.job = null; return; }
     try { fs.writeFileSync(path.join(UNDO_DIR, `undo_${this.name}.json`), JSON.stringify(this.job)); } catch {}
     this.job = null;
   }

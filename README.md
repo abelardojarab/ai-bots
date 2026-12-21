@@ -40,6 +40,9 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - night sleep, `admin.json` jobs, to-do pickup
 - `lib/team.js`: roster, shared snapshot, work log (`work.json`), schedules (`team_state.json`).
 - `lib/routes.js`: walk grid survey (`walkgrid.json`), A* planning, `paths.json`, `doors.json`.
+- `lib/floatingdecor.js`: decorations that float (a lantern, chain, lamp or rod
+  with nothing holding it); the maintenance round takes them down, turns a
+  lantern to a block on its other side or hangs it back on chains.
 - `lib/cityworks.js`: projects (`projects.json`), undo, new paths, reroutes, London street names (`streets.json`), direction signposts (`signposts.json`).
 - `lib/labels.js`: door, street and signpost signs in one style (`labels.json`): dark oak, glowing yellow text.
 - `lib/villagers.js` (`villagers.json`), `lib/animals.js` (`animals.json`), `lib/beds.js` (`beds.json`): registries.
