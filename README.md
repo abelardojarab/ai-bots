@@ -59,6 +59,13 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/events.js` also has `startStadiumFireworks` (ACTION: event fireworks) and `goalFireworks`; soccer launches rockets on every goal and a show at full time.
 - `lib/lessons.js` (`lessons.json`): **learning from failure.** Every failed/blocked/stopped task and every stuck-rescue becomes a one-line lesson written by the NPC's LLM ("When <situation>, <do this instead>"), shared by all NPCs, deduplicated (repeats raise the count), with a success/failure track record per task type. Relevant lessons go into every NPC's prompt before it decides what to do; lessons seen 3+ times are distilled hourly into the shared skill library as `lessons <type>`. Players can ask "what did you learn from your mistakes" or use `ACTION: lessons`.
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
+- `lib/buildresearch.js` (`build_research.json`): the mayor's build research; it
+  compares a city building with players' builds online and proposes upgrades,
+  which the player approves. A `buildResearch` block in
+  `config/behaviors.json` sets `everyHours` and `targets`
+  (`{ place, kind }`); without it, it is off. Leave it off: no bot action
+  changes a building that exists yet, so an approved upgrade would go up
+  beside it, if at all.
 - `lib/skills.js` + `skills/`: the shared skill library. It has one markdown file per skill (versioned, with sources and earlier versions) plus `skills/index.json`. Any NPC's `learn <topic>` researches the web (SearXNG plus page text) and adds or improves a skill for everyone.
 - **Web tools** (`lib/core.js`): `webSearch` (SearXNG at `http://searxng:8080`) and `webFetch` (Firecrawl scrape, with plain fetch as a fallback). NPCs use them by replying `SEARCH: <query>` or `FETCH: <url>`.
 - **File tools** (`lib/tools.js`): any NPC can `READ: <path>` inside ~/containers/ai-bots. On a player's direct request, an NPC can change rules with `SET: <json file> <dotted.key> = <value>` or `WRITE: <path>` + a code block (only in config/ and skills/). JSON is validated, the previous version is backed up to `config/backups/`, and everything is logged to `tools_audit.log`. Edits are refused once web content is part of the conversation. There is no shell access for NPCs.

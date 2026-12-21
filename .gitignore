@@ -15,6 +15,7 @@ backups/
 # rewrite while they run. Add each new file the bots write at the top level here.
 /animals.json
 /beds.json
+/build_research.json
 /chatlog.json
 /doors.json
 /fixtures.json

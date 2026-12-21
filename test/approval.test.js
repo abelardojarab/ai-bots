@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { spotOf, decide, playerAsked } = require("../lib/approval");
+const { spotOf, decide, playerAsked, awaitingOK, toPropose } =
+  require("../lib/approval");
 
 const inside = (x, z) => x > -100 && x < 100 && z > -50 && z < 200;
 
@@ -20,6 +21,13 @@ test("tearing down, moving or rerouting always goes to the player", () => {
   assert.equal(decide("demolish the old tower", { x: 0, z: 0 }, inside), "player");
   assert.equal(decide("reroute the market street", { x: 0, z: 0 }, inside), "player");
 });
+
+test("a change to an existing building goes to the player, even a mine",
+  () => {
+    assert.equal(decide("add a bell tower", { x: 0, z: 0 }, inside, true),
+      "player");
+    assert.equal(decide("dig a branch mine", null, inside, true), "player");
+  });
 
 test("chores need no approval", () => {
   assert.equal(decide("check the lightning rods", null, inside), "none");
@@ -55,4 +63,63 @@ test("a player's ask matches on words of 5 letters or more, any case",
     assert.equal(asked("fix the shed", "move the shed"), false);
     assert.equal(asked("paint the barns", "move the BARNS"), true);
     assert.equal(asked("paint the BARNS", "move the barns"), true);
+  });
+
+test("a task that repeats a proposal still waiting is awaiting the OK",
+  () => {
+    const text = "Add bay windows with white_concrete trim to the manor";
+    const waits = (status, task) => awaitingOK([{ status, text }], task);
+    assert.equal(waits("proposed", text), true);
+    assert.equal(waits("proposed", text.toUpperCase()), true);
+    assert.equal(waits("proposed", "add BAY windows with white_con, now"),
+      true);
+    assert.equal(waits("proposed", "add bay windows with white_co, now"),
+      false);
+    for (const status of ["open", "cancelled", "done"]) {
+      assert.equal(waits(status, text), false, status);
+    }
+    assert.equal(waits("proposed", "build a bakery"), false);
+    assert.equal(waits("proposed", "  ADD bay windows"), true);
+    assert.equal(awaitingOK([{ status: "proposed", text: `Please ${text}` }],
+      "add BAY windows with white_con, now"), true);
+    for (const blank of ["", "   "]) {
+      assert.equal(waits("proposed", blank), false, `task "${blank}"`);
+    }
+  });
+
+test("a review proposes the mayor's new ideas first, less a slot for a new "
+  + "upgrade", () => {
+  const ideas = [null, " ", "Build a bakery", "Add a mill", "Dig a well"]
+    .map((task) => task && { task });
+  const upgrades = [{ task: "Add bay windows", change: true }];
+  const tasks = (...args) => toPropose(...args).map(({ task }) => task);
+  assert.deepEqual(tasks(ideas, upgrades, [], 2),
+    ["Build a bakery", "Add bay windows"]);
+  assert.deepEqual(tasks(ideas, upgrades,
+    ["now add bay windows", "build a bakery"], 2),
+  ["Add a mill", "Dig a well"]);
+  assert.deepEqual(tasks([], upgrades, [], 2), ["Add bay windows"]);
+  for (const none of [0, -1]) {
+    assert.deepEqual(tasks(ideas, upgrades, [], none), []);
+  }
+  const long = [{ task: `${"x".repeat(30)}y` }];
+  assert.deepEqual(tasks(long, [], ["x".repeat(30)], 2), []);
+  assert.equal(tasks(long, [], ["x".repeat(29)], 2).length, 1);
+});
+
+test("a task that extends a short waiting proposal is awaiting the OK",
+  () => {
+    const waits = (text, task) => awaitingOK([{ status: "proposed", text }],
+      task);
+    const short = " Add shutters to the manor ";
+    assert.equal(waits(short, "add shutters to the manor with trapdoors"),
+      true);
+    assert.equal(waits(short, "add shutters to the barn"), false);
+    assert.equal(waits(`${short}${"x".repeat(9)}`,
+      "go add shutters to the manor xxxxyy"), true);
+    assert.equal(waits(`${short}${"x".repeat(9)}`,
+      "go add shutters to the manor xxxyy"), false);
+    for (const blank of ["", "  "]) {
+      assert.equal(waits(blank, "add shutters"), false, `text "${blank}"`);
+    }
   });

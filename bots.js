@@ -625,6 +625,8 @@ const townContext = new TownContext({
 const { Reflections } = require("./lib/reflections");
 const reflections = new Reflections();
 townContext.register("reflections", reflections);
+const { BuildResearch } = require("./lib/buildresearch");
+townContext.register("buildResearch", new BuildResearch());
 
 const { Milestones } = require("./lib/milestones");
 const milestones = new Milestones();
