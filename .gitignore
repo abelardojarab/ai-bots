@@ -19,6 +19,7 @@ backups/
 /doors.json
 /fixtures.json
 /inventory.json
+/knowledge_room.json
 /labels.json
 /lessons.json
 /mining.json

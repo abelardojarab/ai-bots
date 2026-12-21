@@ -635,6 +635,8 @@ const { Nation } = require("./lib/nation");
 townContext.register("nation", new Nation(townContext));
 team.onFailure = (e) => lessons.learn({ npc: team.get?.(e.by), type: e.type, label: e.label, reason: e.status }).catch(() => {});
 townContext.register("carts", new Carts(townContext));
+const { KnowledgeRoom } = require("./lib/knowledgeroom");
+townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
 townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((v) => typeof v === "string")));
 townContext.register("news", new News(townContext));
@@ -659,6 +661,7 @@ setTimeout(() => new Scheduler({
   team, routes, inventory, behaviors, labels, villagers: villagersReg,
   animals, beds, carts: townContext.carts, games, todo, works: townContext.works, news: townContext.news,
   dayTime: townContext.dayTime, ambient, structures: townContext.structures, state,
+  knowledge: townContext.knowledge,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook
