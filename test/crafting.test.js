@@ -41,3 +41,21 @@ test("crafting.chooseEnchantments - applies level caps and respects conflicts", 
   const hasSmite = "smite" in conflictEnch;
   assert.ok(!(hasSharpness && hasSmite), "sharpness and smite must not be chosen together");
 });
+
+test("crafting.RECIPES - lamp posts and machines are craftable", () => {
+  const expected = {
+    redstone_torch: { redstone: 1, stick: 1 },
+    redstone_lamp: { redstone: 4, glowstone: 1 },
+    daylight_detector: { glass: 3, quartz: 3, oak_slab: 3 },
+    repeater: { stone: 3, redstone_torch: 2, redstone: 1 },
+    comparator: { stone: 3, redstone_torch: 3, quartz: 1 },
+    piston: { oak_planks: 3, cobblestone: 4, iron_ingot: 1, redstone: 1 },
+    sticky_piston: { piston: 1, slime_ball: 1 },
+    observer: { cobblestone: 6, redstone: 2, quartz: 1 },
+    hopper: { iron_ingot: 5, chest: 1 },
+    lever: { stick: 1, cobblestone: 1 },
+  };
+  for (const [id, recipe] of Object.entries(expected)) {
+    assert.deepEqual(crafting.RECIPES[id], recipe, id);
+  }
+});
