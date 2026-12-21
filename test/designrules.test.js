@@ -106,7 +106,8 @@ test("nothing sunk: no cells, all air, an upper door half", () => {
 test("a usable room is left as it is", () => {
   const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"],
     ["0,1,0", "minecraft:oak_door[facing=east,half=lower]"],
-    ["0,2,0", "minecraft:oak_door[facing=east,half=upper]"]]);
+    ["0,2,0", "minecraft:oak_door[facing=east,half=upper]"],
+    ["2,1,0", "minecraft:composter"]]);
   const before = new Map(cells);
   const report = tidyDesign(cells);
   assert.ok(Object.values(report).every((count) => count === 0),
@@ -189,4 +190,314 @@ test("a design starting above y 0 gets a footing under its bottom", () => {
   assert.equal(tidyDesign(cells).sunk, 36);
   assert.equal(cells.get("1,1,1"), "minecraft:oak_planks");
   assert.equal(cells.get("0,1,0"), "minecraft:dark_oak_planks");
+});
+
+test("composters in the roof go to the floor beside a wall", () => {
+  const cells = compostStation();
+  const report = tidyDesign(cells);
+  assert.equal(report.moved, 4);
+  const stations = find(cells, /composter/);
+  assert.equal(stations.length, 4);
+  const floorY = Math.min(...stations.map(([, y]) => y));
+  for (const [, y] of stations) assert.equal(y, floorY);
+  assert.equal(cells.get("1,4,1"), "minecraft:dark_oak_slab[type=bottom]");
+});
+
+test("moved stations stand against a wall", () => {
+  const cells = compostStation();
+  tidyDesign(cells);
+  const wall = (x, y, z) =>
+    /planks|slab/.test(cells.get(`${x},${y},${z}`) ?? "");
+  for (const [x, y, z] of find(cells, /composter/)) {
+    assert.ok([[1, 0], [-1, 0], [0, 1], [0, -1]]
+      .some(([dx, dz]) => wall(x + dx, y, z + dz)), `${x},${y},${z}`);
+  }
+});
+
+test("a station in mid-air or walled in moves; one on the ground stays",
+  () => {
+    // the lowest layer is laid into the ground: a cell left out under
+    // the layer over it is ground, one higher up is air
+    const floating = design([["1,0,0"], ["0,2,0", "minecraft:composter"]]);
+    tidyDesign(floating);
+    assert.notEqual(floating.get("0,2,0"), "minecraft:composter");
+    const boxed = design([["0,0,0"], ["0,1,0", "minecraft:lectern"]]);
+    for (const [dx, dz] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      boxed.set(`${dx},1,${dz}`, STONE);
+      boxed.set(`${dx},2,${dz}`, STONE);
+    }
+    tidyDesign(boxed);
+    assert.equal(boxed.get("0,1,0"), STONE);
+    const grounded = design([["0,0,0"], ["2,1,0", "minecraft:composter"]]);
+    tidyDesign(grounded);
+    assert.equal(grounded.get("2,1,0"), "minecraft:composter");
+  });
+
+test("a station needs headroom beside it, not just an open cell", () => {
+  const cells = design([["0,0,0"], ["1,0,0"],
+    ["0,1,0", "minecraft:composter"], ["1,2,0"], ["-1,2,0"], ["0,2,1"],
+    ["0,2,-1"]]);
+  tidyDesign(cells);
+  assert.notEqual(cells.get("0,1,0"), "minecraft:composter");
+});
+
+test("a station on the ground outside a sunk floor's walls stays", () => {
+  const cells = compostStation();
+  cells.set("3,0,-1", "minecraft:composter");
+  tidyDesign(cells);
+  assert.equal(cells.get("3,0,-1"), "minecraft:composter");
+});
+
+test("a station hanging over the ground outside the walls moves", () => {
+  const cells = compostStation();
+  cells.set("3,1,-1", "minecraft:composter");
+  tidyDesign(cells);
+  assert.notEqual(cells.get("3,1,-1"), "minecraft:composter");
+});
+
+test("a moved station never blocks the way in at a door", () => {
+  const cells = design([["1,0,0"], ["0,0,0"], ["1,1,-1"], ["0,1,-1"],
+    ["2,1,0", "minecraft:oak_door[facing=west,half=lower]"],
+    ["2,2,0", "minecraft:oak_door[facing=west,half=upper]"],
+    ["5,5,5", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).moved, 1);
+  assert.notEqual(cells.get("1,1,0"), "minecraft:composter");
+  assert.equal(cells.get("0,1,0"), "minecraft:composter");
+});
+
+test("a moved station never takes a door's own cell", () => {
+  const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"],
+    ["0,1,-1"], ["1,1,-1"], ["2,1,-1"], ["0,2,-1"], ["1,2,-1"], ["2,2,-1"],
+    ["0,1,0", "minecraft:oak_door[facing=east,half=lower]"],
+    ["0,2,0", "minecraft:oak_door[facing=east,half=upper]"],
+    ["5,5,5", "minecraft:composter"]]);
+  tidyDesign(cells);
+  assert.equal(cells.get("0,1,0"),
+    "minecraft:oak_door[facing=east,half=lower]");
+  assert.equal(cells.get("2,1,0"), "minecraft:composter");
+});
+
+test("two stations do not box each other in", () => {
+  // at 0,1,0 a villager can stand only at 1,1,0 (no headroom on z)
+  const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"], ["-1,1,0"],
+    ["0,2,-1"], ["0,2,1"], ["1,1,-1"], ["1,2,1"],
+    ["5,5,5", "minecraft:composter"], ["6,5,5", "minecraft:lectern"]]);
+  assert.equal(tidyDesign(cells).moved, 1);
+});
+
+// a corner at 0,1,0 whose open sides 1,1,0 and 0,1,1 have no headroom,
+// so a station there could not be reached, and a good spot at 5,1,0
+const POCKET = [["0,0,0"], ["-1,1,0"], ["0,1,-1"], ["1,2,0"], ["0,2,1"],
+  ["1,0,0"], ["0,0,1"], ["5,0,0"], ["6,0,0"], ["5,1,-1"], ["6,1,-1"]];
+
+test("a pocket no villager can reach is no place for a station", () => {
+  const cells = design([...POCKET, ["9,9,9", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).moved, 1);
+  assert.equal(cells.has("0,1,0"), false, "the pocket is left as it was");
+  assert.equal(find(cells, /composter/).length, 1);
+});
+
+test("stations go to the lowest floor first", () => {
+  const cells = design([["0,5,0"], ["1,5,0"], ["0,6,-1"], ["1,6,-1"],
+    ["0,0,0"], ["1,0,0"], ["0,1,-1"], ["1,1,-1"],
+    ["9,9,9", "minecraft:composter"]]);
+  tidyDesign(cells);
+  const stations = find(cells, /composter/);
+  assert.equal(stations.length, 1);
+  assert.equal(stations[0][1], 1);
+});
+
+test("stations side by side in a wall leave no hole", () => {
+  // both hang in mid-air at y 3; only the first has a wall beside it
+  for (const order of [["0,3,0", "1,3,0"], ["1,3,0", "0,3,0"]]) {
+    const cells = new Map([["0,0,0", STONE], ["-1,3,0", STONE],
+      ...order.map((cellKey) => [cellKey, "minecraft:composter"])]);
+    tidyDesign(cells);
+    assert.equal(cells.get("0,3,0"), STONE, order.join(" "));
+    assert.equal(cells.get("1,3,0"), STONE, order.join(" "));
+  }
+});
+
+test("stations never go up to a roof when the floor is full", () => {
+  // a floor with one spot against a wall at y 1, and a roof at y 5
+  const cells = design([["0,0,0"], ["1,0,0"], ["-1,1,0"], ["-1,2,0"],
+    ["3,5,3"], ["4,5,3"], ["3,6,2"], ["4,6,2"],
+    ["9,9,9", "minecraft:composter"], ["9,9,8", "minecraft:lectern"]]);
+  assert.equal(tidyDesign(cells).moved, 1);
+  const placed = find(cells, /composter|lectern/);
+  assert.equal(placed.length, 1);
+  assert.deepEqual(placed[0], [0, 1, 0]);
+});
+
+test("a rejected spot that was air in the design stays air", () => {
+  const cells = design([...POCKET, ["0,1,0", "minecraft:air"],
+    ["9,9,9", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).moved, 1);
+  assert.equal(cells.get("0,1,0"), "minecraft:air");
+});
+
+test("a carpet on the floor is no place for a station", () => {
+  // the only spot by a wall has a carpet; the floor under it is the
+  // lowest, so nothing is placed, and the roof is never used
+  const cells = design([["0,0,0"], ["1,0,0"], ["-1,1,0"], ["-1,2,0"],
+    ["0,1,0", "minecraft:white_carpet"], ["3,5,3"], ["4,5,3"], ["3,6,2"],
+    ["9,9,9", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).moved, 0);
+  assert.equal(cells.get("0,1,0"), "minecraft:white_carpet");
+});
+
+test("a station over air the design leaves in the ground moves", () => {
+  // the air at 9,-1,9 is no block: the lowest layer is still y 0
+  const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"], ["-1,1,0"],
+    ["3,0,0", "minecraft:air"], ["3,1,0", "minecraft:composter"],
+    ["9,-1,9", "minecraft:air"], ["6,1,0", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).removed, 1);
+  assert.notEqual(cells.get("3,1,0"), "minecraft:composter");
+  assert.equal(cells.get("6,1,0"), "minecraft:composter", "on the ground");
+});
+
+// a hut with no floor: walls round x 0..2, z 0..1, from the layer laid
+// in the ground up to y 2, under a roof at y 3 that reaches a block past
+// them; roof cells come first
+function hut() {
+  const list = [];
+  for (let x = -2; x <= 4; x++) {
+    for (let z = -2; z <= 3; z++) list.push([`${x},3,${z}`]);
+  }
+  for (let y = 0; y < 3; y++) {
+    for (const z of [0, 1]) list.push([`-1,${y},${z}`], [`3,${y},${z}`]);
+    for (let x = -1; x <= 3; x++) list.push([`${x},${y},-1`], [`${x},${y},2`]);
+  }
+  return design(list);
+}
+const inHut = ([x, y, z]) => y === 1 && x >= 0 && x <= 2 && z >= 0 && z <= 1;
+
+test("with no floor, a station goes on the ground inside, not under the"
+  + " eaves", () => {
+  const cells = hut();
+  cells.set("1,3,0", "minecraft:composter");
+  assert.equal(tidyDesign(cells).moved, 1);
+  const stations = find(cells, /composter/);
+  assert.equal(stations.length, 1);
+  assert.ok(inHut(stations[0]), "on the ground inside the walls");
+});
+
+test("a station on the ground inside stays, and is no floor for another",
+  () => {
+    const cells = hut();
+    cells.set("0,1,0", "minecraft:composter");
+    cells.set("1,3,1", "minecraft:composter");
+    assert.partialDeepStrictEqual(tidyDesign(cells),
+      { sunk: 0, removed: 1, moved: 1 });
+    assert.equal(cells.get("0,1,0"), "minecraft:composter");
+    assert.equal(cells.get("0,2,0"), undefined);
+    const stations = find(cells, /composter/);
+    assert.equal(stations.length, 2);
+    assert.ok(stations.every(inHut));
+  });
+
+test("a door in the walls keeps the ground inside a floor", () => {
+  const cells = hut();
+  cells.set("3,1,0", "minecraft:oak_door[facing=east,half=lower]");
+  cells.set("3,2,0", "minecraft:oak_door[facing=east,half=upper]");
+  cells.set("1,3,0", "minecraft:composter");
+  assert.equal(tidyDesign(cells).moved, 1);
+  const stations = find(cells, /composter/);
+  assert.equal(stations.length, 1);
+  assert.ok(inHut(stations[0]));
+  assert.notDeepEqual(stations[0], [2, 1, 0], "not beside the door");
+});
+
+test("a station is not put in a passage one cell wide", () => {
+  const list = [];
+  for (let x = 0; x < 5; x++) {
+    list.push([`${x},0,0`], [`${x},1,-1`], [`${x},1,1`]);
+  }
+  const cells = design(list);
+  cells.set("9,9,9", "minecraft:water_cauldron");
+  assert.partialDeepStrictEqual(tidyDesign(cells),
+    { sunk: 0, removed: 1, moved: 0 });
+});
+
+test("a station is not put beside stairs", () => {
+  const cells = design([["0,0,0"], ["0,0,1"], ["1,0,0"], ["1,0,1"],
+    ["-1,1,0"], ["-1,1,1"], ["0,1,1", "minecraft:oak_stairs[facing=east]"],
+    ["9,9,9", "minecraft:composter"]]);
+  assert.equal(tidyDesign(cells).moved, 0);
+});
+
+test("a doorway left open in the walls closes the way in, and no station"
+  + " goes on the roof", () => {
+  const cells = hut();
+  cells.delete("3,1,0");
+  cells.delete("3,2,0");
+  for (let x = -2; x <= 4; x++) cells.set(`${x},4,-2`, STONE);
+  for (const x of [0, 1, 2]) cells.set(`${x},3,0`, "minecraft:composter");
+  const { moved } = tidyDesign(cells);
+  assert.ok(moved > 0);
+  const stations = find(cells, /composter/);
+  assert.equal(stations.length, moved);
+  assert.ok(stations.every(inHut), "inside");
+  assert.equal(cells.get("2,1,0"), undefined, "not beside the doorway");
+});
+
+test("with no floor at the ground, no station goes back", () => {
+  // a roof on posts at y 0..2, with a parapet on its edge
+  const list = [["0,0,0"], ["0,1,0"], ["0,2,0"], ["4,0,4"], ["4,1,4"],
+    ["4,2,4"]];
+  for (let x = 0; x <= 4; x++) {
+    for (let z = 0; z <= 4; z++) list.push([`${x},3,${z}`]);
+    list.push([`${x},4,0`]);
+  }
+  const cells = design(list);
+  cells.set("2,3,2", "minecraft:composter");
+  assert.partialDeepStrictEqual(tidyDesign(cells),
+    { sunk: 0, removed: 1, moved: 0 });
+});
+
+test("stations never cut the floor of a small room in two", () => {
+  // a room x 0..3, z 0..1, with its way in at 4,1,0
+  const list = [];
+  for (let x = -1; x <= 4; x++) {
+    for (let z = -1; z <= 2; z++) {
+      const inside = x >= 0 && x <= 3 && z >= 0 && z <= 1;
+      list.push([`${x},0,${z}`]);
+      if (!inside && !(x === 4 && z === 0)) {
+        list.push([`${x},1,${z}`], [`${x},2,${z}`]);
+      }
+    }
+  }
+  // beds along the far end keep stations off it, so the first spots
+  // are across the room at x 1
+  for (const z of [0, 1]) list.push([`-1,1,${z}`, "minecraft:red_bed"]);
+  const cells = design([...list, ["9,9,9", "minecraft:composter"],
+    ["9,9,8", "minecraft:composter"], ["9,9,7", "minecraft:composter"]]);
+  assert.ok(tidyDesign(cells).moved > 0);
+  const free = new Set();
+  for (let x = 0; x <= 3; x++) {
+    for (const z of [0, 1]) {
+      if (!cells.has(`${x},1,${z}`)) free.add(`${x},${z}`);
+    }
+  }
+  const queue = ["3,0"];
+  free.delete("3,0");
+  while (queue.length) {
+    const [x, z] = queue.pop().split(",").map(Number);
+    for (const next of [`${x + 1},${z}`, `${x - 1},${z}`, `${x},${z + 1}`,
+      `${x},${z - 1}`]) if (free.delete(next)) queue.push(next);
+  }
+  assert.equal(free.size, 0, "every free cell is reached from the door");
+});
+
+test("a station taken out is filled with a wall, not furniture", () => {
+  const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"],
+    ["1,1,0", "minecraft:composter"],
+    ["2,1,0", "minecraft:red_bed[part=foot]"], ["0,1,0", "minecraft:chest"],
+    ["1,1,1", "minecraft:oak_stairs"], ["1,1,-1"]]);
+  tidyDesign(cells);
+  assert.equal(cells.get("1,1,0"), STONE);
+  cells.set("1,1,0", "minecraft:composter");
+  cells.set("2,1,0", "minecraft:oak_fence");
+  tidyDesign(cells);
+  assert.equal(cells.get("1,1,0"), STONE, "a fence is no wall");
 });
