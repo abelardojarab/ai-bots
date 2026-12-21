@@ -107,7 +107,8 @@ test("a usable room is left as it is", () => {
   const cells = design([["0,0,0"], ["1,0,0"], ["2,0,0"],
     ["0,1,0", "minecraft:oak_door[facing=east,half=lower]"],
     ["0,2,0", "minecraft:oak_door[facing=east,half=upper]"],
-    ["2,1,0", "minecraft:composter"]]);
+    ["2,1,0", "minecraft:composter"], ["1,1,0", "minecraft:lantern"],
+    ["9,3,9", "minecraft:lantern[hanging=true]"], ["9,4,9"]]);
   const before = new Map(cells);
   const report = tidyDesign(cells);
   assert.ok(Object.values(report).every((count) => count === 0),
@@ -455,6 +456,89 @@ test("with no floor at the ground, no station goes back", () => {
     { sunk: 0, removed: 1, moved: 0 });
 });
 
+test("a lantern set into the roof hangs under it instead", () => {
+  const cells = compostStation();
+  assert.equal(tidyDesign(cells).hung, 2);
+  assert.equal(cells.get("2,4,3"), "minecraft:dark_oak_slab[type=bottom]");
+  assert.equal(cells.get("2,3,3"), "minecraft:lantern[hanging=true]");
+});
+
+test("a lantern in a 3-sided ceiling with a floor over it fills it", () => {
+  const cells = design([["0,0,0"], ["1,3,1", "minecraft:lantern"],
+    ["0,3,1"], ["2,3,1"], ["1,3,0"], ["1,4,1"]]);
+  assert.equal(tidyDesign(cells).hung, 1);
+  assert.equal(cells.get("1,2,1"), "minecraft:lantern[hanging=true]");
+});
+
+test("a lantern under a beam hangs from it; one under nothing is left out",
+  () => {
+    const cells = design([["0,0,0"], ["5,3,5", "minecraft:lantern"],
+      ["5,4,5", "minecraft:oak_log"], ["8,3,8", "minecraft:lantern"]]);
+    assert.deepEqual(tidyDesign(cells),
+      { sunk: 0, removed: 0, moved: 0, hung: 1, dropped: 1 });
+    assert.equal(cells.get("5,3,5"), "minecraft:lantern[hanging=true]");
+  });
+
+test("a torch with nothing under it is left out, even under a beam", () => {
+  const cells = design([["0,0,0"], ["5,3,5", "minecraft:torch"],
+    ["5,4,5", "minecraft:oak_log"]]);
+  assert.equal(tidyDesign(cells).dropped, 1);
+  assert.equal(cells.get("5,3,5"), "minecraft:air");
+});
+
+test("a torch set into a roof gives the cell back to the roof", () => {
+  const cells = design([["0,0,0"], ["1,3,1", "minecraft:torch"],
+    ["0,3,1"], ["2,3,1"], ["1,3,0"], ["1,3,2"]]);
+  assert.equal(tidyDesign(cells).dropped, 1);
+  assert.equal(cells.get("1,3,1"), STONE);
+});
+
+test("a roof lantern over a door stays out of the door's cell", () => {
+  const upper = "minecraft:oak_door[facing=east,half=upper]";
+  const cells = design([["1,0,1"],
+    ["1,1,1", "minecraft:oak_door[facing=east,half=lower]"],
+    ["1,2,1", upper], ["1,3,1", "minecraft:lantern"],
+    ["0,3,1"], ["2,3,1"], ["1,3,0"], ["1,3,2"]]);
+  assert.equal(tidyDesign(cells).dropped, 1);
+  assert.equal(cells.get("1,2,1"), upper);
+  assert.equal(cells.get("1,3,1"), STONE);
+});
+
+test("lights side by side give the same result in either order", () => {
+  // a lantern at a roof's edge and a torch beside it, both in mid-air
+  const roof = [["0,0,0"], ["0,3,1"], ["1,3,0"], ["1,3,2"], ["2,3,0"],
+    ["2,3,2"]];
+  const lights = [["1,3,1", "minecraft:lantern"], ["2,3,1", "minecraft:torch"]];
+  const results = [lights, [...lights].reverse()].map((order) => {
+    const cells = design([...roof, ...order]);
+    const report = tidyDesign(cells);
+    return [report, cells.get("1,3,1"), cells.get("2,3,1")];
+  });
+  assert.deepEqual(results[0], results[1]);
+  // the torch has two roof sides, and the lantern set into the roof
+  // beside it makes three: no hole is left
+  const [report, lanternCell, torchCell] = results[0];
+  assert.deepEqual([report.hung, report.dropped], [1, 1]);
+  assert.equal(lanternCell, STONE);
+  assert.equal(torchCell, STONE);
+});
+
+test("a roof lantern beside a workstation takes the roof's block", () => {
+  // the composter stands on a block, reachable from the one beside it
+  const cells = design([["0,0,0"], ["-1,3,0"], ["0,3,1"], ["0,3,-1"],
+    ["1,2,0"], ["2,2,0"], ["1,3,0", "minecraft:composter"],
+    ["0,3,0", "minecraft:lantern"]]);
+  tidyDesign(cells);
+  assert.equal(cells.get("1,3,0"), "minecraft:composter");
+  assert.equal(cells.get("0,3,0"), STONE);
+});
+
+test("a lantern on the ground the lowest layer is laid in stays", () => {
+  const cells = design([["0,0,0"], ["2,1,0", "minecraft:lantern"]]);
+  tidyDesign(cells);
+  assert.equal(cells.get("2,1,0"), "minecraft:lantern");
+});
+
 test("stations never cut the floor of a small room in two", () => {
   // a room x 0..3, z 0..1, with its way in at 4,1,0
   const list = [];
@@ -500,4 +584,26 @@ test("a station taken out is filled with a wall, not furniture", () => {
   cells.set("2,1,0", "minecraft:oak_fence");
   tidyDesign(cells);
   assert.equal(cells.get("1,1,0"), STONE, "a fence is no wall");
+});
+
+test("a light under a roof light is judged on the design as it was",
+  () => {
+    // a roof lantern over a floating torch: the lantern may hang only in
+    // a cell that was empty, whichever order the two are fixed in
+    const roof = [["0,0,0"], ["0,3,1"], ["2,3,1"], ["1,3,0"]];
+    const lights = [["1,3,1", "minecraft:lantern"],
+      ["1,2,1", "minecraft:torch"]];
+    const results = [lights, [...lights].reverse()].map((order) => {
+      const cells = design([...roof, ...order]);
+      return [tidyDesign(cells), cells.get("1,3,1"), cells.get("1,2,1")];
+    });
+    assert.deepEqual(results[0], results[1]);
+    assert.deepEqual(results[0].slice(1), [STONE, "minecraft:air"]);
+  });
+
+test("a lantern with two walls beside it is not in a roof", () => {
+  const cells = design([["0,0,0"], ["0,3,1"], ["1,3,0"],
+    ["1,3,1", "minecraft:lantern"]]);
+  assert.equal(tidyDesign(cells).dropped, 1);
+  assert.equal(cells.get("1,3,1"), "minecraft:air");
 });
