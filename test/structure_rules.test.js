@@ -26,6 +26,34 @@ test("a stair standing on the ground needs no rail", () => {
   assert.deepEqual(railColumns(low, ground), []);
 });
 
+test("each fence of a stair's rail stands on a block at its step", () => {
+  const side = railColumns(stair, ground).filter((column) => column.x === 1);
+  assert.ok(side.length);
+  for (const column of side) {
+    assert.equal(column.base, 69 + column.z, `z ${column.z}`);
+  }
+});
+
+// the rail at 0,0 over a walkway at 72 beside one at `upper`
+const railOver = (upper) => railColumns(new Map([["0,0", 72],
+  ["0,1", upper]]), () => 72).find((column) => column.x === 0
+  && column.z === 0);
+
+test("a fence's base stays out of a lower walkway's head room", () => {
+  assert.equal(railOver(75).base, null, "3 over the walkway: its head room");
+  assert.equal(railOver(76).base, 76, "4 over the walkway");
+});
+
+test("a fence reaching down to the ground gets no base", () => {
+  // the rail on ground at 71 beside a walkway at 80 runs down to the
+  // rail of a lower walkway, to just over the ground
+  const walks = new Map([["0,0", 80], ["0,1", 70]]);
+  const rail = railColumns(walks, (x, z) => (x === 1 && z === 0 ? 71 : 60))
+    .find((column) => column.x === 1 && column.z === 0);
+  assert.equal(rail.from, 72);
+  assert.equal(rail.base, null);
+});
+
 test("pillars keep every raised column within 3 blocks of a support", () => {
   const raised = Array.from({ length: 30 }, (_, i) => ({ x: 0, z: i + 1, under: 72 + i }));
   const pillars = pillarColumns(raised, [{ x: 0, z: 0 }], 4);

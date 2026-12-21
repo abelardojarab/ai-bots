@@ -475,7 +475,7 @@ test("a lantern under a beam hangs from it; one under nothing is left out",
     const cells = design([["0,0,0"], ["5,3,5", "minecraft:lantern"],
       ["5,4,5", "minecraft:oak_log"], ["8,3,8", "minecraft:lantern"]]);
     assert.deepEqual(tidyDesign(cells),
-      { sunk: 0, removed: 0, moved: 0, hung: 1, dropped: 1 });
+      { sunk: 0, removed: 0, moved: 0, hung: 1, dropped: 1, railed: 0 });
     assert.equal(cells.get("5,3,5"), "minecraft:lantern[hanging=true]");
   });
 
@@ -606,4 +606,101 @@ test("a lantern with two walls beside it is not in a roof", () => {
     ["1,3,1", "minecraft:lantern"]]);
   assert.equal(tidyDesign(cells).dropped, 1);
   assert.equal(cells.get("1,3,1"), "minecraft:air");
+});
+
+// oak stairs climbing south at x from z `from` to z `to`, each `below`
+// blocks under the height of its z
+const stairs = (x, below, from, to) => Array.from(
+  { length: to - from + 1 }, (_, i) => [`${x},${from + i - below},${from + i}`,
+    "minecraft:oak_stairs[facing=south]"]);
+const RAIL_BASE = "minecraft:stone_bricks", RAIL = "minecraft:oak_fence";
+
+test("a stair over a drop gets a fence 2 high on stone on each side",
+  () => {
+  const cells = design([["0,0,0"], ...stairs(0, 0, 1, 5)]);
+  assert.equal(tidyDesign(cells).railed, 8);
+  for (let y = 2; y <= 5; y++) {
+    for (const x of [1, -1]) {
+      assert.equal(cells.get(`${x},${y},${y}`), RAIL_BASE);
+      assert.equal(cells.get(`${x},${y + 1},${y}`), RAIL);
+      assert.equal(cells.get(`${x},${y + 2},${y}`), RAIL);
+    }
+  }
+  assert.equal(cells.has("1,1,1"), false, "the first step has no drop");
+});
+
+test("a stair against a wall gets no rail on that side", () => {
+  const cells = design([["0,0,0"], ...stairs(0, 0, 1, 5)]);
+  for (let y = 0; y <= 7; y++) {
+    for (let z = 0; z <= 6; z++) cells.set(`1,${y},${z}`, STONE);
+  }
+  assert.equal(tidyDesign(cells).railed, 4);
+  assert.equal(cells.get("1,3,3"), STONE);
+});
+
+test("roof stairs, with no floor before the first, get no rail", () => {
+  const cells = design([["0,0,0"], ...stairs(0, -4, 1, 5)]);
+  assert.equal(tidyDesign(cells).railed, 0);
+  assert.equal(cells.size, 6);
+});
+
+test("a rail never replaces a block, and fences hung without a base get "
+  + "one", () => {
+  const spruce = "minecraft:spruce_fence[north=true]";
+  const cells = design([["0,0,0"], ...stairs(0, 0, 1, 5),
+    ["-1,4,3", spruce], ["-1,5,3", spruce], ["-1,6,5", spruce],
+    ["1,3,3", "minecraft:oak_sign"], ["1,5,4", "minecraft:oak_planks"],
+    ["1,4,2", "minecraft:oak_planks"]]);
+  assert.equal(tidyDesign(cells).railed, 5);
+  assert.equal(cells.has("1,2,2"), false, "a block where the top fence goes");
+  assert.equal(cells.get("1,3,3"), "minecraft:oak_sign");
+  assert.equal(cells.has("1,4,3"), false);
+  assert.equal(cells.has("1,4,4"), false);
+  assert.equal(cells.get("1,5,4"), "minecraft:oak_planks");
+  assert.deepEqual(["-1,3,3", "-1,4,3", "-1,5,3", "-1,5,5", "-1,6,5",
+    "-1,7,5"].map((cellKey) => cells.get(cellKey)),
+  [RAIL_BASE, spruce, spruce, RAIL_BASE, spruce, RAIL]);
+});
+
+// the cells over the steps of each flight in list, from dy 1 to dy 3
+const headRoom = (list) => list.flatMap(([cellKey]) => {
+  const [x, y, z] = cellKey.split(",").map(Number);
+  return [1, 2, 3].map((dy) => `${x},${y + dy},${z}`);
+});
+
+test("a rail never stands where people walk on another flight", () => {
+  // beside the flight at x 0: at x 1 one 3 lower, whose head room and
+  // the way onto its first step are beside x 0's steps; at x -1 one 2
+  // lower, whose last step leads off where x 0's side drops
+  const others = [...stairs(1, 3, 4, 9), ...stairs(-1, 2, 3, 4)];
+  const cells = design([["0,0,0"], ["1,0,3"], ["-1,0,2"],
+    ...stairs(0, 0, 1, 9), ...others]);
+  assert.ok(tidyDesign(cells).railed > 0);
+  for (const cellKey of ["1,1,3", "1,2,3", "1,3,3", "-1,3,5", "-1,4,5",
+    "-1,5,5",
+    ...headRoom(others)]) {
+    assert.equal(cells.has(cellKey), false, cellKey);
+  }
+  assert.equal(cells.get("-1,6,6"), RAIL_BASE, "x -1 past the other flight");
+});
+
+test("a rail may stand 4 over the floor at another flight's ends", () => {
+  // at x 1 a flight 4 lower: the cell before its first step is 4 over
+  // the floor; at x -1 one 3 lower ending at z 5: past it, likewise
+  const cells = design([["0,0,0"], ["1,0,4"], ["-1,0,3"],
+    ...stairs(0, 0, 1, 8), ...stairs(1, 4, 5, 9), ...stairs(-1, 3, 4, 5)]);
+  tidyDesign(cells);
+  assert.equal(cells.get("1,4,4"), RAIL_BASE);
+  assert.equal(cells.get("-1,6,6"), RAIL_BASE);
+});
+
+test("at a turn the higher step's rail stands on the shared side", () => {
+  // up south to a landing at 0,4,5, then up east from 1,5,5
+  const east = "minecraft:oak_stairs[facing=east]";
+  const cells = design([["0,0,0"], ...stairs(0, 0, 1, 4), ["0,4,5"],
+    ["1,5,5", east], ["2,6,5", east], ["3,7,5", east]]);
+  tidyDesign(cells);
+  assert.equal(cells.get("1,5,4"), RAIL_BASE);
+  assert.equal(cells.get("1,6,4"), RAIL);
+  assert.equal(cells.get("2,6,6"), RAIL_BASE, "the outer side of the turn");
 });
