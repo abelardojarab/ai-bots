@@ -563,6 +563,24 @@
       "x2": -153,
       "z1": 143,
       "z2": 147
+    },
+    {
+      "name": "the Wolf Ridge Mining Company building",
+      "x1": -206,
+      "x2": -193,
+      "z1": 60,
+      "z2": 72
+    }
+  ],
+  "deepZones": [
+    {
+      "name": "the Wolf Ridge Mining Company stair, tunnel and room",
+      "x1": -262,
+      "x2": -206,
+      "y1": 13,
+      "y2": 66,
+      "z1": 58,
+      "z2": 73
     }
   ],
   "freeRoam": [

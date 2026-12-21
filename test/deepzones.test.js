@@ -38,3 +38,16 @@ test("an NPC deep in a mine stair is not taken home as fallen; one as "
   assert.deepEqual(await rescueAt(new Vec3(-140.5, 31, 66.5), [stair]),
     ["fell down a hole"]);
 });
+
+test("each mine stair point under y 62, where the rescue timer starts, is "
+  + "in a deep zone", () => {
+    const areas = require("../config/areas.json");
+    const behaviors = require("../config/behaviors.json");
+    const mine = areas["mining company"].areas.mine;
+    const low = [...mine.via, mine].filter((point) => point.y < 62);
+    assert.ok(low.length > 3);
+    for (const point of low) {
+      assert.equal(inDeepZone(point, behaviors.deepZones), true,
+        `${point.x} ${point.y} ${point.z}`);
+    }
+  });

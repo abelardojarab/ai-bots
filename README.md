@@ -77,6 +77,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `config/behaviors.json`: all shared rules and settings:
   - personaRules, schedules, agenda, walls, main places
   - stations and carts, signposts, labels
+  - deepZones: boxes where an NPC may stay deep underground
   - humans (op, gamemode, beds), roles.mayor, advice
   - It is hot-reloaded.
 - `config/areas.json`: rooms and floors of structures (science tower, mansion, Titanic decks...) with `via` walking points.
