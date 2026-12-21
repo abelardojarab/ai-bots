@@ -32,3 +32,19 @@ test("review() has the players' 3 newest builds and a rule, if any",
     assert.match(some.system, /- PLAYERS' TASTE: "playerBuilds" are/);
     assert.doesNotMatch(Object.values(await prompt()).join(), /playerBuilds/);
   });
+
+test("review() asks to automate first, with the town's machines and gaps",
+  async () => {
+    const farm = { type: "farm", status: "done", started: Date.now() };
+    const { system, user } = await prompt({
+      team: { online: () => [], humans: () => [], recentWork: () => "",
+        work: { entries: Array(5).fill(farm) } },
+      allPlaces: () => ({ "cuisine auto-smokers": {} }),
+      works: { data: { projects: [{ label: "golem farm", status: "done" }] } },
+      villagers: { list: () => [{ profession: "farmer" }] } });
+    assert.match(system, /AUTOMATION FIRST[^]*at most one automation project/);
+    assert.match(system, /also when it is inside the walls or yours/);
+    assert.match(user, /\(golem farm\); auto smelter \(cuisine auto-smokers/);
+    assert.match(user, /"automationGaps":\["bots did \\"farm\\" by hand 5 /);
+    assert.match(user, /"1 villager farmers but no auto crop farm for them"/);
+  });
