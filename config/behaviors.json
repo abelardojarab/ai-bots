@@ -1710,5 +1710,79 @@
     "branch mining for diamonds at deepslate level",
     "iron golem farms",
     "villager breeding and job sites"
-  ]
+  ],
+  "cityStyle": {
+    "_about": "The look of the city, used by lib/citystyle.js",
+    "name": "San Francisco, London and Portland",
+    "cities": {
+      "San Francisco": {
+        "look": [
+          "pastel Victorian row houses",
+          "bay windows",
+          "white trim",
+          "cable-car lines on steep streets",
+          "Golden Gate red steel"
+        ],
+        "blocks": [
+          "pink_terracotta",
+          "light_blue_terracotta",
+          "yellow_terracotta",
+          "white_concrete",
+          "red_concrete"
+        ]
+      },
+      "London": {
+        "look": [
+          "brick terraces",
+          "stone civic halls with columns",
+          "red phone boxes",
+          "black lamp posts",
+          "red double-deckers"
+        ],
+        "blocks": [
+          "bricks",
+          "stone_bricks",
+          "quartz_pillar",
+          "dark_oak_planks",
+          "black_concrete"
+        ]
+      },
+      "Portland": {
+        "look": [
+          "craftsman bungalows with porches",
+          "green and timber",
+          "food carts",
+          "bike racks",
+          "murals",
+          "steel bridges"
+        ],
+        "blocks": [
+          "spruce_planks",
+          "stripped_spruce_log",
+          "green_terracotta",
+          "moss_block",
+          "iron_bars"
+        ]
+      }
+    },
+    "stadium": {
+      "look": [
+        "goals with white nets",
+        "floodlight towers",
+        "seats in red and blue team colours",
+        "a scoreboard",
+        "covered stands",
+        "team banners",
+        "corner flags"
+      ],
+      "blocks": [
+        "white_concrete",
+        "red_concrete",
+        "blue_concrete",
+        "sea_lantern",
+        "white_wool",
+        "black_concrete"
+      ]
+    }
+  }
 }

@@ -44,6 +44,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   with nothing holding it); the maintenance round takes them down, turns a
   lantern to a block on its other side or hangs it back on chains.
 - `lib/cityworks.js`: projects (`projects.json`), undo, new paths, reroutes, London street names (`streets.json`), direction signposts (`signposts.json`).
+- `lib/citystyle.js`: the city's look (`cityStyle`: a San Francisco, London and
+  Portland mix) in the persona and design prompts.
 - `lib/labels.js`: door, street and signpost signs in one style (`labels.json`): dark oak, glowing yellow text.
 - `lib/villagers.js` (`villagers.json`), `lib/animals.js` (`animals.json`), `lib/beds.js` (`beds.json`): registries.
 - `lib/storehouse.js`, `lib/inventory.js`, `lib/crafting.js`: the central storehouse and recipes (no items from nothing unless confirmed or "fast").
@@ -76,6 +78,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `config/npcs.json`: the NPCs (model, roles, pet). Add `paid: true` for costly models.
 - `config/behaviors.json`: all shared rules and settings:
   - personaRules, schedules, agenda, walls, main places
+  - cityStyle: the cities the town's look mixes and the blocks for each
   - stations and carts, signposts, labels
   - deepZones: boxes where an NPC may stay deep underground
   - humans (op, gamemode, beds), roles.mayor, advice
