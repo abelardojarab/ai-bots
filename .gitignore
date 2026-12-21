@@ -27,6 +27,7 @@ backups/
 /news.json
 /paths.json
 /places.json
+/player_builds.json
 /projects.json
 /reflections.json
 /routes.json

@@ -155,6 +155,8 @@ class AiBot {
     clearInterval(this.doorTimer);
     this.doorTimer = setInterval(() => this.doorAssist().catch(() => {}), 350);
     this.startJumpListener();
+    bot.on("blockUpdate", (before, after) =>
+      this.ctx?.playerBuilds?.blockUpdate(bot, before, after));
   }
 
   async settle() {
@@ -627,6 +629,11 @@ const reflections = new Reflections();
 townContext.register("reflections", reflections);
 const { BuildResearch } = require("./lib/buildresearch");
 townContext.register("buildResearch", new BuildResearch());
+const { PlayerBuilds } = require("./lib/playerbuilds");
+const playerBuilds = townContext.register("playerBuilds", new PlayerBuilds({
+  team, placeOf: (position) => villagersReg.nearestPlace(position),
+  exclude: HUMAN_EXCLUDE }));
+setInterval(() => playerBuilds.flush(), 60000);
 
 const { Milestones } = require("./lib/milestones");
 const milestones = new Milestones();

@@ -58,6 +58,14 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/nation.js`: the **nation dashboard** (citizens, jobs, beds, landmarks, skills, work per day, lessons) and the national goals from `config/behaviors.json` `nation`. Every NPC's prompt carries the next national goal; the mayor's review gets the full dashboard plus the lessons; players can ask "state of the nation" or use `ACTION: nation`.
 - `lib/events.js` also has `startStadiumFireworks` (ACTION: event fireworks) and `goalFireworks`; soccer launches rockets on every goal and a show at full time.
 - `lib/lessons.js` (`lessons.json`): **learning from failure.** Every failed/blocked/stopped task and every stuck-rescue becomes a one-line lesson written by the NPC's LLM ("When <situation>, <do this instead>"), shared by all NPCs, deduplicated (repeats raise the count), with a success/failure track record per task type. Relevant lessons go into every NPC's prompt before it decides what to do; lessons seen 3+ times are distilled hourly into the shared skill library as `lessons <type>`. Players can ask "what did you learn from your mistakes" or use `ACTION: lessons`.
+- `lib/playerbuilds.js` (`player_builds.json`): **learning from the
+  players.** The NPCs watch the blocks placed near them; a block that
+  appears next to a human player holding it is taken as theirs. One
+  player's placements less than 3 minutes apart and within 20 blocks
+  make a build session; each finished one of 8 blocks or more becomes a
+  note (where, its 12 most used blocks, size, stairs, fences, lanterns
+  and the like, and whether it is a path, building or decoration). The
+  60 newest notes are kept.
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
 - `lib/buildresearch.js` (`build_research.json`): the mayor's build research; it
   compares a city building with players' builds online and proposes upgrades,
