@@ -1784,5 +1784,35 @@
         "black_concrete"
       ]
     }
+  },
+  "automationPlans": {
+    "_about": "Machines the mayor can pick (review(), lib/npc/dialogue.js)",
+    "plans": [
+      {
+        "name": "iron golem farm",
+        "what": "3 villagers who see a zombie spawn golems; lava kills them",
+        "needs": "beds, job blocks, hoppers; a player adds mobs, lava"
+      },
+      {
+        "name": "copper golem sorter",
+        "what": "a copper golem moves items from a copper chest to chests",
+        "needs": "copper chest, chests; a player adds the copper golem"
+      },
+      {
+        "name": "auto crop farm",
+        "what": "a farmer villager tends a field, throws crops onto hoppers",
+        "needs": "composter, fences, hoppers, chest; a player adds 2 villagers"
+      },
+      {
+        "name": "auto smelter",
+        "what": "hoppers feed furnaces ore and fuel, then empty them",
+        "needs": "furnaces, hoppers, 3 chests"
+      },
+      {
+        "name": "sugar cane piston farm",
+        "what": "observers fire pistons at grown cane; hoppers collect",
+        "needs": "observers, pistons, cane, hoppers, chest; a player adds water"
+      }
+    ]
   }
 }

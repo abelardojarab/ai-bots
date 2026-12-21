@@ -48,3 +48,14 @@ test("review() asks to automate first, with the town's machines and gaps",
     assert.match(user, /"automationGaps":\["bots did \\"farm\\" by hand 5 /);
     assert.match(user, /"1 villager farmers but no auto crop farm for them"/);
   });
+
+test("review() lists the machine designs of the config, if any", async () => {
+  const plans = [{ name: "auto smelter", what: "hoppers", needs: "chests" }];
+  const { system, user } = await prompt({
+    behaviors: { automationPlans: { plans } } });
+  assert.match(system, /AUTOMATION DESIGNS: when one of "automationPlans"/);
+  assert.match(user, /"automationPlans":\["auto smelter: hoppers \(needs che/);
+  for (const behaviors of [{}, { automationPlans: {} }]) {
+    assert.match((await prompt({ behaviors })).user, /"automationPlans":\[\]/);
+  }
+});

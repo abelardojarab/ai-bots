@@ -99,6 +99,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - personaRules, schedules, agenda, walls, main places
   - cityStyle: the cities the town's look mixes and the blocks for each
   - stations and carts, signposts, labels
+  - automationPlans: machine designs the mayor can propose
   - deepZones: boxes where an NPC may stay deep underground
   - humans (op, gamemode, beds), roles.mayor, advice
   - It is hot-reloaded.
