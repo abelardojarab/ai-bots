@@ -58,6 +58,41 @@ test("floorplan - roof shingles are not a stair flight", () => {
   assert.equal(fp.fixStairHeadroom(cells), 0, "roof untouched");
 });
 
+// house()'s flight is two runs, x 3 and x 4, of five steps each from the
+// ground floor at z 9 to the upper floor's landing at z 3.
+test("flights - each run of a 2-wide flight, with its landings", () => {
+  const cells = house(), get = getter(cells);
+  const runs = fp.flights(get, fp.flightSteps(get, BOX));
+  assert.equal(runs.length, 2);
+  const run = runs.find((flight) => flight.bottom.x === 3);
+  assert.deepEqual([run.steps.length, run.bottom, run.top],
+    [5, { x: 3, y: 1, z: 9 }, { x: 3, y: 7, z: 3 }]);
+  // no floor one up past the top step: the landing is level with it
+  cells.set("3,6,3", "minecraft:air");
+  const level = fp.flights(get, fp.flightSteps(get, BOX))
+    .find((flight) => flight.bottom.x === 3);
+  assert.deepEqual(level.top, { x: 3, y: 6, z: 3 });
+});
+
+test("flightProblems - none on a walkable flight; each fault is named", () => {
+  const cells = house(), get = getter(cells);
+  const run = fp.flights(get, fp.flightSteps(get, BOX))
+    .find((flight) => flight.bottom.x === 3);
+  assert.deepEqual(fp.flightProblems(get, run), []);
+  const faults = [["3,3,6", "minecraft:stone", /step at 3 3 6 is stone/],
+    ["3,4,6", "minecraft:oak_planks", /3 3 6 has oak_planks 1 above it/],
+    ["3,5,6", "minecraft:oak_planks", /3 3 6 has oak_planks 2 above it/],
+    ["3,6,6", "minecraft:oak_planks", /3 3 6 has oak_planks 3 above it/],
+    ["3,1,9", "minecraft:chest", /bottom of the stairs, 3 1 9/],
+    ["3,2,9", "minecraft:chest", /bottom/],
+    ["3,0,9", "minecraft:air", /bottom/],
+    ["3,8,3", "minecraft:stone", /top of the stairs, 3 7 3/]];
+  for (const [at, block, says] of faults) {
+    const world = new Map(cells).set(at, block);
+    assert.match(fp.flightProblems(getter(world), run).join("; "), says);
+  }
+});
+
 test("schematics - Sponge varints and a vanilla structure file", async () => {
   const S = require("../lib/schematics");
   assert.deepEqual(S.varints([0x05, 0xac, 0x02]), [5, 300]);
