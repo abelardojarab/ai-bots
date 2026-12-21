@@ -155,3 +155,69 @@ test("prose of mid-length words still fits each page", () => {
     assert.ok(shelf.linesOf(page) <= shelf.PAGE_LINES, page);
   }
 });
+
+// a dash, accented letters and a check mark: two and three UTF-8 bytes
+const ACCENTED = "\u2014 \u00fcn\u00efc\u00f8d\u00e9 \u2713";
+
+test("a book is written in commands under the byte limit, in page order",
+  () => {
+    const pages = Array.from({ length: 30 }, (_, i) =>
+      `page ${i} "quoted" back\\slash ${ACCENTED}\nline`);
+    const title = '"'.repeat(shelf.TITLE_CHARS);
+    const commands = shelf.bookCommands({ title, author: "A", pages },
+      [-1000, 133, -1000], 4);
+    assert.ok(commands.length > 1);
+    assert.match(commands[0],
+      /^item replace block -1000 133 -1000 container\.4 with /);
+    assert.match(commands[0],
+      new RegExp('pages:\\["page 0 \\\\"quoted\\\\" back\\\\\\\\slash '
+        + `${ACCENTED}\\\\nline"`));
+    for (const command of commands.slice(1)) {
+      assert.match(command, /mode:"append"/);
+    }
+    for (const command of commands) {
+      assert.ok(Buffer.byteLength(command) <= shelf.COMMAND_BYTES);
+    }
+    const order = commands.join("").match(/"page \d+/g)
+      .map((text) => Number(text.slice(6)));
+    assert.deepEqual(order, pages.map((_, i) => i));
+  });
+
+test("a book with no pages gets one empty page", () => {
+  const commands = shelf.bookCommands({ title: "T", author: "A", pages: [] },
+    [0, 0, 0], 0);
+  assert.equal(commands.length, 1);
+  assert.match(commands[0], /pages:\[""\]/);
+});
+
+test("a page too big for one command is cut short to fit", () => {
+  const huge = "\u2713".repeat(515);
+  const title = "T".repeat(shelf.TITLE_CHARS);
+  const commands = shelf.bookCommands(
+    { title, author: "A", pages: [huge, "next"] }, [0, 0, 0], 0);
+  assert.ok(commands.length >= 1);
+  for (const command of commands) {
+    assert.ok(Buffer.byteLength(command) <= shelf.COMMAND_BYTES);
+  }
+  assert.match(commands[0], /pages:\["\u2713+"[,\]]/);
+  // 355 check marks would not fit: it keeps the most that do, cutting
+  // ten characters at a time
+  assert.equal(commands[0].match(/\u2713/g).length, 345);
+  assert.match(commands.at(-1), /"next"\]/);
+});
+
+test("a page is never cut inside a character", () => {
+  const emoji = "\u{1F600}".repeat(270) + "a";
+  const commands = shelf.bookCommands(
+    { title: "T", author: "A", pages: [emoji] }, [0, 0, 0], 0);
+  assert.equal(commands.length, 1);
+  assert.match(commands[0], /\u{1F600}/u);
+  assert.doesNotMatch(commands[0], /[\ud800-\udbff](?![\udc00-\udfff])/);
+  assert.ok(Buffer.byteLength(commands[0]) <= shelf.COMMAND_BYTES);
+});
+
+test("a title and author too big for any page are refused", () => {
+  assert.throws(() => shelf.bookCommands(
+    { title: "T", author: "A".repeat(1200), pages: ["p"] }, [0, 0, 0], 0),
+  RangeError);
+});
