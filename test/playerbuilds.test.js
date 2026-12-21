@@ -7,13 +7,18 @@ const { Vec3 } = require("vec3");
 
 const files = new Map();
 const logged = [];
+let design = null;   // the design prompt's user part
 require.cache[require.resolve("../lib/core")] = { exports: {
   log: (...parts) => logged.push(parts.join(" ")),
   readJSON: (file, fallback) => structuredClone(files.get(file)) ?? fallback,
   writeJSON: (file, data) => files.set(file, structuredClone(data)),
+  sleep: async () => {}, withTimeout: (promise) => promise,
+  rcon: async () => "", updateJSON: () => {},
+  chatLLM: async (_, system, user) => { design = user; return "no plan"; },
 } };
 const { PlayerBuilds, placer, addPlacement, summarize, describe } =
   require("../lib/playerbuilds");
+const { constructionMethods } = require("../lib/construction");
 
 const MINUTE = 60000;
 const eye = (x, y, z) => ({ x, y, z });
@@ -180,3 +185,50 @@ test("an ended session of 8 placements is noted with its place", () => {
   builds.flush(9 * MINUTE);
   assert.equal(files.has("f1"), false);
 });
+
+const note = (kind, place) => ({ player: "p1", kind, place,
+  size: { w: 1, d: 2, h: 3 }, palette: [["stone", 9]], features: {} });
+const line = (kind, place) =>
+  `- p1 built a ${kind} 1x2x3 near ${place}: stone 9`;
+
+test("recent notes come newest first, none for no count", () => {
+  const builds = watcher([note("path", "a"), note("building", "b"),
+    note("decoration", "c")]);
+  assert.deepEqual(builds.recent(2), [line("decoration", "c"),
+    line("building", "b")].map((text) => text.slice(2)));
+  for (const none of [0, -1, NaN]) assert.deepEqual(builds.recent(none), []);
+});
+
+test("a design gets the players' builds of its kind first", () => {
+  const builds = watcher([note("path", "old"), note("building", "b"),
+    note("decoration", "d"), note("path", "new")]);
+  const taste = (description) => builds.taste(description).split("\n");
+  assert.deepEqual(taste("a garden Path"), ["", "", "How the players " +
+    "build here (follow their taste in blocks and details):",
+  line("path", "new"), line("path", "old"), line("decoration", "d")]);
+  assert.deepEqual(taste("small house").slice(3), [line("building", "b"),
+    line("path", "new"), line("decoration", "d")]);
+  for (const one of ["two Fountains", "benches", "an arch", "a well"]) {
+    assert.deepEqual(taste(one).slice(3), [line("decoration", "d"),
+      line("path", "new"), line("building", "b")]);
+  }
+  assert.deepEqual(taste("a well-lit house"), taste("small house"));
+});
+
+test("without notes a design gets nothing of the players' builds", () =>
+  assert.equal(watcher().taste("road"), ""));
+
+test("the design prompt carries the players' taste when there is one",
+  async () => {
+    const npc = { ...constructionMethods, name: "N1", cfg: { llm: {} },
+      say: async () => {}, ctx: { behaviors: {},
+        playerBuilds: watcher([note("building", "b")]) } };
+    await assert.rejects(npc.designBuild("small house", "p1"),
+      /design plan failed/);
+    assert.equal(design, `Design: small house${npc.ctx.playerBuilds
+      .taste("small house")}`);
+    assert.match(design, /\n- p1 built a building 1x2x3 near b/);
+    delete npc.ctx.playerBuilds;
+    await assert.rejects(npc.designBuild("small house", "p1"));
+    assert.equal(design, "Design: small house");
+  });
