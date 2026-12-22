@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { stationSpot, supplyStation } = require("../lib/stations");
+const { stationSpot, supplyStation, whyKept } = require("../lib/stations");
 
 // a tiny world: stone floor at y 68 everywhere, air above, plus whatever `extra` says
 function world(extra = {}) {
@@ -65,4 +65,43 @@ test("a home gets its own station, else a stored one that goes back when it "
   }
   assert.deepEqual(await supply(water, 1),
     { how: "no spot", at: undefined, calls: [] });
+});
+
+// data is what the live server answers to "data get block"
+test("only an empty, unclaimed station with nothing attached is spare", () => {
+  const holds = (contents) => `1, 2, 3 has the following block data: {${
+    contents}}`;
+  const plain = "The target block is not a block entity";
+  const air = Array(6).fill("air");
+  const why = (changes) => whyKept({ name: "smoker", properties: {},
+    data: holds("Items: []"), near: air, claimed: false, ...changes });
+  const beside = (...near) => ({ near: [...near, ...air].slice(0, 6) });
+  for (const spare of [{}, { name: "composter", properties: { level: 0 },
+    data: plain }, { name: "cauldron", data: plain },
+  { name: "lectern", properties: { has_book: false }, data: holds("z: 1") },
+  beside("cave_air", "stone", "smoker")]) {
+    assert.equal(why(spare), null, JSON.stringify(spare));
+  }
+  for (const [reason, ...cases] of [
+    [/not a spare/, { name: "barrel" }, { name: "stone" }],
+    [/in use/, { claimed: true }],
+    [/could not be read/, { data: null }, { data: "" },
+      { data: "That position is not loaded" }],
+    [/contents/, { data: holds("Items: [{Slot: 0b}]") },
+      { name: "lectern", properties: { has_book: true }, data: holds("z: 1") },
+      { name: "lectern", properties: { has_book: false },
+        data: holds('Book: {id: "minecraft:written_book"}') },
+      { name: "composter", properties: { level: 3 }, data: plain },
+      { name: "lava_cauldron", data: plain }],
+    [/not loaded/, beside("air", "air", null)],
+    [/machine/, beside("air", "hopper")],
+    [/attached/, beside("lantern"), beside("air", "oak_hanging_sign"),
+      beside("air", "soul_lantern"), beside("air", "bell"),
+      ...["oak_wall_sign", "stone_button", "lever", "ladder",
+        "tripwire_hook", "bell", "vine"]
+        .map((side) => beside("air", "stone", side))]]) {
+    for (const each of cases) {
+      assert.match(why(each) ?? "spare", reason, JSON.stringify(each));
+    }
+  }
 });

@@ -108,6 +108,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 ## How to operate
 
 - **One-off job:** write `admin.json`, e.g. `{"jobs":[{"npc":"Laguna","type":"signposts"}]}`. The scheduler runs it within 20 s during daytime.
+- **Spare workstations:** the job `{"npc":"Laguna","type":"tidystations","stations":[[x,y,z]]}` puts the listed ones into the storehouse, except any in use, and writes an undo file to `backups/`.
 - **Test chat as a player:** `LINES='[["Laguna come here",15000]]'` with `node chattest.js`, run in a node:22-alpine container on the ai-bots network.
 - **Rules the family asked for:**
   - walk, don't teleport, unless told
