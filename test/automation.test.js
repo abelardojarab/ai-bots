@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { automationReport } = require("../lib/automation");
+const { automationReport, machineLabel } = require("../lib/automation");
 
 const NOW = 10 * 24 * 3600000;
 const HOUR = 3600000;
@@ -28,6 +28,38 @@ test("finds machines in place names, signs and finished projects", () => {
 test("a project stopped halfway is no machine", () => {
   const projects = [{ label: "golem farm", status: "done", stopped: true }];
   assert.match(report({ projects }).text, /missing: iron golem farm/);
+});
+
+// the task's own words tell the machine, up to where it is to stand
+test("a machine's label tells which one it is, and nothing else's does",
+  () => {
+    const iron = "Iron Works iron golem farm";
+    for (const task of ["an iron golem farm by the wall",
+      "a stand-by golem farm", "a by-pass golem farm",
+      "a nearby golem farm"]) {
+      assert.equal(machineLabel("Iron Works", task), iron, task);
+    }
+    assert.equal(machineLabel("The Golem Farm", "an iron golem farm"),
+      "The Golem Farm");
+    for (const where of ["near", "BESIDE", "behind", "by", "at", "next to",
+      "in front of"]) {
+      const task = `a shed ${where} the golem farm`;
+      assert.equal(machineLabel("Shed", task), "Shed", where);
+    }
+    assert.equal(machineLabel("Shed", "near the golem farm, a shed"), "Shed");
+  });
+
+// the 40 characters end in the machine's name, which a cut would lose
+test("a label has at most 40 characters and no spare space", () => {
+  const long = "x".repeat(50);
+  assert.equal(machineLabel(long, "a shed"), long.slice(0, 40));
+  const smelter = (name) => machineLabel(name, "an auto smelter");
+  assert.equal(smelter(long), `${long.slice(0, 27)} auto smelter`);
+  assert.equal(smelter(`${long.slice(0, 26)} yy`),
+    `${long.slice(0, 26)} auto smelter`);
+  assert.equal(smelter(`${long.slice(0, 38)} auto smelter`),
+    `${long.slice(0, 27)} auto smelter`);
+  assert.equal(smelter(" "), "auto smelter");
 });
 
 // a place and a finished project of one name are one machine
