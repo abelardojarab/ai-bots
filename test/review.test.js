@@ -1,16 +1,20 @@
 // What the mayor's review() asks its model: a stub of lib/core.js (it
-// needs the live secrets) records the prompt and fails.
+// needs the live secrets) records the prompt, then answers reply or fails.
 const test = require("node:test"), assert = require("node:assert/strict");
 const asked = [];
+let reply = null;
 require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   log: () => {}, readJSON: (file, fallback) => fallback,
   chatLLM: async (_, system, user) => {
-    asked.push({ system, user }); throw new Error("stub"); } } };
+    asked.push({ system, user });
+    return reply ?? Promise.reject(Error("stub")); } } };
 const { setGlobalContext } = require("../lib/context");
 const { dialogueMethods } = require("../lib/npc/dialogue");
 // Returns the prompt of a review of an empty town with town's parts.
-async function prompt(town = {}) {
+// The model answers with answer, or fails when that is null.
+async function prompt(town = {}, answer = null) {
   asked.length = 0;
+  reply = answer;
   setGlobalContext({ behaviors: {}, dayTime: async () => "noon",
     team: { online: () => [], humans: () => [], recentWork: () => "",
       work: { entries: [] } },
@@ -20,8 +24,8 @@ async function prompt(town = {}) {
     villagers: { list: () => [] }, playerBuilds: { recent: () => [] },
     ...town });
   await dialogueMethods.review.call({ name: "Gemini", cfg: { llm: {} } }, {});
-  assert.equal(asked.length, 1);
-  return asked[0];
+  assert.equal(asked.length, answer ? 2 : 1); // 2: a helper's advice first
+  return asked.at(-1);
 }
 
 test("review() has the players' 3 newest builds and a rule, if any",
@@ -59,3 +63,22 @@ test("review() lists the machine designs of the config, if any", async () => {
     assert.match((await prompt({ behaviors })).user, /"automationPlans":\[\]/);
   }
 });
+
+test("review() starts one machine at a time, assigned or proposed",
+  async () => {
+    const items = [], todo = { data: { items }, open: () => items,
+      text: () => "", add: (text) => items[items.push(
+        { id: items.length, text, status: "open" }) - 1],
+      update: (id, change) => Object.assign(items[id], change) };
+    const plan = JSON.stringify({ propose: [{ task: "build a redstone item "
+      + "sorter" }], assign: ["design an automatic farm", "check the mine",
+      "design a redstone golem farm"].map((task) => ({ npc: "Qwen", task })) });
+    await prompt({ todo, buildResearch: { turn: async () => [] },
+      news: { historyText: () => "", data: {}, save: () => {} },
+      team: { humans: () => [], recentWork: () => "", addWork: () => {},
+        online: () => [{ name: "Qwen", cfg: {}, agendaFor: () => [] }],
+        isNpc: () => true, work: { entries: [] } } }, plan);
+    assert.deepEqual(items.map(({ text, status }) =>
+      `${status} ${text.split(" ").at(-1)}`),
+    ["open farm", "open mine", "proposed sorter", "proposed farm"]);
+  });

@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { spotOf, decide, playerAsked, awaitingOK, toPropose,
-  asksForBuild } =
+  asksForBuild, bigProjectOpen } =
   require("../lib/approval");
 
 const inside = (x, z) => x > -100 && x < 100 && z > -50 && z < 200;
@@ -142,3 +142,13 @@ test("a task that extends a short waiting proposal is awaiting the OK",
       assert.equal(waits(blank, "add shutters"), false, `text "${blank}"`);
     }
   });
+
+test("a machine to build or what the mayor approved is a big project", () => {
+  const open = (text, status = "open", mayorApproved = false) =>
+    bigProjectOpen([{ text, status, mayorApproved }]);
+  assert.deepEqual(["open", "working", "claimed", "done"].map((status) =>
+    open("design a golem farm", status)), [true, true, true, false]);
+  assert.equal(open("a new town hall", "open", true), true);
+  for (const task of ["build a bakery", "harvest the golem farm",
+    "build a shed near the golem farm"]) assert.equal(open(task), false);
+});
