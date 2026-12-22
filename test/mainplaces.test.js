@@ -23,3 +23,15 @@ test("a name that is the key in another case is not repeated", () =>
 test("a place without a signpost name is listed by its key", () => {
   for (const none of [undefined, {}]) assert.equal(listed(none), plain);
 });
+
+// Returns the place list with the live config, every main place at 0 0 0.
+function liveList() {
+  const live = require("../config/behaviors.json");
+  setGlobalContext({ behaviors: live, allPlaces: () => Object.fromEntries(
+    live.mainPlaces.map((place) => [place, { x: 0, y: 0, z: 0 }])) });
+  return dialogueMethods.mainPlacesText();
+}
+test("live config: a station is listed with its signpost name", () =>
+  assert.ok(liveList().includes("north station, called Baker St Stn")));
+test("live config: the library tower is listed as the Planetarium", () =>
+  assert.ok(liveList().includes("science tower, called Planetarium")));

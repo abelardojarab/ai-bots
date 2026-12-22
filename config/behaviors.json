@@ -729,7 +729,7 @@
       "y": 70,
       "z": 27,
       "place": "science tower",
-      "title": "Science Tower",
+      "title": "Planetarium",
       "subtitle": "Entrance"
     },
     {
@@ -1047,7 +1047,7 @@
       "storehouse": "Storehouse",
       "aquarium": "Aquarium",
       "titanic": "Titanic",
-      "science tower": "Science Tower",
+      "science tower": "Planetarium",
       "water park": "Water Park",
       "castle": "Castle",
       "farm": "Farm",
