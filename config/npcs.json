@@ -43,7 +43,7 @@
       },
       "llm": {
         "url": "http://192.168.3.13:11434/v1/chat/completions",
-        "model": "laguna-s-2.1:q4_K_M"
+        "model": "laguna-s-2.1:ud-q4_k_xl"
       },
       "personality": "a gentle gardener who adores flowers, farm animals and horses",
       "pet": {
