@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { stationSpot } = require("../lib/stations");
+const { stationSpot, supplyStation } = require("../lib/stations");
 
 // a tiny world: stone floor at y 68 everywhere, air above, plus whatever `extra` says
 function world(extra = {}) {
@@ -36,4 +36,33 @@ test("a station already at home is reused, not doubled", async () => {
   const s = await existingStation({ x: 0, y: 69, z: 0 }, "minecraft:cartography_table", w);
   assert.deepEqual([s.x, s.y, s.z], [2, 69, 1]);
   assert.equal(await existingStation({ x: 0, y: 69, z: 0 }, "minecraft:loom", w), null);
+});
+
+test("a home gets its own station, else a stored one that goes back when it "
+  + "can't be set down, else none", async () => {
+  const bed = { x: 0, y: 69, z: 0 };
+  const supply = async (extra, stored, fits = true) => {
+    const calls = [];
+    const { how, spot } = await supplyStation(bed, "minecraft:loom", {
+      is: world({ "0,69,0": "minecraft:red_bed", ...extra }),
+      withdraw: async (block) => { calls.push(block); return stored; },
+      place: async ({ x, y, z }) => { calls.push([x, y, z]); return fits; },
+      putBack: async (block) => calls.push(`${block} back`) });
+    return { how, at: spot && [spot.x, spot.y, spot.z], calls };
+  };
+  assert.deepEqual(await supply({ "2,69,1": "minecraft:loom" }, 1),
+    { how: "took", at: [2, 69, 1], calls: [] });
+  assert.deepEqual(await supply({}, 1), { how: "placed", at: [-2, 69, 0],
+    calls: ["minecraft:loom", [-2, 69, 0]] });
+  assert.deepEqual(await supply({}, 1, false), { how: "not placed",
+    at: undefined, calls: ["minecraft:loom", [-2, 69, 0],
+      "minecraft:loom back"] });
+  assert.deepEqual(await supply({}, 0), { how: "none stored", at: undefined,
+    calls: ["minecraft:loom"] });
+  const water = {};
+  for (let x = -5; x <= 5; x++) {
+    for (let z = -5; z <= 5; z++) water[`${x},68,${z}`] = "minecraft:water";
+  }
+  assert.deepEqual(await supply(water, 1),
+    { how: "no spot", at: undefined, calls: [] });
 });

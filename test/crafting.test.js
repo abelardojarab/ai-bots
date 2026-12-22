@@ -82,3 +82,24 @@ test("workstations and their parts are made as in the game", () => {
     assert.ok(game.some((recipe) => isDeepStrictEqual(recipe, ours)), id);
   }
 });
+
+test("what a station uses: stock first, then crafted parts, no more than "
+  + "there is", () => {
+  const uses = (id, stock) =>
+    crafting.materialsFor(id, (item) => stock[item] ?? 0);
+  assert.deepEqual(uses("barrel", { oak_planks: 6, oak_slab: 2 }),
+    { take: { oak_planks: 6, oak_slab: 2 }, left: {} });
+  // one slab is there; the other comes from a batch of 6
+  assert.deepEqual(uses("barrel", { oak_planks: 9, oak_slab: 1 }),
+    { take: { oak_planks: 9, oak_slab: 1 }, left: { oak_slab: 5 } });
+  assert.equal(uses("barrel", { oak_planks: 8, oak_slab: 1 }), null);
+  // 6 slabs are one whole batch
+  assert.deepEqual(uses("composter", { oak_planks: 3, oak_slab: 1 }),
+    { take: { oak_planks: 3, oak_slab: 1 }, left: {} });
+  // 7 slabs take two batches; a bookshelf's 3 books are 3 crafts
+  assert.deepEqual(uses("composter", { oak_planks: 6 }),
+    { take: { oak_planks: 6 }, left: { oak_slab: 5 } });
+  assert.deepEqual(uses("lectern", { oak_planks: 9, paper: 9, leather: 3 }),
+    { take: { oak_planks: 9, paper: 9, leather: 3 }, left: { oak_slab: 2 } });
+  assert.equal(uses("brewing_stand", { cobblestone: 64 }), null);
+});
