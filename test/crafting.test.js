@@ -103,3 +103,11 @@ test("what a station uses: stock first, then crafted parts, no more than "
     { take: { oak_planks: 9, paper: 9, leather: 3 }, left: { oak_slab: 2 } });
   assert.equal(uses("brewing_stand", { cobblestone: 64 }), null);
 });
+
+test("a recipe is added to the shared note once", () => {
+  const { addRecipe } = crafting;
+  const note = addRecipe("", "lectern");
+  assert.equal(note, "lectern: 4 oak slab + 1 bookshelf.");
+  assert.equal(addRecipe(note, "lectern"), null);
+  assert.equal(addRecipe(note, "composter"), `${note} composter: 7 oak slab.`);
+});

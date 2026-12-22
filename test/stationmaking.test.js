@@ -75,7 +75,8 @@ async function rounds(id, inventory, wanted = [id], stop = false) {
   const report = { working: 2, total: 3, problems: [], wanted };
   setGlobalContext({ dayTime: async () => 6000, inventory,
     villagers: { check: async () => report, list: () => [] },
-    labels: { rebuild: async () => ({}) }, team: { humans: () => [] } });
+    labels: { rebuild: async () => ({}) }, team: { humans: () => [] },
+    skills: () => ({ get: () => null, upsert: async () => {} }) });
   const message = await activitiesMethods.villagerRounds.call({
     makeStation: activitiesMethods.makeStation,
     workshopFor: (station) => station,
@@ -123,3 +124,30 @@ test("after a stop nothing more is taken or made", async () => {
   assert.match(said, /no time for a composter/);
   assert.deepEqual(used, ["refresh", "composter"]);
 });
+
+test("each stored station's recipe is noted once for all; a failed save "
+  + "costs no station",
+  async () => {
+    const saved = [], skills = {};
+    let full = false;
+    const make = (id, unstorable) => {
+      setGlobalContext({ skills: () => ({ get: (name) => skills[name],
+        async upsert(skill) {
+          if (full) throw Error("full");
+          saved.push(skill);
+          skills[skill.name] = skill;
+        } }), inventory: store({ oak_planks: 6, string: 2,
+          paper: 2 }, unstorable) });
+      return activitiesMethods.makeStation.call({ name: "Qwen",
+        workshopFor: () => {}, workAt: async () => {} }, id);
+    };
+    assert.equal(await make("loom", "loom"), "no room");
+    assert.deepEqual(saved, []);
+    for (const id of ["loom", "composter", "loom"]) await make(id);
+    const name = "recipes for workstations", by = "Qwen";
+    const loom = "loom: 2 string + 2 oak planks.";
+    assert.deepEqual(saved, [{ name, by, note: loom },
+      { name, by, note: `${loom} composter: 7 oak slab.` }]);
+    full = true;
+    assert.equal(await make("cartography_table"), null);
+  });
