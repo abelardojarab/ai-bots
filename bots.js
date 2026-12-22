@@ -381,6 +381,7 @@ class AiBot {
   endJob() {
     if (this.scaffold) this.dropScaffold().catch(() => {});
     if (!this.job || !this.job.changes.length) { this.job = null; return; }
+    this.job.stopped = !!this.cancel;
     try { this.ctx?.works?.recordJob(this, this.job); } catch (e) { log(this.name, "project record failed:", e.message); }
     if (this.job.upkeep) { this.job = null; return; }
     try { fs.writeFileSync(path.join(UNDO_DIR, `undo_${this.name}.json`), JSON.stringify(this.job)); } catch {}

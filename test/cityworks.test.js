@@ -50,6 +50,17 @@ test("CityWorks - project lifecycle and query matching", () => {
   assert.equal(works.find("floating decorations", "Laguna"), repair);
 });
 
+test("a build stopped halfway is marked, and can still be undone", () => {
+  const works = new CityWorks({}, "mock");
+  works.data = { nextId: 1, projects: [] };
+  const record = (stopped) => works.recordJob({ name: "Qwen" },
+    { changes: [[0, 70, 0]], label: "golem farm", stopped });
+  assert.equal(record(false).stopped, false);
+  const half = record(true);
+  assert.equal(half.stopped, true);
+  assert.equal(works.find("golem farm", "Qwen"), half);
+});
+
 test("LONDON street pool - contains expected Sherlock Holmes / historic London streets", () => {
   assert.ok(LONDON.includes("Pall Mall"));
   assert.ok(LONDON.includes("Savile Row"));

@@ -24,6 +24,12 @@ test("finds machines in place names, signs and finished projects", () => {
   assert.match(text, /missing: auto crop farm, sugar cane piston farm\./);
 });
 
+// it is recorded as done, so that it can be undone
+test("a project stopped halfway is no machine", () => {
+  const projects = [{ label: "golem farm", status: "done", stopped: true }];
+  assert.match(report({ projects }).text, /missing: iron golem farm/);
+});
+
 // a place and a finished project of one name are one machine
 test("every machine found lists each name once, and none is missing", () => {
   const { text } = report({
