@@ -88,3 +88,14 @@ test("a missing material the player agreed to is made up", async () => {
   const { said } = await craft("torch", { coal: 1 }, { confirmed: true });
   assert.match(said, /^Your torch is ready/);
 });
+
+test("a stored workstation is fetched, and only that", async () => {
+  const materials = { string: 2, oak_planks: 2 };
+  const spent = [["string", -2], ["oak_planks", -2]];
+  assert.deepEqual((await craft("loom", { loom: 1, ...materials })).moved,
+    [["loom", -1], ["minecraft:loom", 1]]);
+  assert.deepEqual((await craft("loom", materials)).moved,
+    [...spent, ["minecraft:loom", 1]]);
+  assert.deepEqual((await craft("torch", { torch: 4, ...torch })).moved,
+    [...burnt, ["torch", 4]]);
+});

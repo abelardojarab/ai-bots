@@ -1,5 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { isDeepStrictEqual } = require("node:util");
 const crafting = require("../lib/crafting");
 
 test("crafting.resolveItem - resolves item names from natural text", () => {
@@ -57,5 +58,27 @@ test("crafting.RECIPES - lamp posts and machines are craftable", () => {
   };
   for (const [id, recipe] of Object.entries(expected)) {
     assert.deepEqual(crafting.RECIPES[id], recipe, id);
+  }
+});
+
+test("workstations and their parts are made as in the game", () => {
+  const data = require("minecraft-data")("1.21.4");
+  // Returns a game recipe in the form RECIPES has.
+  const own = ({ inShape, result }) => {
+    const recipe = result.count > 1 ? { _makes: result.count } : {};
+    for (const item of inShape.flat()) {
+      if (item === null) continue;
+      const { name } = data.items[item];
+      recipe[name] = (recipe[name] ?? 0) + 1;
+    }
+    return recipe;
+  };
+  for (const id of ["barrel", "blast_furnace", "brewing_stand",
+    "cartography_table", "cauldron", "composter", "fletching_table",
+    "grindstone", "lectern", "loom", "smithing_table", "smoker",
+    "stonecutter", "furnace", "bookshelf", "oak_slab", "stone_slab"]) {
+    const game = data.recipes[data.itemsByName[id].id].map(own);
+    const ours = crafting.RECIPES[id];
+    assert.ok(game.some((recipe) => isDeepStrictEqual(recipe, ours)), id);
   }
 });
