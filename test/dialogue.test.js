@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { FACTS, YES, NO } = require("../lib/npc/dialogue");
+const { FACTS, YES, NO, dialogueMethods } = require("../lib/npc/dialogue");
+const { setGlobalContext } = require("../lib/context");
 
 test("FACTS regex - correctly classifies canonical queries", () => {
   // 1. Places
@@ -55,4 +56,20 @@ test("Admin commands regex - identifies operator requests", () => {
   // Normal chat shouldn't trigger adminRegex
   assert.doesNotMatch("hello Gemini how are you?", adminRegex);
   assert.doesNotMatch("where is the nearest station?", adminRegex);
+});
+
+test("dispatchAction() starts a build or design only when the message asks "
+  + "for one, setting up a machine included", async () => {
+  setGlobalContext({ behaviors: { dedupe: {} } });
+  const started = async (type, message) => {
+    const queue = [];
+    await dialogueMethods.dispatchAction.call(
+      { enqueueHuman: (task) => queue.push(task.type) },
+      [null, type, "it"], "Steve", message);
+    return queue;
+  };
+  for (const type of ["build", "design"]) {
+    assert.deepEqual(await started(type, "set up an iron golem farm"), [type]);
+    assert.deepEqual(await started(type, "set up a picnic"), []);
+  }
 });

@@ -1,6 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { spotOf, decide, playerAsked, awaitingOK, toPropose } =
+const { spotOf, decide, playerAsked, awaitingOK, toPropose,
+  asksForBuild } =
   require("../lib/approval");
 
 const inside = (x, z) => x > -100 && x < 100 && z > -50 && z < 200;
@@ -86,6 +87,24 @@ test("a task that repeats a proposal still waiting is awaiting the OK",
       assert.equal(waits("proposed", blank), false, `task "${blank}"`);
     }
   });
+
+test("setting up a listed machine is approved, and started, like a build; "
+  + "chores and other set-ups are not", () => {
+  for (const name of ["iron golem farm", "copper golem sorter",
+    "auto smelter", "sugar cane piston farm"]) {
+    for (const verb of ["Build", "Set up", "install", "make"]) {
+      const task = `${verb} the ${name}`;
+      assert.equal(decide(task, { x: 500, z: 0 }, inside), "player");
+      assert.equal(decide(task, { x: 0, z: 0 }, inside), "mayor");
+      assert.equal(asksForBuild(task), true);
+    }
+  }
+  for (const task of ["check the auto smelter", "set up a picnic"]) {
+    assert.equal(decide(task, { x: 500, z: 0 }, inside), "none");
+    assert.equal(asksForBuild(task), false);
+  }
+  assert.equal(asksForBuild("construct a shed"), true);
+});
 
 test("a review proposes the mayor's new ideas first, less a slot for a new "
   + "upgrade", () => {
