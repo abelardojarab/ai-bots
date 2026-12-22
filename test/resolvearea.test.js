@@ -5,6 +5,7 @@ const { TownContext, setGlobalContext } = require("../lib/context");
 const { movementMethods } = require("../lib/npc/movement");
 
 const areas = {
+  lane: { areas: { hall: {} } },
   "st. mary": { areas: { entrance: {}, hall: {} } },
   mine: { aliases: ["mines"], areas: { entrance: {}, hall: {} } },
   park: { aliases: ["wolf ridge", "dock"], areas: { entrance: {}, hall: {} } },
@@ -31,6 +32,15 @@ test("a name, alias or room is said literally, as whole words with an s "
   assert.equal(room("the firm lobby"), "hall");
   assert.equal(room("the firm lobbying"), undefined);
   assert.equal(room("the mine hall entrances"), "hall");
+});
+
+test("entrance or outside, as a word, is the way in if there is one and no "
+  + "floor matches", () => {
+  assert.equal(room("the planetarium floor 5 entrance"), "floor 5");
+  assert.equal(room("top floor of the mine hall entrance"), "entrance");
+  assert.equal(room("outside the mine hall"), "entrance");
+  assert.equal(room("the mine hall reentrance outsider"), "hall");
+  assert.equal(room("the lane hall entrance"), "hall");
 });
 
 test("the longest name said wins, the first in the file on a tie", () => {
