@@ -49,7 +49,8 @@ function saveState() {
 // ---------- shared context & places ----------
 const { TownContext } = require("./lib/context");
 const { PlacesManager } = require("./lib/places");
-const { houseEntrance, STYLES, constructionMethods, matchImported } = require("./lib/construction");
+const { houseEntrance, STYLES, constructionMethods, buildStyle,
+} = require("./lib/construction");
 
 const placesMgr = new PlacesManager({
   filePath: path.join(__dirname, "places.json"),
@@ -427,7 +428,11 @@ async function baseRunTask(t) {
         this.busy = { label: "building a Titanic-style ship" };
         return this.buildShip(t, /\b(big|large|huge|bigger)\b/i.test(t.message ?? "") ? 61 : 41);
       }
-      const style = STYLES.includes(t.arg) ? t.arg : matchImported(`${t.arg ?? ""} ${t.text ?? ""}`) ?? "medieval_house";
+      const style = buildStyle(t.arg, t.text);
+      if (!style) {
+        this.busy = { label: `designing and building ${t.text}` };
+        return this.designBuild(t.text, t.player, t.here);
+      }
       this.busy = { label: `building a ${style.replace(/_/g, " ")}` };
       return this.build(style, t);
     }
