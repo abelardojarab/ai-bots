@@ -11,6 +11,7 @@ const areas = {
   quay: { aliases: ["dock"], areas: { entrance: {}, hall: {} } },
   firm: { aliases: ["wolf ridge firm"],
     areas: { entrance: {}, hall: { aliases: ["lobby"] } } },
+  tower: require("../config/areas.json")["science tower"],
 };
 setGlobalContext(new TownContext({ areas: () => areas }));
 const resolve = (query) => movementMethods.resolveArea(query)?.loc ?? null;
@@ -35,4 +36,11 @@ test("a name, alias or room is said literally, as whole words with an s "
 test("the longest name said wins, the first in the file on a tie", () => {
   assert.equal(resolve("the wolf ridge firm hall"), "firm");
   assert.equal(resolve("the dock hall"), "park");
+});
+
+test("the name that named the place is not also its room's key", () =>
+  assert.equal(resolve("take me to the planetarium"), null));
+test("a floor or another name of the room still reaches it", () => {
+  assert.equal(room("the planetarium floor 5"), "floor 5");
+  assert.equal(room("the planetarium dome"), "planetarium");
 });

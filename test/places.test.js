@@ -47,6 +47,15 @@ test("PlacesManager - loads and looks up exact place keys", () => {
   assert.equal(playerHouse[1].x, -32);
 });
 
+test("PlacesManager - a place's alias beats a sign of that name; any other "
+  + "exact name is itself", () => {
+  const mgr = new PlacesManager({});
+  mgr.places = { dome: { source: "sign" }, farm: { source: "sign" },
+    tower: { aliases: ["dome", "port"] }, port: {} };
+  assert.deepEqual(["dome", "farm", "port"].map((name) => mgr.find(name)[0]),
+    ["tower", "farm", "port"]);
+});
+
 test("PlacesManager - handles fuzzy queries with stop-words", () => {
   const mgr = new PlacesManager({});
   mgr.places = {
