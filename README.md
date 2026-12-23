@@ -106,6 +106,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - A fresh clone starts with none of them, and the modules that read them start with no data.
   - `config/` stays tracked, but the bots can edit it (`SET:`/`WRITE:`). Commit their changes or revert them before pushing.
 - `lib/todo.js`: shared to-do list (`todo.json`). `lib/chatlog.js`: shared chat history (`chatlog.json`, bounded).
+- **Chat or routine log** (`lib/npc/speech.js`): the chat has what the players asked for, answers, danger warnings, the Gazette, visits and the mayor's review. What the NPCs report about their own chores goes to `routine.log` (`tail -f routine.log`), which rotates at 1 MB and keeps 5 old files (`lib/routinelog.js`).
 - `config/npcs.json`: the NPCs (model, roles, pet). Add `paid: true` for costly models.
 - `config/behaviors.json`: all shared rules and settings:
   - personaRules, schedules, agenda, walls, main places

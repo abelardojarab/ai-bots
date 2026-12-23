@@ -171,25 +171,6 @@ class AiBot {
     return state.claims.find((c) => c.by === this.name && c.style === style && !c.done && c.site);
   }
 
-  async say(text) {
-    const pos = this.bot.entity?.position;
-    if (pos) {
-      await rcon(`playsound minecraft:entity.villager.ambient player @a ${pos.x.toFixed(1)} ${pos.y.toFixed(1)} ${pos.z.toFixed(1)} 1 ${this.cfg.pitch}`);
-    }
-    let clean = text.replace(/\s+/g, " ").replace(/^\/+/, "").trim();
-    if (this.speakingTo && !new RegExp(`\\b${this.speakingTo}\\b`, "i").test(clean) && !/^(Town check|Stock:|Recent|Wolf Ridge Gazette|We're on the pitch|Beds:)/i.test(clean)) {
-      if (!/^(everyone|everybody|team|all|both)\b/i.test(clean) && ![...BOT_NAMES].some((b) => new RegExp(`^${b}\\b`, "i").test(clean))) {
-        clean = `${this.speakingTo}, ${clean}`;
-      }
-    }
-    this.recent = [...(this.recent ?? []), `${new Date().toISOString().slice(11, 16)} ${clean.slice(0, 160)}`].slice(-8);
-    this.ctx?.chatlog?.add(this.name, clean, "npc");
-    for (let i = 0; i < clean.length; i += 230) {
-      this.bot.chat(clean.slice(i, i + 230));
-      await sleep(400);
-    }
-  }
-
   onChat(username, message) {
     if (!username || username === this.name || username === "Rcon" || username === "Server") return;
     if (BOT_NAMES.has(username.toLowerCase())) return;
@@ -490,6 +471,7 @@ const { Games } = require("./lib/games");
 const { Labels } = require("./lib/labels");
 const { Scheduler } = require("./lib/scheduler");
 const { ChatLog } = require("./lib/chatlog");
+const { RoutineLog } = require("./lib/routinelog");
 const { Animals } = require("./lib/animals");
 const { Beds } = require("./lib/beds");
 const { Carts } = require("./lib/carts");
@@ -514,6 +496,7 @@ const villagersReg = new Villagers(() => placesMgr.all(), inventory);
 const games = new Games(team);
 const labels = new Labels();
 const chatlog = new ChatLog();
+const routineLog = new RoutineLog();
 const todo = new Todo();
 const tools = new Tools(Object.values(SECRETS).filter((v) => typeof v === "string"));
 
@@ -629,7 +612,7 @@ const townContext = new TownContext({
   friendOf: (name) => { const f = behaviors.friendships.find((r) => r.a === name || r.b === name); return f ? (f.a === name ? f.b : f.a) : null; },
   dayTime: async () => { const r = await rcon("time query day"); const n = Number((r ?? "").match(/(\d+) tick/)?.[1]); return Number.isFinite(n) ? n % 24000 : null; },
   blocksDoorway,
-  chatlog,
+  chatlog, routineLog,
   animals,
   beds,
   cityBoxes,
@@ -781,7 +764,8 @@ setInterval(async () => {
     if (Date.now() - (hero.lastGuardSay ?? 0) > 60000) {
       hero.lastGuardSay = Date.now();
       const what = found.map((g) => g.replace(/^#?minecraft:/, "").replace("undead", "undead monster").replace(/_/g, " ")).join(" and ");
-      hero.say(`Watch out, ${player}! I took care of the ${what} near you.`).catch(() => {});
+      hero.say(`Watch out, ${player}! I took care of the ${what} near you.`,
+        { routine: false }).catch(() => {});
     }
   }
 }, 6000);
