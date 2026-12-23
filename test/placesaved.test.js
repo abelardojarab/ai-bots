@@ -45,7 +45,7 @@ const builder = { ...constructionMethods, name: "Qwen", say: nothing,
   finishEntrance: nothing, checkStairs: nothing,
   findSiteNear: () => site, findSite: () => site,
   bot: { entity: { position: { x: 0, y: 69, z: 0 } }, players: {},
-    creative: { stopFlying: () => {} }, blockAt: () => null,
+    blockAt: () => null,
     lookAt: nothing, swingArm: () => {} } };
 
 test("a finished design or house can be found by name; a second one of the "

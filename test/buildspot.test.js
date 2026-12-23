@@ -1,25 +1,17 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("fs"), path = require("path");
 const { constructionMethods, buildStyle } = require("../lib/construction");
 
 // a builder whose moves are recorded; scaffold and walk say how the
 // climb and the walk end: true, false or "throw"
-function builder({ scaffold = true, walk = true, fly = true } = {}) {
+function builder({ scaffold = true, walk = true } = {}) {
   const calls = [];
   const outcome = (value) => (value === "throw"
     ? Promise.reject(new Error("blocked")) : Promise.resolve(value));
   return {
     calls,
-    bot: {
-      creative: {
-        stopFlying: () => calls.push("stop"),
-        startFlying: () => calls.push("start"),
-        flyTo: (point) => {
-          calls.push(`fly ${point.x} ${point.y} ${point.z}`);
-          return fly ? Promise.resolve() : Promise.reject(new Error("no"));
-        },
-      },
-    },
+    hopToGround: async (x, z) => calls.push(`hop ${x} ${z}`),
     climbScaffold: (x, z, feetY) => {
       calls.push(`climb ${x} ${z} ${feetY}`);
       return outcome(scaffold);
@@ -35,7 +27,7 @@ const CORNERS = [[-3, -2], [9, -2], [9, 4], [-3, 4]];
 const reach = (stub, layerY, onWater) => constructionMethods.reachBuildSpot
   .call(stub, SITE, CORNERS[0], CORNERS[2], layerY, 70, onWater);
 
-test("a high layer is reached up the scaffold, without flying", async () => {
+test("a high layer is reached up the scaffold", async () => {
   const stub = builder();
   assert.equal(await reach(stub, 3), "scaffold");
   assert.deepEqual(stub.calls, ["climb 97 198 70"]);
@@ -44,35 +36,46 @@ test("a high layer is reached up the scaffold, without flying", async () => {
 test("a low layer is reached on foot at the next corner", async () => {
   const stub = builder();
   assert.equal(await reach(stub, 2), "walked");
-  assert.deepEqual(stub.calls, ["stop", "walk 109.5 64 204.5"]);
+  assert.deepEqual(stub.calls, ["walk 109.5 64 204.5"]);
 });
 
-test("the builder flies when the climb or the walk fails", async () => {
-  for (const [layerY, options] of [[5, { scaffold: false }],
-    [5, { scaffold: "throw" }],
+test("the builder hops to the ground at the corner when the climb or the "
+  + "walk fails", async () => {
+  for (const [layerY, options, onWater] of [[5, { scaffold: false }],
+    [5, { scaffold: "throw" }], [0, { scaffold: false }, true],
     [0, { walk: false }], [0, { walk: "throw" }]]) {
     const stub = builder(options);
-    assert.equal(await reach(stub, layerY), "flew",
+    assert.equal(await reach(stub, layerY, onWater), "hopped",
       JSON.stringify(options));
-    assert.deepEqual(stub.calls.slice(-2), ["start", "fly 109.5 70 204.5"]);
+    assert.equal(stub.calls.length, 2);
+    assert.equal(stub.calls[1], "hop 109 204");
   }
 });
 
-test("on water a low layer is flown to, never walked", async () => {
-  const stub = builder();
-  assert.equal(await reach(stub, 0, true), "flew");
-  assert.deepEqual(stub.calls, ["start", "fly 109.5 70 204.5"]);
+test("a failed hop is caught", async () => {
+  const stub = builder({ walk: false });
+  stub.hopToGround = async () => { throw new Error("no answer"); };
+  assert.equal(await reach(stub, 0), "hopped");
 });
 
-test("on water a high layer still goes up the scaffold", async () => {
-  const stub = builder();
-  assert.equal(await reach(stub, 3, true), "scaffold");
-  assert.deepEqual(stub.calls, ["climb 97 198 70"]);
+test("on water every layer is reached up the scaffold", async () => {
+  for (const layerY of [0, 3]) {
+    const stub = builder();
+    assert.equal(await reach(stub, layerY, true), "scaffold");
+    assert.deepEqual(stub.calls, ["climb 97 198 70"]);
+  }
 });
 
-test("a failed flight is caught", async () => {
-  const stub = builder({ walk: false, fly: false });
-  assert.equal(await reach(stub, 0), "flew");
+// It finds mineflayer's flight calls only. A tp into the air is not found,
+// as its height is a number like any other.
+test("no file in lib/ calls mineflayer's creative flight", () => {
+  const lib = path.join(__dirname, "..", "lib");
+  assert.ok(fs.existsSync(path.join(lib, "construction.js")));
+  for (const file of fs.readdirSync(lib, { recursive: true })) {
+    if (!file.endsWith(".js")) continue;
+    assert.doesNotMatch(fs.readFileSync(path.join(lib, file), "utf8"),
+      /\b(startFlying|flyTo|creative\.fly)\b/, file);
+  }
 });
 
 test("a build task's blueprint: a house style, the best match, the medieval "
