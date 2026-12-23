@@ -767,6 +767,26 @@
   },
   "extraLabels": [
     {
+      "kind": "standing",
+      "rotation": 8,
+      "x": -74,
+      "y": 74,
+      "z": 20,
+      "place": "city mine station",
+      "title": "Mine Train",
+      "subtitle": "To the mine"
+    },
+    {
+      "kind": "standing",
+      "rotation": 8,
+      "x": -185,
+      "y": 65,
+      "z": 62,
+      "place": "mining company station",
+      "title": "Mine Train",
+      "subtitle": "City or mine"
+    },
+    {
       "kind": "wall",
       "facing": "north",
       "x": -44,
@@ -1012,6 +1032,50 @@
     "player house": "Our Watchtower Home",
     "aiden house": "Aiden's House",
     "abe house": "Abe's House"
+  },
+  "mineLine": {
+    "_about": "The train to the mine: stations in track order, the city's first; entrance is where one steps over the west wall to its platform; track is the line's boxes x1 z1 x2 z2, the tunnel's last.",
+    "entrance": [-69, 74, 19],
+    "stations": [
+      {
+        "name": "city mine station",
+        "stop": [
+          [-78, 74, 18],
+          [-76, 74, 18]
+        ],
+        "button": [-77, 74, 19],
+        "dispenser": [-79, 74, 19],
+        "chest": [-80, 74, 20],
+        "platform": [-76, 74, 20]
+      },
+      {
+        "name": "mining company station",
+        "stop": [
+          [-189, 65, 60],
+          [-187, 65, 60]
+        ],
+        "button": [-188, 65, 61],
+        "dispenser": [-190, 65, 61],
+        "chest": [-191, 65, 62],
+        "platform": [-187, 65, 62]
+      },
+      {
+        "name": "mine",
+        "stop": [
+          [-260, 16, 60],
+          [-258, 16, 60]
+        ],
+        "button": [-259, 16, 61],
+        "dispenser": [-257, 16, 61],
+        "chest": [-256, 16, 61],
+        "platform": [-259, 16, 62]
+      }
+    ],
+    "track": [
+      [-150, 18, -73, 18],
+      [-150, 19, -150, 60],
+      [-260, 60, -151, 60]
+    ]
   },
   "stationCarts": [
     {

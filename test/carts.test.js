@@ -151,6 +151,54 @@ test("a ride gets out near the right station and leaves the cart",
     assert.equal(sent.at(-1), "ride Qwen dismount");
   });
 
+test("a ride from a stop with no button sets a cart down there and pushes "
+  + "it off, or fails when it cannot get in", async () => {
+  const { button, ...bare } = FAR;
+  const ride = scripted([[0, -38], [0, 0], [0, 38]]);
+  ride.cart.dispense = async () => assert.fail("no dispenser there");
+  assert.equal(await ride.cart.ride({ name: "Qwen" }, bare, STATION,
+    [STATION], 60000), true);
+  assert.deepEqual(ride.pushes(), [1]);
+  assert.equal(ride.sent[0],
+    `summon minecraft:minecart ${bare.dispenser.map((block) => block + 0.5)
+      .join(" ")}`);
+  assert.ok(!ride.sent.some((command) => /redstone_block/.test(command)));
+  const none = scripted([[0, -38]], [], "north_south", false);
+  assert.equal(await none.cart.ride({ name: "Qwen" }, bare, STATION,
+    [STATION], 60000), false);
+});
+
+test("a cart resting at a stop of its own line, or where the ride began, "
+  + "is launched from there",
+  async () => {
+    const own = { ...MID, button: [1, 65, 21] };
+    const { sent, cart } = scripted([[0, 22], [0, 22], [0, -38]]);
+    cart.D.behaviors.stationCarts = [];
+    await cart.ride({ name: "Qwen" }, STATION, FAR, [own, FAR], 60000);
+    assert.ok(sent.includes("setblock 1 65 21 minecraft:redstone_block"));
+    const first = scripted([[0, 38], [0, 38], [0, -38]]);
+    first.cart.D.behaviors.stationCarts = [];
+    await first.cart.ride({ name: "Qwen" }, STATION, FAR, [FAR], 60000);
+    assert.equal(first.sent.filter((command) => command
+      === "setblock 1 65 40 minecraft:redstone_block").length, 2);
+  });
+
+test("an empty cart is taken off the track, into the chest if there is one",
+  async () => {
+    const chest = [2, 64, 40];
+    for (const [reply, station, stored] of [
+      ["Killed Minecart", { ...STATION, chest }, 1],
+      ["Killed Minecart", STATION, 0],
+      ["No entity was found", { ...STATION, chest }, 0]]) {
+      const { sent, cart } = carts(() => reply);
+      let count = 0;
+      cart.store = async (_, number) => { count += number; };
+      await cart.putAway("Qwen", station);
+      assert.equal(count, stored);
+      assert.match(sent[0], /nbt=!\{Passengers:\[\{\}\]\}\]$/);
+    }
+  });
+
 test("a cancelled ride stops, and the rider gets out", async () => {
   const { sent, cart } = carts();
   cart.dispense = async () => "cart-uuid";

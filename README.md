@@ -53,6 +53,9 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/gates.js`: the redstone gates of the city wall
   (`config/behaviors.json` `gates`): an NPC presses the button beside a
   shut gate, walks through and shuts it again; `ACTION: gate` works one.
+- `lib/mineline.js`: the train to the mine (`config/behaviors.json`
+  `mineLine`): city, Mining Company, mine and the end of the upper tunnel.
+  Mining trips there and walks to the company take it.
 - `lib/tunnel.js`: the floor, cave fences, lights and rails that a mining
   trip sets in each cell of the mine's tunnels.
 - `lib/deepzones.js`: places where an NPC is meant to be deep underground
