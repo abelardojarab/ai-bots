@@ -2042,7 +2042,7 @@
       {
         "name": "copper golem sorter",
         "what": "a copper golem moves items from a copper chest to chests",
-        "needs": "copper chest, chests; a player adds the copper golem"
+        "needs": "copper chest, chests; a player adds the copper golem and waxes it with honeycomb, else it turns into a statue"
       },
       {
         "name": "auto crop farm",

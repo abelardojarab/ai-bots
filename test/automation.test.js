@@ -134,3 +134,7 @@ test("an empty town reports none and only the sorter gap", () => {
   assert.match(text, /traders: none\. Done by hand in the last day: nothing/);
   assert.deepEqual(gaps, ["no copper golem sorter"]);
 });
+
+test("the copper golem plan says to wax it", () => assert.match(
+  JSON.stringify(require("../config/behaviors.json").automationPlans),
+  /waxes it with honeycomb/));
