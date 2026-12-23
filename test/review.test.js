@@ -10,9 +10,11 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
     return reply ?? Promise.reject(Error("stub")); } } };
 const { setGlobalContext } = require("../lib/context");
 const { dialogueMethods } = require("../lib/npc/dialogue");
+const { bigProjectOpen } = require("../lib/approval");
 // Returns the prompt of a review of an empty town with town's parts.
-// The model answers with answer, or fails when that is null.
-async function prompt(town = {}, answer = null) {
+// The model answers with answer, or fails when that is null; what the mayor
+// says is added to said.
+async function prompt(town = {}, answer = null, said = []) {
   asked.length = 0;
   reply = answer;
   setGlobalContext({ behaviors: {}, dayTime: async () => "noon",
@@ -23,8 +25,11 @@ async function prompt(town = {}, answer = null) {
     allPlaces: () => ({}), works: { data: { projects: [] } },
     villagers: { list: () => [] }, playerBuilds: { recent: () => [] },
     ...town });
-  await dialogueMethods.review.call({ name: "Gemini", cfg: { llm: {} } }, {});
-  assert.equal(asked.length, answer ? 2 : 1); // 2: a helper's advice first
+  await dialogueMethods.review.call({ name: "Gemini", cfg: { llm: {} },
+    say: async (text) => said.push(text) }, {});
+  // each helper online is asked for advice first
+  const { team } = { team: { online: () => [] }, ...town };
+  assert.equal(asked.length, team.online().length + 1);
   return asked.at(-1);
 }
 
@@ -47,7 +52,6 @@ test("review() asks to automate first, with the town's machines and gaps",
       works: { data: { projects: [{ label: "golem farm", status: "done" }] } },
       villagers: { list: () => [{ profession: "farmer" }] } });
     assert.match(system, /AUTOMATION FIRST[^]*at most one automation project/);
-    assert.match(system, /also when it is inside the walls or yours/);
     assert.match(user, /\(golem farm\); auto smelter \(cuisine auto-smokers/);
     assert.match(user, /"automationGaps":\["bots did \\"farm\\" by hand 5 /);
     assert.match(user, /"1 villager farmers but no auto crop farm for them"/);
@@ -64,21 +68,139 @@ test("review() lists the machine designs of the config, if any", async () => {
   }
 });
 
+// Runs a review with the to-do items ({ text, status, ... }) and the
+// model's plan, with the helpers online, and a player too when said is a
+// list for what the mayor says; returns each item as "status text".
+async function applied(start, plan, helpers = ["Qwen"], said = null) {
+  const items = start.map((item, id) => ({ id, by: "Gemini", ...item }));
+  const todo = { data: { items }, text: () => "",
+    open: () => items.filter(({ status }) => status === "open"),
+    add: (text, _, more) => items[items.push(
+      { id: items.length, text, status: "open", ...more }) - 1],
+    update: (id, change) => Object.assign(items[id], change) };
+  await prompt({ todo, buildResearch: { turn: async () => [] },
+    news: { historyText: () => "", data: {}, save: () => {} },
+    team: { humans: () => (said ? ["Steve"] : []), addWork: () => {},
+      recentWork: () => "",
+      online: () => helpers.map((name) =>
+        ({ name, cfg: {}, agendaFor: () => [] })),
+      isNpc: () => true, work: { entries: [] } } }, JSON.stringify(plan), said);
+  return items.map(({ text, status }) => `${status} ${text}`);
+}
+const forQwen = (...tasks) => tasks.map((task) => ({ npc: "Qwen", task }));
+
 test("review() starts one machine at a time, assigned or proposed",
   async () => {
-    const items = [], todo = { data: { items }, open: () => items,
-      text: () => "", add: (text) => items[items.push(
-        { id: items.length, text, status: "open" }) - 1],
-      update: (id, change) => Object.assign(items[id], change) };
-    const plan = JSON.stringify({ propose: [{ task: "build a redstone item "
-      + "sorter" }], assign: ["design an automatic farm", "check the mine",
-      "design a redstone golem farm"].map((task) => ({ npc: "Qwen", task })) });
-    await prompt({ todo, buildResearch: { turn: async () => [] },
-      news: { historyText: () => "", data: {}, save: () => {} },
-      team: { humans: () => [], recentWork: () => "", addWork: () => {},
-        online: () => [{ name: "Qwen", cfg: {}, agendaFor: () => [] }],
-        isNpc: () => true, work: { entries: [] } } }, plan);
-    assert.deepEqual(items.map(({ text, status }) =>
-      `${status} ${text.split(" ").at(-1)}`),
-    ["open farm", "open mine", "proposed sorter", "proposed farm"]);
+    assert.deepEqual(await applied([], {
+      propose: [{ task: "build a redstone item sorter" }],
+      assign: forQwen("design an automatic farm", "check the mine",
+        "design a redstone golem farm") }),
+    ["open design an automatic farm", "open check the mine",
+      "proposed build a redstone item sorter",
+      "proposed design a redstone golem farm"]);
+  });
+
+test("review() starts builds outside the walls, tells where, and moves its "
+  + "queue on, without a player's OK", async () => {
+  assert.deepEqual(await applied([], {
+    propose: [{ task: "build a lighthouse", x: 900, z: 900 },
+      { task: "build a windmill" }] }),
+  ["open build a lighthouse at 900 900", "proposed build a windmill"]);
+  assert.deepEqual(await applied([], { assign: [
+    { npc: "Qwen", task: "plant trees at 60 30", x: 60, z: 30 },
+    { npc: "Qwen", task: "add a bench", x: 1, z: -2 },
+    { npc: "Qwen", task: "add a bench", x: 1, z: -2 }] }),
+  ["open plant trees at 60 30", "open add a bench at 1 -2"]);
+  assert.deepEqual(await applied(
+    ["demolish the old mill", "build a bakery"].map((text) =>
+      ({ text, status: "proposed" })),
+    { propose: [{ task: "build a lighthouse" }] }),
+  ["cancelled demolish the old mill", "open build a bakery",
+    "proposed build a lighthouse"]);
+});
+
+test("review() expires only queued projects older than a week, also one "
+  + "the plan names",
+  async () => {
+    const daysAgo = (days) => new Date(Date.now() - days * 86400000)
+      .toISOString();
+    assert.deepEqual(await applied([
+      { text: "build a bakery", status: "proposed", created: daysAgo(8) },
+      { text: "build a mill", status: "proposed", created: daysAgo(6) },
+      { text: "check the mine", status: "open", created: daysAgo(9) }],
+    { assign: forQwen("build a bakery") }),
+    ["cancelled build a bakery", "open build a mill",
+      "open check the mine"]);
+  });
+
+test("a queued project a player approves counts as the big one under way",
+  async () => {
+    const item = { id: 5, text: "build a lighthouse", status: "proposed" };
+    setGlobalContext({ team: { get: () => null }, todo: { find: () => item,
+      update: (_, change) => Object.assign(item, change) } });
+    await dialogueMethods.todoTask.call({ say: async () => {} },
+      { message: "approve #5", player: "Steve" });
+    assert.equal(item.status, "open");
+    assert.equal(bigProjectOpen([item]), true);
+  });
+
+test("only a player starts a queued project early", async () => {
+  const item = { id: 5, text: "build a lighthouse", status: "proposed" };
+  setGlobalContext({ todo: { find: () => item,
+    update: () => assert.fail("started") } });
+  const said = [];
+  await dialogueMethods.todoTask.call({ say: async (text) => said.push(text) },
+    { message: "approve #5" });
+  assert.match(said.join(), /Only a player can start/);
+});
+
+test("any NPC tells what waits in the mayor's queue", async () => {
+  const ask = async (items) => {
+    const said = [];
+    setGlobalContext({ todo: { data: { items } } });
+    await dialogueMethods._doHandleRequest.call(
+      { say: async (text) => said.push(text) }, "Steve", "list the proposals");
+    return said.join();
+  };
+  assert.match(await ask([{ id: 5, text: "build a pier", status: "proposed" },
+    { id: 6, text: "fish", status: "open" }]),
+  /^Next in the mayor's queue: #5 build a pier\. They start one at a time/);
+  assert.equal(await ask([]), "The mayor's project queue is empty.");
+});
+
+test("review() starts nothing while no helper is online", async () => {
+  assert.deepEqual(await applied(
+    [{ text: "build a bakery", status: "proposed" }],
+    { propose: [{ task: "build a lighthouse" }] }, []),
+  ["proposed build a bakery", "proposed build a lighthouse"]);
+});
+
+test("review() drops a teardown nobody asked for and never assigns a "
+  + "queued project", async () => {
+  assert.deepEqual(await applied([
+    { text: "build a port", status: "working", mayorApproved: true },
+    { text: "build a bakery", status: "proposed" }],
+  { assign: forQwen("move the fountain", "build a bakery"),
+    propose: [{ task: "reroute the market street" }] }),
+  ["working build a port", "proposed build a bakery"]);
+  // also when it is that project's turn
+  assert.deepEqual(await applied([
+    { text: "build a bakery at 5 6", status: "proposed" }],
+  { assign: forQwen("build a bakery") }), ["open build a bakery at 5 6"]);
+});
+
+test("review() tells the mayor to approve every build itself", async () => {
+  const { system } = await prompt();
+  assert.match(system, /YOU APPROVE EVERY NEW BUILD, inside or outside/);
+  assert.doesNotMatch(system, /DaddyAbe79 approves|needs? the player's OK/);
+});
+
+test("review() tells the players what comes next and asks for no OK",
+  async () => {
+    const said = [];
+    await applied([], { summary: "All is well.", assign: forQwen("fish"),
+      propose: [{ task: "build a pier" }, { task: "build a mill" }] },
+    ["Qwen"], said);
+    assert.deepEqual(said, ["Team check-in: All is well. Jobs: Qwen: fish; "
+      + "Qwen: build a pier. Planned after that: build a mill."]);
   });

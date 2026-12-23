@@ -1,44 +1,53 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { spotOf, decide, playerAsked, awaitingOK, toPropose,
-  asksForBuild, bigProjectOpen } =
-  require("../lib/approval");
+const { playerAsked, forbidden, fromQueue, isQueued, toPropose,
+  asksForBuild, bigProjectOpen, withSpot } = require("../lib/approval");
 
-const inside = (x, z) => x > -100 && x < 100 && z > -50 && z < 200;
+const isNpc = (name) => name === "Gemini";
+const queued = (id, text) => ({ id, text, by: "Gemini (boss)",
+  status: "proposed" });
 
-test("the mayor approves builds inside the walls; the player approves builds outside them", () => {
-  assert.equal(decide("build a bakery at -20 69 60", { x: -20, z: 60 }, inside), "mayor");
-  assert.equal(decide("build a watchtower", { x: 400, z: 60 }, inside), "player");
-  assert.equal(decide("build a watchtower", null, inside), "player");   // nowhere known: ask
+test("tearing down, moving or rerouting is forbidden unless a player asked; "
+  + "a new build or a repair never is", () => {
+  const asked = [{ by: "Steve", status: "open", text: "fix the tower" }];
+  for (const verb of ["demolish", "move", "reroute", "tear down", "remove",
+    "destroy", "undo", "rebuild", "replace"]) {
+    assert.equal(forbidden([], `${verb} the old tower`, isNpc), true, verb);
+    assert.equal(forbidden(asked, `${verb} the old tower`, isNpc), false);
+  }
+  for (const task of ["build a watchtower at 400 70 60",
+    "replace the missing torches", "replace broken fences",
+    "replace any burnt lamp", "replace all missing signs"]) {
+    assert.equal(forbidden([], task, isNpc), false, task);
+  }
 });
 
-test("mines, redstone machines and layered farms are the mayor's call anywhere", () => {
-  assert.equal(decide("dig a branch mine at 500 12 500", { x: 500, z: 500 }, inside), "mayor");
-  assert.equal(decide("build a redstone sorting machine", { x: 900, z: 0 }, inside), "mayor");
-  assert.equal(decide("build a layered farm east of the river", { x: 300, z: 10 }, inside), "mayor");
+test("a task gets the mayor's spot unless it names x and then z", () => {
+  for (const [task, x, z, text] of [
+    ["build a mill", 0, -5, "build a mill at 0 -5"],
+    ["build a mill at 0 -5", 0, -5, "build a mill at 0 -5"],
+    ["build a mill at x 60, z 30", 60, 30, "build a mill at x 60, z 30"],
+    ["build a 12-bed inn", 1, 2, "build a 12-bed inn at 1 2"],
+    ["build a pier at -20 60", 20, 60, "build a pier at -20 60 at 20 60"],
+    ["build 20 stalls", 20, 20, "build 20 stalls at 20 20"],
+    ["build a mill", 5, undefined, "build a mill"],
+    ["build a mill", undefined, 5, "build a mill"]]) {
+    assert.equal(withSpot(task, { x, z }), text);
+  }
 });
 
-test("tearing down, moving or rerouting always goes to the player", () => {
-  assert.equal(decide("demolish the old tower", { x: 0, z: 0 }, inside), "player");
-  assert.equal(decide("reroute the market street", { x: 0, z: 0 }, inside), "player");
-});
-
-test("a change to an existing building goes to the player, even a mine",
-  () => {
-    assert.equal(decide("add a bell tower", { x: 0, z: 0 }, inside, true),
-      "player");
-    assert.equal(decide("dig a branch mine", null, inside, true), "player");
-  });
-
-test("chores need no approval", () => {
-  assert.equal(decide("check the lightning rods", null, inside), "none");
-});
-
-test("spotOf reads x and z from the item, the text, or a named place", () => {
-  assert.deepEqual(spotOf({ x: 3, z: 4 }, "build a hut"), { x: 3, z: 4 });
-  assert.deepEqual(spotOf({}, "build a hut at -20 69 60"), { x: -20, z: 60 });
-  assert.deepEqual(spotOf({}, "build a hut near the plaza", () => ["plaza", { x: 1, z: 2 }]), { x: 1, z: 2 });
-  assert.equal(spotOf({}, "build a hut"), null);
+test("the oldest queued project starts when no big one is on; a forbidden "
+  + "one is dropped", () => {
+  const items = [queued(1, "reroute the market street"),
+    queued(2, "build a bakery"), queued(3, "build a mill")];
+  const ids = ({ drop, start }) => [drop.map(({ id }) => id), start?.id];
+  assert.deepEqual(ids(fromQueue(items, isNpc)), [[1], 2]);
+  const busy = { id: 4, text: "build a port", status: "working",
+    mayorApproved: true };
+  assert.deepEqual(ids(fromQueue([...items, busy], isNpc)),
+    [[1], undefined]);
+  assert.deepEqual(fromQueue([{ ...busy, status: "done" }], isNpc),
+    { drop: [], start: null });
 });
 
 test("only a player's to-do item, not cancelled, is a player's ask", () => {
@@ -66,10 +75,10 @@ test("a player's ask matches on words of 5 letters or more, any case",
     assert.equal(asked("paint the BARNS", "move the barns"), true);
   });
 
-test("a task that repeats a proposal still waiting is awaiting the OK",
+test("a task that repeats a queued project is queued",
   () => {
     const text = "Add bay windows with white_concrete trim to the manor";
-    const waits = (status, task) => awaitingOK([{ status, text }], task);
+    const waits = (status, task) => isQueued([{ status, text }], task);
     assert.equal(waits("proposed", text), true);
     assert.equal(waits("proposed", text.toUpperCase()), true);
     assert.equal(waits("proposed", "add BAY windows with white_con, now"),
@@ -81,26 +90,22 @@ test("a task that repeats a proposal still waiting is awaiting the OK",
     }
     assert.equal(waits("proposed", "build a bakery"), false);
     assert.equal(waits("proposed", "  ADD bay windows"), true);
-    assert.equal(awaitingOK([{ status: "proposed", text: `Please ${text}` }],
+    assert.equal(isQueued([{ status: "proposed", text: `Please ${text}` }],
       "add BAY windows with white_con, now"), true);
     for (const blank of ["", "   "]) {
       assert.equal(waits("proposed", blank), false, `task "${blank}"`);
     }
   });
 
-test("setting up a listed machine is approved, and started, like a build; "
-  + "chores and other set-ups are not", () => {
+test("setting up a listed machine is started like a build; chores and "
+  + "other set-ups are not", () => {
   for (const name of ["iron golem farm", "copper golem sorter",
     "auto smelter", "sugar cane piston farm"]) {
     for (const verb of ["Build", "Set up", "install", "make"]) {
-      const task = `${verb} the ${name}`;
-      assert.equal(decide(task, { x: 500, z: 0 }, inside), "player");
-      assert.equal(decide(task, { x: 0, z: 0 }, inside), "mayor");
-      assert.equal(asksForBuild(task), true);
+      assert.equal(asksForBuild(`${verb} the ${name}`), true);
     }
   }
   for (const task of ["check the auto smelter", "set up a picnic"]) {
-    assert.equal(decide(task, { x: 500, z: 0 }, inside), "none");
     assert.equal(asksForBuild(task), false);
   }
   assert.equal(asksForBuild("construct a shed"), true);
@@ -126,9 +131,9 @@ test("a review proposes the mayor's new ideas first, less a slot for a new "
   assert.equal(tasks(long, [], ["x".repeat(29)], 2).length, 1);
 });
 
-test("a task that extends a short waiting proposal is awaiting the OK",
+test("a task that extends a short queued project is queued",
   () => {
-    const waits = (text, task) => awaitingOK([{ status: "proposed", text }],
+    const waits = (text, task) => isQueued([{ status: "proposed", text }],
       task);
     const short = " Add shutters to the manor ";
     assert.equal(waits(short, "add shutters to the manor with trapdoors"),

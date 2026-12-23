@@ -60,8 +60,7 @@ test("a look reads two pages and proposes two upgrades at the place",
   async () => {
     const got = await turn(research());
     assert.deepEqual(got, [0, 1].map((i) => ({ task: `add t${i}`,
-      why: `compared with builds online: w${i}`, x: 1, z: 2,
-      change: true })));
+      why: `compared with builds online: w${i}`, x: 1, z: 2 })));
     assert.equal(calls.length, 4);
     assert.deepEqual(calls.slice(0, 3).map((call) => call.slice(1)), [
       ["minecraft Rome style soccer stadium build tutorial", 5],

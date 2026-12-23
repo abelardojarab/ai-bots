@@ -73,10 +73,10 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
 - `lib/buildresearch.js` (`build_research.json`): the mayor's build research; it
   compares a city building with players' builds online and proposes upgrades,
-  which the player approves. A `buildResearch` block in
+  which join the mayor's project queue. A `buildResearch` block in
   `config/behaviors.json` sets `everyHours` and `targets`
   (`{ place, kind }`); without it, it is off. Leave it off: no bot action
-  changes a building that exists yet, so an approved upgrade would go up
+  changes a building that exists yet, so an upgrade would go up
   beside it, if at all.
 - `lib/skills.js` + `skills/`: the shared skill library. It has one markdown file per skill (versioned, with sources and earlier versions) plus `skills/index.json`. Any NPC's `learn <topic>` researches the web (SearXNG plus page text) and adds or improves a skill for everyone.
 - **Web tools** (`lib/core.js`): `webSearch` (SearXNG at `http://searxng:8080`) and `webFetch` (Firecrawl scrape, with plain fetch as a fallback). NPCs use them by replying `SEARCH: <query>` or `FETCH: <url>`.
