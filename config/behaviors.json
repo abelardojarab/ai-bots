@@ -581,6 +581,24 @@
       "y2": 66,
       "z1": 58,
       "z2": 73
+    },
+    {
+      "name": "the upper mine tunnel",
+      "x1": -5000,
+      "x2": -255,
+      "y1": 13,
+      "y2": 20,
+      "z1": 57,
+      "z2": 63
+    },
+    {
+      "name": "the deep mine tunnel",
+      "x1": -5000,
+      "x2": -255,
+      "y1": -58,
+      "y2": -50,
+      "z1": 57,
+      "z2": 63
     }
   ],
   "freeRoam": [
@@ -1673,7 +1691,7 @@
     "_about": "writable sign near the player home approach; the scheduler polls it (schedules.messageBoardMinutes) and feeds new text through onChat exactly like public chat - a fallback for when whisper/chat is broken (e.g. the Bedrock/Geyser bug, see the geyser memory note)."
   },
   "mining": {
-    "_about": "Branch mine for 'mine' trips: a 1x2 tunnel at deepslate level running from x,y,z in dir, outside the city. Progress is in mining.json.",
+    "_about": "Branch mine for 'mine' trips: a 1x2 tunnel at deepslate level running from x,y,z in dir, outside the city; every other trip works the one at upperY (16 when unset), which has rails. Progress is in mining.json.",
     "x": -260,
     "y": -54,
     "z": 60,
