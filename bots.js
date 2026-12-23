@@ -49,6 +49,7 @@ function saveState() {
 // ---------- shared context & places ----------
 const { TownContext } = require("./lib/context");
 const { joinCommands } = require("./lib/operators");
+const { LoginGuard } = require("./lib/loginguard");
 const { PlacesManager } = require("./lib/places");
 const { houseEntrance, STYLES, constructionMethods, buildStyle,
 } = require("./lib/construction");
@@ -706,23 +707,16 @@ setInterval(async () => {
   }
 }, 4000);
 
-// BotBuilder (the Minecraft MCP) is an operator (level 2 in ops.json). The server runs in
-// offline mode, so anyone could take the name: it must log in through ViaProxy, which only
-// this machine and the stack can reach. Any other BotBuilder login is kicked at once, and so
-// is one whose address cannot be read (log-ips=false, a new log format): the check fails
-// closed. It needs log-ips=true in server.properties, and runs only while ai-bots runs.
-const MCP_BOT = "BotBuilder";
+// Logins with an operator's name, or as the Minecraft MCP's player, which is
+// an operator too (level 2 in ops.json): see lib/loginguard.js.
 const SERVER_LOG = "/mclogs/latest.log";
-const mcpLogin = new RegExp(`^\\[\\d\\d:\\d\\d:\\d\\d\\] \\[Server thread/INFO\\]: ${MCP_BOT}\\[(.*)\\] logged in`);
-// A join with no verified login line just before it (the login line's wording changed) is
-// kicked too.
-const mcpJoined = new RegExp(`^\\[\\d\\d:\\d\\d:\\d\\d\\] \\[Server thread/INFO\\]: ${MCP_BOT} joined the game`);
-let mcpVerified = false;
-// "/172.19.0.17:58910" -> "172.19.0.17"; "/[fd00::5]:1" -> "fd00::5"; anything else -> null
-function loginAddress(peer) {
-  const m = peer.match(/^\/(?:\[([0-9a-fA-F:.]+)\]|([0-9.]+)):\d+$/);
-  return m ? (m[1] ?? m[2]) : null;
-}
+const loginGuard = new LoginGuard({ behaviors, log,
+  viaProxy: () => dns.promises.lookup("viaproxy")
+    .then(({ address }) => address, () => null),
+  kick: async (name, why) => {
+    await rcon(`kick ${name} This name is reserved`);
+    log("guard", `kicked ${name}: ${why}`);
+  } });
 let serverLogOffset = null;
 setInterval(async () => {
   let size;
@@ -734,25 +728,7 @@ setInterval(async () => {
   fs.readSync(fd, buf, 0, buf.length, serverLogOffset);
   fs.closeSync(fd);
   serverLogOffset = size;
-  for (const line of buf.toString("utf8").split("\n")) {
-    if (mcpJoined.test(line)) {
-      if (!mcpVerified) {
-        await rcon(`kick ${MCP_BOT} This name is reserved for the Minecraft MCP`).catch(() => {});
-        log("guard", `kicked ${MCP_BOT}: joined without a login line from ViaProxy`);
-      }
-      mcpVerified = false;
-      continue;
-    }
-    const m = line.match(mcpLogin);
-    if (!m) continue;
-    mcpVerified = false;
-    const from = loginAddress(m[1]);
-    let via = null;
-    try { via = (await dns.promises.lookup("viaproxy")).address; } catch {}
-    if (from && via && from === via) { mcpVerified = true; log("guard", `${MCP_BOT} logged in through ViaProxy (${via})`); continue; }
-    await rcon(`kick ${MCP_BOT} This name is reserved for the Minecraft MCP`).catch(() => {});
-    log("guard", `kicked ${MCP_BOT}: logged in from ${from ?? `unreadable "${m[1]}"`}, not ViaProxy (${via ?? "unresolved"})`);
-  }
+  await loginGuard.read(buf.toString("utf8"));
 }, 500);
 
 // Guardian loop
