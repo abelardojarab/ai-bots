@@ -572,6 +572,110 @@
       "z2": 72
     }
   ],
+  "gates": [
+    {
+      "name": "north gate",
+      "key": "north",
+      "axis": "z",
+      "bulb": [
+        -44,
+        69,
+        -9
+      ],
+      "buttons": [
+        [
+          -44,
+          69,
+          -10
+        ],
+        [
+          -44,
+          69,
+          -8
+        ]
+      ],
+      "opening": [
+        [
+          -37,
+          69,
+          -9
+        ],
+        [
+          -36,
+          69,
+          -9
+        ]
+      ]
+    },
+    {
+      "name": "east gate",
+      "key": "east",
+      "axis": "x",
+      "bulb": [
+        45,
+        69,
+        19
+      ],
+      "buttons": [
+        [
+          46,
+          69,
+          19
+        ],
+        [
+          44,
+          69,
+          19
+        ]
+      ],
+      "opening": [
+        [
+          45,
+          69,
+          26
+        ],
+        [
+          45,
+          69,
+          27
+        ]
+      ]
+    },
+    {
+      "name": "west gate",
+      "key": "west",
+      "axis": "x",
+      "bulb": [
+        -152,
+        69,
+        138
+      ],
+      "buttons": [
+        [
+          -153,
+          69,
+          138
+        ],
+        [
+          -151,
+          69,
+          138
+        ]
+      ],
+      "opening": [
+        [
+          -152,
+          69,
+          145
+        ],
+        [
+          -152,
+          69,
+          146
+        ]
+      ]
+    }
+  ],
   "deepZones": [
     {
       "name": "the Wolf Ridge Mining Company stair, tunnel and room",
@@ -662,6 +766,66 @@
     ]
   },
   "extraLabels": [
+    {
+      "kind": "wall",
+      "facing": "north",
+      "x": -44,
+      "y": 70,
+      "z": -10,
+      "place": "north gate",
+      "title": "North Gate",
+      "subtitle": "Press the button"
+    },
+    {
+      "kind": "wall",
+      "facing": "south",
+      "x": -44,
+      "y": 70,
+      "z": -8,
+      "place": "north gate",
+      "title": "North Gate",
+      "subtitle": "Press the button"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": 46,
+      "y": 70,
+      "z": 19,
+      "place": "east gate",
+      "title": "East Gate",
+      "subtitle": "Press the button"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": 44,
+      "y": 70,
+      "z": 19,
+      "place": "east gate",
+      "title": "East Gate",
+      "subtitle": "Press the button"
+    },
+    {
+      "kind": "wall",
+      "facing": "west",
+      "x": -153,
+      "y": 70,
+      "z": 138,
+      "place": "west gate",
+      "title": "West Gate",
+      "subtitle": "Press the button"
+    },
+    {
+      "kind": "wall",
+      "facing": "east",
+      "x": -151,
+      "y": 70,
+      "z": 138,
+      "place": "west gate",
+      "title": "West Gate",
+      "subtitle": "Press the button"
+    },
     {
       "kind": "wall",
       "facing": "west",

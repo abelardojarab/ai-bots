@@ -47,3 +47,15 @@ test("Routes - a wooden door is walkable in the grid, an iron door is not", () =
   assert.equal(r.cellAt(world("oak_door"), 0, 0).y, 69, "through the oak door at floor level");
   assert.notEqual(r.cellAt(world("iron_door"), 0, 0).y, 69, "an iron door needs a button: not a way through");
 });
+
+test("Routes - the known routes are dropped only when a gate is new", () => {
+  const routes = gridWithRoof();
+  routes.team = { behaviors: { gates: [{ opening: [[0, 69, 2]] }] } };
+  const known = { "1,2": [] };
+  routes.cache = known;
+  routes.markGates();
+  assert.deepEqual(routes.cache, {});
+  routes.cache = known;
+  routes.markGates();
+  assert.equal(routes.cache, known);
+});

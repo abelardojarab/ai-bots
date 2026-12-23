@@ -50,6 +50,9 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/villagers.js` (`villagers.json`), `lib/animals.js` (`animals.json`), `lib/beds.js` (`beds.json`): registries.
 - `lib/storehouse.js`, `lib/inventory.js`, `lib/crafting.js`: the central storehouse and recipes (no items from nothing unless confirmed or "fast").
 - `lib/games.js` (soccer/tag at the stadium; `waterslide`/`swim` at Graywolf Lodge: the NPC climbs the tower stairs, rides the flume into the pool and climbs out at the south rim; sets `playing` so the stuck-rescue leaves it alone), `lib/carts.js` (station carts and minecart chase).
+- `lib/gates.js`: the redstone gates of the city wall
+  (`config/behaviors.json` `gates`): an NPC presses the button beside a
+  shut gate, walks through and shuts it again; `ACTION: gate` works one.
 - `lib/tunnel.js`: the floor, cave fences, lights and rails that a mining
   trip sets in each cell of the mine's tunnels.
 - `lib/deepzones.js`: places where an NPC is meant to be deep underground

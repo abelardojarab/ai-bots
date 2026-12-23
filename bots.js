@@ -564,6 +564,9 @@ const ACTIONS = [
   "ACTION: give <item> <count> - bring the player items from the storehouse",
   "ACTION: bake - bake bread from storehouse wheat",
   "ACTION: mine [blocks, default 32] - a mining run in the Wolf Ridge mine (deepslate level, outside the city): dig the tunnel on, collect the ore (coal, iron, copper, gold, redstone, lapis, diamonds) and store it in the City Storehouse",
+  "ACTION: gate <open | shut> <north | east | west> - work a redstone gate "
+    + "of the city wall: a stone button on either side of the wall, under "
+    + "its sign, opens it, and the same button shuts it",
   "ACTION: lightningrods - check the lightning rods over the town and put up missing ones, so storms cannot turn villagers into witches",
   "ACTION: fish [minutes] - head down to the harbor pier with a fishing rod, catch fish, and store them in the Marine Storehouse",
   "ACTION: garden | animals | tame | farm | villagers | storehouse - town chores (tame = tame a wild horse and bring it to the stable)",
