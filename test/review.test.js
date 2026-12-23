@@ -25,7 +25,8 @@ async function prompt(town = {}, answer = null, said = []) {
     allPlaces: () => ({}), works: { data: { projects: [] } },
     villagers: { list: () => [] }, playerBuilds: { recent: () => [] },
     ...town });
-  await dialogueMethods.review.call({ name: "Gemini", cfg: { llm: {} },
+  await dialogueMethods.review.call({ name: "Gemini",
+    cfg: { llm: { model: "own" } },
     say: async (text) => said.push(text) }, {});
   // each helper online is asked for advice first
   const { team } = { team: { online: () => [] }, ...town };
@@ -188,6 +189,33 @@ test("review() drops a teardown nobody asked for and never assigns a "
     { text: "build a bakery at 5 6", status: "proposed" }],
   { assign: forQwen("build a bakery") }), ["open build a bakery at 5 6"]);
 });
+
+test("review() has what the mayor saw on the map and a rule, if anything",
+  async () => {
+    const mapView = { ideas: async () => "the port: plant trees" };
+    const { system, user } = await prompt({ mapView });
+    assert.match(user, /"mapIdeas":"the port: plant trees"/);
+    assert.match(system, /- THE CITY FROM ABOVE: "mapIdeas" is/);
+    for (const town of [{}, { mapView: { ideas: async () => "" } }]) {
+      assert.doesNotMatch(Object.values(await prompt(town)).join(),
+        /mapIdeas/);
+    }
+  });
+
+test("the mayor looks at the map with the boss's model, else its own",
+  async () => {
+    const seen = [];
+    const mapView = { ideas: async (llm, config, style) => {
+      seen.push([llm.model, config, style]);
+      return "";
+    } };
+    for (const boss of [{ model: "boss" }, undefined]) {
+      await prompt({ mapView,
+        behaviors: { boss, mapView: "views", cityStyle: "London" } });
+    }
+    assert.deepEqual(seen, [["boss", "views", "London"],
+      ["own", "views", "London"]]);
+  });
 
 test("review() tells the mayor to approve every build itself", async () => {
   const { system } = await prompt();

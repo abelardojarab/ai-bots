@@ -639,7 +639,9 @@ const { Reflections } = require("./lib/reflections");
 const reflections = new Reflections();
 townContext.register("reflections", reflections);
 const { BuildResearch } = require("./lib/buildresearch");
+const { MapView } = require("./lib/mapview");
 townContext.register("buildResearch", new BuildResearch());
+townContext.register("mapView", new MapView());
 const { PlayerBuilds } = require("./lib/playerbuilds");
 const playerBuilds = townContext.register("playerBuilds", new PlayerBuilds({
   team, placeOf: (position) => villagersReg.nearestPlace(position),

@@ -79,6 +79,10 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   3 of them, its own kind first, and the mayor's review up to 3, newest
   first.
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
+- `lib/mapview.js` (`mapview.json`): the mayor's look at the city from
+  above. Every `mapView.everyHours` (`config/behaviors.json`) it gets a
+  picture from the minecraft-map MCP server, its model notes what would
+  make the city more realistic, and the reviews turn that into projects.
 - `lib/buildresearch.js` (`build_research.json`): the mayor's build research; it
   compares a city building with players' builds online and proposes upgrades,
   which join the mayor's project queue. A `buildResearch` block in

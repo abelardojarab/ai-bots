@@ -1033,6 +1033,49 @@
     "aiden house": "Aiden's House",
     "abe house": "Abe's House"
   },
+  "mapView": {
+    "_about": "The mayor's look at the city from above (lib/mapview.js): every everyHours it takes the next of views from the map server and notes how to make the city more realistic.",
+    "url": "http://minecraft-map-mcp:8000/mcp",
+    "everyHours": 6,
+    "views": [
+      {
+        "name": "the whole city",
+        "x": -40,
+        "z": 92,
+        "blocks": 300
+      },
+      {
+        "name": "the north of the city",
+        "x": -30,
+        "z": 25,
+        "blocks": 130
+      },
+      {
+        "name": "the old town and storehouse",
+        "x": -30,
+        "z": 100,
+        "blocks": 130
+      },
+      {
+        "name": "the west of the city",
+        "x": -110,
+        "z": 130,
+        "blocks": 130
+      },
+      {
+        "name": "the port",
+        "x": 60,
+        "z": 30,
+        "blocks": 130
+      },
+      {
+        "name": "the south of the city",
+        "x": -10,
+        "z": 160,
+        "blocks": 130
+      }
+    ]
+  },
   "mineLine": {
     "_about": "The train to the mine: stations in track order, the city's first; entrance is where one steps over the west wall to its platform; track is the line's boxes x1 z1 x2 z2, the tunnel's last.",
     "entrance": [-69, 74, 19],
