@@ -233,3 +233,49 @@ test("review() tells the players what comes next and asks for no OK",
     assert.deepEqual(said, ["Team check-in: All is well. Jobs: Qwen: fish; "
       + "Qwen: build a pier. Planned after that: build a mill."]);
   });
+
+test("review() audits the routine reports since the last audit", async () => {
+  const sinces = [], added = [], said = [], data = {};
+  const town = (reports) => ({ buildResearch: { turn: async () => [] },
+    routineLog: { digest: (since) => { sinces.push(since); return reports; },
+      add: (who, text) => added.push(`${who} ${text}`) },
+    news: { historyText: () => "", data, save: () => {} },
+    team: { humans: () => ["Steve"], addWork: () => {}, online: () => [],
+      recentWork: () => "", work: { entries: [] } } });
+  const start = Date.now();
+  const { system, user } = await prompt(town(["9x Laguna: planted 0 flowers"]),
+    JSON.stringify({ summary: "Hi.", audit: [null, " ", { who: "Qwen" },
+      " Laguna plants nothing", "b".repeat(200), "c", "d"] }), said);
+  assert.match(system, /, "audit": \["<finding>"\]\}\. [^]*\n- AUDIT: "Rout/);
+  assert.match(user, /\nRoutine reports: \["9x Laguna: planted 0 flowers"\]$/);
+  const findings = ["Laguna plants nothing", "b".repeat(160), "c"];
+  assert.deepEqual(added, findings.map((text) => `Gemini audit: ${text}`));
+  assert.deepEqual(data.reviews.map(({ audit }) => audit), [findings]);
+  assert.deepEqual(said,
+    [`Team check-in: Hi. Log audit: ${findings.join("; ")}.`]);
+  await prompt(town(["1x Qwen: Hi"]), JSON.stringify({ audit: "?" }), said);
+  const none = await prompt(town([]), JSON.stringify({ audit: ["?"] }), said);
+  assert.doesNotMatch(none.system + none.user, /audit|Routine reports/i);
+  assert.deepEqual(said.slice(1), ["Team check-in: ", "Team check-in: "]);
+  assert.equal(data.reviews.length, 3);
+  const [{ at, auditedAt }, second] = data.reviews;
+  assert.ok(start <= auditedAt && auditedAt <= Date.parse(at));
+  assert.deepEqual(sinces, [0, auditedAt, second.auditedAt]);
+});
+
+test("review() leaves what is reported while it thinks to the next audit",
+  async () => {
+    const data = {}, real = Date.now;
+    let now = real();
+    Date.now = () => now;
+    try {
+      await prompt({ buildResearch: { turn: async () => [] },
+        // the model takes a minute
+        routineLog: { digest: () => { now += 60000; return []; } },
+        news: { historyText: () => "", data, save: () => {} },
+        team: { humans: () => [], addWork: () => {}, online: () => [],
+          recentWork: () => "", work: { entries: [] } } }, "{}");
+      assert.deepEqual(data.reviews.map(({ auditedAt }) => auditedAt),
+        [now - 60000]);
+    } finally { Date.now = real; }
+  });
