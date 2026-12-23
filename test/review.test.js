@@ -158,7 +158,8 @@ test("only a player starts a queued project early", async () => {
 test("any NPC tells what waits in the mayor's queue", async () => {
   const ask = async (items) => {
     const said = [];
-    setGlobalContext({ todo: { data: { items } } });
+    setGlobalContext({ todo: { data: { items } },
+      behaviors: { humans: { operators: ["Steve"] } } });
     await dialogueMethods._doHandleRequest.call(
       { say: async (text) => said.push(text) }, "Steve", "list the proposals");
     return said.join();

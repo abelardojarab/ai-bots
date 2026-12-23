@@ -1013,7 +1013,10 @@
     ]
   },
   "humans": {
-    "opOnJoin": true,
+    "operators": [
+      "DaddyAbe79",
+      "TardyBridge28"
+    ],
     "gamemode": {
       "TardyBridge28": "creative"
     },

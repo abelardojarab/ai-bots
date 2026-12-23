@@ -13,7 +13,7 @@ mineflayer player driven by its own LLM. They share one "team brain": shared rec
 | Laguna | Ollama `laguna-s-2.1:ud-q4_k_xl` on 192.168.3.13 | Gardener and farmer. Takes most chores and to-do jobs. |
 | Gemini | litellm `gemini-3.8-flash-high` (`paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen and Laguna for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
 
-Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedrock, creative). Every human joining is made an operator.
+Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedrock, creative). Only the names in `config/behaviors.json` `humans.operators` are made operators when they join, and only they can give the bots orders, in chat, by `/tell` or on the message board (`lib/operators.js`). Anyone else gets a friendly answer and nothing more. `/op` alone does not make the bots obey a player: add the name to the list (it is read again within seconds).
 
 ## Stack
 

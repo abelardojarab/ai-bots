@@ -48,6 +48,7 @@ function saveState() {
 
 // ---------- shared context & places ----------
 const { TownContext } = require("./lib/context");
+const { joinCommands } = require("./lib/operators");
 const { PlacesManager } = require("./lib/places");
 const { houseEntrance, STYLES, constructionMethods, buildStyle,
 } = require("./lib/construction");
@@ -699,13 +700,9 @@ setInterval(async () => {
   for (const h of humans) {
     if (joinSeen.has(h)) continue;
     joinSeen.add(h);
-    const cfg = behaviors.humans ?? {};
-    if (cfg.opOnJoin !== false) await rcon(`op ${h}`);
-    const bedPos = cfg.beds?.[h];
-    if (bedPos) await rcon(`spawnpoint ${h} ${bedPos.join(" ")}`);
-    const mode = cfg.gamemode?.[h];
-    if (mode) await rcon(`gamemode ${mode} ${h}`);
-    log("join", `${h}: operator${mode ? `, ${mode} mode` : ""}`);
+    const commands = joinCommands(behaviors, h);
+    for (const command of commands) await rcon(command);
+    log("join", `${h}: ${commands.join(", ") || "guest"}`);
   }
 }, 4000);
 
