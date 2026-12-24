@@ -509,7 +509,9 @@ const team = new Team(behaviors);
 const routes = new Routes(team);
 const inBox = (list, x, z) => (list ?? []).some((r) => r.x1 !== undefined && x >= r.x1 && x <= r.x2 && z >= r.z1 && z <= r.z2);
 const inventory = new Inventory();
-const villagersReg = new Villagers(() => placesMgr.all(), inventory);
+const { floorsOf } = require("./lib/libraryfloors");
+const villagersReg = new Villagers(() => placesMgr.all(), inventory,
+  () => floorsOf(behaviors.libraryFloors, areasData));
 const games = new Games(team);
 const labels = new Labels();
 const chatlog = new ChatLog();

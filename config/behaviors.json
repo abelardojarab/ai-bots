@@ -2168,5 +2168,96 @@
         "needs": "observers, pistons, cane, hoppers, chest; a player adds water"
       }
     ]
+  },
+  "libraryFloors": {
+    "_about": [
+      "The library tower: each floor's name (from its sign),",
+      "its topic and the city places it relates to (city).",
+      "box: the tower's footprint in x and z; a villager in it stands",
+      "on the highest floor at or below its y (areas.json spots).",
+      "The villager check keeps one librarian per floor and summons",
+      "at most maxSummons new ones per check."
+    ],
+    "area": "science tower",
+    "box": {
+      "x1": 27,
+      "x2": 43,
+      "z1": 21,
+      "z2": 41
+    },
+    "maxSummons": 2,
+    "floors": {
+      "floor 4": {
+        "name": "Oceans",
+        "topic": "oceans, sea life and ships",
+        "city": "the aquarium, the Titanic and the water park"
+      },
+      "floor 5": {
+        "name": "Ancient Egypt",
+        "topic": "pyramids, pharaohs and the Nile"
+      },
+      "floor 6": {
+        "name": "Chemistry",
+        "topic": "elements, mixtures and reactions",
+        "city": "potions and brewing stands"
+      },
+      "floor 7": {
+        "name": "World Cultures",
+        "topic": "peoples, foods and festivals",
+        "city": "La Cuisine and the French greenhouse"
+      },
+      "floor 8": {
+        "name": "Insects+Math",
+        "topic": "insects, bees, numbers and shapes"
+      },
+      "floor 9": {
+        "name": "Music+Dinos",
+        "topic": "music, instruments and dinosaurs"
+      },
+      "floor 10": {
+        "name": "Volcano+Space",
+        "topic": "volcanoes, lava and outer space",
+        "city": "the Planetarium at the top of this tower"
+      },
+      "floor 11": {
+        "name": "Inventors",
+        "topic": "inventors and their inventions",
+        "city": "the train stations and this tower's elevator"
+      },
+      "floor 12": {
+        "name": "Birds",
+        "topic": "birds, nests and migration"
+      },
+      "floor 13": {
+        "name": "Rainforests",
+        "topic": "rainforests, jungles and plants",
+        "city": "the farm and the French greenhouse"
+      },
+      "floor 14": {
+        "name": "Robots & Code",
+        "topic": "robots, redstone and code",
+        "city": "the AI team: Qwen, Laguna and Gemini"
+      },
+      "floor 15": {
+        "name": "Ancient Rome",
+        "topic": "Roman roads, arches and arenas",
+        "city": "the city walls and the stadium"
+      },
+      "floor 16": {
+        "name": "Weather",
+        "topic": "weather, storms and seasons",
+        "city": "the lightning rods that guard villagers"
+      },
+      "floor 17": {
+        "name": "Human Body",
+        "topic": "the human body, food and health",
+        "city": "the Town Knowledge room on this floor"
+      },
+      "planetarium": {
+        "name": "Planetarium",
+        "topic": "the sun, moon, stars, day and night",
+        "city": "the observatory dome and its telescope"
+      }
+    }
   }
 }

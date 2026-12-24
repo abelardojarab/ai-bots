@@ -48,6 +48,9 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/citystyle.js`: the city's look (`cityStyle`: a San Francisco, London and
   Portland mix) in the persona and design prompts.
 - `lib/labels.js`: door, street and signpost signs in one style (`labels.json`): dark oak, glowing yellow text.
+- `lib/libraryfloors.js`: the library tower's named floors and topics
+  (`libraryFloors`); the villager check (`lib/villagers.js`) keeps one librarian
+  beside a lectern on each.
 - `lib/villagers.js` (`villagers.json`), `lib/animals.js` (`animals.json`), `lib/beds.js` (`beds.json`): registries.
 - `lib/storehouse.js`, `lib/inventory.js`, `lib/crafting.js`: the central storehouse and recipes (no items from nothing unless confirmed or "fast").
 - `lib/games.js` (soccer/tag at the stadium; `waterslide`/`swim` at Graywolf Lodge: the NPC climbs the tower stairs, rides the flume into the pool and climbs out at the south rim; sets `playing` so the stuck-rescue leaves it alone), `lib/carts.js` (station carts and minecart chase).
@@ -124,6 +127,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - automationPlans: machine designs the mayor can propose
   - deepZones: boxes where an NPC may stay deep underground
   - humans (op, gamemode, beds), roles.mayor, advice
+  - libraryFloors: the library tower's floors, names, topics and librarian
+    summons
   - It is hot-reloaded.
 - `config/areas.json`: rooms and floors of structures (science tower, mansion, Titanic decks...) with `via` walking points.
 
