@@ -5,8 +5,8 @@ const asked = [];
 let reply = null;
 require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   log: () => {}, readJSON: (file, fallback) => fallback,
-  chatLLM: async (_, system, user) => {
-    asked.push({ system, user });
+  chatLLM: async (llm, system, user) => {
+    asked.push({ llm, system, user });
     return reply ?? Promise.reject(Error("stub")); } } };
 const { setGlobalContext } = require("../lib/context");
 const { dialogueMethods } = require("../lib/npc/dialogue");
@@ -41,6 +41,43 @@ test("review() has the players' 3 newest builds and a rule, if any",
     assert.match(some.user, /"playerBuilds":\["p1 built a path 1x2x3"\]/);
     assert.match(some.system, /- PLAYERS' TASTE: "playerBuilds" are/);
     assert.doesNotMatch(Object.values(await prompt()).join(), /playerBuilds/);
+  });
+
+test("review() has the adviser's latest advice, if any", async () => {
+  const tips = [{ from: "Qwen", to: "Gemini", at: "9:00", text: "old" },
+    { from: "Glimmer", to: "Gemini", at: "15:00", text: "light the pier" }];
+  const news = { historyText: () => "", data: { advice: tips } };
+  assert.match((await prompt({ news })).user,
+    /"adviser":"Glimmer at 15:00: light the pier"/);
+  const off = { behaviors: { advice: { enabled: false } }, news };
+  const other = { news: { ...news, data: { advice: [
+    { from: "Gemini", to: "Qwen", at: "9:00", text: "old" }] } } };
+  for (const town of [{}, off, other]) {
+    assert.doesNotMatch((await prompt(town)).user, /"adviser"/);
+  }
+});
+
+test("the adviser asks its own model and keeps the advice for the mayor",
+  async (t) => {
+    t.after(() => { reply = null; });
+    asked.length = 0;
+    reply = "light\n the pier";
+    const text = () => "", news = { data: {}, historyText: text, save() {} };
+    setGlobalContext({ behaviors: { advice: { to: "Gemini" } }, news,
+      team: { get: (name) => ({ name }), recentWork: text, addWork() {},
+        humans: () => [], work: { entries: [] } },
+      todo: { text }, inventory: { summary: text }, works: { summary: text },
+      villagers: { summary: text }, animals: { summary: text },
+      chatlog: { recent: () => [] } });
+    assert.equal(await dialogueMethods.advice.call({ name: "Glimmer",
+      cfg: { llm: { model: "own" } } }, {}), "advised the mayor");
+    assert.equal(asked.length, 1);
+    assert.match(asked[0].system, /You are Glimmer, the mayor's adviser/);
+    assert.match(asked[0].system, /Give Gemini, who runs the town/);
+    assert.equal(asked[0].llm.model, "own");
+    assert.equal(news.data.advice.length, 1);
+    const [{ from, to, text: kept }] = news.data.advice;
+    assert.deepEqual([from, to, kept], ["Glimmer", "Gemini", "light the pier"]);
   });
 
 test("review() asks to automate first, with the town's machines and gaps",

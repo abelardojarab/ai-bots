@@ -77,7 +77,8 @@
         "collar": 1
       },
       "roles": [
-        "builder and repairer (lights, paths, repairs, mining)"
+        "builder and repairer (lights, paths, repairs, mining)",
+        "the mayor's adviser"
       ]
     },
     {
