@@ -99,7 +99,7 @@ test("without a style, a name or cities the design prompt is as it was",
     assert.equal(plain, (await designPrompt("small house", style))
       .slice(0, plain.length));
     assert.doesNotMatch(plain, /CITY STYLE/);
-    assert.match(plain, /never in or beside water\.$/);
+    assert.match(plain, /never dirt\.$/);
     assert.equal(designStyle({ cities: style.cities }, "house"), "");
     assert.equal(designStyle({ name: "x", cities: {} }, "house"), "");
     assert.equal(designStyle({ name: "x" }, "house"), "");
