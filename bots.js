@@ -219,6 +219,8 @@ class AiBot {
         log(this.name, `task ${task.type} failed:`, e.message);
         this.ctx?.lessons?.learn({ npc: this, type: task.type, label: task.text || task.arg || task.label || "", reason: e.message }).catch(() => {});
       }
+      // set by a task that builds (lib/npc/nightrest.js)
+      this.building = this.bedtime = false;
       this.busy = null;
       await sleep(500);
     }
