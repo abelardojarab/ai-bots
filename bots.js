@@ -188,6 +188,13 @@ class AiBot {
     }
     const named = leading.length ? leading.includes(this.name.toLowerCase()) : lower.includes(this.name.toLowerCase());
     const everyone = /\b(everyone|everybody|all of you|you guys|all three|all the ais?|ai friends)\b/.test(lower);
+    // a library floor's librarian near the player answers what is not
+    // for the NPCs (lib/librarians.js): a line naming any NPC anywhere,
+    // as `named` reads it, or everyone, is for the NPCs
+    const toNpcs = everyone
+      || [...BOT_NAMES].some((bot) => lower.includes(bot));
+    this.ctx?.librarians?.heard(username, message, toNpcs)
+      .catch((error) => log("librarians", "heard failed:", error.message));
     if (!named && !everyone) return;
     if (this.cfg.paid && !named) return;
     const now = Date.now();
@@ -673,6 +680,8 @@ townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
 townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((v) => typeof v === "string")));
 townContext.register("news", new News(townContext));
+const { Librarians } = require("./lib/librarians");
+townContext.register("librarians", new Librarians(townContext));
 const { Chests } = require("./lib/chests");
 townContext.register("chests", new Chests(townContext));
 const { Structures } = require("./lib/structures");
@@ -698,6 +707,7 @@ setTimeout(() => new Scheduler({
   pathFix: townContext.pathFix,
   golems: townContext.golems,
   welcome: townContext.welcome,
+  librarians: townContext.librarians,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook

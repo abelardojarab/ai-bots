@@ -82,6 +82,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   60 newest notes are kept. A design (`ACTION: design`) gets up to
   3 of them, its own kind first, and the mayor's review up to 3, newest
   first.
+- `lib/librarians.js`: a floor's librarian greets a player who comes to its
+  floor and answers questions about the floor's topic and the city.
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
 - `lib/mapview.js` (`mapview.json`): the mayor's look at the city from
   above. Every `mapView.everyHours` (`config/behaviors.json`) it gets a
