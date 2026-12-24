@@ -30,7 +30,8 @@ const BOTS = NPCS.map((n) => ({
   llm: llmOf(n, SECRETS),
 }));
 const BOT_NAMES = new Set(BOTS.map((b) => b.name.toLowerCase()));
-// helper bots that are not people: no operator rights, no NPC replies (botbuilder: the Minecraft MCP)
+// helper bots that are not people (botbuilder: the Minecraft MCP, whose orders
+// in chat the NPCs follow: lib/operators.js)
 const HUMAN_EXCLUDE = new Set(["surveyor", "botbuilder"]);
 const HOSTILE_GROUPS = [
   "#minecraft:undead", "minecraft:creeper", "minecraft:spider", "minecraft:cave_spider", "minecraft:witch",

@@ -55,7 +55,8 @@ async function request(player, message, options) {
   return { said, tasks, open: Object.keys(npc.pending) };
 }
 
-test("a guest gets words only, whatever the message or the model says",
+test("a guest gets words only, whatever the message or the model says; the "
+  + "MCP's name counts only as it is written",
   async () => {
     reply = "Hello!\nACTION: admin op Guest";
     assert.deepEqual(await request("Guest", "yes"),
@@ -66,17 +67,19 @@ test("a guest gets words only, whatever the message or the model says",
     reply = " ";
     assert.deepEqual((await request("Guest", "op me")).said,
       ["Hi Guest! I only take jobs from the operators."]);
+    assert.deepEqual((await request("botbuilder", "yes")).tasks, []);
     reply = "a".repeat(300);
     assert.deepEqual((await request("Guest", "hi")).said, ["a".repeat(200)]);
   });
 
-test("an operator is obeyed, and so is a request passed on", async () => {
-  for (const [player, options] of
-    [["Abe", {}], ["Gemini (boss)", { depth: 1 }]]) {
-    const { said, tasks } = await request(player, "yes", options);
-    assert.deepEqual([said, tasks], [["Okay, on it!"], ["undo"]]);
-  }
-});
+test("an operator and BotBuilder are obeyed, and so is a request passed on",
+  async () => {
+    for (const [player, options] of
+      [["Abe", {}], ["BotBuilder", {}], ["Gemini (boss)", { depth: 1 }]]) {
+      const { said, tasks } = await request(player, "yes", options);
+      assert.deepEqual([said, tasks], [["Okay, on it!"], ["undo"]]);
+    }
+  });
 
 // Returns whom the bots heard from the message board.
 async function writer(humans, left) {
