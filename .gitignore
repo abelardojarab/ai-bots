@@ -26,6 +26,7 @@ backups/
 /mapview.json
 /mining.json
 /news.json
+/pathfixes.json
 /paths.json
 /places.json
 /player_builds.json

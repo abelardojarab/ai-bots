@@ -484,6 +484,7 @@ const { Animals } = require("./lib/animals");
 const { Beds } = require("./lib/beds");
 const { Carts } = require("./lib/carts");
 const { Pets } = require("./lib/pets");
+const { PathFix } = require("./lib/pathfix");
 const { CityWorks } = require("./lib/cityworks");
 const { Tools } = require("./lib/tools");
 const { Ops } = require("./lib/ops");
@@ -655,6 +656,7 @@ townContext.register("nation", new Nation(townContext));
 team.onFailure = (e) => lessons.learn({ npc: team.get?.(e.by), type: e.type, label: e.label, reason: e.status }).catch(() => {});
 townContext.register("carts", new Carts(townContext));
 townContext.register("pets", new Pets(townContext));
+townContext.register("pathFix", new PathFix());
 const { KnowledgeRoom } = require("./lib/knowledgeroom");
 townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
@@ -682,6 +684,7 @@ setTimeout(() => new Scheduler({
   animals, beds, carts: townContext.carts, games, todo, works: townContext.works, news: townContext.news,
   dayTime: townContext.dayTime, ambient, structures: townContext.structures, state,
   knowledge: townContext.knowledge,
+  pathFix: townContext.pathFix,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook

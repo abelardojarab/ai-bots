@@ -57,6 +57,42 @@ test("review() has the adviser's latest advice, if any", async () => {
   }
 });
 
+test("review() looks at a path its adviser could not solve", async () => {
+  const looks = [], next = [];
+  let mayor;
+  const review = (waiting) => {
+    asked.length = 0;
+    reply = null;
+    setGlobalContext({ behaviors: { advice: { from: "Glimmer" } },
+      dayTime: async () => "noon",
+      todo: { data: { items: [] }, text: () => "" },
+      team: { online: () => [], humans: () => [], recentWork: () => "",
+        work: { entries: [] } }, inventory: { summary: () => "" },
+      news: { historyText: () => "" }, allPlaces: () => ({}),
+      works: { data: { projects: [] } }, villagers: { list: () => [] },
+      playerBuilds: { recent: () => [] },
+      pathFix: { unsolved: () => ["1 2 3: a wall"],
+        next: (who) => { next.push(who); return waiting; } } });
+    mayor = { name: "Gemini", busy: "reviewing",
+      cfg: { llm: { model: "own" } }, say: async () => {},
+      async fixPath(who) {
+        looks.push(who);
+        this.busy = "looking";
+        return "fixed it";
+      } };
+    return dialogueMethods.review.call(mayor, {});
+  };
+  await review(null);
+  assert.equal(looks.length, 0);
+  assert.match(asked.at(-1).user, /"pathProblems":\["1 2 3: a wall"\]/);
+  await review({});
+  // Glimmer is not online: the mayor takes any spot
+  assert.deepEqual(looks, [{ mayor: true, adviser: false }]);
+  assert.deepEqual(next.at(-1), { mayor: true, adviser: false });
+  assert.match(asked.at(-1).user, /"pathLook":"fixed it"/);
+  assert.notEqual(mayor.busy, "looking");
+});
+
 test("the adviser asks its own model and keeps the advice for the mayor",
   async (t) => {
     t.after(() => { reply = null; });
