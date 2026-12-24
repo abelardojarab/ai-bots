@@ -37,6 +37,13 @@ test("the night stays while one player is awake, and is skipped once all "
   assert.deepEqual(rules, [100, 1]);
 });
 
+test("BotBuilder does not count", async () => {
+  const { watch, rules } = watched({ Abe: 30, BotBuilder: 0 });
+  await watch.tick(["BotBuilder", "Abe"]);
+  await watch.tick(["BotBuilder"]);
+  assert.deepEqual(rules, [1, 50]);
+});
+
 test("a player who has just left does not count", async () => {
   const { watch, rules } = watched({ Abe: 30 });
   await watch.tick(["Gone", "Abe"]);
