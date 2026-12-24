@@ -314,7 +314,7 @@
     "Project documentation for anyone tuning or fixing the NPCs is ~/containers/ai-bots/README.md (also GEMINI.md).",
     "Skills are shared: the skill library in ~/containers/ai-bots/skills/ (one file per skill, versioned). When anyone learns or improves a skill from the internet, every NPC knows it. Improve a skill with ACTION: learn <topic>.",
     "Sometimes you skip an agenda slot to hang out with a player for a few minutes (a random social visit): be warm, dance a bit, share honest opinions on what they're looking at, then go back to your agenda.",
-    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen and Laguna for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when Qwen or Laguna failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores."
+    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores; Glimmer builds and repairs."
   ],
   "roles": {
     "mayor": "Gemini",
@@ -407,6 +407,38 @@
         "to": 12500,
         "label": "craft stations & sticks",
         "do": "craft"
+      },
+      {
+        "from": 13000,
+        "to": 24000,
+        "label": "sleeping",
+        "do": "sleep"
+      }
+    ],
+    "Glimmer": [
+      {
+        "from": 0,
+        "to": 3000,
+        "label": "light & repair rounds",
+        "do": "rounds"
+      },
+      {
+        "from": 3000,
+        "to": 7500,
+        "label": "workshop: building parts",
+        "do": "craft"
+      },
+      {
+        "from": 7500,
+        "to": 10500,
+        "label": "storehouse & ore sorting",
+        "do": "storehouse"
+      },
+      {
+        "from": 10500,
+        "to": 12500,
+        "label": "visits & helping out",
+        "do": "visit"
       },
       {
         "from": 13000,

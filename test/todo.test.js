@@ -144,6 +144,19 @@ test("Todo.nextFor - applies role suitability bidding", () => {
   assert.equal(qwenTask.id, tCraft.id);
 });
 
+test("Todo.nextFor - gives building and repairs to Glimmer alone", () => {
+  for (const job of ["finish building the bridge", "repairing the market",
+    "fix the barn", "more lighting at the pier", "a torch by the gate",
+    "smelting ore", "widen the road", "new lanterns", "mining trip"]) {
+    const todo = new Todo("mock");
+    todo.data = { nextId: 1, items: [] };
+    const first = todo.add("walk to the pier", "DaddyAbe79");
+    const work = todo.add(job, "DaddyAbe79");
+    assert.equal(todo.nextFor("Glimmer").id, work.id, job);
+    assert.equal(todo.nextFor("Laguna").id, first.id, job);
+  }
+});
+
 test("Todo.nextFor - applies proximity bidding to closest bot", () => {
   const todo = new Todo("mock");
   todo.data = { nextId: 1, items: [] };

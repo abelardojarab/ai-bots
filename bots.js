@@ -11,6 +11,7 @@ try { collectBlockPlugin = require("mineflayer-collectblock").plugin; } catch (e
 const { Vec3 } = require("vec3");
 
 const core = require("./lib/core");
+const { NPCS, llmOf } = require("./lib/npcs");
 const { log, sleep, withTimeout, rcon, readJSON, writeJSON } = core;
 const SECRETS = require("/secrets/secrets.js");
 
@@ -23,10 +24,10 @@ const CLIENT_VERSION = process.env.CLIENT_VERSION || "26.1";
 const STATE_PATH = path.join(__dirname, "state.json");
 const UNDO_DIR = __dirname;
 
-const BOTS = JSON.parse(fs.readFileSync(path.join(__dirname, "config", "npcs.json"), "utf8")).npcs.map((n) => ({
+const BOTS = NPCS.map((n) => ({
   ...n,
   pitch: n.voicePitch ?? 1,
-  llm: { npc: n.name, url: n.llm.url, model: n.llm.model, extraBody: n.llm.extraBody, headers: n.llm.authSecret ? { Authorization: `Bearer ${SECRETS[n.llm.authSecret]}` } : {} },
+  llm: llmOf(n, SECRETS),
 }));
 const BOT_NAMES = new Set(BOTS.map((b) => b.name.toLowerCase()));
 // helper bots that are not people: no operator rights, no NPC replies (botbuilder: the Minecraft MCP)
@@ -305,6 +306,11 @@ class AiBot {
           `Boing! Hey ${username}! *jumps*`,
           `${username}! Bouncing around like a rabbit in the carrot patch!`,
           `*jumps* Hey ${username}, got plenty of energy today!`,
+        ],
+        Glimmer: [
+          `*hops* ${username}! Race you to the next lantern!`,
+          `${username}! Careful, I just fixed that floor! *jumps*`,
+          `*jumps* Hey ${username}! Want to build something?`,
         ],
         Gemini: [
           `${username}! Ready for action, I see! *jumps*`,

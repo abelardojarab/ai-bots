@@ -1,5 +1,5 @@
 {
-  "_about": "One entry per AI NPC. To add a new NPC, copy an entry, give it a unique name, an LLM endpoint and a personality, then restart the ai-bots container. Everything they share (walls, main places, routes, schedules, manners) lives in behaviors.json. authSecret names a key in /secrets/secrets.js that is sent as a Bearer token.",
+  "_about": "One entry per AI NPC. To add a new NPC, copy an entry, give it a unique name, an LLM endpoint and a personality, then restart the ai-bots container. Everything they share (walls, main places, routes, schedules, manners) lives in behaviors.json. authSecret names a key in /secrets/secrets.js that is sent as a Bearer token. llm.extraBody is added to each request and wins over what the bots set, max_tokens too. llm.thinkingTokens is added to the reply limit of each call, for a model that thinks before it answers.",
   "npcs": [
     {
       "name": "Qwen",
@@ -51,6 +51,34 @@
         "name": "Maple",
         "collar": 5
       }
+    },
+    {
+      "name": "Glimmer",
+      "color": "yellow",
+      "voicePitch": 1.4,
+      "helmet": "minecraft:chainmail_helmet",
+      "tool": "minecraft:iron_axe",
+      "homeCenter": {
+        "x": -25,
+        "z": 12
+      },
+      "llm": {
+        "url": "http://192.168.3.6:18090/v1/chat/completions",
+        "model": "muse-glimmer-1.5",
+        "extraBody": {
+          "reasoning_effort": "low"
+        },
+        "thinkingTokens": 1000
+      },
+      "personality": "a curious apprentice builder who loves lanterns, neat repairs and sturdy paths (they/them)",
+      "pet": {
+        "type": "wolf",
+        "name": "Ember",
+        "collar": 1
+      },
+      "roles": [
+        "builder and repairer (lights, paths, repairs, mining)"
+      ]
     },
     {
       "name": "Gemini",
