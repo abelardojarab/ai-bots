@@ -189,7 +189,7 @@ test("review() starts builds outside the walls, tells where, and moves its "
     ["demolish the old mill", "build a bakery"].map((text) =>
       ({ text, status: "proposed" })),
     { propose: [{ task: "build a lighthouse" }] }),
-  ["cancelled demolish the old mill", "open build a bakery",
+  ["proposed demolish the old mill", "open build a bakery",
     "proposed build a lighthouse"]);
 });
 
@@ -217,6 +217,24 @@ test("a queued project a player approves counts as the big one under way",
     assert.equal(item.status, "open");
     assert.equal(bigProjectOpen([item]), true);
   });
+
+test("a player's no to a proposal holds", async () => {
+  const cancel = async (status, player) => {
+    const item = { id: 0, text: "move the fountain", status };
+    setGlobalContext({ team: { get: () => null }, todo: { find: () => item,
+      update: (_, change) => Object.assign(item, change) } });
+    await dialogueMethods.todoTask.call({ name: "Qwen", say: async () => {} },
+      { message: "todo cancel #0", player });
+    return item;
+  };
+  const refused = await cancel("proposed", "Steve");
+  assert.deepEqual([refused.status, refused.refused], ["cancelled", true]);
+  assert.deepEqual(await applied([refused],
+    { propose: [{ task: "move the fountain" }] }),
+  ["cancelled move the fountain"]);
+  assert.equal((await cancel("open", "Steve")).refused, undefined);
+  assert.equal((await cancel("proposed")).refused, undefined);
+});
 
 test("only a player starts a queued project early", async () => {
   const item = { id: 5, text: "build a lighthouse", status: "proposed" };
@@ -250,14 +268,25 @@ test("review() starts nothing while no helper is online", async () => {
   ["proposed build a bakery", "proposed build a lighthouse"]);
 });
 
-test("review() drops a teardown nobody asked for and never assigns a "
+test("review() asks the players before a teardown and never assigns a "
   + "queued project", async () => {
+  const said = [];
   assert.deepEqual(await applied([
     { text: "build a port", status: "working", mayorApproved: true },
     { text: "build a bakery", status: "proposed" }],
   { assign: forQwen("move the fountain", "build a bakery"),
-    propose: [{ task: "reroute the market street" }] }),
-  ["working build a port", "proposed build a bakery"]);
+    propose: [{ task: "reroute the market street" }] }, ["Qwen"], said),
+  ["working build a port", "proposed build a bakery",
+    "proposed reroute the market street", "proposed move the fountain"]);
+  assert.match(said.join(), /May we\? #2 reroute the market street; #3 move /);
+  assert.doesNotMatch(said.join(), /May we\?[^.]*bakery/);
+  // the model's answer may have no list of proposals
+  assert.deepEqual(await applied([], { assign: forQwen("move the fountain"),
+    propose: "none" }), ["proposed move the fountain"]);
+  // with nothing else on it does not start either
+  assert.deepEqual(await applied([],
+    { propose: [{ task: "reroute the market street" }] }),
+  ["proposed reroute the market street"]);
   // also when it is that project's turn
   assert.deepEqual(await applied([
     { text: "build a bakery at 5 6", status: "proposed" }],

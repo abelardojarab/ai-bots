@@ -1,24 +1,24 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { playerAsked, forbidden, fromQueue, isQueued, toPropose,
+const { playerAsked, needsAnswer, fromQueue, isQueued, toPropose,
   asksForBuild, bigProjectOpen, withSpot } = require("../lib/approval");
 
 const isNpc = (name) => name === "Gemini";
 const queued = (id, text) => ({ id, text, by: "Gemini (boss)",
   status: "proposed" });
 
-test("tearing down, moving or rerouting is forbidden unless a player asked; "
+test("tearing down, moving or rerouting needs an answer unless a player asked; "
   + "a new build or a repair never is", () => {
   const asked = [{ by: "Steve", status: "open", text: "fix the tower" }];
   for (const verb of ["demolish", "move", "reroute", "tear down", "remove",
     "destroy", "undo", "rebuild", "replace"]) {
-    assert.equal(forbidden([], `${verb} the old tower`, isNpc), true, verb);
-    assert.equal(forbidden(asked, `${verb} the old tower`, isNpc), false);
+    assert.equal(needsAnswer([], `${verb} the old tower`, isNpc), true, verb);
+    assert.equal(needsAnswer(asked, `${verb} the old tower`, isNpc), false);
   }
   for (const task of ["build a watchtower at 400 70 60",
     "replace the missing torches", "replace broken fences",
     "replace any burnt lamp", "replace all missing signs"]) {
-    assert.equal(forbidden([], task, isNpc), false, task);
+    assert.equal(needsAnswer([], task, isNpc), false, task);
   }
 });
 
@@ -36,18 +36,26 @@ test("a task gets the mayor's spot unless it names x and then z", () => {
   }
 });
 
-test("the oldest queued project starts when no big one is on; a forbidden "
-  + "one is dropped", () => {
-  const items = [queued(1, "reroute the market street"),
-    queued(2, "build a bakery"), queued(3, "build a mill")];
-  const ids = ({ drop, start }) => [drop.map(({ id }) => id), start?.id];
-  assert.deepEqual(ids(fromQueue(items, isNpc)), [[1], 2]);
+test("the oldest queued project starts when no big one is on; a change to "
+  + "what exists waits 3 days for an answer", () => {
+  const now = Date.parse("2026-01-10T00:00:00Z");
+  const reroute = (created) => ({ ...queued(1, "reroute the market street"),
+    created });
+  const others = [queued(2, "build a bakery"), queued(3, "build a mill")];
+  const ids = (items) => {
+    const { waiting, start } = fromQueue(items, isNpc, now);
+    return [waiting.map(({ id }) => id), start?.id];
+  };
+  assert.deepEqual(ids([reroute("2026-01-07T00:00:01Z"), ...others]),
+    [[1], 2]);
+  assert.deepEqual(ids([reroute("2026-01-07T00:00:00Z"), ...others]),
+    [[], 1]);
+  assert.deepEqual(ids([reroute(undefined), ...others]), [[1], 2]);
   const busy = { id: 4, text: "build a port", status: "working",
     mayorApproved: true };
-  assert.deepEqual(ids(fromQueue([...items, busy], isNpc)),
-    [[1], undefined]);
+  assert.deepEqual(ids([...others, busy]), [[], undefined]);
   assert.deepEqual(fromQueue([{ ...busy, status: "done" }], isNpc),
-    { drop: [], start: null });
+    { waiting: [], start: null });
 });
 
 test("only a player's to-do item, not cancelled, is a player's ask", () => {
