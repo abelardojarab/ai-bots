@@ -85,6 +85,8 @@ class AiBot {
     const bot = mineflayer.createBot({
       host: PROXY_HOST, port: PROXY_PORT, username: this.name,
       version: CLIENT_VERSION, auth: "offline", checkTimeoutInterval: 60000,
+      // else each packet newer than the library fills the log, ~2 million a day
+      hideErrors: true,
     });
     this.bot = bot;
     bot.loadPlugin(pathfinder);
