@@ -491,6 +491,7 @@ const { Carts } = require("./lib/carts");
 const { Pets } = require("./lib/pets");
 const { PathFix } = require("./lib/pathfix");
 const { Golems } = require("./lib/golems");
+const { Welcome } = require("./lib/welcome");
 const { CityWorks } = require("./lib/cityworks");
 const { Tools } = require("./lib/tools");
 const { Ops } = require("./lib/ops");
@@ -664,6 +665,7 @@ townContext.register("carts", new Carts(townContext));
 townContext.register("pets", new Pets(townContext));
 townContext.register("pathFix", new PathFix());
 townContext.register("golems", new Golems(townContext));
+townContext.register("welcome", new Welcome(townContext));
 const { KnowledgeRoom } = require("./lib/knowledgeroom");
 townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
@@ -693,6 +695,7 @@ setTimeout(() => new Scheduler({
   knowledge: townContext.knowledge,
   pathFix: townContext.pathFix,
   golems: townContext.golems,
+  welcome: townContext.welcome,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook

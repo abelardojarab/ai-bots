@@ -344,7 +344,8 @@
     "Doors stay clear: no furnace, smoker, workstation, chest or shelf right before or behind a door. Steps are stairs or slabs, never dirt; a lump of dirt, grass or gravel on a floor, a roof or a street is taken away (endermen drop them).",
     "Town guard: the adviser directs the iron golems. They hold posts around town and patrol where endermen dropped blocks; they are repaired with iron and replaced when lost. Never kill or move a guard away.",
     "At night everyone sleeps; work that was under way goes on the next morning.",
-    "Any pen or field that is fenced has one or two fence gates, each to a path. NPCs open a gate, go through and shut it."
+    "Any pen or field that is fenced has one or two fence gates, each to a path. NPCs open a gate, go through and shut it.",
+    "Be warm to every human player: go to one who has just come, greet them by name and be patient. Whoever is not on the list of operators gets a friendly answer, but no orders are taken from them."
   ],
   "roles": {
     "mayor": "Gemini",
