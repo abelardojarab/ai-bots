@@ -143,6 +143,7 @@
     "messageBoardMinutes": 0.25,
     "reviewOfflineMinutes": 180,
     "penCheckMinutes": 2,
+    "guardMinutes": 15,
     "lightningRodMinutes": 360
   },
   "friendships": [
@@ -228,6 +229,22 @@
       "y": 69,
       "z": 2
     }
+  },
+  "defense": {
+    "_about": "iron golems: one at each post, and patrols that move on between the posts at every muster (schedules.guardMinutes)",
+    "patrols": 4,
+    "posts": [
+      {"name": "the animal pens", "x": -55, "z": 3},
+      {"name": "the villager quarter", "x": 20, "z": 10},
+      {"name": "the grand manor", "x": -55, "z": 36},
+      {"name": "the east station", "x": 32, "z": 36},
+      {"name": "the message board", "x": -29, "z": 33},
+      {"name": "the french greenhouse", "x": -45, "z": 84},
+      {"name": "the storehouse", "x": -50, "z": 120},
+      {"name": "the woodland mansion", "x": -108, "z": 150},
+      {"name": "the mansion gatehouse", "x": -134, "z": 164},
+      {"name": "the north station", "x": -22, "z": 0}
+    ]
   },
   "stable": {
     "x": -60,
@@ -324,7 +341,8 @@
     "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores; Glimmer builds, repairs and advises the mayor every 6 hours.",
     "Each NPC keeps at most five pets with it; any more sit at home.",
     "Animal pens: every kind of animal has its own pen (chickens and horses share one), with one or two fence gates to the street, one row of fence around it and level ground inside: a hay bale, a cauldron or soil beside the fence is a step they jump out from. Shut a gate behind you. Never put an animal into a fence or a one-block cell, and keep shelves and storage out of the pens; goods go to the storehouse.",
-    "Doors stay clear: no furnace, smoker, workstation, chest or shelf right before or behind a door. Steps are stairs or slabs, never dirt; a lump of dirt, grass or gravel on a floor, a roof or a street is taken away (endermen drop them)."
+    "Doors stay clear: no furnace, smoker, workstation, chest or shelf right before or behind a door. Steps are stairs or slabs, never dirt; a lump of dirt, grass or gravel on a floor, a roof or a street is taken away (endermen drop them).",
+    "Town guard: the adviser directs the iron golems. They hold posts around town and patrol where endermen dropped blocks; they are repaired with iron and replaced when lost. Never kill or move a guard away."
   ],
   "roles": {
     "mayor": "Gemini",
