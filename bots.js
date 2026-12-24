@@ -455,6 +455,9 @@ async function baseRunTask(t) {
     case "decorate":
       this.busy = { label: "decorating house doors around the city" };
       return this.decorate();
+    case "holiday":
+      this.busy = { label: "changing the holiday decorations" };
+      return this.ctx.holidays.round(this);
     case "remember":
       return this.rememberPlace(t.text, t.player);
     case "learn":
@@ -683,6 +686,8 @@ townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((
 townContext.register("news", new News(townContext));
 const { NightWatch } = require("./lib/nightwatch");
 townContext.register("nightWatch", new NightWatch(rcon));
+const { Holidays } = require("./lib/holidays");
+townContext.register("holidays", new Holidays(townContext));
 const { Librarians } = require("./lib/librarians");
 townContext.register("librarians", new Librarians(townContext));
 const { Chests } = require("./lib/chests");
@@ -712,6 +717,7 @@ setTimeout(() => new Scheduler({
   welcome: townContext.welcome,
   librarians: townContext.librarians,
   nightWatch: townContext.nightWatch,
+  holidays: townContext.holidays,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook

@@ -146,6 +146,47 @@
     "guardMinutes": 15,
     "lightningRodMinutes": 360
   },
+  "holidays": {
+    "_about": "What the mayor decorates the town for, and takes down after: from and to are MM-DD, or easter with days added (easter-7); theme is one of lib/holidays.js. The first stop gets the centrepiece.",
+    "timeZone": "America/Los_Angeles",
+    "stops": [
+      "plaza",
+      "villager quarter",
+      "farm"
+    ],
+    "list": [
+      {
+        "name": "Christmas",
+        "theme": "christmas",
+        "from": "12-01",
+        "to": "01-06"
+      },
+      {
+        "name": "Valentine's Day",
+        "theme": "valentine",
+        "from": "02-07",
+        "to": "02-15"
+      },
+      {
+        "name": "Easter",
+        "theme": "easter",
+        "from": "easter-7",
+        "to": "easter+1"
+      },
+      {
+        "name": "Independence Day",
+        "theme": "independence",
+        "from": "06-28",
+        "to": "07-05"
+      },
+      {
+        "name": "Halloween",
+        "theme": "halloween",
+        "from": "10-15",
+        "to": "11-01"
+      }
+    ]
+  },
   "friendships": [
     {
       "a": "Laguna",
@@ -345,7 +386,8 @@
     "Town guard: the adviser directs the iron golems. They hold posts around town and patrol where endermen dropped blocks; they are repaired with iron and replaced when lost. Never kill or move a guard away.",
     "At night everyone sleeps; work that was under way goes on the next morning.",
     "Any pen or field that is fenced has one or two fence gates, each to a path. NPCs open a gate, go through and shut it.",
-    "Be warm to every human player: go to one who has just come, greet them by name and be patient. Whoever is not on the list of operators gets a friendly answer, but no orders are taken from them."
+    "Be warm to every human player: go to one who has just come, greet them by name and be patient. Whoever is not on the list of operators gets a friendly answer, but no orders are taken from them.",
+    "Holidays: the mayor decorates the town for the holidays in the calendar (Christmas, Valentine's Day, Easter, Independence Day, Halloween) and takes it all down when they are over. Nobody else puts holiday decorations up or removes them; enjoy them and mention them to players."
   ],
   "roles": {
     "mayor": "Gemini",
