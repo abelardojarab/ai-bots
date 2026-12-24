@@ -680,6 +680,8 @@ townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
 townContext.register("ops", new Ops(townContext, Object.values(SECRETS).filter((v) => typeof v === "string")));
 townContext.register("news", new News(townContext));
+const { NightWatch } = require("./lib/nightwatch");
+townContext.register("nightWatch", new NightWatch(rcon));
 const { Librarians } = require("./lib/librarians");
 townContext.register("librarians", new Librarians(townContext));
 const { Chests } = require("./lib/chests");
@@ -708,6 +710,7 @@ setTimeout(() => new Scheduler({
   golems: townContext.golems,
   welcome: townContext.welcome,
   librarians: townContext.librarians,
+  nightWatch: townContext.nightWatch,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook
