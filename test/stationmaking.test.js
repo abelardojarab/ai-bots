@@ -39,7 +39,8 @@ const store = (stock, full = null) => ({ used: [],
   } });
 
 test("the check places a stored station, asks for a missing one, or says "
-  + "that none fits or could be set down", async () => {
+  + "that none fits or could be set down; the villager claims it by itself",
+async () => {
   const check = async (stock) => {
     sent.length = 0;
     const inventory = store(stock);
@@ -50,7 +51,8 @@ test("the check places a stored station, asks for a missing one, or says "
     const { wanted, problems } = await registry.check("Qwen", null);
     return { wanted, used: inventory.used, why: problems.map((each) =>
       each.match(/no dry spot|not be set down/)?.[0]).filter(Boolean),
-    set: sent.filter((each) => /^setblock/.test(each)) };
+    // and any command that claims it for the villager
+    set: sent.filter((each) => /^setblock|^data modify/.test(each)) };
   };
   const took = ["minecraft:loom", -1];
   const set = ["setblock -1 69 0 minecraft:loom keep"];

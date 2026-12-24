@@ -95,6 +95,10 @@ function town(villagers, withLecterns = []) {
 }
 const report = () => ({ librariansPlaced: 0, problems: [], wanted: [] });
 const inTower = { x: 10, y: 70, z: 10 };
+// the command that makes the block at x y z the workstation of uuid
+const claims = (uuid, x, y, z) => `data modify entity ${uuid} `
+  + "Brain.memories.\"minecraft:job_site\" set value "
+  + `{value:{pos:[I;${x},${y},${z}],dimension:"minecraft:overworld"}}`;
 const sentMatching = (pattern) => sent.filter((each) => pattern.test(each));
 
 test("a jobless spare becomes the floor's librarian at its lectern",
@@ -110,8 +114,7 @@ test("a jobless spare becomes the floor's librarian at its lectern",
     assert.equal(ida.jobSite, null);
     assert.deepEqual(ida.last, { x: 12, y: 80, z: 10 });
     assert.equal(sentMatching(/^data merge entity u1 .*librarian/).length, 1);
-    assert.ok(sent.includes(
-      "data remove entity u1 Brain.memories.\"minecraft:job_site\""));
+    assert.ok(sent.includes(claims("u1", 11, 80, 10)));
     assert.deepEqual(sentMatching(/^tp u1 /), ["tp u1 12.5 80 10.5"]);
     assert.deepEqual(sentMatching(/^setblock/), [], "lectern was there");
     assert.equal(result.librariansPlaced, 1);
@@ -141,7 +144,8 @@ test("a spare is not moved to a floor with no room for a lectern",
       ["no lectern on the library's floor 9: no spot"]);
   });
 
-test("empty floors get summoned librarians, with new names and stored lecterns",
+test("empty floors get summoned librarians, with new names, each at its own "
+  + "stored lectern",
   async () => {
     const villagers = town([]);
     const result = report();
@@ -157,6 +161,12 @@ test("empty floors get summoned librarians, with new names and stored lecterns",
     const registered = Object.values(villagers.reg.villagers);
     assert.equal(registered.length, 2);
     const [aldric, bertha] = registered;
+    const placed = sentMatching(/^setblock /)
+      .map((command) => command.split(" ").slice(1, 4));
+    assert.equal(placed.length, 2);
+    assert.deepEqual(sentMatching(/^data modify /),
+      [claims(aldric.uuid, ...placed[0]), claims(bertha.uuid, ...placed[1])],
+      "each works at its own lectern");
     assert.equal(aldric.name, "Aldric");
     assert.equal(aldric.floor, "floor 4");
     assert.equal(aldric.house, "planetarium floor 4");
@@ -350,13 +360,15 @@ test("with no library a day check moves and summons nobody", async () => {
   assert.equal(result.librariansPlaced, 0);
 });
 
-test("a keeper working off its floor forgets that workstation",
+test("a keeper working off its floor gets its floor's lectern instead",
   async () => {
     const villagers = keeperAt(81, { x: 11, y: 70, z: 10 }, ["11 80 10"]);
     villagers.reg.villagers[ONE].jobSite = { x: 11, y: 70, z: 10 };
     await villagers.check("test", "night");
     assert.ok(sent.includes(`data remove entity ${ONE} `
       + "Brain.memories.\"minecraft:job_site\""));
+    assert.deepEqual(sentMatching(new RegExp(`^data modify entity ${ONE}`)),
+      [claims(ONE, 11, 80, 10)]);
     assert.equal(villagers.reg.villagers[ONE].jobSite, null);
     assert.equal(sentMatching(new RegExp(`^tp ${ONE} `)).length, 1);
   });
@@ -376,7 +388,7 @@ test("a keeper with no workstation memory is not told to forget one; "
   const villagers = keeperAt(81, onFloor4, ["11 80 10"]);
   entity["Brain.memories"] = "";
   await villagers.check("test", "night");
-  assert.deepEqual(sentMatching(/job_site/), []);
+  assert.deepEqual(sentMatching(/^data remove .*job_site/), []);
   const alone = keeperAt(81, onFloor4, ["11 80 10"]);
   entity["Brain.memories"] = "";
   alone.libraryFn = () => null;
