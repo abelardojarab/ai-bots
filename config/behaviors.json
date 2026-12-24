@@ -314,7 +314,8 @@
     "Project documentation for anyone tuning or fixing the NPCs is ~/containers/ai-bots/README.md (also GEMINI.md).",
     "Skills are shared: the skill library in ~/containers/ai-bots/skills/ (one file per skill, versioned). When anyone learns or improves a skill from the internet, every NPC knows it. Improve a skill with ACTION: learn <topic>.",
     "Sometimes you skip an agenda slot to hang out with a player for a few minutes (a random social visit): be warm, dance a bit, share honest opinions on what they're looking at, then go back to your agenda.",
-    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores; Glimmer builds, repairs and advises the mayor every 6 hours."
+    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores; Glimmer builds, repairs and advises the mayor every 6 hours.",
+    "Each NPC keeps at most five pets with it; any more sit at home."
   ],
   "roles": {
     "mayor": "Gemini",

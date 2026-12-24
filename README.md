@@ -106,6 +106,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - Their last tracked state is commit f031ec7. To restore one file, stop the bots, then `git show f031ec7:places.json > places.json.tmp && mv places.json.tmp places.json`.
   - A fresh clone starts with none of them, and the modules that read them start with no data.
   - `config/` stays tracked, but the bots can edit it (`SET:`/`WRITE:`). Commit their changes or revert them before pushing.
+- **Pets** (`lib/pets.js`): up to five per NPC, in the team `npc_pets`, which minecarts do not take up. Any more sit at home with the tag `npc_pet_spare`.
 - `lib/todo.js`: shared to-do list (`todo.json`). `lib/chatlog.js`: shared chat history (`chatlog.json`, bounded).
 - **Chat or routine log** (`lib/npc/speech.js`): the chat has what the players asked for, answers, danger warnings, the Gazette, visits and the mayor's review. What the NPCs report about their own chores goes to `routine.log` (`tail -f routine.log`), which rotates at 1 MB and keeps 5 old files (`lib/routinelog.js`). The mayor audits it in every review and tells its findings in the check-in.
 - `config/npcs.json`: the NPCs (model, roles, pet). Add `paid: true` for costly models.
