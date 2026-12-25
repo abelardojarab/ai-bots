@@ -50,7 +50,9 @@ test("the line's chunks are loaded for the ride; one that cannot be let go "
   const { mineLine } = require("../config/behaviors.json");
   const [, company, mine] = mineLine.stations;
   const carts = { ride: async () => { sent.push("ride"); return true; },
-    putAway: async () => {} };
+    putAway: async () => {},
+    clearTrack: async (boxes, station) =>
+      sent.push(`clear ${boxes.length} ${station.name}`) };
   setGlobalContext(new TownContext({ behaviors: { mineLine }, carts }));
   sent.length = 0;
   answer = (command) => {
@@ -63,6 +65,7 @@ test("the line's chunks are loaded for the ride; one that cannot be let go "
   answer = () => "";
   const boxes = ["-150 18 -73 18", "-150 19 -150 60", "-260 60 -151 60"];
   assert.deepEqual(sent, [...boxes.map((box) => `forceload add ${box}`),
-    "ride", ...boxes.map((box) => `forceload remove ${box}`)]);
+    "clear 3 city mine station", "ride",
+    ...boxes.map((box) => `forceload remove ${box}`)]);
   assert.equal(carts.mineRider, null);
 });

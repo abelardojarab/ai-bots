@@ -64,6 +64,7 @@ async function ride(plan, arrives = true,
       did.push(`ride ${board.name} > ${alight.name}`);
       return arrives;
     },
+    clearTrack: async () => {},
     putAway: async (_, station) => did.push(`cart to ${station.name}`),
     ...carts,
   };

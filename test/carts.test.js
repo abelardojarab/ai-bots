@@ -199,6 +199,50 @@ test("an empty cart is taken off the track, into the chest if there is one",
     }
   });
 
+// Clears a track of two boxes. Carts 1 to 4 stand in the first one, cart 1
+// beside a player; carts 3 and 4 are gone before the kill and before their
+// position is read. Cart 5 stands in the second box.
+async function cleared(station, empty = false) {
+  const { sent, cart } = carts((command) => {
+    if (empty) return "";
+    if (/x=5,y=10,z=60,dx=4,dy=70,dz=0,nbt=!.*UUID$/.test(command)) {
+      return [1, 2, 3, 4].map((id) => `[I; 0, 0, 0, ${id}]`).join("");
+    }
+    if (/x=20,y=10,z=10,dx=0,dy=70,dz=20,/.test(command)) {
+      return "[I; 0, 0, 0, 5]";
+    }
+    if (/0001 if entity/.test(command)) return "Test passed";
+    if (/[1235] Pos$/.test(command)) return "[7.5d, 16.1d, 60.5d]";
+    return /^kill .*[125]$/.test(command) ? "Killed Minecart" : "No entity";
+  });
+  cart.D.team.humans = () => ["Abe"];
+  const stored = [];
+  cart.store = async (...what) => stored.push(what);
+  const count = await cart.clearTrack(["9 60 5 60", "20 30 20 10"], station);
+  return { count, stored, sent };
+}
+
+test("empty carts are taken off the track, but none beside a player",
+  async () => {
+    const station = { chest: [1, 2, 3] };
+    const { count, stored, sent } = await cleared(station);
+    assert.equal(count, 2);
+    assert.deepEqual(stored, [[station, 2]]);
+    const kill = (id) => `kill 00000000-0000-0000-0000-00000000000${id}`;
+    const item = "execute positioned 7.5 16.1 60.5 run kill "
+      + "@e[type=minecraft:item,distance=..2,sort=nearest,limit=1,"
+      + 'nbt={Item:{id:"minecraft:minecart"}}]';
+    assert.deepEqual(sent.filter((line) => /kill/.test(line)),
+      [kill(2), item, kill(3), kill(5), item]);
+  });
+
+test("nothing is stored without a chest or without a cart", async () => {
+  const bare = await cleared({});
+  assert.deepEqual([bare.count, bare.stored], [2, []]);
+  const none = await cleared({ chest: [1, 2, 3] }, true);
+  assert.deepEqual([none.count, none.stored], [0, []]);
+});
+
 test("a cancelled ride stops, and the rider gets out", async () => {
   const { sent, cart } = carts();
   cart.dispense = async () => "cart-uuid";
