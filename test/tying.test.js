@@ -6,7 +6,8 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   log: () => {}, readJSON: (file, none) => none, sleep: async () => {},
   rcon: async (command) => {
     sent.push(command);
-    return "";
+    return / UUID$/.test(command)
+      ? "Qwen has the following entity data: [I; -1, 0, 0, 1]" : "";
   } } };
 const { TownContext, setGlobalContext } = require("../lib/context");
 const { methods } = require("../lib/npc");
@@ -65,4 +66,9 @@ test("a player's words for what to do with an animal", () => {
     "lasso", "cuddle"]) assert.ok(animalAsked(`${verb} the horse`), verb);
   assert.ok(!animalAsked("there is a horse"));
   assert.ok(!animalAsked("a tier of the untied"));
+});
+
+test("the lead of a horse is held in the way the server saves it", async () => {
+  await rider().npc.animalAction({ message: "lead Star to the stable" });
+  assert.match(sent.join(), /merge entity u {leash:{UUID:\[I; -1, 0, 0, 1]}}/);
 });
