@@ -84,6 +84,11 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   first.
 - `lib/librarians.js`: a floor's librarian greets a player who comes to its
   floor and answers questions about the floor's topic and the city.
+- `lib/landoffice.js`: **the mayor's land office.** Before a bot designs a
+  building it reserves a plot here (`config/behaviors.json` `land`): free,
+  level ground clear of claims, pens, gates and players' builds. The design
+  must fit the plot, and no two bots get the same one. With no free plot the
+  job fails with "no free site for ..." before a design is made.
 - `lib/news.js`: the Wolf Ridge Gazette (`news.json`: issues, history, plaza lectern that restores itself). The lectern book command is trimmed to fit RCON's ~1446-byte packet limit (an oversized command never gets an answer and stalls every other RCON command for 8 s); a failed restore backs off for 30 min.
 - `lib/mapview.js` (`mapview.json`): the mayor's look at the city from
   above. Every `mapView.everyHours` (`config/behaviors.json`) it gets a

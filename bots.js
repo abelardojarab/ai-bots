@@ -665,6 +665,9 @@ const playerBuilds = townContext.register("playerBuilds", new PlayerBuilds({
   exclude: HUMAN_EXCLUDE }));
 setInterval(() => playerBuilds.flush(), 60000);
 
+const { LandOffice } = require("./lib/landoffice");
+townContext.register("land", new LandOffice(townContext));
+
 const { Milestones } = require("./lib/milestones");
 const milestones = new Milestones();
 townContext.register("milestones", milestones);

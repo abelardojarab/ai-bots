@@ -644,6 +644,14 @@
       "notes": "white touchlines, a checkered center circle at 0 161, walkway around the pitch, 7-row stands on the north, west and east, 2 rows on the south against the Wolf Ridge lodge; soccer uses a sulfur block as the ball; tag is played inside the pitch lines"
     }
   },
+  "land": {
+    "_about": "Where the bots get plots for new builds (lib/landoffice.js). city = open areas inside the walls, x1..x2 and z1..z2.",
+    "city": [
+      { "name": "the north city", "x1": -70, "x2": 44, "z1": -8, "z2": 60 },
+      { "name": "the south city", "x1": -70, "x2": 44, "z1": 62, "z2": 192 },
+      { "name": "the south-west city", "x1": -151, "x2": -71, "z1": 98, "z2": 192 }
+    ]
+  },
   "cityOutsideWalls": [
     {
       "name": "the port and docks on the east ocean",

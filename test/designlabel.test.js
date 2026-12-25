@@ -9,7 +9,8 @@ const { constructionMethods } = require("../lib/construction");
 
 test("a designed machine is built under a name that tells it", async () => {
   const built = [];
-  await constructionMethods.designBuild.call({ cfg: {}, say: async () => {},
+  await constructionMethods.designBuild.call({
+    ...constructionMethods, cfg: {}, say: async () => {},
     planToBlueprint: () => ({}),
     buildBlueprint: async (_, label) => built.push(label),
   }, "an iron golem farm", "p1");
