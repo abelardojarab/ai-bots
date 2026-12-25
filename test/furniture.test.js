@@ -211,6 +211,31 @@ test("it works at its own furniture and tells of it while it stands", () => {
   assert.equal(npc.furnitureText(), "");
 });
 
+test("an NPC works on a free side, else in front of a piece", async () => {
+  const stone = Object.fromEntries(["2,2,5", "2,1,3", "3,1,4", "6,1,3",
+    "6,2,5", "5,2,4"].map((at) => [at, "stone"]));
+  const { npc } = dweller({}, { ...stone, "4,1,2": "red_carpet",
+    "4,2,2": "light", "2,1,4": "loom", "6,1,4": "loom" });
+  const stood = [], { blockName } = npc;
+  Object.assign(npc, { workAt: methods.workAt, cancel: true });
+  npc.bot.lookAt = async () => {};
+  npc.walkRoute = async ({ x, z }) => {
+    stood.push([x, z]);
+    npc.blockName = blockName;
+  };
+  for (const pos of [[4, 1, 1], [6, 1, 7], [6, 1, 4], [2, 1, 4], [0, 1, 0]]) {
+    await npc.workAt({ pos }, 0);
+  }
+  assert.deepEqual(stood.splice(0), [[4.5, 2.5], [6.5, 6.5], [7.5, 4.5],
+    [1.5, 4.5], [0.5, 1.5]]);
+  // in its house, which loads only when it is there
+  for (const pos of [[6, 1, 7], [16, 1, 4]]) {
+    npc.blockName = () => null;
+    await npc.workAt({ pos }, 0);
+  }
+  assert.deepEqual(stood, [[4.5, 4.5], [6.5, 6.5], [16.5, 5.5]]);
+});
+
 test("the furnish job takes the name as a player says it", async () => {
   const npc = { furnish: async (id) => id };
   assert.equal(await EXTRA.furnish.call(npc, { text: " a Crafting Table " }),
