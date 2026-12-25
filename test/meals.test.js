@@ -12,7 +12,7 @@ const { Scheduler } = require("../lib/scheduler");
 
 // Returns an NPC at 0 69 0 with a storehouse; the work it logs is in work.
 function town(stock = {}) {
-  const did = [], work = [], state = {};
+  const did = [], work = [], state = { houses: {} };
   const inventory = { refresh: async () => {},
     count: (item) => stock[item] ?? 0,
     withdraw: async (item, count) => {
@@ -29,6 +29,7 @@ function town(stock = {}) {
     team: { addWork: (entry) => work.push(entry) }, behaviors: {
       restaurant: { hangoutSpots: [{ x: 40, y: 74, z: 0 }] } } }));
   const bot = { entity: { position: new Vec3(0, 69, 0) },
+    inventory: { items: () => [] },
     consume: async () => did.push("eat") };
   const npc = { ...methods, name: "Qwen", bot, say: async () => {},
     walkRoute: async ({ x, z }) => did.push(`walk ${x} ${z}`),

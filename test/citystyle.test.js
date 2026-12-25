@@ -59,7 +59,8 @@ function personaLine(cityStyle) {
     { get: (target, key) => (key in target ? target[key] : anything) }));
   const npc = { ...dialogueMethods, name: "N1", queue: [],
     cfg: { personality: "kind" }, mainPlacesText: () => "",
-    furnitureText: () => "", wardrobeText: () => "" };
+    furnitureText: () => "", wardrobeText: () => "",
+    pantryText: () => "" };
   return npc.persona("p1").split("\n")[0];
 }
 
