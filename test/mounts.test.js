@@ -389,7 +389,7 @@ test("players who ask for a ride get the one they mean", () => {
   assert.equal(pick("take a boat ride"), "the sea boat", "a free one");
   assert.equal(pick("ride the harbour boat"), "the harbour boat");
   for (const { name } of places) mounts.riders.set(name, "Glimmer");
-  assert.equal(npc.pickLeisure(""), undefined, "none for a break");
+  assert.equal(npc.pickLeisure("").name, "cats", "no ride is free");
   const { getContext } = require("../lib/context");
   getContext(npc).behaviors.leisure = { spots: [{ name: "boathouse",
     aliases: ["boat"], x: 0, z: 0 }] };

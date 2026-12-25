@@ -580,6 +580,8 @@ const ACTIONS = [
   "ACTION: relax [hot tub | stands | deck chair | fireplace | promenade] - take a break: soak in the lodge hot tub, sit in the stadium stands, lounge on a deck chair, warm up by the fireplace or stroll the Titanic promenade",
   "ACTION: relax <boat | sea boat | lake boat | horse> - a round trip in "
     + "one of the town's boats or on its horse, back to its place",
+  "ACTION: relax cats - befriend one of the town's cats with fish, or "
+    + "visit your cat friend",
   "ACTION: nation - the state of the nation: citizens, beds, landmarks, skills, work done and the national goals",
   "ACTION: event fireworks - a fireworks show over the City Stadium (event titanic / mansion / market day for the other galas)",
   "ACTION: craft <item with optional enchantments and name> - make it at the workshop from storehouse materials; bring it if the player asked you to bring it, otherwise store it",
