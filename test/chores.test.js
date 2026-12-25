@@ -40,7 +40,8 @@ function town(stock = {}, entities = []) {
   const bot = { entity: { position: new Vec3(0, 69, 0) },
     entities: Object.fromEntries(entities.map((one) => [one.uuid, one])),
     lookAt: async () => {}, useOn: ({ uuid }) => did.push(`use ${uuid}`),
-    activateItem: () => did.push("reel in"), inventory: { items: () => [] } };
+    activateItem: () => did.push("reel in"), inventory: { items: () => [],
+      emptySlotCount: () => 9 } };
   const npc = { ...methods, name: "Qwen", bot, say: async () => {},
     walkRoute: async ({ x, z }) => did.push(`walk ${x} ${z}`),
     hold: async (item) => did.push(`hold ${item}`) };
@@ -120,6 +121,31 @@ test("chores stop at the wanted number and when cancelled", async () => {
   waiting.npc.bot.lookAt = async () => { looks++; waiting.npc.cancel = true; };
   await waiting.npc.tendByHand("cow", "bucket", 2, tend);
   assert.equal(looks, 4);
+});
+
+// In a full bag, milk and fish are lost.
+test("a bag that is nearly full is emptied before a chore", async () => {
+  const { npc, stock } = town({ bucket: 1 });
+  const { inventory } = npc.bot, { deposit } = getContext(npc).inventory;
+  inventory.items = () => [{ name: "egg", count: 16, components: [] },
+    { name: "bow", count: 1 }, { name: "egg", count: 4 }, { name: "bow",
+      count: 1, components: [{ type: "enchantments" }] },
+    { name: "sand", count: 9 }, { name: "rail", count: 2 }];
+  getContext(npc).inventory.deposit = async (item, count) =>
+    (item.endsWith("sand") ? 5 : item.endsWith("rail") ? 0
+      : deposit(item, count));
+  await npc.emptyBag();
+  assert.deepEqual(sent, [], "nine slots are enough");
+  inventory.emptySlotCount = () => 8;
+  await npc.emptyBag();
+  assert.deepEqual(sent, ["clear Qwen minecraft:egg 20",
+    "clear Qwen minecraft:sand 5"]);
+  assert.equal(stock.egg, 20);
+  let times = 0;
+  npc.emptyBag = async () => { times++; };
+  for (const chore of ["milkCows", "shearSheep"]) await npc[chore]();
+  await npc.fishByHand(0);
+  assert.equal(times, 3);
 });
 
 test("cows far from the gate are lured with wheat", async () => {
