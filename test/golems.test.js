@@ -181,3 +181,18 @@ test("the first patrol goes to the most troubled post", async () => {
   assert.match(await guard.muster(), /3 of 3 .*blocks near the market$/);
   assert.deepEqual(about(sent, 3), [KEEP, "tp X 100.5 69 0.5"]);
 });
+
+test("a recruit goes to the loaded post with the fewest golems", async () => {
+  const at = (id, x) => ({ id, x });
+  const near = town({ golems: [at(1, 1), at(2, 50)] });
+  assert.equal(await near.guard.recruit(uuid(2)), "on guard at the market");
+  assert.deepEqual(near.sent, [`tag ${uuid(2)} add town_guard`,
+    `data merge entity ${uuid(2)} {PersistenceRequired:1b}`,
+    `tp ${uuid(2)} 100.5 69 0.5`]);
+  const alone = town({ golems: [at(1, 1)] });
+  assert.equal(await alone.guard.recruit(uuid(1)), "on guard at the gate");
+  const half = town({ golems: [at(1, 1)], loaded: (x) => x === 0 });
+  assert.equal(await half.guard.recruit(uuid(2)), "on guard at the gate");
+  const none = town({ street: false });
+  assert.equal(await none.guard.recruit(uuid(1)), null);
+});

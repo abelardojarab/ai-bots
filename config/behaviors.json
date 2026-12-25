@@ -145,6 +145,7 @@
     "reviewOfflineMinutes": 180,
     "penCheckMinutes": 2,
     "guardMinutes": 15,
+    "townAuditMinutes": 15,
     "lightningRodMinutes": 360
   },
   "holidays": {

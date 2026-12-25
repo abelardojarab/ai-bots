@@ -706,6 +706,8 @@ townContext.register("mounts", new Mounts(townContext));
 townContext.register("pathFix", new PathFix());
 townContext.register("golems", new Golems(townContext));
 townContext.register("welcome", new Welcome(townContext));
+const { TownAudit } = require("./lib/townaudit");
+townContext.register("townAudit", new TownAudit(townContext));
 const { KnowledgeRoom } = require("./lib/knowledgeroom");
 townContext.register("knowledge", new KnowledgeRoom());
 townContext.register("works", new CityWorks(townContext));
@@ -741,6 +743,7 @@ setTimeout(() => new Scheduler({
   knowledge: townContext.knowledge,
   pathFix: townContext.pathFix,
   golems: townContext.golems,
+  townAudit: townContext.townAudit,
   welcome: townContext.welcome,
   librarians: townContext.librarians,
   nightWatch: townContext.nightWatch,
