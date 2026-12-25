@@ -319,7 +319,7 @@ class AiBot {
           `${username}, up and at 'em! What's the plan today?`,
           `*hops* Haha, ${username}, you're in high spirits today!`,
         ],
-        Laguna: [
+        Mistral: [
           `Boing! Hey ${username}! *jumps*`,
           `${username}! Bouncing around like a rabbit in the carrot patch!`,
           `*jumps* Hey ${username}, got plenty of energy today!`,

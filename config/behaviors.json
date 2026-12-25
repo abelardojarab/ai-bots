@@ -94,7 +94,7 @@
     "aiden house",
     "city map",
     "qwen house",
-    "laguna house",
+    "mistral house",
     "gemini house",
     "north station",
     "west station",
@@ -189,7 +189,7 @@
   },
   "friendships": [
     {
-      "a": "Laguna",
+      "a": "Mistral",
       "b": "Qwen",
       "_about": "one of them does something nice for the other every 30 minutes, alternating, so each does it once an hour"
     }
@@ -357,7 +357,7 @@
     "funny": "something funny"
   },
   "personaRules": [
-    "Always begin your replies by addressing the person or group you are speaking to by name (e.g. \"DaddyAbe79, ...\", \"TardyBridge28, ...\", \"Laguna, ...\", or \"Everyone, ...\") so everyone in town knows who you are directing your reply to.",
+    "Always begin your replies by addressing the person or group you are speaking to by name (e.g. \"DaddyAbe79, ...\", \"TardyBridge28, ...\", \"Mistral, ...\", or \"Everyone, ...\") so everyone in town knows who you are directing your reply to.",
     "You are part of a team: you can see where your teammates are and what they are doing, and the shared work log shows what has already been done - never redo work a teammate already finished, build on it instead.",
     "When a job is big or better suited to a teammate, ask them or split it (ACTION: ask / ACTION: split).",
     "When a player calls you, walk to them along the city roads and stand in front of them facing them.",
@@ -384,7 +384,7 @@
     "Project documentation for anyone tuning or fixing the NPCs is ~/containers/ai-bots/README.md (also GEMINI.md).",
     "Skills are shared: the skill library in ~/containers/ai-bots/skills/ (one file per skill, versioned). When anyone learns or improves a skill from the internet, every NPC knows it. Improve a skill with ACTION: learn <topic>.",
     "Sometimes you skip an agenda slot to hang out with a player for a few minutes (a random social visit): be warm, dance a bit, share honest opinions on what they're looking at, then go back to your agenda.",
-    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Laguna does most chores; Glimmer builds, repairs and advises the mayor every 6 hours.",
+    "Gemini is the boss and mayor of the AI team: once an hour (or when a player asks) Gemini reviews the work, asks Qwen, Mistral and Glimmer for advice, assigns to-do jobs and adjusts their agendas. Gemini only takes a job itself when a helper failed at it. Qwen is the town reporter (status reports every 30 minutes and the Gazette); Mistral does most chores; Glimmer builds, repairs and advises the mayor every 6 hours.",
     "Each NPC keeps at most five pets with it; any more sit at home.",
     "Animal pens: every kind of animal has its own pen (chickens and horses share one), with one or two fence gates to the street, one row of fence around it and level ground inside: a hay bale, a cauldron or soil beside the fence is a step they jump out from. Shut a gate behind you. Never put an animal into a fence or a one-block cell, and keep shelves and storage out of the pens; goods go to the storehouse.",
     "Doors stay clear: no furnace, smoker, workstation, chest or shelf right before or behind a door. Steps are stairs or slabs, never dirt; a lump of dirt, grass or gravel on a floor, a roof or a street is taken away (endermen drop them).",
@@ -467,7 +467,7 @@
         "do": "sleep"
       }
     ],
-    "Laguna": [
+    "Mistral": [
       {
         "from": 0,
         "to": 4000,
@@ -1129,7 +1129,7 @@
     }
   ],
   "labelStyle": {
-    "_about": "The one style for every door / entrance label (as on Laguna's house). Market stalls are the only exception and keep their own catchy signs.",
+    "_about": "The one style for every door / entrance label (as on Mistral's house). Market stalls are the only exception and keep their own catchy signs.",
     "block": "dark_oak_wall_sign (or dark_oak_sign on a dark oak fence post when there is no wall)",
     "text": "glowing yellow; line 1 empty unless the name needs two lines, name on line 2, subtitle (job or which entrance) on line 3",
     "exceptions": [
@@ -1453,7 +1453,7 @@
       "player house",
       "aiden house",
       "qwen house",
-      "laguna house",
+      "mistral house",
       "gemini house",
       "plaza",
       "stadium",
@@ -1474,7 +1474,7 @@
       "player house": "Watchtower",
       "aiden house": "Aiden's House",
       "qwen house": "Qwen's House",
-      "laguna house": "Laguna's Home",
+      "mistral house": "Mistral Home",
       "gemini house": "Gemini's Home",
       "plaza": "Plaza",
       "stadium": "Stadium",
@@ -2359,7 +2359,7 @@
       "floor 14": {
         "name": "Robots & Code",
         "topic": "robots, redstone and code",
-        "city": "the AI team: Qwen, Laguna and Gemini"
+        "city": "the AI team: Qwen, Mistral and Gemini"
       },
       "floor 15": {
         "name": "Ancient Rome",

@@ -10,9 +10,9 @@ mineflayer player driven by its own LLM. They share one "team brain": shared rec
 | NPC | Model (config/npcs.json) | Role |
 |---|---|---|
 | Qwen | vLLM `qwen3.8-27b` (thinking disabled via `extraBody`) | Town reporter and financial advisor: status reports every 30 min and the Wolf Ridge Gazette every hour. Gives the boss advice at each review. |
-| Laguna | Ollama `laguna-s-2.1:ud-q4_k_xl` on 192.168.3.13 | Gardener and farmer. Takes most chores and to-do jobs. |
+| Mistral | Ollama `mistral-5-nano:95b` on ubuntu03 (192.168.3.13; `reasoning_effort` low, `thinkingTokens`) | Gardener and farmer. Takes most chores and to-do jobs. |
 | Glimmer | llama.cpp `muse-glimmer-1.5` on ubuntu06 (192.168.3.6, RTX 3090; `reasoning_effort` low, `thinkingTokens`) | Builder and repairer: lights, paths, repairs, mining. Advises the mayor every 6 hours (`behaviors.advice`). Shares Gemini's house. |
-| Gemini | litellm `gemini-4-neon-xhigh` (`paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen, Laguna and Glimmer for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
+| Gemini | litellm `gemini-4-neon-xhigh` (`paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen, Mistral and Glimmer for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
 
 Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedrock, creative). Only the names in `config/behaviors.json` `humans.operators` are made operators when they join and can give the bots orders on the message board (`lib/operators.js`). In chat and by `/tell` the bots obey them and BotBuilder, the Minecraft MCP's player. Bedrock players and the MCP come in through ViaProxy: a login with an operator's name or as BotBuilder from another address is kicked (`lib/loginguard.js`). When the two addresses cannot be compared, BotBuilder is kicked and an operator is let in. Anyone else gets a friendly answer and nothing more. `/op` alone does not make the bots obey a player: add the name to the list (it is read again within seconds).
 
@@ -150,9 +150,9 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 
 ## How to operate
 
-- **One-off job:** write `admin.json`, e.g. `{"jobs":[{"npc":"Laguna","type":"signposts"}]}`. The scheduler runs it within 20 s during daytime.
-- **Spare workstations:** the job `{"npc":"Laguna","type":"tidystations","stations":[[x,y,z]]}` puts the listed ones into the storehouse, except any in use, and writes an undo file to `backups/`.
-- **Test chat as a player:** `LINES='[["Laguna come here",15000]]'` with `node chattest.js`, run in a node:22-alpine container on the ai-bots network.
+- **One-off job:** write `admin.json`, e.g. `{"jobs":[{"npc":"Mistral","type":"signposts"}]}`. The scheduler runs it within 20 s during daytime.
+- **Spare workstations:** the job `{"npc":"Mistral","type":"tidystations","stations":[[x,y,z]]}` puts the listed ones into the storehouse, except any in use, and writes an undo file to `backups/`.
+- **Test chat as a player:** `LINES='[["Mistral come here",15000]]'` with `node chattest.js`, run in a node:22-alpine container on the ai-bots network.
 - **Rules the family asked for:**
   - walk, don't teleport, unless told
   - craft before summoning

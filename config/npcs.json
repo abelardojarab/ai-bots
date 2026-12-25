@@ -32,7 +32,7 @@
       ]
     },
     {
-      "name": "Laguna",
+      "name": "Mistral",
       "color": "green",
       "voicePitch": 0.85,
       "helmet": "minecraft:leather_helmet",
@@ -43,7 +43,11 @@
       },
       "llm": {
         "url": "http://192.168.3.13:11434/v1/chat/completions",
-        "model": "laguna-s-2.1:ud-q4_k_xl"
+        "model": "mistral-5-nano:95b",
+        "extraBody": {
+          "reasoning_effort": "low"
+        },
+        "thinkingTokens": 1000
       },
       "personality": "a gentle gardener who adores flowers, farm animals and horses",
       "pet": {

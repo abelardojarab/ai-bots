@@ -50,15 +50,15 @@ test("Todo.isReady & nextFor - respects prerequisite completion before task pick
   const todo = new Todo("mock");
   todo.data = { nextId: 1, items: [] };
 
-  const t1 = todo.add("smelt iron ingots", "DaddyAbe79", { assignee: "Laguna" });
-  const t2 = todo.add("craft iron sword", "DaddyAbe79", { assignee: "Laguna", dependsOn: [t1.id] });
+  const t1 = todo.add("smelt iron ingots", "DaddyAbe79", { assignee: "Mistral" });
+  const t2 = todo.add("craft iron sword", "DaddyAbe79", { assignee: "Mistral", dependsOn: [t1.id] });
 
   // Before t1 is done, t2 is NOT ready
   assert.equal(todo.isReady(t1), true);
   assert.equal(todo.isReady(t2), false);
 
-  // nextFor(Laguna) must return t1 first, NOT t2
-  const nextJob1 = todo.nextFor("Laguna");
+  // nextFor(Mistral) must return t1 first, NOT t2
+  const nextJob1 = todo.nextFor("Mistral");
   assert.equal(nextJob1.id, t1.id);
 
   // Complete t1
@@ -66,7 +66,7 @@ test("Todo.isReady & nextFor - respects prerequisite completion before task pick
 
   // Now t2 is ready
   assert.equal(todo.isReady(t2), true);
-  const nextJob2 = todo.nextFor("Laguna");
+  const nextJob2 = todo.nextFor("Mistral");
   assert.equal(nextJob2.id, t2.id);
 });
 
@@ -115,7 +115,7 @@ test("Todo.sweepBlocked - expires deadlocked tasks and prevents infinite blocked
   t2.blockedAt = Date.now() - 3 * 3600000;
 
   // Task 3: Blocked for 25 minutes (cooldown elapsed, retries < 3) -> auto-reopen
-  const t3 = todo.add("transient blocked task 3", "Laguna");
+  const t3 = todo.add("transient blocked task 3", "Mistral");
   t3.status = "blocked";
   t3.retries = 1;
   t3.blockedAt = Date.now() - 25 * 60000;
@@ -135,9 +135,9 @@ test("Todo.nextFor - applies role suitability bidding", () => {
   const tFarm = todo.add("harvest ripe wheat and feed animals", "DaddyAbe79");
   const tCraft = todo.add("bake bread and craft items in workshop", "DaddyAbe79");
 
-  // Laguna should win the farming task due to role match
-  const lagunaTask = todo.nextFor("Laguna");
-  assert.equal(lagunaTask.id, tFarm.id);
+  // Mistral should win the farming task due to role match
+  const mistralTask = todo.nextFor("Mistral");
+  assert.equal(mistralTask.id, tFarm.id);
 
   // Qwen should win the crafting task due to role match
   const qwenTask = todo.nextFor("Qwen");
@@ -153,7 +153,7 @@ test("Todo.nextFor - gives building and repairs to Glimmer alone", () => {
     const first = todo.add("walk to the pier", "DaddyAbe79");
     const work = todo.add(job, "DaddyAbe79");
     assert.equal(todo.nextFor("Glimmer").id, work.id, job);
-    assert.equal(todo.nextFor("Laguna").id, first.id, job);
+    assert.equal(todo.nextFor("Mistral").id, first.id, job);
   }
 });
 
@@ -172,7 +172,7 @@ test("Todo.nextFor - applies proximity bidding to closest bot", () => {
   };
 
   // Bot A is at z=155 (near stadium)
-  const botANext = todo.nextFor("Laguna", { pos: { x: 0, z: 155 }, allPlaces: places });
+  const botANext = todo.nextFor("Mistral", { pos: { x: 0, z: 155 }, allPlaces: places });
   assert.equal(botANext.id, tStadium.id, "Bot near stadium should bid higher on stadium task");
 
   // Bot B is at z=-5 (near north gate)
