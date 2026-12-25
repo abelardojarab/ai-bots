@@ -204,7 +204,8 @@ test("a cancelled ride stops, and the rider gets out", async () => {
   cart.dispense = async () => "cart-uuid";
   const host = { name: "Qwen", cancel: true };
   assert.equal(await cart.ride(host, STATION, EAST, [EAST], 60000), false);
-  assert.equal(sent.at(-1), "ride Qwen dismount");
+  assert.deepEqual(sent.slice(-2), ["execute as Qwen on vehicle run data "
+    + "merge entity @s {Motion:[0d,0d,0d]}", "ride Qwen dismount"]);
 });
 
 // a ride along a track down z: the cart is at each of positions in
@@ -245,7 +246,7 @@ function scripted(positions, riding = [], shape = "north_south",
   };
   const cart = new Carts(deps, io);
   cart.dispense = async () => "cart-uuid";
-  const pushes = () => sent.filter((command) => /Motion/.test(command))
+  const pushes = () => sent.filter((command) => /Motion:.*[1-9]/.test(command))
     .map((command) => Math.sign(Number(command.match(/,(-?[\d.]+)d\]/)[1])));
   return { sent, cart, pushes };
 }
