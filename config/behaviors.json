@@ -247,6 +247,11 @@
       "radius": 8
     }
   ],
+  "fishing": {
+    "_about": "where NPCs stand at the harbour to fish, and the water",
+    "at": [74, 64, 21],
+    "cast": [74, 62, 13]
+  },
   "animalPens": {
     "x": -62,
     "y": 69,
