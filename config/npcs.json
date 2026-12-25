@@ -6,6 +6,7 @@
       "color": "aqua",
       "voicePitch": 1.25,
       "helmet": "minecraft:golden_helmet",
+      "armor": "golden",
       "tool": "minecraft:golden_shovel",
       "homeCenter": {
         "x": -12,
@@ -36,6 +37,7 @@
       "color": "green",
       "voicePitch": 0.85,
       "helmet": "minecraft:leather_helmet",
+      "armor": "leather",
       "tool": "minecraft:iron_hoe",
       "homeCenter": {
         "x": 28,
@@ -61,6 +63,7 @@
       "color": "yellow",
       "voicePitch": 1.4,
       "helmet": "minecraft:chainmail_helmet",
+      "armor": "iron",
       "tool": "minecraft:iron_axe",
       "homeCenter": {
         "x": 62,
@@ -90,6 +93,7 @@
       "color": "light_purple",
       "voicePitch": 1.05,
       "helmet": "minecraft:diamond_helmet",
+      "armor": "diamond",
       "tool": "minecraft:diamond_pickaxe",
       "homeCenter": {
         "x": -12,

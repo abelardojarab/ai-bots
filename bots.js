@@ -589,6 +589,9 @@ const ACTIONS = [
   `ACTION: furnish <${Object.keys(FURNITURE).join(" | ")
     .replace(/_/g, " ")}> - `
     + "put one from the storehouse, or a newly made one, into your own house",
+  "ACTION: wardrobe - set up the armor stand in your house, with your armor "
+    + "and sword, and put your tools into your chest",
+  "ACTION: outfit <armor | everyday> - go home and change your clothes",
   "ACTION: give <item> <count> - bring the player items from the storehouse",
   "ACTION: bake - bake bread from storehouse wheat",
   "ACTION: mine [blocks, default 32] - a mining run in the Wolf Ridge mine (deepslate level, outside the city): dig the tunnel on, collect the ore (coal, iron, copper, gold, redstone, lapis, diamonds) and store it in the City Storehouse",
