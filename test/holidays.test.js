@@ -42,6 +42,11 @@ function town() {
       "daylight_detector"].forEach((block, up) =>
       world.set(key(x, 69 + up, z), block));
   }
+  // the town's older posts, and a light on a railing
+  ["oak_fence", "oak_fence", "oak_fence", "lantern"].forEach((block, up) =>
+    world.set(key(30, 69 + up, 0), block));
+  world.set(key(25, 69, 9), "oak_fence");
+  world.set(key(25, 70, 9), "lantern");
   const state = {};
   const holidays = new Holidays({ state, saveState() {},
     behaviors: { holidays: { timeZone: "UTC", stops: ["plaza", "farm"],
@@ -51,14 +56,22 @@ function town() {
     team: { blockAt: (...cell) => ({ name: at(...cell) }) },
     works: { pathSet: () => new Map([["11,0", 69], ["0,0", 69]]) },
     blocksDoorway: (x, y, z) => x === 9 && z === 0 });
+  // and one with a soul lantern
+  ["spruce_fence", "spruce_fence", "soul_lantern"].forEach((block, up) =>
+    world.set(key(-12, 69 + up, -9), block));
+  const blocksByName = { redstone_lamp: { id: 1 }, lantern: { id: 2 },
+    soul_lantern: { id: 3 } };
   const said = [], walks = [];
   const npc = { name: "Gemini", cancel: false,
     async say(text) { said.push(text); },
     async goTo(...where) { walks.push(where.slice(0, 3)); },
     async settle() {},
     bot: { swingArm() {}, entity: { position: { x: 0, z: 0 } },
-      registry: { blocksByName: { daylight_detector: { id: 1 } } },
-      findBlocks: () => POSTS.map(([x, z]) => ({ x, y: 72, z })) } };
+      registry: { blocksByName },
+      findBlocks: ({ matching }) => [...world].filter(([, block]) =>
+        matching.includes(blocksByName[block]?.id))
+        .map(([cell]) => cell.split(" ").map(Number))
+        .map(([x, y, z]) => ({ x, y, z })) } };
   return { holidays, state, npc, said, walks, before: new Map(world) };
 }
 
@@ -176,7 +189,7 @@ test("a round stopped halfway up the tree goes on there", async () => {
   assert.ok(!cells.includes(theirs));
   assert.equal(new Set(cells).size, cells.length);
   assert.equal(cells.length,
-    centrepiece(THEMES.christmas).length - 1 + POSTS.length);
+    centrepiece(THEMES.christmas).length - 1 + POSTS.length + 2);
   // stopped while taking down
   npc.bot.entity.position.x = 1000;
   npc.goTo = async () => { npc.cancel = state.holiday.placed.length < 9; };
@@ -273,13 +286,14 @@ test("lamp posts get something on soft ground with air above, also when "
   // the second: a chest on the east side
   world.set(key(-19, 69, 6), "chest");
   await holidays.round(npc, CHRISTMAS);
-  assert.deepEqual(state.holiday.placed.map(([x]) => x), [-21]);
+  assert.deepEqual(state.holiday.placed.map(([x]) => x)
+    .sort((one, other) => one - other), [-21, -11, 31]);
   assert.equal(searches, 1);
   assert.equal(state.holiday.done, true);
-  assert.deepEqual(walks, [[5, 69, 5], [0, 69, 0]]);
+  assert.deepEqual(walks, [[5, 69, 5], [31, 69, 0], [0, 69, 0]]);
   npc.bot.entity.position.x = 5;
   await holidays.near(npc, -19, 69, 0);
-  assert.equal(walks.length, 2);
+  assert.equal(walks.length, 3);
   await holidays.near(npc, -20, 69, 0);
   assert.deepEqual(walks.at(-1), [-20, 69, 0]);
 });
