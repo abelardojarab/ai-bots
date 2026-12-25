@@ -736,6 +736,7 @@ setTimeout(() => new Scheduler({
   nightWatch: townContext.nightWatch,
   holidays: townContext.holidays,
   mounts: townContext.mounts,
+  findPlace: townContext.findPlace,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook
