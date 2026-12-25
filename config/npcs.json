@@ -63,8 +63,8 @@
       "helmet": "minecraft:chainmail_helmet",
       "tool": "minecraft:iron_axe",
       "homeCenter": {
-        "x": -25,
-        "z": 12
+        "x": 62,
+        "z": 46
       },
       "llm": {
         "url": "http://192.168.3.6:18090/v1/chat/completions",

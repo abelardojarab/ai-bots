@@ -96,6 +96,7 @@
     "qwen house",
     "mistral house",
     "gemini house",
+    "glimmer house",
     "north station",
     "west station",
     "east station",
@@ -665,11 +666,11 @@
   },
   "cityOutsideWalls": [
     {
-      "name": "the port and docks on the east ocean",
+      "name": "the port and docks on the east ocean, with Glimmer's house",
       "x1": 46,
       "x2": 76,
       "z1": 6,
-      "z2": 46
+      "z2": 61
     },
     {
       "name": "the Titanic moored at the port",
@@ -835,7 +836,7 @@
       "x1": 46,
       "x2": 76,
       "z1": 6,
-      "z2": 46
+      "z2": 61
     },
     {
       "name": "Titanic",
@@ -1455,6 +1456,7 @@
       "qwen house",
       "mistral house",
       "gemini house",
+      "glimmer house",
       "plaza",
       "stadium",
       "storehouse",
@@ -1476,6 +1478,7 @@
       "qwen house": "Qwen's House",
       "mistral house": "Mistral Home",
       "gemini house": "Gemini's Home",
+      "glimmer house": "Glimmer's Home",
       "plaza": "Plaza",
       "stadium": "Stadium",
       "storehouse": "Storehouse",
