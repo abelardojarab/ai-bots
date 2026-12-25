@@ -122,6 +122,16 @@ test("chores stop at the wanted number and when cancelled", async () => {
   assert.equal(looks, 4);
 });
 
+test("cows far from the gate are lured with wheat", async () => {
+  const cow = animal("cow", "far", 7), { npc, did } = town({}, [cow]);
+  npc.hold = async (item) => {
+    did.push(item);
+    if (item === "wheat") cow.position = new Vec3(2, 69, 0);
+  };
+  await npc.tendByHand("cow", "bucket", 1, async () => did.push("milk"));
+  assert.deepEqual(did.slice(1), ["bucket", "wheat", "bucket", "milk", "air"]);
+});
+
 test("an NPC stands outside the gate of the animal's pen", async () => {
   const { npc, did } = town();
   const tend = async () => true;
