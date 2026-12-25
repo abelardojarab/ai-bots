@@ -125,7 +125,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - **Chat or routine log** (`lib/npc/speech.js`): the chat has what the players asked for, answers, danger warnings, the Gazette, visits and the mayor's review. What the NPCs report about their own chores goes to `routine.log` (`tail -f routine.log`), which rotates at 1 MB and keeps 5 old files (`lib/routinelog.js`). The mayor audits it in every review and tells its findings in the check-in.
 - `config/npcs.json`: the NPCs (model, roles, pet). Add `paid: true` for costly models.
 - `config/behaviors.json`: all shared rules and settings:
-  - personaRules, schedules, agenda, walls, main places
+  - personaRules, schedules, walls, main places
+  - agenda: each NPC's day. The mayor's plans go over it: `agenda.json`
   - cityStyle: the cities the town's look mixes and the blocks for each
   - stations and carts, signposts, labels
   - automationPlans: machine designs the mayor can propose

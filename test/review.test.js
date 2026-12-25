@@ -163,6 +163,30 @@ async function applied(start, plan, helpers = ["Qwen"], said = null) {
 }
 const forQwen = (...tasks) => tasks.map((task) => ({ npc: "Qwen", task }));
 
+test("an NPC goes by its own agenda", () => {
+  setGlobalContext({ agenda: { of: (name) => [`day of ${name}`] } });
+  assert.deepEqual(dialogueMethods.agendaFor.call({ name: "Qwen" }),
+    ["day of Qwen"]);
+});
+
+test("review() plans the day of a helper, not of others or backwards",
+  async () => {
+    const planned = [], day = [
+      { from: 0.4, to: 6000, label: "a", do: "craft" },
+      { from: 6000, to: 12000, label: "b", do: "visit" }];
+    await prompt({ agenda: { plan: (...each) => planned.push(each) },
+      todo: { data: { items: [] }, text: () => "", open: () => [] },
+      buildResearch: { turn: async () => [] },
+      news: { historyText: () => "", data: {}, save: () => {} },
+      team: { humans: () => [], addWork: () => {}, recentWork: () => "",
+        online: () => ["Qwen", "Laguna"].map((name) =>
+          ({ name, cfg: {}, agendaFor: () => [] })),
+        isNpc: () => true, work: { entries: [] } } },
+    JSON.stringify({ agenda: { Qwen: day, Steve: day, Laguna: [day[0],
+      { from: 9000, to: 8000, label: "c", do: "craft" }] } }));
+    assert.deepEqual(planned, [["Qwen", [{ ...day[0], from: 0 }, day[1]]]]);
+  });
+
 test("review() starts one machine at a time, assigned or proposed",
   async () => {
     assert.deepEqual(await applied([], {

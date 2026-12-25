@@ -508,6 +508,7 @@ const { Tools } = require("./lib/tools");
 const { Ops } = require("./lib/ops");
 const { News } = require("./lib/news");
 const { Todo } = require("./lib/todo");
+const { Agenda } = require("./lib/agenda");
 
 const behaviors = JSON.parse(fs.readFileSync(path.join(__dirname, "config", "behaviors.json"), "utf8"));
 let areasData = readJSON(path.join(__dirname, "config", "areas.json"), {});
@@ -620,6 +621,7 @@ const townContext = new TownContext({
   inventory,
   games,
   behaviors,
+  agenda: new Agenda(behaviors),
   areas: () => areasData,
   labels,
   places: placesMgr,

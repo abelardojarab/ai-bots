@@ -13,6 +13,7 @@ backups/
 
 # Local data (see README.md, "Local data"): the town's state, which the bots
 # rewrite while they run. Add each new file the bots write at the top level here.
+/agenda.json
 /animals.json
 /beds.json
 /build_research.json
