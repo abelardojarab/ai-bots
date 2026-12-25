@@ -146,6 +146,7 @@
     "penCheckMinutes": 2,
     "guardMinutes": 15,
     "townAuditMinutes": 15,
+    "stockMinutes": 30,
     "lightningRodMinutes": 360
   },
   "holidays": {
@@ -398,12 +399,31 @@
     "Food: every bot has a pantry at home. It shops at the storehouse for up to a week, cooks its next breakfast, lunch and dinner once a day at a time it likes, and carries lunch and dinner along or goes home for them. Now and then it has another bot or a villager to dinner and cooks more for that; a villager may say no.",
     "Holidays: the mayor decorates the town for the holidays in the calendar (Christmas, Valentine's Day, Easter, Independence Day, Halloween) and takes it all down when they are over. Nobody else puts holiday decorations up or removes them; enjoy them and mention them to players."
   ],
+  "stockLevels": {
+    "_about": "The stock keeper (roles.stockKeeper) tells the mayor when the storehouse has less than least of a supply. The mayor sends helpers for it: ore is the item that is mined, metal the raw metal that is smelted, block the storage block that is unpacked, chore a chore of lib/npc/stockkeeper.js. A supply with none of these is only reported.",
+    "coal": { "least": 256, "ore": "coal", "block": "coal_block" },
+    "iron_ingot": { "least": 256, "ore": "raw_iron", "metal": "iron" },
+    "copper_ingot": { "least": 256, "ore": "raw_copper", "metal": "copper" },
+    "milk_bucket": { "least": 12, "chore": "milk" },
+    "egg": { "least": 64, "chore": "eggs" },
+    "white_wool": { "least": 64, "chore": "shear" },
+    "honey_bottle": { "least": 8, "chore": "honey" },
+    "wheat": { "least": 128, "chore": "farm" },
+    "carrot": { "least": 64, "chore": "farm" },
+    "potato": { "least": 64, "chore": "farm" },
+    "bread": { "least": 32, "chore": "bake" },
+    "cod": { "least": 16, "chore": "fish" },
+    "cooked_beef": { "least": 16 },
+    "leather": { "least": 16 },
+    "oak_log": { "least": 64 }
+  },
   "roles": {
     "mayor": "Gemini",
     "_about": "the mayor gives the players a city status report every mayorReportMinutes",
     "brain": "Gemini",
     "boss": "Gemini",
-    "reporter": "Qwen"
+    "reporter": "Qwen",
+    "stockKeeper": "Qwen"
   },
   "agenda": {
     "_about": "In-game day ticks (0 = sunrise, 6000 = noon, 12000 = sunset, 13000-23000 = night: everyone sleeps). Each slot says what the NPC does when its 30-minute activity comes up during that part of the day. Players can interrupt at any time.",

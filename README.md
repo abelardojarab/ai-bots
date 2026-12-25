@@ -128,6 +128,13 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - **Doors and fence gates** (`doorAssist()` in `lib/npc/movement.js`): NPCs plan their way through both, open what is in front of them, and shut a gate right behind them.
 - **Misplaced blocks** (`lib/strayblocks.js`): the maintenance round takes away the soil that endermen dropped on floors, roofs and streets, and soil or workstations right before or behind a door. By hand: a `strays` job in `admin.json`.
 - **Town guard** (`lib/golems.js`, `behaviors.defense`): iron golems with the tag `town_guard` at posts, and patrols that go where endermen dropped the most blocks. The adviser musters them every `guardMinutes` (15), at night the scheduler. A lost one is replaced with 36 iron from the storehouse. By hand: a `guard` job.
+- **Stock keeper** (`lib/stock.js`, `lib/npc/stockkeeper.js`): the NPC in
+  `roles.stockKeeper` counts the storehouse every `schedules.stockMinutes`
+  by day and tells the mayor what is below the amounts in `stockLevels`.
+  The mayor sends helpers for it, as the adviser's free model drafts it
+  (`lib/npc/delegate.js`): they mine, smelt, milk, shear, bake, farm or
+  fish. What no job brings is only reported. The `keepstock` job starts it
+  by hand.
 - **Night** (`lib/npc/nightrest.js`): what bedtime interrupts goes on in the morning. A building waits at its next block; other jobs are kept as `overnight` in `state.json`. A player's request wakes an NPC, which does it first.
 - **Long nights** (`lib/nightwatch.js`): while a player is awake the NPCs' sleep does not skip the night. It ends when all players are in bed (looked at every 20 seconds), or at its own time.
 - **Holidays** (`lib/holidays.js`, `behaviors.holidays`): when a holiday in the list begins the mayor puts a centrepiece near the plaza and small things beside the lamp posts, and takes them down when it is over. `holiday` in `state.json` has every block set; only those still there are removed. By hand: a `holiday` job.
@@ -142,7 +149,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - stations and carts, signposts, labels
   - automationPlans: machine designs the mayor can propose
   - deepZones: boxes where an NPC may stay deep underground
-  - humans (op, gamemode, beds), roles.mayor, advice
+  - humans (op, gamemode, beds), roles.mayor, roles.stockKeeper,
+    stockLevels, advice
   - libraryFloors: the library tower's floors, names, topics and librarian
     summons
   - It is hot-reloaded.

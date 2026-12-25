@@ -65,6 +65,21 @@ test("a cancelled job puts everything back", async () => {
   assert.deepEqual(did, ["oven"]);
 });
 
+test("copper is smelted like iron, and the raw iron stays", async () => {
+  const stock = { raw_copper: 20, raw_iron: 64, coal: 8 };
+  assert.equal(await smith(stock).npc.smeltOre("copper"),
+    "smelted 16 copper ingots");
+  assert.deepEqual(stock,
+    { raw_copper: 4, raw_iron: 64, coal: 6, copper_ingot: 16 });
+});
+
+test("copper that is not smelted goes back as raw copper", async () => {
+  const stock = { raw_copper: 64, coal: 8 };
+  const { npc } = smith(stock, {}, { cancel: true });
+  await npc.smeltOre("copper");
+  assert.deepEqual(stock, { raw_copper: 64, coal: 8 });
+});
+
 test("the coal goes back when the raw iron is gone or out of reach",
   async () => {
     const late = async () => { throw new Error("timed out"); };

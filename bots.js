@@ -706,6 +706,8 @@ townContext.register("mounts", new Mounts(townContext));
 townContext.register("pathFix", new PathFix());
 townContext.register("golems", new Golems(townContext));
 townContext.register("welcome", new Welcome(townContext));
+const { Stock } = require("./lib/stock");
+townContext.register("stock", new Stock(townContext));
 const { TownAudit } = require("./lib/townaudit");
 townContext.register("townAudit", new TownAudit(townContext));
 const { KnowledgeRoom } = require("./lib/knowledgeroom");

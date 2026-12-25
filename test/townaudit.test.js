@@ -34,7 +34,8 @@ function town({ at, seated = [], health = 100, humans = [], jobSite }) {
       return "";
     } };
   const state = {}, work = [];
-  const context = new TownContext({ state, saveState() {}, behaviors: {},
+  const context = new TownContext({ state, saveState() {},
+    behaviors: { advice: { from: "Glimmer" } },
     insideCity: (x) => Math.abs(x) < 500,
     carts: { humanNear: async (uuid) => humans.includes(uuid) },
     villagers: { list: () => ["ann", "bob"].filter((id) => id in at)
@@ -49,6 +50,7 @@ function town({ at, seated = [], health = 100, humans = [], jobSite }) {
         return world.isFull ? null : "on guard";
       } },
     team: { online: () => world.npcs,
+      get: () => ({ name: "Glimmer", cfg: { llm: {} } }),
       addWork: (entry) => work.push(entry) } });
   const audit = new TownAudit(context, { rcon: world.rcon });
   context.register("townAudit", audit);
