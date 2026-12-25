@@ -162,7 +162,10 @@ class AiBot {
     this.rescueTimer = setInterval(() => this.rescueTick().catch(() => {}), 3000);
     if (!this.bot._rescueHooked) { this.bot._rescueHooked = true; this.bot.on("death", () => { this.diedAt = Date.now(); log(this.name, "died"); }); }
     clearInterval(this.doorTimer);
-    this.doorTimer = setInterval(() => this.doorAssist().catch(() => {}), 350);
+    this.doorTimer = setInterval(() => {
+      this.float();
+      this.doorAssist().catch(() => {});
+    }, 350);
     this.startJumpListener();
     bot.on("blockUpdate", (before, after) =>
       this.ctx?.playerBuilds?.blockUpdate(bot, before, after));
