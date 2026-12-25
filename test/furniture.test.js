@@ -8,6 +8,7 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   rcon: async (command) => { sent.push(command); return answer; } } };
 const { TownContext, setGlobalContext } = require("../lib/context");
 const { methods, EXTRA } = require("../lib/npc");
+const { materialsFor } = require("../lib/crafting");
 const WORKSHOP = { furnace: [90, 1, 0], crafting_table: [9, 1, 0],
   smithing_table: [95, 1, 0] };
 
@@ -77,6 +78,44 @@ for (const [side, isOpen] of Object.entries({
       assert.deepEqual([stock.barrel, sent], [1, []]);
     });
 }
+
+test("a new piece never goes where a carpet is",
+  async () => {
+    const { npc, house } = dweller({ barrel: 2 });
+    await npc.furnish("barrel");
+    const spot = house.furniture.barrel;
+    house.furniture = { white_carpet: spot };
+    npc.ownFurniture = () => house.furniture;
+    assert.notDeepEqual(Object.values(npc.furnitureSpot().head), spot);
+    house.furniture = {};
+    assert.deepEqual(Object.values(npc.furnitureSpot().head), spot);
+  });
+
+test("decorations are made from wool, and stand in the house too",
+  async () => {
+    assert.deepEqual(["white_carpet", "white_banner"].map((id) =>
+      materialsFor(id, () => 64)?.take),
+    [{ white_wool: 2 }, { white_wool: 6, stick: 1 }]);
+    for (const id of ["lectern", "lantern", "white_carpet", "white_banner"]) {
+      const { npc, house } = dweller({ [id]: 1 });
+      assert.match(await npc.furnish(id), /^put a /);
+      assert.ok(house.furniture[id], id);
+    }
+  });
+
+test("without a house of its own there is no spot for furniture", () => {
+  const { npc, house } = dweller();
+  house.z = 7;
+  assert.equal(npc.furnitureSpot(), null, "no claim");
+  npc.name = "Nobody";
+  assert.equal(npc.furnitureSpot(), null, "no house");
+});
+
+test("without a free wall there is no spot for furniture", () => {
+  const { npc } = dweller();
+  npc.blockName = () => "stone";
+  assert.equal(npc.furnitureSpot(), null);
+});
 
 test("a piece the storehouse lacks is made from its materials", async () => {
   const { npc, house, stock } = dweller({ cobblestone: 9 });
