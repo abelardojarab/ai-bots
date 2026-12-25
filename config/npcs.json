@@ -93,7 +93,7 @@
       },
       "llm": {
         "url": "http://litellm-claude-proxy:4000/v1/chat/completions",
-        "model": "gemini-3.8-flash-high",
+        "model": "gemini-4-neon-xhigh",
         "authSecret": "LITELLM_KEY"
       },
       "personality": "an organized planner who likes coordinating the team and splitting big jobs fairly",

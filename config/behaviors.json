@@ -1776,7 +1776,7 @@
   },
   "boss": {
     "npc": "Gemini",
-    "model": "gemini-3.8-flash-high",
+    "model": "gemini-4-neon-xhigh",
     "reviewMinutes": 60,
     "_note": "the family asked for 'Gemini 3.1' - set model to that name once it is available on litellm-claude-proxy"
   },
