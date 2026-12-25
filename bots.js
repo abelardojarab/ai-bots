@@ -487,6 +487,7 @@ async function baseRunTask(t) {
 Object.assign(AiBot.prototype, constructionMethods);
 const npcLib = require("./lib/npc");
 const { opensByHand } = require("./lib/npc/movement");
+const { FURNITURE } = require("./lib/npc/furniture");
 Object.assign(AiBot.prototype, npcLib.methods);
 
 // ---------- team brain setup ----------
@@ -585,6 +586,9 @@ const ACTIONS = [
   "ACTION: nation - the state of the nation: citizens, beds, landmarks, skills, work done and the national goals",
   "ACTION: event fireworks - a fireworks show over the City Stadium (event titanic / mansion / market day for the other galas)",
   "ACTION: craft <item with optional enchantments and name> - make it at the workshop from storehouse materials; bring it if the player asked you to bring it, otherwise store it",
+  `ACTION: furnish <${Object.keys(FURNITURE).join(" | ")
+    .replace(/_/g, " ")}> - `
+    + "put one from the storehouse, or a newly made one, into your own house",
   "ACTION: give <item> <count> - bring the player items from the storehouse",
   "ACTION: bake - bake bread from storehouse wheat",
   "ACTION: mine [blocks, default 32] - a mining run in the Wolf Ridge mine (deepslate level, outside the city): dig the tunnel on, collect the ore (coal, iron, copper, gold, redstone, lapis, diamonds) and store it in the City Storehouse",

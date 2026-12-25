@@ -58,7 +58,8 @@ function personaLine(cityStyle) {
   setGlobalContext(new Proxy(town,
     { get: (target, key) => (key in target ? target[key] : anything) }));
   const npc = { ...dialogueMethods, name: "N1", queue: [],
-    cfg: { personality: "kind" }, mainPlacesText: () => "" };
+    cfg: { personality: "kind" }, mainPlacesText: () => "",
+    furnitureText: () => "" };
   return npc.persona("p1").split("\n")[0];
 }
 
