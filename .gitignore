@@ -41,9 +41,7 @@ backups/
 /team_state.json
 /travel.json
 /todo.json
-/undo_Gemini.json
-/undo_Laguna.json
-/undo_Qwen.json
+/undo_*.json
 /villagers.json
 /walkgrid.json
 /work.json
