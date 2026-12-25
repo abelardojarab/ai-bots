@@ -503,6 +503,7 @@ const { Animals } = require("./lib/animals");
 const { Beds } = require("./lib/beds");
 const { Carts } = require("./lib/carts");
 const { Pets } = require("./lib/pets");
+const { Mounts } = require("./lib/mounts");
 const { PathFix } = require("./lib/pathfix");
 const { Golems } = require("./lib/golems");
 const { Welcome } = require("./lib/welcome");
@@ -577,6 +578,8 @@ const ACTIONS = [
   "ACTION: play <soccer | tag | cart chase | slide | swim> - soccer/tag at the stadium, a minecart chase on the wall railway (NPCs against each other if the player wants to watch), ride a water slide or swim in the pool at Graywolf Lodge",
   "ACTION: lessons - tell what the team has learned from past mistakes and the track record",
   "ACTION: relax [hot tub | stands | deck chair | fireplace | promenade] - take a break: soak in the lodge hot tub, sit in the stadium stands, lounge on a deck chair, warm up by the fireplace or stroll the Titanic promenade",
+  "ACTION: relax <boat | sea boat | lake boat | horse> - a round trip in "
+    + "one of the town's boats or on its horse, back to its place",
   "ACTION: nation - the state of the nation: citizens, beds, landmarks, skills, work done and the national goals",
   "ACTION: event fireworks - a fireworks show over the City Stadium (event titanic / mansion / market day for the other galas)",
   "ACTION: craft <item with optional enchantments and name> - make it at the workshop from storehouse materials; bring it if the player asked you to bring it, otherwise store it",
@@ -685,6 +688,7 @@ townContext.register("nation", new Nation(townContext));
 team.onFailure = (e) => lessons.learn({ npc: team.get?.(e.by), type: e.type, label: e.label, reason: e.status }).catch(() => {});
 townContext.register("carts", new Carts(townContext));
 townContext.register("pets", new Pets(townContext));
+townContext.register("mounts", new Mounts(townContext));
 townContext.register("pathFix", new PathFix());
 townContext.register("golems", new Golems(townContext));
 townContext.register("welcome", new Welcome(townContext));
@@ -727,6 +731,7 @@ setTimeout(() => new Scheduler({
   librarians: townContext.librarians,
   nightWatch: townContext.nightWatch,
   holidays: townContext.holidays,
+  mounts: townContext.mounts,
 }).start(), BOTS.length * 8000 + 20000);
 
 // Human operators hook
