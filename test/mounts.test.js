@@ -397,7 +397,8 @@ test("players who ask for a ride get the one they mean", () => {
   mounts.riders.clear();
   mounts.riders.set("the harbour boat", "Glimmer");
   assert.equal(pick("take a boat ride"), "boathouse", "the first free one");
-  for (const other of ["build a boat", "tame a horse and ride it",
+  for (const other of ["build a boat", "go tie the horse to the fence",
+    "go hitch the horse", "tame a horse and ride it",
     "go home", "what a nice boat"]) assert.equal(outingAsked(other), null);
 });
 
