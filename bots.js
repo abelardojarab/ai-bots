@@ -666,7 +666,8 @@ const playerBuilds = townContext.register("playerBuilds", new PlayerBuilds({
 setInterval(() => playerBuilds.flush(), 60000);
 
 const { LandOffice } = require("./lib/landoffice");
-townContext.register("land", new LandOffice(townContext));
+const land = townContext.register("land", new LandOffice(townContext));
+routes.districts = () => land.districts();
 
 const { Milestones } = require("./lib/milestones");
 const milestones = new Milestones();

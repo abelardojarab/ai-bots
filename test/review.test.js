@@ -43,6 +43,15 @@ test("review() has the players' 3 newest builds and a rule, if any",
     assert.doesNotMatch(Object.values(await prompt()).join(), /playerBuilds/);
   });
 
+test("review() has the builds that got no plot, if any", async () => {
+  const some = await prompt({ state: { land: {
+    refusals: ["6", "5", "4", "3", "2", "1"].map((what) => ({ what })),
+  } } });
+  assert.match(some.user, /"noPlotFor":\["5","4","3","2","1"\]/);
+  assert.match(some.system, /- LAND: there was no free plot for the builds/);
+  assert.doesNotMatch(Object.values(await prompt()).join(), /noPlotFor/);
+});
+
 test("review() has the adviser's latest advice, if any", async () => {
   const tips = [{ from: "Qwen", to: "Gemini", at: "9:00", text: "old" },
     { from: "Glimmer", to: "Gemini", at: "15:00", text: "light the pier" }];

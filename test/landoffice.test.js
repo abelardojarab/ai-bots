@@ -20,7 +20,8 @@ const { constructionMethods } = require("../lib/construction");
 function town(odd = {}, { claims = [], behaviors = {}, notes = [] } = {}) {
   const context = {
     state: { claims }, saveState: () => {},
-    behaviors: { land: { city: [{ x1: 0, x2: 29, z1: 0, z2: 29 }] },
+    behaviors: { land: { city: [{ x1: 0, x2: 29, z1: 0, z2: 29 }],
+      districts: [] },
       roles: { mayor: "Gemini" }, ...behaviors },
     playerBuilds: { data: { notes }, taste: () => "" },
     team: { blockAt: (x, y, z) => {
@@ -173,6 +174,7 @@ function npc(context) {
     walkRoute: async ({ x, z }) => noted.went.push([x, z]),
     goTo: async () => {}, beginJob: () => {},
     nightRest: () => { throw new Error("far enough"); },
+    askForLand: () => {},
     planToBlueprint: ({ wide, deep = 3 }) => ({ minX: 0, maxX: wide - 1,
       minZ: 0, maxZ: deep - 1 }),
     async buildBlueprint(bp, label, player, onWater, here, plot) {

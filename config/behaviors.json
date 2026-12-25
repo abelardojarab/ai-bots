@@ -645,11 +645,17 @@
     }
   },
   "land": {
-    "_about": "Where the bots get plots for new builds (lib/landoffice.js). city = open areas inside the walls, x1..x2 and z1..z2.",
+    "_about": "Where the bots get plots for new builds (lib/landoffice.js). city = open areas inside the walls, x1..x2 and z1..z2. districts = land outside the walls the mayor may add after this many refusals for lack of a plot (lib/npc/expansion.js).",
+    "refusals": 3,
     "city": [
       { "name": "the north city", "x1": -70, "x2": 44, "z1": -8, "z2": 60 },
       { "name": "the south city", "x1": -70, "x2": 44, "z1": 62, "z2": 192 },
       { "name": "the south-west city", "x1": -151, "x2": -71, "z1": 98, "z2": 192 }
+    ],
+    "districts": [
+      { "name": "North Meadow", "what": "grass and trees right outside the north gate", "x1": -110, "x2": -15, "z1": -70, "z2": -14 },
+      { "name": "West Meadow", "what": "grass west of the city wall, crossed by the mine train", "x1": -150, "x2": -76, "z1": -8, "z2": 56 },
+      { "name": "Far North Meadow", "what": "open grass beyond the North Meadow, a longer walk", "x1": -178, "x2": -111, "z1": -74, "z2": -14 }
     ]
   },
   "cityOutsideWalls": [
