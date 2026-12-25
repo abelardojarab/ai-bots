@@ -592,6 +592,7 @@ const ACTIONS = [
   "ACTION: lightningrods - check the lightning rods over the town and put up missing ones, so storms cannot turn villagers into witches",
   "ACTION: fish [minutes] - fish with a rod from the harbour's jetty, for "
     + "the storehouse",
+  "ACTION: meal <breakfast | lunch | dinner> - eat from the storehouse",
   "ACTION: garden | animals | tame | farm | villagers | storehouse - town chores (tame = tame a wild horse and bring it to the stable)",
   "ACTION: penpatrol - check every animal pen in town (including buildings' own pens like the restaurant's cows and chickens) and round up any strays; use this if a player says animals escaped",
   "ACTION: harvest <carrots | potatoes | wheat | beetroots | crops> - pick the ripe ones, replant, store the harvest",
