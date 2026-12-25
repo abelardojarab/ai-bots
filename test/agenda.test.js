@@ -22,14 +22,14 @@ test("the mayor's plan goes over the settings, and is kept", (t) => {
   const before = structuredClone(behaviors);
   const agenda = new Agenda(behaviors, file);
   assert.deepEqual(agenda.of("Qwen"), before.agenda.Qwen);
-  assert.deepEqual(agenda.of("Laguna"), before.agenda.default);
+  assert.deepEqual(agenda.of("Mistral"), before.agenda.default);
 
   const day = slot(0, 12500, "rounds");
   agenda.plan("Qwen", [day, slot(12000, 12501, "craft")]);
-  agenda.plan("Laguna", [day]);
+  agenda.plan("Mistral", [day]);
   for (const each of [agenda, new Agenda(behaviors, file)]) {
     assert.deepEqual(each.of("Qwen"), [day, NIGHT]);
-    assert.deepEqual(each.of("Laguna"), [day, NIGHT]);
+    assert.deepEqual(each.of("Mistral"), [day, NIGHT]);
     assert.deepEqual(each.of("Glimmer"), before.agenda.default);
   }
   assert.deepEqual(behaviors, before);

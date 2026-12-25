@@ -4,7 +4,7 @@ const shelf = require("../lib/bookshelf");
 
 const NOTE = `# building good stairs
 
-version 2 - learned by Qwen, last updated by Laguna on 2026-09-27
+version 2 - learned by Qwen, last updated by Mistral on 2026-09-27
 
 ## Skill
 
@@ -128,8 +128,8 @@ test("books go on shelves six at a time by topic and title, and the index"
 test("lessons are newest first, undated last, each with its bot", () => {
   const book = shelf.lessonsBook([
     { by: "Qwen", text: "old", at: "2026-01-01" }, { text: "?" },
-    { by: "Laguna", text: "new", at: "2026-02-01" }]);
-  assert.deepEqual(book.pages, ["Laguna: new\n\nQwen: old\n\nsomeone: ?"]);
+    { by: "Mistral", text: "new", at: "2026-02-01" }]);
+  assert.deepEqual(book.pages, ["Mistral: new\n\nQwen: old\n\nsomeone: ?"]);
   assert.deepEqual(shelf.lessonsBook([]).pages, ["No lessons yet."]);
 });
 

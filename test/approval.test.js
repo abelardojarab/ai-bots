@@ -59,12 +59,12 @@ test("the oldest queued project starts when no big one is on; a change to "
 });
 
 test("only a player's to-do item, not cancelled, is a player's ask", () => {
-  const isNpc = (name) => ["Qwen", "Laguna"].includes(name);
+  const isNpc = (name) => ["Qwen", "Mistral"].includes(name);
   const item = (by, status = "open") => ({ by, status,
     text: "fix the stone cottage stairs" });
   const task = "demolish the stone cottage";
   assert.equal(playerAsked([item("Qwen")], task, isNpc), false);
-  assert.equal(playerAsked([item("Laguna (boss)")], task, isNpc), false);
+  assert.equal(playerAsked([item("Mistral (boss)")], task, isNpc), false);
   assert.equal(playerAsked([item("Steve", "cancelled")], task, isNpc), false);
   assert.equal(playerAsked([item("Steve")], task, isNpc), true);
   assert.equal(playerAsked([item("Steve")], "demolish the barn", isNpc),

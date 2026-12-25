@@ -117,7 +117,7 @@ test("no ride without carts, while the line is taken, during the chase, "
   + "or once cancelled",
   async () => {
     const plan = rideBetween(line.stations, MINE, CITY);
-    for (const carts of [{ active: {} }, { mineRider: "Laguna" }]) {
+    for (const carts of [{ active: {} }, { mineRider: "Mistral" }]) {
       assert.deepEqual(await ride(plan, false, { carts }), []);
     }
     assert.deepEqual(await ride(plan, false, { cancel: true }),
@@ -126,7 +126,7 @@ test("no ride without carts, while the line is taken, during the chase, "
     // another NPC took the train while this one walked to it
     const carts = { active: null };
     assert.deepEqual(await ride(plan, false, { carts,
-      stepTo: async () => { getContext().carts.mineRider = "Laguna"; } }),
+      stepTo: async () => { getContext().carts.mineRider = "Mistral"; } }),
     []);
   });
 

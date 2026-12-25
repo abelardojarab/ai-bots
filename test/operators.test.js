@@ -46,7 +46,7 @@ async function request(player, message, options) {
   asked.length = 0;
   setGlobalContext({ behaviors, todo: { data: { items: [] } } });
   const said = [], tasks = [];
-  const npc = { ...dialogueMethods, name: "Laguna",
+  const npc = { ...dialogueMethods, name: "Mistral",
     cfg: { llm: {}, personality: "a gardener" },
     pending: { [player]: { task: { type: "undo" }, at: Date.now() } },
     say: async (text) => said.push(text), enqueueHuman: (task) =>

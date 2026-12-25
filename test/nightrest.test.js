@@ -6,7 +6,7 @@ const { nightRestMethods } = require("../lib/npc/nightrest");
 function npc(overrides = {}) {
   const state = {};
   const ctx = { state, saves: 0, saveState() { ctx.saves++; } };
-  return { ...nightRestMethods, name: "Laguna", queue: [], current: null,
+  return { ...nightRestMethods, name: "Mistral", queue: [], current: null,
     running: false, cancel: false, ctx, state,
     enqueue(task) { this.queue.push(task); },
     async sleepAtHome() { this.slept = { job: this.job, busy: this.busy }; },

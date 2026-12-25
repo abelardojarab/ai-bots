@@ -24,13 +24,13 @@ function server(answers) {
 
 test("the nearest five pets stay, any more sits down at home as a spare",
   async () => {
-    const { sent, io } = server([[/tag=pet_laguna/, REPLY]]);
+    const { sent, io } = server([[/tag=pet_mistral/, REPLY]]);
     const pets = new Pets({ state: {} }, io);
-    assert.equal(await pets.keep("Laguna", "wolf",
+    assert.equal(await pets.keep("Mistral", "wolf",
       { x: 1, y: 70, z: 2 }, 5), "kept");
-    assert.equal(pets.D.state.pets.Laguna, 5);
-    assert.match(sent.find((line) => /tag=pet_laguna/.test(line)),
-      /^execute at Laguna as .*sort=nearest\] run data get/);
+    assert.equal(pets.D.state.pets.Mistral, 5);
+    assert.match(sent.find((line) => /tag=pet_mistral/.test(line)),
+      /^execute at Mistral as .*sort=nearest\] run data get/);
     const about = (uuid) => sent.filter((line) => line.includes(uuid))
       .map((line) => line.replaceAll(uuid, "X"));
     const out = ["team join npc_pets X", "execute as X on vehicle if entity"
@@ -38,7 +38,7 @@ test("the nearest five pets stay, any more sits down at home as a spare",
     assert.equal(MAX_PETS, 5);
     for (const uuid of OWN) assert.deepEqual(about(uuid), out);
     assert.deepEqual(about(FAR), [...out, `tag X add ${SPARE}`,
-      "tag X remove pet_laguna", "data merge entity X {Sitting:1b}",
+      "tag X remove pet_mistral", "data merge entity X {Sitting:1b}",
       "tp X 1.5 70 2.5"]);
     assert.deepEqual(sent.slice(0, 2), ["team add npc_pets",
       "team modify npc_pets collisionRule never"]);
@@ -56,8 +56,8 @@ test("a pet out of sight is replaced only when it is lost", async () => {
 });
 
 test("without a home a copy sits down where it is", async () => {
-  const { sent, io } = server([[/tag=pet_laguna/, REPLY]]);
-  await new Pets({ state: {} }, io).keep("Laguna", "wolf", null);
+  const { sent, io } = server([[/tag=pet_mistral/, REPLY]]);
+  await new Pets({ state: {} }, io).keep("Mistral", "wolf", null);
   assert.ok(sent.includes(`data merge entity ${FAR} {Sitting:1b}`));
   assert.equal(sent.some((line) => /^tp/.test(line)), false);
 });

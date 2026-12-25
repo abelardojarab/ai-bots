@@ -136,9 +136,9 @@ test("a cat that somebody has or is after is left alone", async () => {
   assert.deepEqual([beaten.state.cats, beaten.stock.cod], [{}, 7]);
   // two NPCs at once
   const both = visitor({ cats });
-  const second = { ...both.npc, name: "Laguna" };
+  const second = { ...both.npc, name: "Mistral" };
   await Promise.all([both.npc.befriendCat(), second.befriendCat()]);
-  assert.deepEqual([both.state.cats.Qwen.uuid, both.state.cats.Laguna.uuid],
+  assert.deepEqual([both.state.cats.Qwen.uuid, both.state.cats.Mistral.uuid],
     ["near", "next"]);
   const later = visitor({ cats });
   await later.npc.befriendCat();
@@ -181,7 +181,7 @@ test("after a failure the fish is back and the cat is free", async () => {
   assert.equal(failing.stock.cod, 9);
   assert.ok(!failing.did.includes("walk"));
   const hungry = visitor({ cats, stock: {} });
-  const second = { ...hungry.npc, name: "Laguna" };
+  const second = { ...hungry.npc, name: "Mistral" };
   let feeding, done;
   second.fishForCats = async () => ({ item: "cod", count: 1 });
   second.feedUntilTame = () => new Promise((resolve) => { done = resolve; });

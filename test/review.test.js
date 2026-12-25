@@ -188,10 +188,10 @@ test("review() plans the day of a helper, not of others or backwards",
       buildResearch: { turn: async () => [] },
       news: { historyText: () => "", data: {}, save: () => {} },
       team: { humans: () => [], addWork: () => {}, recentWork: () => "",
-        online: () => ["Qwen", "Laguna"].map((name) =>
+        online: () => ["Qwen", "Mistral"].map((name) =>
           ({ name, cfg: {}, agendaFor: () => [] })),
         isNpc: () => true, work: { entries: [] } } },
-    JSON.stringify({ agenda: { Qwen: day, Steve: day, Laguna: [day[0],
+    JSON.stringify({ agenda: { Qwen: day, Steve: day, Mistral: [day[0],
       { from: 9000, to: 8000, label: "c", do: "craft" }] } }));
     assert.deepEqual(planned, [["Qwen", [{ ...day[0], from: 0 }, day[1]]]]);
   });
@@ -378,12 +378,12 @@ test("review() audits the routine reports since the last audit", async () => {
     team: { humans: () => ["Steve"], addWork: () => {}, online: () => [],
       recentWork: () => "", work: { entries: [] } } });
   const start = Date.now();
-  const { system, user } = await prompt(town(["9x Laguna: planted 0 flowers"]),
+  const { system, user } = await prompt(town(["9x Mistral: planted 0 flowers"]),
     JSON.stringify({ summary: "Hi.", audit: [null, " ", { who: "Qwen" },
-      " Laguna plants nothing", "b".repeat(200), "c", "d"] }), said);
+      " Mistral plants nothing", "b".repeat(200), "c", "d"] }), said);
   assert.match(system, /, "audit": \["<finding>"\]\}\. [^]*\n- AUDIT: "Rout/);
-  assert.match(user, /\nRoutine reports: \["9x Laguna: planted 0 flowers"\]$/);
-  const findings = ["Laguna plants nothing", "b".repeat(160), "c"];
+  assert.match(user, /\nRoutine reports: \["9x Mistral: planted 0 flowers"\]$/);
+  const findings = ["Mistral plants nothing", "b".repeat(160), "c"];
   assert.deepEqual(added, findings.map((text) => `Gemini audit: ${text}`));
   assert.deepEqual(data.reviews.map(({ audit }) => audit), [findings]);
   assert.deepEqual(said,

@@ -50,7 +50,7 @@ test("Admin commands regex - identifies operator requests", () => {
   assert.match("make it day", adminRegex);
   assert.match("clear weather please", adminRegex);
   assert.match("set my spawn point here", adminRegex);
-  assert.match("teleport Laguna to me", adminRegex);
+  assert.match("teleport Mistral to me", adminRegex);
   assert.match("difficulty easy", adminRegex);
 
   // Normal chat shouldn't trigger adminRegex

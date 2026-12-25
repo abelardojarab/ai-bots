@@ -18,7 +18,7 @@ function folder({ notes = ["mining"], lessons = true } = {}) {
   }
   if (lessons) {
     fs.writeFileSync(path.join(root, "lessons.json"), JSON.stringify(
-      { lessons: [{ by: "Laguna", text: "look first", at: "2026-01-01" }] }));
+      { lessons: [{ by: "Mistral", text: "look first", at: "2026-01-01" }] }));
   }
   return root;
 }

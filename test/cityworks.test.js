@@ -15,7 +15,8 @@ test("CityWorks - project lifecycle and query matching", () => {
   // Reset in-memory test data
   works.data = { nextId: 100, projects: [] };
 
-  const p1 = works.create("Laguna", "path", "path from farm to castle", { street: "Cavendish Square" });
+  const p1 = works.create("Mistral", "path", "path from farm to castle",
+    { street: "Cavendish Square" });
   assert.equal(p1.id, 100);
   assert.equal(p1.kind, "path");
   assert.equal(p1.status, "done");
@@ -29,25 +30,25 @@ test("CityWorks - project lifecycle and query matching", () => {
   assert.equal(works.get(999), null);
 
   // Query search
-  const hit1 = works.find("castle", "Laguna");
+  const hit1 = works.find("castle", "Mistral");
   assert.equal(hit1.id, 100);
 
-  const hit2 = works.find("Cavendish Square", "Laguna");
+  const hit2 = works.find("Cavendish Square", "Mistral");
   assert.equal(hit2.id, 100);
 
   const hitLibrary = works.find("library", "Qwen");
   assert.equal(hitLibrary.id, 101);
 
   // Fallback to latest by NPC
-  const latestLaguna = works.find("", "Laguna");
-  assert.equal(latestLaguna.id, 100);
+  const latestMistral = works.find("", "Mistral");
+  assert.equal(latestMistral.id, 100);
 
   // a repair round is undone only by name
-  const repair = works.recordJob({ name: "Laguna" }, { changes: [[0, 70, 0]],
+  const repair = works.recordJob({ name: "Mistral" }, { changes: [[0, 70, 0]],
     label: "floating decorations", upkeep: true });
-  assert.equal(works.find("", "Laguna").id, 100);
+  assert.equal(works.find("", "Mistral").id, 100);
   assert.equal(works.find("", "Gemini").id, 101);
-  assert.equal(works.find("floating decorations", "Laguna"), repair);
+  assert.equal(works.find("floating decorations", "Mistral"), repair);
 });
 
 test("a build stopped halfway is marked, and can still be undone", () => {

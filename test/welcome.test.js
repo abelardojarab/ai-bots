@@ -67,7 +67,7 @@ test("a free NPC goes, else one on its agenda, never the paid one", () => {
   const asleep = npc("Qwen", { running: false, sleepingNow: true });
   const playing = npc("Kit", { running: false, playing: true });
   const gone = npc("Bo", { running: false, bot: {} });
-  const onAgenda = npc("Laguna", { current: { agenda: true } });
+  const onAgenda = npc("Mistral", { current: { agenda: true } });
   const free = npc("Glimmer", { running: false });
   const none = [mayor, asleep, playing, gone, npc("Mo")];
   assert.equal(host(none), undefined);

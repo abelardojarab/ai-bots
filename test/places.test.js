@@ -8,7 +8,7 @@ test("PlacesManager - loads and looks up exact place keys", () => {
   const mockState = {
     houses: {
       Qwen: { x: -34, y: 70, z: 46, style: "medieval_house" },
-      Laguna: { door: { x: 30, y: 70, z: 52 } },
+      Mistral: { door: { x: 30, y: 70, z: 52 } },
     },
     playerHome: { x: -33, y: 69, z: 33, approach: { x: -32, y: 69, z: 33 } },
   };

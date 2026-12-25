@@ -35,7 +35,7 @@ test("a spot is looked at after two failures within a day", () => {
   assert.deepEqual(pathFix.next({}, 3).target, T);
   assert.equal(pathFix.next({}, 25 * HOUR), null);
   for (const at of [3, 4, 5]) {
-    pathFix.report({ target: FROM, from: T, by: "Laguna" }, at);
+    pathFix.report({ target: FROM, from: T, by: "Mistral" }, at);
   }
   assert.deepEqual(pathFix.next({}, 6).target, { x: 0, y: 69, z: 0 });
 });

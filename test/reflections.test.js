@@ -20,7 +20,8 @@ test("Reflections - adds items and bounds collection to MAX_REFLECTIONS", () => 
 test("Reflections - summary formats clean bullet list for prompt injection", () => {
   const ref = new Reflections("mock");
   ref.add("DaddyAbe79 established home at Abe's House", "memory", "Qwen");
-  ref.add("Titanic bridge and sun deck stairs are fully traversable", "memory", "Laguna");
+  ref.add("Titanic bridge and sun deck stairs are fully traversable",
+    "memory", "Mistral");
   ref.add("Spruce wood is well-stocked for door repairs", "insight", "Gemini");
 
   const summary = ref.summary(3);

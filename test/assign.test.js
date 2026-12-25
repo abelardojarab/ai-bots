@@ -42,7 +42,7 @@ test("the assignment is as good as trying every one", () => {
 // Returns who starts which duty, "key: name".
 function share(duties, positions, last = {}) {
   const started = [], team = { schedule: last,
-    members: new Map(["Qwen", "Laguna", "Glimmer"]
+    members: new Map(["Qwen", "Mistral", "Glimmer"]
       .map((name) => [name, {}])) };
   const scheduler = new Scheduler({ team, findPlace: (name) =>
     (name === "farm" ? ["farm", { x: 0, z: -30 }] : null), behaviors: {
@@ -58,43 +58,43 @@ function share(duties, positions, last = {}) {
 
 test("duties go to the NPCs that are near them", () => {
   assert.deepEqual(share(["farm", "kitchen", "animals"],
-    { Qwen: 190, Laguna: 90, Glimmer: 5 }),
-  ["farm: Glimmer", "kitchen: Laguna", "animals: Qwen"]);
-  assert.deepEqual(share(["penPatrol"], { Qwen: 0, Laguna: 150 }),
-    ["penPatrol: Laguna"]);
-  assert.deepEqual(share(["kitchen"], { Qwen: 0, Laguna: 90 }),
-    ["kitchen: Laguna"]);
+    { Qwen: 190, Mistral: 90, Glimmer: 5 }),
+  ["farm: Glimmer", "kitchen: Mistral", "animals: Qwen"]);
+  assert.deepEqual(share(["penPatrol"], { Qwen: 0, Mistral: 150 }),
+    ["penPatrol: Mistral"]);
+  assert.deepEqual(share(["kitchen"], { Qwen: 0, Mistral: 90 }),
+    ["kitchen: Mistral"]);
   assert.deepEqual(share(["farm", "kitchen"], { Qwen: 100 }),
     ["farm: Qwen"]);
   assert.deepEqual(share(["farm"], {}), []);
 });
 
 test("duties alternate, but a favourite one is kept", () => {
-  const last = {}, positions = { Qwen: 10, Laguna: 90 };
+  const last = {}, positions = { Qwen: 10, Mistral: 90 };
   assert.deepEqual([1, 2, 3].flatMap(() => share(["farm"], positions,
-    last)), ["farm: Qwen", "farm: Laguna", "farm: Qwen"]);
-  const garden = { key: "garden", prefer: "Laguna" };
+    last)), ["farm: Qwen", "farm: Mistral", "farm: Qwen"]);
+  const garden = { key: "garden", prefer: "Mistral" };
   assert.deepEqual([1, 2].flatMap(() => share([garden], positions, last)),
-    ["garden: Laguna", "garden: Laguna"]);
-  assert.deepEqual(share([{ key: "farm", prefer: "Laguna" }],
-    { Qwen: 0, Laguna: 160 }), ["farm: Qwen"], "too far away");
+    ["garden: Mistral", "garden: Mistral"]);
+  assert.deepEqual(share([{ key: "farm", prefer: "Mistral" }],
+    { Qwen: 0, Mistral: 160 }), ["farm: Qwen"], "too far away");
   const away = { Qwen: 0, Glimmer: 10 };
-  const plough = { key: "farm", prefer: "Laguna" };
+  const plough = { key: "farm", prefer: "Mistral" };
   assert.deepEqual([1, 2].flatMap(() => share([plough], away, last)),
     ["farm: Glimmer", "farm: Qwen"], "the favourite's helpers alternate");
-  assert.deepEqual(share(["farm"], { Qwen: 0, Laguna: 201 },
+  assert.deepEqual(share(["farm"], { Qwen: 0, Mistral: 201 },
     { "farm:last": "Qwen" }), ["farm: Qwen"], "too far to alternate");
 });
 
 test("the way there counts in both directions", () => {
-  assert.deepEqual(share(["farm"], { Qwen: [0, 30], Laguna: [0, -40] }),
-    ["farm: Laguna"]);
+  assert.deepEqual(share(["farm"], { Qwen: [0, 30], Mistral: [0, -40] }),
+    ["farm: Mistral"]);
 });
 
 test("NPCs take turns at a duty all over the town", () => {
-  const last = {}, positions = { Qwen: 0, Laguna: 0, Glimmer: 0 };
+  const last = {}, positions = { Qwen: 0, Mistral: 0, Glimmer: 0 };
   assert.deepEqual([1, 2, 3, 4].flatMap(() => share(["remap"], positions,
-    last)), ["remap: Qwen", "remap: Laguna", "remap: Glimmer",
+    last)), ["remap: Qwen", "remap: Mistral", "remap: Glimmer",
     "remap: Qwen"]);
 });
 

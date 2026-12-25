@@ -7,18 +7,18 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
 const { setGlobalContext } = require("../lib/context");
 const { speechMethods } = require("../lib/npc/speech");
 
-// Lets Laguna, in state, say text; returns the lines of the chat, of the
+// Lets Mistral, in state, say text; returns the lines of the chat, of the
 // routine log and of what the other NPCs know.
 async function say(state, text = "Farm care complete.", options = undefined,
   add = null) {
   const chat = [], routine = [], known = [];
   commands.length = logged.length = 0;
   const get = (name) =>
-    (["laguna", "gemini"].includes(name?.toLowerCase()) ? {} : null);
+    (["mistral", "gemini"].includes(name?.toLowerCase()) ? {} : null);
   setGlobalContext({ team: { get, isNpc: (name) => !!get(name) },
     chatlog: { add: (_, line) => known.push(line) },
     routineLog: { add: add ?? ((_, line) => routine.push(line)) } });
-  await speechMethods.say.call({ ...speechMethods, name: "Laguna",
+  await speechMethods.say.call({ ...speechMethods, name: "Mistral",
     cfg: { pitch: 1 }, bot: { entity: { position: { x: 1, y: 2, z: 3 } },
       chat: (line) => chat.push(line) }, ...state }, text, options);
   return { chat, routine, known };
@@ -70,7 +70,7 @@ test("say() names the player it answers, once, and splits long lines",
 
 test("say() remembers its last 8 lines, and needs no place in the world",
   async () => {
-    const chat = [], npc = { ...speechMethods, name: "Laguna",
+    const chat = [], npc = { ...speechMethods, name: "Mistral",
       bot: { entity: null, chat: (line) => chat.push(line) } };
     commands.length = 0;
     for (let number = 1; number <= 9; number++) await npc.say(`n${number}`);
@@ -82,5 +82,5 @@ test("say() remembers its last 8 lines, and needs no place in the world",
 test("a full disk does not stop the work", async () => {
   await say({ current: { type: "farm" } }, "Done.", undefined,
     () => { throw Error("ENOSPC"); });
-  assert.deepEqual(logged, ["Laguna routine log failed: ENOSPC"]);
+  assert.deepEqual(logged, ["Mistral routine log failed: ENOSPC"]);
 });
