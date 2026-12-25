@@ -32,3 +32,33 @@ test("Lessons - distill repeated lessons into skills", async () => {
   assert.ok(L.data.lessons[0].distilled);
   assert.equal(await L.distill(skills), 0, "not distilled twice");
 });
+
+test("the mayor's rules: the newest stay, one for each matter", () => {
+  const lessons = new Lessons(null, "mock");
+  assert.equal(lessons.rulesText(), "");
+  const rule = (text) => lessons.addRule({ text, by: "Gemini" })?.text;
+  assert.equal(rule(" When fish\n is short, fish at the jetty. "),
+    "When fish is short, fish at the jetty.");
+  rule("When fish is short, fish at the new jetty.");
+  assert.equal(lessons.rulesText(),
+    "- When fish is short, fish at the new jetty.");
+  for (const none of ["", " ", undefined, { text: "x" },
+    "When a variable is null, retry."]) assert.equal(rule(none), undefined);
+  assert.equal(rule("w".repeat(300)).length, 240);
+  for (let i = 10; i < 22; i++) rule(`matter${i}`);
+  const rules = lessons.rulesText().split("\n");
+  assert.deepEqual([rules.length, rules[0], rules[11]],
+    [12, "- matter10", "- matter21"]);
+});
+
+test("a failed job is told to the mayor's help", async () => {
+  const told = [];
+  const lessons = new Lessons({ mayorHelp: { failed: async (failed) => {
+    told.push(failed);
+    throw new Error("offline");
+  } } }, "mock");
+  const job = { npc: { name: "Qwen", cfg: {} }, type: "mine", label: "west",
+    reason: "lava" };
+  await lessons.learn(job);
+  assert.deepEqual(told, [job]);
+});

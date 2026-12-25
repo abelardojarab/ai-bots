@@ -575,6 +575,8 @@ const ACTIONS = [
   "ACTION: look [player or NPC name] - describe what they are seeing right now and give an honest opinion",
   "ACTION: improve [lamps | lights | flowers | paintings] - make the area around the player nicer",
   "ACTION: ask <NPC name> <request> - pass a request to a teammate",
+  "ACTION: askmayor <the problem> - when you are blocked and cannot solve "
+    + "it, ask the mayor how to do it",
   "ACTION: split <job> - divide a big job fairly between the team",
   "ACTION: play <soccer | tag | cart chase | slide | swim> - soccer/tag at the stadium, a minecart chase on the wall railway (NPCs against each other if the player wants to watch), ride a water slide or swim in the pool at Graywolf Lodge",
   "ACTION: lessons - tell what the team has learned from past mistakes and the track record",
@@ -708,6 +710,10 @@ townContext.register("golems", new Golems(townContext));
 townContext.register("welcome", new Welcome(townContext));
 const { Stock } = require("./lib/stock");
 townContext.register("stock", new Stock(townContext));
+const { Ideas } = require("./lib/ideas");
+townContext.register("ideas", new Ideas(townContext));
+const { MayorHelp } = require("./lib/mayorhelp");
+townContext.register("mayorHelp", new MayorHelp(townContext));
 const { TownAudit } = require("./lib/townaudit");
 townContext.register("townAudit", new TownAudit(townContext));
 const { KnowledgeRoom } = require("./lib/knowledgeroom");

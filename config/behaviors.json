@@ -399,6 +399,12 @@
     "Food: every bot has a pantry at home. It shops at the storehouse for up to a week, cooks its next breakfast, lunch and dinner once a day at a time it likes, and carries lunch and dinner along or goes home for them. Now and then it has another bot or a villager to dinner and cooks more for that; a villager may say no.",
     "Holidays: the mayor decorates the town for the holidays in the calendar (Christmas, Valentine's Day, Easter, Independence Day, Halloween) and takes it all down when they are over. Nobody else puts holiday decorations up or removes them; enjoy them and mention them to players."
   ],
+  "ruleIdeas": {
+    "_about": "Every everyDays days the mayor improves the bots' rules with ideas from GitHub (lib/ideas.js): from projects (owner/name) and from the best known ones of one of the searches, in turn.",
+    "everyDays": 7,
+    "projects": ["mindcraft-bots/mindcraft"],
+    "searches": ["llm minecraft agent", "minecraft multi agent", "mineflayer", "llm agent memory rules"]
+  },
   "stockLevels": {
     "_about": "The stock keeper (roles.stockKeeper) tells the mayor when the storehouse has less than least of a supply. The mayor sends helpers for it: ore is the item that is mined, metal the raw metal that is smelted, block the storage block that is unpacked, chore a chore of lib/npc/stockkeeper.js. A supply with none of these is only reported.",
     "coal": { "least": 256, "ore": "coal", "block": "coal_block" },
@@ -1804,6 +1810,7 @@
     "npc": "Gemini",
     "model": "gemini-4-neon-xhigh",
     "reviewMinutes": 60,
+    "helpPerDay": 8,
     "_note": "the family asked for 'Gemini 3.1' - set model to that name once it is available on litellm-claude-proxy"
   },
   "restaurant": {

@@ -128,6 +128,16 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - **Doors and fence gates** (`doorAssist()` in `lib/npc/movement.js`): NPCs plan their way through both, open what is in front of them, and shut a gate right behind them.
 - **Misplaced blocks** (`lib/strayblocks.js`): the maintenance round takes away the soil that endermen dropped on floors, roofs and streets, and soil or workstations right before or behind a door. By hand: a `strays` job in `admin.json`.
 - **Town guard** (`lib/golems.js`, `behaviors.defense`): iron golems with the tag `town_guard` at posts, and patrols that go where endermen dropped the most blocks. The adviser musters them every `guardMinutes` (15), at night the scheduler. A lost one is replaced with 36 iron from the storehouse. By hand: a `guard` job.
+- **The mayor as teacher** (`lib/mayorhelp.js`, `lib/lessons.js`): an NPC
+  whose kind of job fails twice in 3 hours asks the mayor, at most
+  `boss.helpPerDay` times a day for all (`askmayor` asks by hand). The
+  answer, and what the review finds in how jobs went, become rules in
+  `lessons.json` that every NPC's prompt has.
+- **Ideas from the internet** (`lib/ideas.js`, `ruleIdeas`): before the
+  mayor answers, the adviser's free model looks the problem up in the
+  Minecraft Wiki and mineflayer's issues. Once a week the mayor compares its
+  rules with projects on GitHub (`improverules` does it by hand); ideas that
+  need new code are kept in `state.json` as `codeIdeas`.
 - **Stock keeper** (`lib/stock.js`, `lib/npc/stockkeeper.js`): the NPC in
   `roles.stockKeeper` counts the storehouse every `schedules.stockMinutes`
   by day and tells the mayor what is below the amounts in `stockLevels`.

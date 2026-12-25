@@ -11,6 +11,7 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
 const { setGlobalContext } = require("../lib/context");
 const { dialogueMethods } = require("../lib/npc/dialogue");
 const { bigProjectOpen } = require("../lib/approval");
+const { Lessons } = require("../lib/lessons");
 // Returns the prompt of a review of an empty town with town's parts.
 // The model answers with answer, or fails when that is null; what the mayor
 // says is added to said.
@@ -414,3 +415,23 @@ test("review() leaves what is reported while it thinks to the next audit",
         [now - 60000]);
     } finally { Date.now = real; }
   });
+
+test("review() makes rules for all of how the jobs went", async () => {
+  const lessons = new Lessons(null, "mock"), said = [];
+  lessons.addRule({ text: "When it rains, stay inside.", by: "Gemini" });
+  const town = { lessons, buildResearch: { turn: async () => [] },
+    news: { historyText: () => "", data: {}, save: () => {} },
+    team: { humans: () => ["Steve"], addWork: () => {}, online: () => [],
+      recentWork: () => "", work: { entries: [] } } };
+  const { system, user } = await prompt(town, JSON.stringify({ summary: "Hi.",
+    rules: [7, "When it is night, do not mine.", "When late, run."] }), said);
+  assert.match(system, /"rules": \["<When [^]*\n- RULES: look/);
+  assert.match(system, /no temporary blocks/);
+  assert.match(user, /"rules":"- When it rains, stay inside\."/);
+  assert.equal(lessons.rulesText(), "- When it rains, stay inside.\n"
+    + "- When it is night, do not mine.");
+  assert.deepEqual(said,
+    ["Team check-in: Hi. From now on: When it is night, do not mine."]);
+  await prompt(town, JSON.stringify({ summary: "Hi.", rules: "?" }), said);
+  assert.equal(said[1], "Team check-in: Hi.");
+});
