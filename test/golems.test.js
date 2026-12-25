@@ -42,8 +42,9 @@ function town({ golems = [], iron = 0, patrols = 0, loaded = () => true,
     behaviors: { defense: { posts, patrols } },
     cityBoxes: () => [{ x1: -50, z1: -50, x2: 150, z2: 50 }],
     routes: { hasGrid: () => grid, idx: () => 0, grid: { y: [69] },
-      nearestWalkable: (x, z) => {
+      nearestWalkable: (x, z, radius, y, wide) => {
         assert.ok(grid, "asked without a grid");
+        assert.deepEqual([radius, wide], [12, true]);
         return street ? { x, z } : null;
       } },
     inventory: {

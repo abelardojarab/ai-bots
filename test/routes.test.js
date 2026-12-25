@@ -25,6 +25,21 @@ test("Routes - nearestWalkable without a height keeps the nearest cell", () => {
   assert.deepEqual(cell, { x: 1, z: 2 });
 });
 
+test("Routes - a wide spot has walkable ground on all sides", () => {
+  const r = gridWithRoof();
+  Object.assign(r.grid, { y: new Int16Array(25).fill(69) });
+  r.grid.y[0 * 5 + 3] = 70;   // a step up is no wall
+  const wide = () => r.nearestWalkable(1, 1, 6, 69, true);
+  assert.deepEqual(r.nearestWalkable(1, 1, 6, 69), { x: 1, z: 1 });
+  assert.deepEqual(wide(), { x: 2, z: 1 }, "not beside the wall");
+  r.grid.y[0 * 5 + 1] = 71;
+  assert.deepEqual(wide(), { x: 2, z: 2 }, "not beside a higher level");
+  r.grid.y[0 * 5 + 1] = 67;
+  assert.deepEqual(wide(), { x: 2, z: 2 }, "nor beside a drop");
+  r.grid.cost.fill(0, 10, 15);
+  assert.equal(wide(), null, "row 2 is a wall: no room anywhere");
+});
+
 test("Routes - no diagonal step past a corner at another height", () => {
   const r = Object.create(Routes.prototype);
   r.team = { behaviors: { walking: { waypointEvery: 6 } } };
