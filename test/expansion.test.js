@@ -177,7 +177,7 @@ test("a to-do without a plot waits, and no model rewords it", async () => {
       land.decide(null); // a later decision, not on this refusal
     }
     team.work.entries = [{ by: "Qwen", started, type: "design",
-      status: "failed" }];
+      todo: item.id, status: "failed" }];
     await builder.todoCheck({ item: item.id, started });
     assert.deepEqual([item.status, item.noLand, synced.length],
       [status, noLand, reworded]);
