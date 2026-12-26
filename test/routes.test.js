@@ -74,3 +74,19 @@ test("Routes - the known routes are dropped only when a gate is new", () => {
   routes.markGates();
   assert.equal(routes.cache, known);
 });
+
+test("Routes - a flower is walked through; a flower pot, a fence and a "
+  + "wall are neither walked through nor stepped on", () => {
+  const routes = Object.create(Routes.prototype);
+  const cellWith = (name, boundingBox = "block") => routes.cellAt((x, y) => {
+    if (y > 69) return { name: "air", boundingBox: "empty" };
+    return y < 69 ? { name: "stone", boundingBox: "block" }
+      : { name, boundingBox };
+  }, 0, 0);
+  assert.equal(cellWith("cornflower", "empty").y, 69);
+  assert.equal(cellWith("stone_bricks").y, 70);
+  for (const name of ["flower_pot", "potted_cornflower", "oak_fence",
+    "stone_brick_wall"]) {
+    assert.equal(cellWith(name).cost, 0, name);
+  }
+});
