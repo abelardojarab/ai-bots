@@ -47,7 +47,8 @@ async function rcon(command) {
 require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   log: () => {}, readJSON: (file, none) => none, writeJSON() {},
   sleep: async () => {}, rcon } };
-const { TownContext, setGlobalContext } = require("../lib/context");
+const { TownContext, getGlobalContext, setGlobalContext } =
+  require("../lib/context");
 const { methods } = require("../lib/npc");
 const HOMES = { Qwen: 0, Glimmer: 100 };
 
@@ -495,3 +496,22 @@ test("far from home, called away or homeless it does less", async () => {
   assert.equal(await npc.keepPantry("dinner"), null);
   assert.equal(npc.pantryText(), "");
 });
+
+test("going into a house is not the walk home, and needs a house",
+  async () => {
+    const { npc, state, did } = town();
+    getGlobalContext().houseEntrance = () => ({ x: 7, y: 69, z: 0 });
+    await npc.goHome();
+    assert.equal(await npc.goInsideHome(), true);
+    assert.deepEqual(did, ["walk 7", "walk 0"]);
+    // a guest whose host has no house to go into eats elsewhere
+    state.houses.Glimmer.inside = undefined;
+    state.dinners = { Glimmer: { name: "Qwen" } };
+    npc.bot.entity.position = new Vec3(300, 70, 0);
+    assert.equal(await npc.mealPlace("dinner", ["bread"]), null);
+    assert.equal(state.dinners.Glimmer.eaten, undefined);
+    delete state.houses.Qwen;
+    await npc.goHome();
+    assert.equal(await npc.goInsideHome(), false);
+    assert.deepEqual(did, ["walk 7", "walk 0"]);
+  });
