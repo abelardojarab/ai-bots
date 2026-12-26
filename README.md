@@ -10,7 +10,7 @@ mineflayer player driven by its own LLM. They share one "team brain": shared rec
 | NPC | Model (config/npcs.json) | Role |
 |---|---|---|
 | Qwen | vLLM `qwen3.8-27b` (thinking disabled via `extraBody`) | Town reporter and financial advisor: status reports every 30 min and the Wolf Ridge Gazette every hour. Gives the boss advice at each review. |
-| Mistral | Ollama `mistral-5-nano:95b` on ubuntu03 (192.168.3.13; `reasoning_effort` low, `thinkingTokens`) | Gardener and farmer. Takes most chores and to-do jobs. |
+| Mistral | vLLM `mistral-5-nano` on ubuntu03 (192.168.3.13; `reasoning_effort` low, `thinkingTokens`) | Gardener and farmer. Takes most chores and to-do jobs. |
 | Glimmer | llama.cpp `muse-glimmer-1.5` on ubuntu06 (192.168.3.6, RTX 3090; `reasoning_effort` low, `thinkingTokens`) | Builder and repairer: lights, paths, repairs, mining. Advises the mayor every 6 hours (`behaviors.advice`). Shares Gemini's house. |
 | Gemini | litellm `gemini-4-neon-xhigh` (`paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen, Mistral and Glimmer for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
 
@@ -111,7 +111,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - **Web tools** (`lib/core.js`): `webSearch` (SearXNG at `http://searxng:8080`) and `webFetch` (Firecrawl scrape, with plain fetch as a fallback). NPCs use them by replying `SEARCH: <query>` or `FETCH: <url>`.
 - **File tools** (`lib/tools.js`): any NPC can `READ: <path>` inside ~/containers/ai-bots. On a player's direct request, an NPC can change rules with `SET: <json file> <dotted.key> = <value>` or `WRITE: <path>` + a code block (only in config/ and skills/). JSON is validated, the previous version is backed up to `config/backups/`, and everything is logged to `tools_audit.log`. Edits are refused once web content is part of the conversation. There is no shell access for NPCs.
 - **Operations** (`lib/ops.js`, boss only, on a player's direct request): `OPS: <command>` with an allowlist.
-  - status: server, bots, logs, ai/gpu (from vLLM /metrics and Ollama /api/ps)
+  - status: server, bots, logs, ai/gpu (from vLLM /metrics)
   - jobs: census, inventory, survey, signposts, labels, maintenance, villagers, carts, news
   - control: reconnect <npc>, and restart bots (needs a player's yes)
   - It has no shell and no host access: arbitrary bash/python, host services and nvidia-smi were deliberately not given to the NPCs (they are chat-driven and read the web).
