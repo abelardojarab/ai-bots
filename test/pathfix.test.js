@@ -135,22 +135,68 @@ function npc(open, pathFix, work = []) {
 }
 const recent = () => fixes([Date.now() - 2, Date.now() - 1]);
 
-test("the adviser finds the place beside a spot", async () => {
+test("the adviser finds a detour beside a spot, and no way in", async () => {
   const pathFix = recent(), work = [];
   await npc(["11 20"], pathFix, work).fixPath({});
   assert.deepEqual(pathFix.at(T).detour, { x: 11, y: 69, z: 20 });
+  assert.equal(pathFix.at(T).via, undefined);
   assert.equal(work[0].status, "done");
   assert.match(work[0].label, /fixed \(A wall is in the way\.\)/);
   assert.equal(sent[0], "tp Glimmer 15.5 69 20.5");
 });
 
-test("a spot that can be reached again needs no detour", async () => {
+test("a spot reached again keeps the way in, not a detour", async () => {
   const pathFix = recent();
   await npc(["10 20"], pathFix).fixPath({});
   assert.equal(pathFix.wayOut(FROM), null);
   assert.equal(pathFix.at(T).detour, undefined);
   assert.ok(pathFix.at(T).fixedAt);
+  // the approach the walk went from is kept, as a way in
+  assert.deepEqual(pathFix.at(T).via, { x: 15, y: 69, z: 20 });
   assert.equal(pathFix.next(), null);
+});
+
+test("the cell a walk to a spot succeeded from is kept until it fails", () => {
+  const pathFix = fixes([1, 2]);
+  pathFix.settle(pathFix.next({}, 3), { ok: true, cause: "",
+    via: { x: 15, y: 69, z: 20 } });
+  assert.deepEqual(pathFix.at(T).via, { x: 15, y: 69, z: 20 });
+  pathFix.report({ target: T, from: FROM, by: "Qwen" }, 4);
+  pathFix.settle(pathFix.spots["10,69,20"], { ok: true });
+  assert.equal(pathFix.at(T).via, undefined, "dropped when it fails");
+});
+
+test("a walk leaves a trap, goes by the way in, looks around", async () => {
+  const pathFix = fixes([1, 2]), did = [];
+  const spot = pathFix.next({}, 3);
+  const walk = async (open, tweak = {}) => {
+    pathFix.settle(spot, { ok: true, via: { x: 15, y: 69, z: 20 } });
+    const bot = npc(open, pathFix), { tryGoto } = bot;
+    did.length = 0;
+    Object.assign(bot, { reachSmart: wayfindingMethods.reachSmart,
+      reachSmartInner: async () => { did.push("look"); return true; },
+      openDoorsToward: async ({ x }) => did.push(`doors ${x}`),
+      tryGoto: async (to) => {
+        did.push(`walk ${to.x}`);
+        if (tweak.cancelOnWay) bot.cancel = true;
+        return tryGoto(to);
+      } }, tweak);
+    return [await bot.reachSmart(T), ...did];
+  };
+  const toStone = ["doors 15.5", "walk 15.5"];
+  assert.deepEqual(await walk(["15 20", "10 20"]),
+    [true, ...toStone, "doors 10", "walk 10"]);
+  assert.deepEqual(await walk(["15 20"]),
+    [true, ...toStone, "doors 10", "walk 10", "look"]);
+  assert.deepEqual(await walk(["10 20"]), [true, ...toStone, "look"]);
+  assert.deepEqual(await walk(["15 20"], { cancelOnWay: true }),
+    [true, ...toStone, "look"]);
+  assert.deepEqual(await walk([], { cancel: true }), [true, "look"]);
+  assert.deepEqual(await walk([], { bot: {} }), [true, "look"]);
+  // out of a trap first: from there the plain walk may do
+  pathFix.wayOut = () => T;
+  assert.deepEqual(await walk(["10 20"], {
+    standOn: async () => did.push("out") }), [true, "out", "walk 10"]);
 });
 
 test("the mayor looks farther around, at the five nearest places",
