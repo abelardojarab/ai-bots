@@ -1,6 +1,8 @@
 // The night: work that it interrupts goes on in the morning.
 const test = require("node:test"), assert = require("node:assert/strict");
 const { nightRestMethods } = require("../lib/npc/nightrest");
+const { getGlobalContext, setGlobalContext } = require("../lib/context");
+const { penPatrol } = require("../lib/npc/activities").activitiesMethods;
 
 // Returns an NPC with what overrides sets.
 function npc(overrides = {}) {
@@ -34,6 +36,18 @@ test("the evening's work is kept and queued again, in order", () => {
   assert.equal(one.resumeWork(), 0, "only once");
   assert.equal(one.ctx.saves, saves);
   assert.equal(npc().resumeWork(), 0, "no night yet");
+});
+
+test("a round of the scheduler is not kept, what else it gave and what a "
+  + "player asked for is", () => {
+  const penpatrol = { type: "penpatrol" };
+  const check = { type: "todocheck", item: 7, duty: true };
+  const one = npc({ running: true, current: { ...penpatrol, duty: true },
+    queue: [{ type: "farm", duty: true }, penpatrol, check] });
+  one.goToBed();
+  one.queue = [];
+  assert.equal(one.resumeWork(), 2);
+  assert.deepEqual(one.queue, [penpatrol, check]);
 });
 
 test("an idle NPC only goes to bed", () => {
@@ -136,3 +150,21 @@ test("a night without a bed does not stop the building", async () => {
   assert.equal(one.job, job);
   assert.equal(one.bedtime, false, "not again at the next block");
 });
+
+test("a pen patrol that is called away goes and tells no further",
+  async (context) => {
+    const before = getGlobalContext();
+    context.after(() => setGlobalContext(before));
+    const did = [], note = (what) => async () => { did.push(what); };
+    setGlobalContext({ team: { addWork: () => did.push("work") } });
+    const one = npc({ penPatrol, allPens: () => [{ x: 1 }, { x: 9 }],
+      say: note("say"), walkRoute: note("walk"), huntEscapees: note("hunt") });
+    assert.match(await one.penPatrol(), /every pen is secure/);
+    for (const step of ["huntEscapees", "walkRoute"]) {
+      one.cancel = false;
+      one[step] = async () => { did.push("call"); one.cancel = true; };
+      assert.equal(await one.penPatrol(), "stopped");
+    }
+    assert.deepEqual(did, ["walk", "hunt", "walk", "hunt", "say", "work",
+      "walk", "call", "call"]);
+  });

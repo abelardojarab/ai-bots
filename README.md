@@ -152,7 +152,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   (`lib/npc/delegate.js`): they mine, smelt, milk, shear, bake, farm or
   fish. What no job brings is only reported. The `keepstock` job starts it
   by hand.
-- **Night** (`lib/npc/nightrest.js`): what bedtime interrupts goes on in the morning. A building waits at its next block; other jobs are kept as `overnight` in `state.json`. A player's request wakes an NPC, which does it first.
+- **Night** (`lib/npc/nightrest.js`): what bedtime interrupts goes on in the morning. A building waits at its next block; other jobs are kept as `overnight` in `state.json`, except the scheduler's own rounds (pen patrol, farm...), which come up again when they are due. A player's request wakes an NPC, which does it first.
 - **Long nights** (`lib/nightwatch.js`): while a player is awake the NPCs' sleep does not skip the night. It ends when all players are in bed (looked at every 20 seconds), or at its own time.
 - **Holidays** (`lib/holidays.js`, `behaviors.holidays`): when a holiday in the list begins the mayor puts a centrepiece near the plaza and small things beside the lamp posts, and takes them down when it is over. `holiday` in `state.json` has every block set; only those still there are removed. By hand: a `holiday` job.
 - **Welcome** (`lib/welcome.js`): by day a free NPC goes to a player who came to the server, or came back after half an hour, and greets them. `visitors` in `state.json` has when each player was last there.
