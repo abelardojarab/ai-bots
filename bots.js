@@ -106,6 +106,8 @@ class AiBot {
       clearInterval(this.idleTimer);
       clearInterval(this.hostTimer);
       clearInterval(this.jumpTimer);
+      clearInterval(this.rescueTimer);
+      clearInterval(this.doorTimer);
       clearTimeout(this.hostStart);
       this.running = false;
       this.queue = [];
