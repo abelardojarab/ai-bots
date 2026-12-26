@@ -8,6 +8,7 @@ const { TownContext, setGlobalContext } = require("../lib/context");
 const { Todo } = require("../lib/todo");
 const { EXTRA } = require("../lib/npc/actions");
 const { methods } = require("../lib/npc");
+const { WAITING } = require("../lib/approval");
 
 EXTRA.animals = async () => "fed 3 cows";
 EXTRA.look = async () => "nothing is jammed";
@@ -99,6 +100,13 @@ test("a job that found nothing to do blocks its to-do, and says why",
     }
     await outcome("smelt", "", { did: "needs 8 raw iron" });
     assert.match(note, /needs 8 raw iron/);
+  });
+
+test("a job that waits for a player's yes blocks its to-do, and says why",
+  async (context) => {
+    context.mock.method(EXTRA, "craft", async () => WAITING);
+    assert.equal(await outcome("craft ladder"), "blocked");
+    assert.match(note, /waiting for confirmation/);
   });
 
 test("shopping and cooking that did something close a to-do", async () => {
