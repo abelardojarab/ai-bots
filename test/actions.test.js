@@ -9,7 +9,7 @@ const { EXTRA } = require("../lib/npc/actions");
 const ELSEWHERE = ["ask", "split", "stop", "build", "design", "plant",
   "lights", "mural", "decorate", "remember", "learn", "home", "guide"];
 
-test("each action in the list has a handler", () => {
+test("the list has the jobs of to-dos, and each has a handler", () => {
   const names = ACTIONS.flatMap((line) => {
     const [command] = line.split(" - ");
     // "garden | animals | ...": each of the words is an action
@@ -18,6 +18,7 @@ test("each action in the list has a handler", () => {
       : [...line.matchAll(/ACTION: ([a-z_]+)/g)].map((match) => match[1]);
   });
   assert.ok(names.includes("smelt") && names.includes("garden"));
+  assert.ok(names.includes("maintenance"));
   assert.deepEqual(names.filter((name) =>
     !(name in EXTRA) && !ELSEWHERE.includes(name)), []);
 });
