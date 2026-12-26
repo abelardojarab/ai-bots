@@ -126,6 +126,14 @@ test("a job that waits for a player's yes blocks its to-do, and says why",
     assert.match(note, /waiting for confirmation/);
   });
 
+test("a job that only said why it cannot be done does not close its to-do",
+  async (context) => {
+    context.mock.method(EXTRA, "path", methods.pathTask);
+    assert.equal(await outcome("path along the seawall"), "blocked");
+    assert.equal(ended.status, "nothing");
+    assert.match(note, /Where should the path go\?/);
+  });
+
 test("doors of a to-do wait for no yes to summon wood", async () => {
   setGlobalContext(new TownContext({ team: { addWork() {} },
     inventory: { refresh() {}, count: () => 0 } }));

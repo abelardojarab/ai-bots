@@ -71,9 +71,15 @@ test("a batch with a name is stored and kept under it", async () => {
 test("nothing is made and all goes back when a material is short", async () => {
   const some = await craft("iron_sword", sword, { left: { iron_ingot: 1 } });
   assert.equal(some.said, "I couldn't get everything for the iron sword.");
+  assert.deepEqual(some.result, { refused: some.said });
   assert.deepEqual(some.moved, [["iron_ingot", -1], ["iron_ingot", 1]]);
   const none = await craft("iron_sword", sword, { left: { stick: 0 } });
   assert.deepEqual(none.moved, [["iron_ingot", -2], ["iron_ingot", 2]]);
+});
+
+test("a stored workstation that another took first is not made", async () => {
+  const { result } = await craft("loom", { loom: 1 }, { left: { loom: 0 } });
+  assert.deepEqual(result, { refused: "Someone just took the last one!" });
 });
 
 test("enchanting takes lapis, only for what can be enchanted", async () => {
