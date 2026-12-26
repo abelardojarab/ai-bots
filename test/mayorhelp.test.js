@@ -166,9 +166,10 @@ test("unblocking a to-do makes a rule too", async () => {
 // Has a blocked to-do unblocked, for Qwen or by the mayor for itself, with
 // the answer of the mayor's model. Returns what became of the to-do, what
 // was asked and said, and which NPC goes on with it.
-async function unblocked(own, answer) {
+async function unblocked(own, answer, asked) {
   const { Qwen, Gemini, said } = town({ answer });
-  const item = { id: 1, text: "Fix the lock", status: "blocked" };
+  const item = { id: 1, text: "Fix the lock", status: "blocked",
+    asked };
   const next = [];
   Object.assign(getContext().todo, { get: () => item,
     update: (id, patch, note) => Object.assign(item, patch, { note }) });
@@ -193,6 +194,19 @@ test("the mayor unblocks a to-do with an action from the helpers' list, and "
     assert.match(stepList(), /^ACTION: fish /m);
     assert.deepEqual([item.text, item.status, item.assignee, next],
       [task, "open", name, [name]]);
+  }
+});
+
+test("the mayor reads and keeps the first wording of a to-do", async () => {
+  const task = "maintenance";
+  for (const [own, answer] of [[false, { clarifiedTask: task }],
+    [true, { revisedTask: task }]]) {
+    const { item, asked } = await unblocked(own, answer);
+    assert.equal(item.asked, "Fix the lock");
+    assert.doesNotMatch(asked, /first asked/);
+    const again = await unblocked(own, answer, "Mind the door");
+    assert.equal(again.item.asked, "Mind the door");
+    assert.match(again.asked, /"Fix the lock" \(first asked as "Mind the d/);
   }
 });
 

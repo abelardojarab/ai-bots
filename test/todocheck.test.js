@@ -31,7 +31,7 @@ const CHECK = "Check the auto smelter for jams";
 // last work in ended, whether the model was called in asked, with what in
 // prompts, and the tasks that ran for the to-do in ran.
 async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
-  cancel, paid, land } = {}) {
+  cancel, paid, land, asked: first } = {}) {
   replies = [answer].flat();
   asked = false;
   prompts = [];
@@ -62,6 +62,7 @@ async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
         label: "animals", status: "done" }),
       updateWork: (id, patch) => Object.assign(entries[id - 1], patch) } }));
   item = todo.add(text, "Gemini (boss)");
+  if (first) item.asked = first;
   await npc.workTodo(item);
   await npc.runTask({ type: "animals", agenda: true });
   while (queue.length) {
@@ -246,6 +247,36 @@ test("after a walk, only the model can say that the job is done", async () => {
   assert.equal(await outcome(TEND, ["ACTION: harvest wheat",
     "ACTION: goto farm", new Error("timeout")]), "blocked");
   assert.match(note, /nothing ripe/);
+});
+
+test("a walk alone finishes only a to-do that was first asked as one",
+  async () => {
+    const paid = true;
+    for (const [text, options] of [["goto farm", { asked: "Fix the lamp" }],
+      ["Fix the lamp", { paid }], ["Walkway repair", { paid }],
+      ["Fix the walk", { paid }],
+      ["goto farm", { asked: "Go to the lamp and fix it" }],
+      ["goto farm", { asked: "Visit the lamp, then fix it" }]]) {
+      assert.equal(await outcome(text, "ACTION: goto farm", options),
+        "blocked", options.asked ?? text);
+      assert.match(note, /I only walked there/);
+    }
+    for (const [text, options] of [["goto farm", {}],
+      ["goto farm", { asked: "Visit the andesite island" }],
+      ["goto farm", { asked: "Go to the farm" }],
+      ["goto farm", { asked: "walk to the farm" }],
+      ["Visit the farm", { paid }]]) {
+      assert.equal(await outcome(text, "ACTION: goto farm", options), "done");
+    }
+    assert.equal(await outcome("Fix the lamp", "ACTION: farm", { paid }),
+      "done", "that was work");
+  });
+
+test("the model reads how a rewritten to-do was first asked", async () => {
+  await outcome(TEND, ["ACTION: farm", "DONE: fine"], { asked: "Get bread" });
+  assert.match(prompts.at(-1).user, /first asked: Get bread\n/);
+  await outcome(TEND, ["ACTION: farm", "DONE: fine"]);
+  assert.doesNotMatch(prompts.at(-1).user, /first asked/);
 });
 
 test("a walk or work that failed is not done, whatever the model says",
