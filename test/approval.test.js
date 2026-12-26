@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { playerAsked, needsAnswer, fromQueue, isQueued, toPropose,
+const { playerAsked, needsAnswer, fromQueue, isQueued, sameJob, toPropose,
   asksForBuild, bigProjectOpen, withSpot } = require("../lib/approval");
 
 const isNpc = (name) => name === "Gemini";
@@ -104,6 +104,63 @@ test("a task that repeats a queued project is queued",
       assert.equal(waits("proposed", blank), false, `task "${blank}"`);
     }
   });
+
+test("a reworded job is the same job, one that only shares some words is "
+  + "not", () => {
+  // to-dos #1384 and #1391, #1402 and #1407 of 2026-12-25
+  const golems = "Withdraw iron ingots from the storehouse, repair hurt "
+    + "iron golems 3037 and c2f0, and verify indoor golems 978f, 2b88, and "
+    + "cf01 stay outside in the open town square";
+  assert.equal(sameJob(golems, "Take iron ingots from the storehouse, "
+    + "repair hurt iron golems 3037 and c2f0, and escort indoor golems "
+    + "978f, 2b88, and cf01 back out to the open town square."), true);
+  const mining = "Go on a mining run at coal and iron depth to restock coal "
+    + "and raw iron in the storehouse.";
+  assert.equal(sameJob(mining, "Go on a mining run at coal and iron depth "
+    + "and deposit the coal and raw iron in the storehouse"), true);
+  // #1363 and #1392 share 6 of 8 key words, #1373 and #1386 6 of 9
+  assert.equal(sameJob("go on a mining run at iron and coal depth to "
+    + "restock the storehouse after Qwen's repeated stopped trips",
+  "Go on a mining run at iron and coal elevation to restock coal and raw "
+    + "iron in the storehouse."), true);
+  assert.equal(sameJob("Bake bread from storehouse wheat until the "
+    + "storehouse bread stock is back above 32 loaves.",
+  "Bake bread and gather milk buckets, depositing both directly into the "
+    + "main storehouse chest until stock reaches 32 bread"), false);
+  assert.equal(sameJob("smelt", "inspect the auto smelter"), false);
+  // four shared words are too few, five are enough
+  assert.equal(sameJob("shear black sheep daily", "shear black sheep daily "
+    + "behind the barn"), false);
+  assert.equal(sameJob("shear eleven black sheep daily", "shear eleven black "
+    + "sheep daily behind the barn"), true);
+  // the same words around different jobs do not count, nor do parts of ids
+  assert.equal(sameJob("take the seeds from the chest and plant them",
+    "take the tools from the chest and mend them"), false);
+  assert.equal(sameJob("free c2f0", "free cf20"), false);
+  assert.equal(sameJob("free 2b", "free 2c"), false);
+  assert.equal(sameJob("bake bread at -3 4", "Bake bread"), true);
+  assert.equal(sameJob("add a lamp at -3 4", "add a lamp at 3 4"), false);
+  assert.equal(sameJob("mend rows 10-20", "mend rows 10 20"), true);
+  // many words in common do not make two spots or two golems one
+  const fence = "repair the broken oak fence along the west wall";
+  assert.equal(sameJob(`${fence} at 10 20`, `${fence} at 80 20`), false);
+  assert.equal(sameJob(`${fence} at 10 20`, `${fence} soon`), true);
+  assert.equal(sameJob(`${fence} at 10 20`, `${fence} around dusk today`),
+    true);
+  assert.equal(sameJob("bake fresh bread", "bake bread at 3 4"), false);
+  assert.equal(sameJob("withdraw iron ingots and repair the hurt golem c2f0",
+    "withdraw iron ingots and repair the hurt golem cf20"), false);
+  assert.equal(sameJob("add a lamp at 3 4", "add a lamp at 30 40"), false);
+  assert.equal(sameJob("add a lamp at 10 10", "add a lamp at 10 80"), false);
+  assert.equal(sameJob("add a lamp at 10 20", "add a lamp at 20 10"), false);
+  assert.equal(sameJob(`${fence} at 10 20`, `${fence} at 80 65 90`), false);
+  for (const [one, other] of [["north", "south"], ["east", "west"],
+    ["wheat", "carrots"], ["potatoes", "beetroot"]]) {
+    const job = "mend and sweep the long garden path beside the";
+    assert.equal(sameJob(`${job} ${one}`, `${job} ${other}`), false, one);
+  }
+  assert.equal(sameJob("", ""), false);
+});
 
 test("setting up a listed machine is started like a build; chores and "
   + "other set-ups are not", () => {

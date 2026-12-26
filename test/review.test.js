@@ -170,7 +170,8 @@ test("review() lists the machine designs of the config, if any", async () => {
 async function applied(start, plan, helpers = ["Qwen"], said = null) {
   const items = start.map((item, id) => ({ id, by: "Gemini", ...item }));
   const todo = { data: { items }, text: () => "",
-    open: () => items.filter(({ status }) => status === "open"),
+    open: () => items.filter(({ status }) =>
+      ["open", "blocked"].includes(status)),
     add: (text, _, more) => items[items.push(
       { id: items.length, text, status: "open", ...more }) - 1],
     update: (id, change) => Object.assign(items[id], change) };
@@ -238,6 +239,27 @@ test("review() starts builds outside the walls, tells where, and moves its "
   ["proposed demolish the old mill", "open build a bakery",
     "proposed build a lighthouse"]);
 });
+
+test("review() assigns an open job again only in other words, and only when "
+  + "it is blocked or its NPC is away",
+  async () => {
+    const text = "Fish for cod at the jetty and store all caught cod";
+    const again = "At the jetty, fish for cod and store what is caught";
+    const plan = { assign: forQwen(again, "check the mine") };
+    for (const assignee of [undefined, "Qwen"]) {
+      assert.deepEqual(await applied([{ text, status: "open", assignee }],
+        plan), [`open ${text}`, "open check the mine"]);
+    }
+    // one that is stuck, or whose NPC is away, is handed over
+    assert.deepEqual(await applied([{ text, status: "blocked" }], plan),
+      [`blocked ${text}`, `open ${again}`, "open check the mine"]);
+    assert.deepEqual(await applied(
+      [{ text, status: "open", assignee: "Mistral" }], plan),
+    [`open ${text}`, `open ${again}`, "open check the mine"]);
+    // but not in the very same words
+    assert.deepEqual(await applied([{ text, status: "blocked" }],
+      { assign: forQwen(text.toUpperCase()) }), [`blocked ${text}`]);
+  });
 
 test("review() expires only queued projects older than a week, also one "
   + "the plan names",
