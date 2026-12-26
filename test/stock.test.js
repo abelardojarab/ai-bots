@@ -16,7 +16,8 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
 const { Stock } = require("../lib/stock");
 const { GATHER } = require("../lib/npc/stockkeeper");
 const { Scheduler } = require("../lib/scheduler");
-const { TownContext, setGlobalContext } = require("../lib/context");
+const { TownContext, setGlobalContext, getContext }
+  = require("../lib/context");
 const { methods, EXTRA } = require("../lib/npc");
 const { stockLevels, roles } = require("../config/behaviors.json");
 const LEVELS = { _about: "text",
@@ -42,7 +43,7 @@ function keeper(items, { room = Infinity, gone = false } = {}) {
       items[item] = (items[item] ?? 0) + put;
       return put;
     } };
-  const context = new TownContext({ inventory,
+  const context = new TownContext({ inventory, state: {},
     behaviors: { stockLevels: { ...LEVELS } },
     team: { addWork: ({ type, label }) => did.push(type, label) } });
   context.register("stock", new Stock(context));
@@ -211,6 +212,21 @@ test("a job that somebody has is not given again", async () => {
   helpers[1].queue = [{ type: "visit", job: "farm" }];
   assert.equal(await mayor.assignSupplies(), "Glimmer: farm for wheat");
 });
+
+test("nobody is sent to fish, or goes, within an hour of the last time",
+  async () => {
+    const { mayor, helpers } = office({ cod: "fish" }), minute = 60000;
+    const [npc] = helpers, { state } = getContext();
+    Object.assign(npc, { refill: mayor.refill, goFishing: () => "2 cod",
+      bake: () => "3 bread" });
+    state.fishedAt = Date.now() - 59 * minute;
+    assert.equal(await mayor.assignSupplies(), "no supply job to give");
+    assert.equal(await npc.refill({ job: "fish" }), "fish: just caught");
+    assert.equal(await npc.refill({ job: "bake" }), "bake: 3 bread");
+    state.fishedAt = Date.now() - 61 * minute;
+    assert.match(await mayor.assignSupplies(), /: fish for cod$/);
+    assert.equal(await npc.refill({ job: "fish" }), "fish: 2 cod");
+  });
 
 test("without helpers no job is given", async () => {
   const { mayor, team } = office();

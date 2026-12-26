@@ -164,6 +164,20 @@ test("a meal ends with one chore, each at most every 20 minutes", async () => {
   assert.deepEqual(chores, [milk, "fish", milk]);
 });
 
+test("within an hour of the last fishing nobody fishes after a meal, but "
+  + "does another chore", async () => {
+  const minute = 60000;
+  for (const [ago, wanted] of [[59, "cook"], [61, "fish"]]) {
+    const { npc, state } = town({ ...FULL, cod: 0, cooked_cod: 0 });
+    state.fishedAt = Date.now() - ago * minute;
+    let chore;
+    npc.goFishing = async () => { chore = "fish"; return "1 cod"; };
+    npc.cookFish = async () => { chore = "cook"; return "none"; };
+    await npc.eatMeal("lunch");
+    assert.equal(chore, wanted, `${ago} minutes`);
+  }
+});
+
 test("a player's request comes before the chore after a meal", async () => {
   const { npc } = town({ ...FULL, milk_bucket: 0 });
   npc.bot.consume = async () => { npc.cancel = true; };

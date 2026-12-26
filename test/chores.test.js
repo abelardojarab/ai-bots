@@ -33,7 +33,7 @@ function town(stock = {}, entities = []) {
       stock[item] = (stock[item] ?? 0) + count;
       return count;
     } };
-  setGlobalContext(new TownContext({ inventory,
+  setGlobalContext(new TownContext({ inventory, state: {},
     team: { addWork: (entry) => work.push(entry) }, behaviors: {
       animalPens: PENS,
       fishing: { at: [0, 69, 0], cast: [0, 62, -8] } } }));
@@ -225,7 +225,8 @@ test("six sheep at most, and wool in the NPC's bag counts", async () => {
     ["clear Qwen minecraft:red_wool 2"]);
 });
 
-test("fish are caught with the rod and stored, enchanted finds not",
+test("fish are caught with the rod and stored, enchanted finds not, and "
+  + "the time is noted",
   async () => {
     const { npc, stock, did, work } = town();
     const bag = [{ name: "cod", count: 1 }, { name: "map", count: 1 }];
@@ -237,7 +238,9 @@ test("fish are caught with the rod and stored, enchanted finds not",
       npc.cancel = true;
     };
     const text = "Caught 2 cod, 1 tropical fish. It's all in the storehouse.";
+    const before = Date.now();
     assert.equal(await npc.goFishing(9), text);
+    assert.ok(getContext().state.fishedAt >= before);
     assert.deepEqual(work, [{ by: "Qwen", type: "fishing", label: text,
       status: "done", x: 0, z: 0 }]);
     assert.deepEqual(stock, { cod: 2, tropical_fish: 1 });
