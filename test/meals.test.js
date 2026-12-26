@@ -164,6 +164,17 @@ test("a meal ends with one chore, each at most every 20 minutes", async () => {
   assert.deepEqual(chores, [milk, "fish", milk]);
 });
 
+test("the paid NPC fills its pantry, not the storehouse", async () => {
+  const { npc, work } = town({ ...FULL, milk_bucket: 0 });
+  npc.cfg = { paid: true };
+  npc.milkCows = () => assert.fail("no chore");
+  for (const [chore, logged] of [[null, 0], ["shopped", 1]]) {
+    npc.keepPantry = async () => chore;
+    assert.equal(await npc.eatMeal("lunch"), "had cooked cod for lunch");
+    assert.equal(work.length, logged);
+  }
+});
+
 test("within an hour of the last fishing nobody fishes after a meal, but "
   + "does another chore", async () => {
   const minute = 60000;
