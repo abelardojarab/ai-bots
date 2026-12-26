@@ -109,6 +109,14 @@ test("a job that waits for a player's yes blocks its to-do, and says why",
     assert.match(note, /waiting for confirmation/);
   });
 
+test("doors of a to-do wait for no yes to summon wood", async () => {
+  setGlobalContext(new TownContext({ team: { addWork() {} },
+    inventory: { refresh() {}, count: () => 0 } }));
+  const mender = { ...methods, say() {} };
+  assert.deepEqual(await mender.carpentry([{ lower: "minecraft:oak_door" }],
+    { player: "Alex", todo: 1 }), { fixed: 0 });
+});
+
 test("shopping and cooking that did something close a to-do", async () => {
   for (const command of ["cook", "shopping"]) {
     assert.equal(await outcome(command, "", { did: "9 cod" }), "done");
