@@ -2,8 +2,15 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const core = require("../lib/core");
-let reply, asked, note, ended;
-core.chatLLM = async () => { asked = true; return reply; };
+let replies, asked, note, ended, prompts, ran, npc, item;
+// answers with the next of replies, and with the last one again and again
+core.chatLLM = async (llm, system, user) => {
+  asked = true;
+  prompts.push({ system, user });
+  const reply = replies.length > 1 ? replies.shift() : replies[0];
+  if (reply instanceof Error) throw reply;
+  return typeof reply === "function" ? reply() : reply;
+};
 const { TownContext, setGlobalContext } = require("../lib/context");
 const { Todo } = require("../lib/todo");
 const { EXTRA } = require("../lib/npc/actions");
@@ -16,19 +23,23 @@ const CHECK = "Check the auto smelter for jams";
 
 // Has Qwen take up a to-do with the text, with a chore of its own running
 // before the tasks which that queued and a stroll after them, and the model
-// answering with answer. Those tasks are lost if drop is set. The action
+// answering with answer, or with each of a list in turn; one that is a
+// function is called for it. Those tasks are lost if drop is set. The action
 // strays logs work of the type logs, by the NPC by. The jobs that log for
-// themselves return did, and cancel interrupts them. Returns how the to-do
-// ends, with the last note on it in note, the last work in ended, and
-// whether the model was called in asked.
+// themselves return did, and cancel interrupts them. The land office says
+// land. Returns how the to-do ends, with the last note on it in note, the
+// last work in ended, whether the model was called in asked, with what in
+// prompts, and the tasks that ran for the to-do in ran.
 async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
-  cancel } = {}) {
-  reply = answer;
+  cancel, paid, land } = {}) {
+  replies = [answer].flat();
   asked = false;
+  prompts = [];
+  ran = [];
   const entries = [], queue = [], todo = new Todo("mock");
   async function job() { this.cancel = cancel; return did; }
-  const npc = { ...methods, cfg: {}, name: "Qwen", history: new Map(),
-    bot: { entity: { position: { x: 1, z: 1 } } },
+  npc = { ...methods, cfg: { paid }, name: "Qwen", history: new Map(),
+    bot: { entity: { position: { x: 1, y: 69, z: 1 } } },
     say: async () => {}, persona: () => "", queue,
     syncWithMayorToUnblock: async () => {},
     smeltIron: job, cookAhead: job, shopForPantry: job, furnish: job,
@@ -40,21 +51,26 @@ async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
   EXTRA.strays = async () => addWork({ by, type: logs,
     status: "done" });
   setGlobalContext(new TownContext({ todo, state: {},
+    land: { answerTo: () => land },
     behaviors: { dedupe: { animals: { radius: 9, minutes: 60 } } },
     allPlaces: () => ({}), dayTime: async () => null, findPlace: () => null,
     news: { data: {} }, baseRunTask: async () => {}, team: { addWork,
-      isNpc: () => true, get: () => npc, humans: () => [], online: () => [npc],
+      isNpc: () => true, blockAt: () => null, entities: () => [],
+      get: () => npc, humans: () => [], online: () => [npc],
       snapshot: { players: {} }, work: { entries },
       similarWork: () => ({ by: "Mistral", started: Date.now(),
         label: "animals", status: "done" }),
       updateWork: (id, patch) => Object.assign(entries[id - 1], patch) } }));
-  const item = todo.add(text, "Gemini (boss)");
+  item = todo.add(text, "Gemini (boss)");
   await npc.workTodo(item);
   await npc.runTask({ type: "animals", agenda: true });
-  for (const task of queue) {
+  while (queue.length) {
+    const task = queue.shift();
+    npc.cancel = false;
     if (task.type === "todocheck") await npc.runTask({ type: "stroll" });
     else if (drop) continue;
-    await npc.runTask(task);
+    else ran.push(`${task.type} ${task.text}`.trim());
+    await npc.runTask(task).catch(() => {});   // as runQueue() does
   }
   note = item.notes.at(-1);
   ended = entries.at(-1);
@@ -64,6 +80,7 @@ async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
 test("a to-do is done when the work it started is, though another did the "
   + "same lately", async () => {
   assert.equal(await outcome("animals"), "done");
+  assert.match(note, /finished: fed 3 cows/);
   assert.equal(await outcome(CHECK, "ACTION: look"), "done");
 });
 
@@ -142,4 +159,173 @@ test("only the exact command of such a job skips the model", async () => {
     await outcome(text, "ACTION: look");
     assert.equal(asked, true, text);
   }
+});
+
+const TEND = "Tend the farm and bring bread to the storehouse";
+EXTRA.goto = async () => {};
+EXTRA.farm = async () => "9 wheat harvested";
+EXTRA.bake = async () => "baked 4 bread";
+EXTRA.mine = async () => "4 coal";
+EXTRA.harvest = async () => { throw new Error("nothing ripe"); };
+
+test("a written job goes on, from what each step did, until it is done",
+  async () => {
+    assert.equal(await outcome(TEND, ["ACTION: goto farm",
+      "**ACTION: farm**", "ACTION: `bake` - bake bread from wheat",
+      "**DONE: farm and bread**"]), "done");
+    assert.match(note, /finished: farm and bread$/);
+    assert.deepEqual(ran, ["goto farm", "farm", "bake"]);
+    assert.equal(prompts.length, 4);
+    const { system, user } = prompts[3];
+    assert.match(user, /1\. goto farm -> done\n2\. farm -> done: 9 wheat/);
+    assert.match(user, /Around you now: Area within 12 blocks of 1 69 1/);
+    assert.match(system, /^ACTION: smelt/m);
+    assert.doesNotMatch(system, /^ACTION: (come|ask|undo|home)\b/m);
+  });
+
+test("a step that failed is tried again or another way", async () => {
+  assert.equal(await outcome(TEND, ["ACTION: harvest wheat",
+    "ACTION: harvest wheat", "ACTION: bake", "DONE"]), "done");
+  assert.match(note, /finished: all of it/);
+  assert.deepEqual(ran, ["harvest wheat", "harvest wheat", "bake"]);
+  assert.equal(prompts.length, 4);
+  assert.match(prompts[1].user, /harvest wheat -> failed: nothing ripe/);
+});
+
+test("a job is blocked when the model finds no way, or no step worked",
+  async () => {
+    assert.equal(await outcome(TEND, ["ACTION: goto farm",
+      "OPEN: all\n**IMPOSSIBLE:** no such farm"]), "blocked");
+    assert.match(note, /: no such farm/);
+    await outcome(TEND, ["ACTION: farm", "IMPOSSIBLE:"]);
+    assert.match(note, /I found no way to do it/);
+    // a walk there is not the work
+    assert.equal(await outcome(TEND, ["ACTION: goto farm",
+      "ACTION: harvest wheat", "DONE: harvested"]), "blocked");
+    assert.equal(await outcome(TEND, ["ACTION: harvest wheat",
+      "DONE: harvested"]), "blocked");
+    assert.match(note, /nothing ripe/);
+    // a build that nobody asked for does not start
+    assert.equal(await outcome(TEND, ["ACTION: farm",
+      "ACTION: build small_cabin"]), "blocked");
+    assert.match(note, /could not start build small_cabin/);
+  });
+
+test("a job is done when the model says so, though its last step failed",
+  async () => {
+    assert.equal(await outcome(TEND, ["ACTION: farm",
+      "ACTION: harvest wheat", "DONE: farm had it all"]), "done");
+    assert.match(note, /finished: farm had it all/);
+    assert.deepEqual(ran, ["farm", "harvest wheat"]);
+  });
+
+test("a job has five steps at most", async () => {
+  assert.equal(await outcome(TEND, [1, 2, 3, 4, 5, 6].map((blocks) =>
+    `ACTION: mine ${blocks}`)), "blocked");
+  assert.equal(ran.length, 5);
+  assert.match(note, /after mine 1, mine 2, .*, mine 5; next: mine 6/);
+});
+
+test("after a walk, only the model can say that the job is done", async () => {
+  assert.equal(await outcome("Check on the farm for me", ["ACTION: goto farm",
+    "DONE: it is fine"]), "done");
+  for (const answer of [new Error("timeout"), "ACTION: goto farm"]) {
+    assert.equal(await outcome(TEND, ["ACTION: goto farm", answer]),
+      "blocked");
+    assert.match(note, /I only walked there/);
+  }
+  // work that failed still counts after a walk
+  assert.equal(await outcome(TEND, ["ACTION: harvest wheat",
+    "ACTION: goto farm", new Error("timeout")]), "blocked");
+  assert.match(note, /nothing ripe/);
+});
+
+test("a walk or work that failed is not done, whatever the model says",
+  async (context) => {
+    context.mock.method(EXTRA, "goto",
+      async () => { throw new Error("no path"); });
+    context.mock.method(EXTRA, "farm", async () => { npc.cancel = true; });
+    for (const answer of ["DONE: I am there", new Error("timeout")]) {
+      assert.equal(await outcome(TEND, ["ACTION: goto farm", answer]),
+        "blocked");
+      assert.match(note, /no path/);
+      assert.equal(await outcome(TEND, ["ACTION: farm", answer]), "blocked");
+      assert.match(note, /it didn't work/);
+    }
+  });
+
+test("a job that waits for a player's yes takes no other step",
+  async (context) => {
+    context.mock.method(EXTRA, "craft", async () => WAITING);
+    assert.equal(await outcome(TEND, ["ACTION: craft ladder",
+      "ACTION: bake"]), "blocked");
+    assert.deepEqual(ran, ["craft ladder"]);
+  });
+
+test("the last step tells when the model repeats one that worked, wants "
+  + "what is no step, or fails", async () => {
+  for (const answer of ["ACTION: farm", "ACTION: come", "ACTION: fly",
+    "I like farms", new Error("timeout")]) {
+    assert.equal(await outcome(TEND, ["ACTION: farm", answer]), "done");
+    assert.match(note, /finished: 9 wheat harvested/);
+    assert.deepEqual(ran, ["farm"]);
+  }
+  for (const again of ["mine", "mine 8"]) {
+    await outcome(TEND, ["ACTION: mine 8", `**ACTION: ${again}**`]);
+    assert.deepEqual(ran, ["mine 8"]);
+  }
+});
+
+test("the model is asked once by a paid NPC, and when there is no land or no "
+  + "first step", async () => {
+  assert.equal(await outcome(CHECK, "I like farms"), "blocked");
+  assert.equal(prompts.length, 1);
+  for (const more of [{ paid: true }, { land: "waiting" }]) {
+    await outcome(TEND, ["ACTION: harvest wheat", "ACTION: bake"], more);
+    assert.equal(prompts.length, 1);
+  }
+});
+
+test("nothing changes a to-do that was closed, given away or interrupted "
+  + "while the model was thinking", async () => {
+  const taken = { status: "claimed", assignee: "Mistral" };
+  for (const change of [{ status: "cancelled" }, { status: "done" },
+    { status: "abandoned" }, taken]) {
+    for (const then of ["ACTION: bake", "IMPOSSIBLE: no"]) {
+      assert.equal(await outcome(TEND, ["ACTION: farm", () => {
+        Object.assign(item, change);
+        return then;
+      }]), change.status);
+      assert.deepEqual(ran, ["farm"]);
+      assert.equal(npc.todoItem, null);
+    }
+  }
+  for (const then of ["ACTION: bake", "DONE: yes"]) {
+    assert.equal(await outcome(TEND, ["ACTION: farm", () => {
+      npc.cancel = true;
+      return then;
+    }]), "working");
+    assert.deepEqual(ran, ["farm"]);
+  }
+});
+
+test("the model is not asked about a to-do cancelled during a step",
+  async (context) => {
+    context.mock.method(EXTRA, "farm",
+      async () => { item.status = "cancelled"; });
+    assert.equal(await outcome(TEND, "ACTION: farm"), "cancelled");
+    assert.equal(prompts.length, 1);
+  });
+
+test("a to-do reopened during a long step goes on", async () => {
+  let taken;
+  assert.equal(await outcome(TEND, ["ACTION: farm", () => {
+    Object.assign(item, { status: "open", assignee: null });
+    return "ACTION: bake";
+  }, () => {
+    taken = `${item.status} ${item.assignee}`;
+    return "DONE: all";
+  }]), "done");
+  assert.equal(taken, "working Qwen");
+  assert.deepEqual(ran, ["farm", "bake"]);
 });

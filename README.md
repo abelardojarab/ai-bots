@@ -123,6 +123,11 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - A fresh clone starts with none of them, and the modules that read them start with no data.
   - `config/` stays tracked, but the bots can edit it (`SET:`/`WRITE:`). Commit their changes or revert them before pushing.
 - **Stuck NPCs** (`lib/pathfix.js`, `lib/npc/pathrepair.js`): a stuck NPC is put near where it was going, and sent home when that did not help twice or no street is near. The spots an NPC could not walk to are kept in `pathfixes.json` (the 200 that failed last). The adviser looks at one every `pathFixMinutes` (20): why, and which place beside it can be reached; all NPCs then use that. A spot that can be reached after all keeps the place the adviser walked from, and NPCs that cannot find the way go by it. What it cannot solve the mayor tries at its review; after that, or after two fixes that did not last, NPCs hop past the spot for three days and the mayor names it to the players. By hand: a `pathfix` job in `admin.json`.
+- **To-dos in several steps** (`lib/npc/todosteps.js`): after each step of a
+  to-do that is written as a sentence, the NPC's own model sees what the steps
+  did and what is around it. It names the next action, or says that the job is
+  done or impossible; five steps at most. A bare command ("smelt") and the
+  paid mayor's own to-dos have one step.
 - **Pets** (`lib/pets.js`): up to five per NPC, in the team `npc_pets`, which minecarts do not take up. Any more sit at home with the tag `npc_pet_spare`.
 - **Animal pens** (`lib/pens.js`, `behaviors.animalPens.pens`): every kind has its pen (chickens and horses share one), with a gate to the street. Every `penCheckMinutes` (2), and on the pen patrol, fences and gates are set right, a gate left open is shut, what animals climb out over is taken away, and every animal is brought to its pen.
 - **Doors and fence gates** (`doorAssist()` in `lib/npc/movement.js`): NPCs plan their way through both, open what is in front of them, and shut a gate right behind them.
