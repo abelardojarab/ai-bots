@@ -82,7 +82,8 @@ test("a build task's blueprint: a house style, the best match, the medieval "
   + "house, or none for a machine", () => {
   assert.equal(buildStyle("small_cabin", "by the auto smelter"), "small_cabin");
   assert.match(buildStyle("desert", "desert farm"), /^desert_farm_/);
-  assert.match(buildStyle("desert_temple_1"), /^desert_temple_1$/);
+  assert.equal(buildStyle("desert_temple_2", "desert_temple_2"),
+    "desert_temple_2");
   assert.equal(buildStyle(undefined, undefined), "medieval_house");
   assert.equal(buildStyle("sugar", "sugar cane piston farm"), null);
 });

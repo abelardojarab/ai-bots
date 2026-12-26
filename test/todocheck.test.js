@@ -337,3 +337,19 @@ test("a to-do reopened during a long step goes on", async () => {
   assert.equal(taken, "working Qwen");
   assert.deepEqual(ran, ["farm", "bake"]);
 });
+
+test("a to-do that names a spot gets a design for it, once", async () => {
+  const short = "tall houses, with a stair, at -80 20";
+  const long = `terraced rowhouses, with a cobblestone stair-street and ${
+    short}`;
+  const build = "ACTION: build medieval_house";
+  for (const wish of [short, long]) {
+    assert.equal(await outcome(`Build ${wish}.`, [build, build]), "done");
+    assert.deepEqual(ran, [`design ${wish}`]);
+  }
+  await outcome(`Build ${short}`, [build, "ACTION: design a shed", "DONE"]);
+  assert.deepEqual(ran, [`design ${short}`, "design a shed at -80 20"]);
+  // what a player asks for in the chat stays what the model chose
+  await npc.dispatchAction([null, "build", "tower"], "Al", `Build ${short}`);
+  assert.deepEqual(npc.queue.map(({ type }) => type), ["build"]);
+});
