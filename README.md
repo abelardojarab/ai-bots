@@ -126,7 +126,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - **To-dos in several steps** (`lib/npc/todosteps.js`): after each step of a
   to-do that is written as a sentence, the NPC's own model sees what the steps
   did and what is around it. It names the next action, or says that the job is
-  done or impossible; five steps at most. A bare command ("smelt") and the
+  done or impossible; five steps at most. A step that only gave an excuse is
+  "nothing" in the work log. A bare command ("smelt") and the
   paid mayor's own to-dos have one step.
 - **Pets** (`lib/pets.js`): up to five per NPC, in the team `npc_pets`, which minecarts do not take up. Any more sit at home with the tag `npc_pet_spare`.
 - **Animal pens** (`lib/pens.js`, `behaviors.animalPens.pens`): every kind has its pen (chickens and horses share one), with a gate to the street. Every `penCheckMinutes` (2), and on the pen patrol, fences and gates are set right, a gate left open is shut, what animals climb out over is taken away, and every animal is brought to its pen.
