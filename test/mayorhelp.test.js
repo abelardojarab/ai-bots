@@ -13,6 +13,7 @@ const { Lessons } = require("../lib/lessons");
 const { Scheduler } = require("../lib/scheduler");
 const { TownContext, setGlobalContext, getContext } = require("../lib/context");
 const { EXTRA, methods } = require("../lib/npc");
+const { stepList } = require("../lib/npc/todosteps");
 const HOUR = 3600000, NOW = 100 * HOUR;
 const ANSWER = { advice: " Go by day. ", rule: "When it is dark, wait.",
   task: "mine at noon" };
@@ -160,6 +161,66 @@ test("unblocking a to-do makes a rule too", async () => {
   await methods.syncWithMayorToUnblock.call(Qwen, item, "shut", "Gemini");
   assert.equal(lessons.rulesText(), "- When a gate is shut, open it.");
   assert.match(model.asked[0].join(), /no temporary blocks/);
+});
+
+// Has a blocked to-do unblocked, for Qwen or by the mayor for itself, with
+// the answer of the mayor's model. Returns what became of the to-do, what
+// was asked and said, and which NPC goes on with it.
+async function unblocked(own, answer) {
+  const { Qwen, Gemini, said } = town({ answer });
+  const item = { id: 1, text: "Fix the lock", status: "blocked" };
+  const next = [];
+  Object.assign(getContext().todo, { get: () => item,
+    update: (id, patch, note) => Object.assign(item, patch, { note }) });
+  for (const npc of [Qwen, Gemini]) {
+    Object.assign(npc, { isRoutine: () => true,
+      enqueue: () => next.push(npc.name) });
+  }
+  await (own ? methods.mayorSelfUnblock.call(Gemini, item, "shut")
+    : methods.syncWithMayorToUnblock.call(Qwen, item, "shut", "Gemini"));
+  assert.equal(model.asked.length, 1);
+  return { item, said, next, asked: model.asked[0].join("\n") };
+}
+
+test("the mayor unblocks a to-do with an action from the helpers' list, and "
+  + "the one who had it goes on", async () => {
+  const task = "maintenance", explanation = "Do a round.";
+  for (const [own, answer, name] of [
+    [false, { clarifiedTask: task, explanation, takeOver: true }, "Qwen"],
+    [true, { revisedTask: task, explanation }, "Gemini"]]) {
+    const { item, next, asked } = await unblocked(own, answer);
+    assert.ok(asked.includes(stepList()), name);
+    assert.match(stepList(), /^ACTION: fish /m);
+    assert.deepEqual([item.text, item.status, item.assignee, next],
+      [task, "open", name, [name]]);
+  }
+});
+
+test("a to-do that no action can do is set aside, and the mayor says why",
+  async () => {
+    const explanation = "Nobody can pick locks.";
+    for (const [own, answer, why = "No action can do it."] of [
+      [false, { clarifiedTask: " ", explanation }, explanation],
+      [true, { revisedTask: " ", explanation }, explanation],
+      [true, { revisedTask: "", explanation: " " }],
+      [false, { clarifiedTask: "", explanation: { why: "x" } }]]) {
+      const { item, said, next } = await unblocked(own, answer);
+      assert.deepEqual([item.text, item.status, next],
+        ["Fix the lock", "abandoned", []]);
+      assert.ok(Date.parse(item.finished));
+      assert.equal(item.note, `Gemini: ${why}`);
+      assert.ok(said.at(-1)?.[1].endsWith(why));
+    }
+  });
+
+test("an answer without a task opens the to-do again", async () => {
+  for (const [own, answer] of [[false, { clarifiedTask: { do: "x" } }],
+    [true, { revisedTask: { do: "x" } }], [false, "no idea"],
+    [true, "no idea"]]) {
+    const { item, next } = await unblocked(own, answer);
+    assert.deepEqual([item.text, item.status, next],
+      ["Fix the lock", "open", []]);
+  }
 });
 
 test("every NPC is told the rules", () => {
