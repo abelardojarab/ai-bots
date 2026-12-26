@@ -141,6 +141,18 @@ test("review() asks to automate first, with the town's machines and gaps",
     assert.match(user, /"1 villager farmers but no auto crop farm for them"/);
   });
 
+test("review() has the reflections drawn from what happened", async () => {
+  let facts;
+  const reflect = async (npc, given) => { facts = given; };
+  await prompt({ reflections: { summary: () => "", reflect },
+    team: { online: () => [], humans: () => [], work: { entries: [] },
+      recentWork: () => "baked" }, inventory: { summary: () => "9 bread" },
+    todo: { data: { items: [] }, text: () => "#1 fish" },
+    chatlog: { recent: () => ["Abe: hi", "Qwen: hello"] } });
+  assert.deepEqual(facts, { work: "baked", todo: "#1 fish",
+    stock: "9 bread", chat: "Abe: hi\nQwen: hello" });
+});
+
 test("review() lists the machine designs of the config, if any", async () => {
   const plans = [{ name: "auto smelter", what: "hoppers", needs: "chests" }];
   const { system, user } = await prompt({
