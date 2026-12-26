@@ -12,6 +12,7 @@ require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
       ? "Changed the block at 1, 2, 3" : "Test passed";
   }, sleep: async () => {} } };
 const { Vec3 } = require("vec3");
+const { setGlobalContext } = require("../lib/context");
 const { movementMethods, opensByHand } = require("../lib/npc/movement");
 
 // Returns an NPC that walks south past or through a block at 0 69 0, with
@@ -93,6 +94,7 @@ test("a gate that the NPC opened but left is shut too", async () => {
 test("a door opened from afar stays open until the NPC is through",
   async () => {
     const { go, npc, bot, clicked } = walker("oak_door");
+    setGlobalContext({ team: { blockAt: () => null } });
     Object.assign(bot, { lookAt: async () => {}, swingArm() {} });
     Object.assign(npc, { passGates: async () => {},
       passDoor: async () => {}, doorBetween: () => true });

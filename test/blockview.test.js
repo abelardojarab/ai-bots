@@ -25,6 +25,9 @@ test("the bots' view answers for names, states and tags", async () => {
     ["lectern", lectern, "lectern[has_book=true,facing=west]", false],
     ["cave_air", {}, "#air", true], ["void_air", {}, "#air", true],
     ["light", {}, "#air", false],
+    ["oak_door", { open: false }, "#wooden_doors[open=false]", true],
+    ["iron_door", {}, "#wooden_doors", false],
+    ["waxed_copper_door", {}, "#wooden_doors", false],
   ]) {
     assert.equal(await seen(name, states, what), answer, `${name}, ${what}`);
   }
