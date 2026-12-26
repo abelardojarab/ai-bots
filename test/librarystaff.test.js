@@ -60,6 +60,9 @@ const fakeCore = {
 };
 require.cache[require.resolve("../lib/core")] = { exports: fakeCore };
 const { Villagers } = require("../lib/villagers");
+// no bot has the library loaded: the stub server answers for its blocks
+require("../lib/context").setGlobalContext(
+  { team: { blockAt: () => null } });
 const storehouse = {
   withdraw: async (_id, count) => {
     const taken = Math.min(stored, count);
