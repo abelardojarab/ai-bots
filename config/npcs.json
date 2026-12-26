@@ -44,8 +44,8 @@
         "z": 44
       },
       "llm": {
-        "url": "http://192.168.3.13:11434/v1/chat/completions",
-        "model": "mistral-5-nano:95b",
+        "url": "http://192.168.3.13:8000/v1/chat/completions",
+        "model": "mistral-5-nano",
         "extraBody": {
           "reasoning_effort": "low"
         },
