@@ -166,8 +166,10 @@ test("review() lists the machine designs of the config, if any", async () => {
 
 // Runs a review with the to-do items ({ text, status, ... }) and the
 // model's plan, with the helpers online, and a player too when said is a
-// list for what the mayor says; returns each item as "status text".
-async function applied(start, plan, helpers = ["Qwen"], said = null) {
+// list for what the mayor says; returns each item as "status text". The
+// build research suggests upgrades.
+async function applied(start, plan, helpers = ["Qwen"], said = null,
+  upgrades = []) {
   const items = start.map((item, id) => ({ id, by: "Gemini", ...item }));
   const todo = { data: { items }, text: () => "",
     open: () => items.filter(({ status }) =>
@@ -175,7 +177,7 @@ async function applied(start, plan, helpers = ["Qwen"], said = null) {
     add: (text, _, more) => items[items.push(
       { id: items.length, text, status: "open", ...more }) - 1],
     update: (id, change) => Object.assign(items[id], change) };
-  await prompt({ todo, buildResearch: { turn: async () => [] },
+  await prompt({ todo, buildResearch: { turn: async () => upgrades },
     news: { historyText: () => "", data: {}, save: () => {} },
     team: { humans: () => (said ? ["Steve"] : []), addWork: () => {},
       recentWork: () => "",
@@ -303,6 +305,18 @@ test("a player's no to a proposal holds", async () => {
   assert.equal((await cancel("open", "Steve")).refused, undefined);
   assert.equal((await cancel("proposed")).refused, undefined);
 });
+
+test("review() drops what was given up today, leaving its slot, and says so",
+  async () => {
+    const old = { text: "build a mill", status: "abandoned",
+      finished: new Date().toISOString() };
+    assert.deepEqual(await applied([old], { propose: [old.text,
+      "build a pier", "build a well"].map((task) => ({ task })) },
+    undefined, null, [{ task: old.text }]),
+    ["abandoned build a mill", "open build a pier",
+      "proposed build a well"]);
+    assert.match(asked.at(-1).user, /"abandonedToday":\["#0 build a mill \(\)/);
+  });
 
 test("only a player starts a queued project early", async () => {
   const item = { id: 5, text: "build a lighthouse", status: "proposed" };

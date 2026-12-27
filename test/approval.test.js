@@ -1,7 +1,8 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { playerAsked, needsAnswer, fromQueue, isQueued, sameJob, toPropose,
-  asksForBuild, bigProjectOpen, withSpot } = require("../lib/approval");
+  asksForBuild, bigProjectOpen, withSpot, repeatsAbandoned,
+  abandonedLines } = require("../lib/approval");
 
 const isNpc = (name) => name === "Gemini";
 const queued = (id, text) => ({ id, text, by: "Gemini (boss)",
@@ -222,3 +223,49 @@ test("a machine to build or what the mayor approved is a big project", () => {
   for (const task of ["build a bakery", "harvest the golem farm",
     "build a shed near the golem farm"]) assert.equal(open(task), false);
 });
+
+test("a task that repeats a to-do abandoned in the last day is spotted; "
+  + "the lines for the prompt are capped", () => {
+  const now = Date.parse("2026-01-10T12:00:00Z");
+  const gone = (id, text, finished, status = "abandoned") => ({ id, text,
+    status, finished, notes: ["10:00 Mayor: No action can do it."] });
+  const beef = "Gather raw beef from the cattle pen, cook 16 cooked_beef";
+  const items = [gone(1, beef, "2026-01-10T06:00:00Z"),
+    gone(2, "inspect the copper golem sorters", "2026-01-08T06:00:00Z"),
+    gone(3, "build a mill", "2026-01-10T06:00:00Z", "done")];
+  const repeats = (task) => repeatsAbandoned(items, task, now);
+  assert.equal(
+    repeats("gather raw beef from the cattle pen, then cook 16 beef"), true);
+  assert.equal(
+    repeats("From the cattle pen gather raw beef, cook 16 cooked_beef"),
+    true, "reworded");
+  assert.equal(repeats("inspect the copper golem sorters"), false, "too old");
+  assert.equal(repeats("build a mill"), false, "not abandoned");
+  assert.equal(repeats("plant wheat"), false);
+  assert.deepEqual(abandonedLines(items, now),
+    [`#1 ${beef} (Mayor: No action can do it.)`]);
+  const many = Array.from({ length: 9 }, (_, i) =>
+    gone(i + 10, "x".repeat(200), "2026-01-10T06:00:00Z"));
+  const lines = abandonedLines(many, now);
+  assert.equal(lines.length, 4, "the 600 character cap stops before a fifth");
+  assert.ok(lines.join("").length <= 600);
+});
+
+test("abandonedLines lists the 5 latest given up, each with its last reason",
+  () => {
+    const now = Date.parse("2026-01-10T12:00:00Z");
+    const gone = (id, hours, more) => ({ id, text: `job ${id}`,
+      status: "abandoned",
+      finished: new Date(now - hours * 3600000).toISOString(), ...more });
+    const items = [gone(1, 1, { notes: ["09:00 old", "10:00 new"] }),
+      gone(2, 3), gone(3, 2, { notes: [] }),
+      gone(4, 0, { finished: undefined,
+        updated: "2026-01-10T11:30:00Z",
+        notes: [`10:00 ${"y".repeat(99)}`] }),
+      gone(5, 4), gone(6, 5), gone(7, 0, { finished: undefined })];
+    assert.deepEqual(abandonedLines(items, now), [
+      `#4 job 4 (${"y".repeat(80)})`, "#1 job 1 (new)", "#3 job 3 ()",
+      "#2 job 2 ()", "#5 job 5 ()"]);
+    assert.deepEqual(abandonedLines([gone(8, 24)], now), []);
+    assert.equal(abandonedLines([gone(9, 23.999)], now).length, 1);
+  });
