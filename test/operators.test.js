@@ -2,10 +2,13 @@
 // secrets) answers for the model and the server.
 const test = require("node:test"), assert = require("node:assert/strict");
 let reply = "", sign = "";
-const asked = [], commands = [];
+const asked = [], commands = [], looked = [];
 require.cache[require.resolve("../lib/core")] = { loaded: true, exports: {
   log: () => {}, readJSON: (file, fallback) => fallback,
   rcon: async (command) => { commands.push(command); return sign; },
+  webSearch: async (query) => (looked.push(query),
+    { results: [], extra: [] }),
+  webFetch: async (url) => (looked.push(url), ""),
   chatLLM: async (_, system, user) => {
     asked.push({ system, user });
     return reply; } } };
@@ -102,3 +105,30 @@ test("the message board counts as a guest's while one is around, and is "
   assert.deepEqual(await writer(["Abe"], { Guest: {} }), ["Guest"]);
   assert.deepEqual(await writer([], {}), []);
 });
+
+test("a to-do never goes to the web, unlike the same words from chat",
+  async () => {
+    const job = "Inspect Jacques's workstation, stuck 17 times today";
+    setGlobalContext({ behaviors, todo: { data: { items: [] } },
+      team: { isNpc: () => true, get: () => ({ bot: true }), members: new Map(),
+        online: () => [], humans: () => [] },
+      dayTime: async () => null, allPlaces: () => ({}) });
+    const said = [];
+    const npc = { ...dialogueMethods, name: "Glimmer", persona: () => "",
+      cfg: { llm: {}, personality: "a gardener" }, pending: {},
+      say: async (text) => said.push(text), enqueueHuman: () => {} };
+    const url = "https://example.com", lost = /didn't understand/;
+    for (const [answer, fromChat, spoken] of [
+      ["SEARCH: a book", Array(4).fill("a book"), lost],
+      [`FETCH: ${url}`, Array(4).fill(url), lost],
+      ["On my way", [job], /On my way/]]) {
+      for (const fromTodo of [7, undefined]) {
+        asked.length = looked.length = said.length = 0;
+        reply = answer;
+        await npc.handleRequest("Gemini (boss)", job, { depth: 1, fromTodo });
+        const want = fromTodo ? [] : fromChat;
+        assert.deepEqual([looked, asked.length], [want, 1 + want.length]);
+        assert.match(said.join(), spoken);
+      }
+    }
+  });
