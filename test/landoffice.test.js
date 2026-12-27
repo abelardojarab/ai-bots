@@ -13,7 +13,7 @@ require.cache[require.resolve("../lib/core")] = { exports: {
   } } };
 const { LandOffice, plotSize, spotIn, isFixed } =
   require("../lib/landoffice");
-const { constructionMethods } = require("../lib/construction");
+const { constructionMethods, nameOf } = require("../lib/construction");
 
 // Returns a town of grass at y 68 with one area, x and z 0 to 29, where
 // odd ("x,z" -> [height, block]) differs, and its land office.
@@ -347,6 +347,57 @@ test("a request that names no place keeps today's behaviour", async () => {
     assert.deepEqual([bot.built[0].plot.x1, bot.built[0].plot.z1], [1, 1]);
   });
 
+test("a design goes on the map under the requested name, not the model's",
+  async () => {
+    const bot = npc(town());
+    plans = [{ name: "Desert Farm Junction", wide: 5 }];
+    await bot.designBuild("the Timber Bay Pier at -45 202", null);
+    assert.deepEqual(bot.built.map(({ label }) => label), ["Timber Bay Pier"]);
+    plans = [{ name: "London Civic Hall", wide: 5 }];
+    await bot.designBuild("London Civic Hall", null);
+    assert.deepEqual(bot.built.map(({ label }) => label),
+      ["Timber Bay Pier", "London Civic Hall"]);
+    plans = [{ name: "anything at all", wide: 5 }];
+    await bot.designBuild("a compact brick shop at 9 9", null);
+    assert.deepEqual(bot.built.map(({ label }) => label), ["Timber Bay Pier",
+      "London Civic Hall", "compact brick shop"]);
+    // what names the build, whatever says where (3D or bare coordinates,
+    // "near", a known place) or wraps it (a leading verb, a closing full
+    // stop, parentheses, a comma), cut to four words and, for a machine,
+    // ending in its name
+    bot.ctx.places = { all: () => ({ "old mill": { x: 2, y: 69, z: 2 } }) };
+    const wants = ["a tall tower near 60 70 -40", "a pier -45 202",
+      "a shop by the old mill", "the cabin at (7, 8)",
+      "Please build a treehouse.", "((cabin -45 202))",
+      "a tall red brick cobble iron golem farm",
+      "a tall red brick cobble tower", "a shop, 25 25"];
+    const before = bot.built.length;
+    for (const want of wants) {
+      plans = [{ name: "Model Name", wide: 5 }];
+      await bot.designBuild(want, null);
+    }
+    assert.deepEqual(bot.built.slice(before).map(({ label }) => label),
+      ["tall tower", "pier", "shop", "cabin", "treehouse", "cabin",
+        "tall red brick cobble iron golem farm", "tall red brick cobble",
+        "shop"]);
+  });
+
+test("a request that only says where is asked what to build there",
+  async () => {
+    const bot = npc(town());
+    plans = [{ name: "Shop", wide: 5 }];
+    assert.deepEqual(await bot.designBuild("at -45 202", null),
+      { refused: "What should I build at that spot? "
+        + "Tell me what to build there, not only where." });
+    assert.equal(asked.length, 0, "nothing was designed");
+    assert.equal(bot.built.length, 0);
+    // wrapped in parentheses it still names nothing
+    assert.deepEqual(await bot.designBuild("((at -45 202))", null),
+      { refused: "What should I build at that spot? "
+        + "Tell me what to build there, not only where." });
+    assert.equal(bot.built.length, 0);
+  });
+
 test("asked for here, a build may go farther when there is no room",
   async () => {
     const context = town(area(0, 25, 0, 29, [68, "stone_bricks"]));
@@ -404,7 +455,7 @@ test("a ship needs no land", async () => {
   const bot = npc(town());
   plans = [{ name: "Raft", wide: 30, onWater: true }];
   await bot.designBuild("a raft", null);
-  assert.deepEqual(bot.built, [{ label: "Raft", onWater: true, plot: null,
+  assert.deepEqual(bot.built, [{ label: "raft", onWater: true, plot: null,
     claimed: false }]);
 });
 
@@ -443,3 +494,29 @@ test("the site is the middle of the plot", async () => {
   assert.deepEqual(await bot.siteOn({ x1: 10, z1: 20, y: 69, size: 9 },
     { minX: -1, maxX: 3, minZ: 0, maxZ: 8 }), { x: 13, y: 69, z: 20 });
 });
+
+test("nameOf cuts what says where and keeps only the name", () => {
+  const ctx = { places: { all: () => ({ "old mill": { x: 2, z: 2 },
+    port: { x: 5, z: 5 } }) } };
+  const cases = [["a shop, at 7 8", "shop"], ["by the old mill!", ""],
+    ["a hut by the old mill!", "hut"], ["(build at 7 8)", ""],
+    ["a pier next  to the port", "pier"], ["\u0130skele 7 8", "\u0130skele"],
+    ["pier2 10 20", "pier2"], ["cat-at 10 20", "cat-at"],
+    ["dock 1 2 3 4", "dock 1 2 3"],
+    ["a shop by the river", "shop by the river"],
+    ["42", ""]];
+  for (const [text, want] of cases) assert.equal(nameOf(text, ctx), want);
+});
+
+test("a place added while the plot is awaited does not change the name",
+  async () => {
+    const bot = npc(town());
+    plans = [{ name: "Model", wide: 5 }];
+    const plotFor = bot.plotFor;
+    bot.plotFor = async (...args) => {
+      bot.ctx.places = { all: () => ({ "old mill": { x: 2, z: 2 } }) };
+      return plotFor.apply(bot, args);
+    };
+    await bot.designBuild("a hut by the old mill", null);
+    assert.deepEqual(bot.built.map(({ label }) => label), ["hut by the old"]);
+  });

@@ -14,5 +14,5 @@ test("a designed machine is built under a name that tells it", async () => {
     planToBlueprint: () => ({}),
     buildBlueprint: async (_, label) => built.push(label),
   }, "an iron golem farm", "p1");
-  assert.deepEqual(built, ["Iron Works iron golem farm"]);
+  assert.deepEqual(built, ["iron golem farm"]);
 });
