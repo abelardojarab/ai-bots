@@ -454,6 +454,18 @@ test("a villager is invited, fed and thanked, and goes back", async () => {
   assert.deepEqual(world.sent, []);
 });
 
+test("a host says nothing to a villager who declines or is away", async () => {
+  const { npc, state, did } = town();
+  const invite = () => {
+    state.dinners = { Qwen: { name: "Bob", uuid: "v-1" } };
+    return npc.hostVillager(never);
+  };
+  assert.match(await invite(), /could not come/);
+  world.lost = true;
+  assert.match(await invite(), /not at home/);
+  assert.deepEqual([did, world.sent], [[], []]);
+});
+
 test("a villager and its food go back when the dinner fails", async () => {
   const { npc, state } = town({ cooked_beef: 1 });
   state.dinners = { Qwen: { name: "Bob", uuid: "v-1" } };
