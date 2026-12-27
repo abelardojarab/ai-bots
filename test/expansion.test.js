@@ -53,7 +53,7 @@ function town(districts = [MEADOW, ROCKS, FAR]) {
   return { context, mayor, builder, said, queued, remaps };
 }
 const fail = (builder, what = "a 5x5 hut") =>
-  assert.rejects(builder.designBuild(what, null), /no free site/);
+  assert.rejects(builder.designBuild(what, null), /no free (site|plot)/);
 
 test("the third refusal has the mayor decide, once", async () => {
   const { builder, queued, context } = town();

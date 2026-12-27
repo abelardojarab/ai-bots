@@ -166,7 +166,7 @@ test("a restart gives back the plots of designs", () => {
 // goes. A design's wide and deep are those of its blueprint.
 function npc(context) {
   asked.length = 0;
-  const noted = { built: [], said: [], went: [] };
+  const noted = { built: [], said: [], went: [], askedLand: [] };
   return { ...constructionMethods, ...noted, name: "Qwen", cfg: {},
     ctx: context, bot: { entity: { position: { x: 0.5, z: 0.5 } },
       blockAt: () => null },
@@ -174,7 +174,7 @@ function npc(context) {
     walkRoute: async ({ x, z }) => noted.went.push([x, z]),
     goTo: async () => {}, beginJob: () => {},
     nightRest: () => { throw new Error("far enough"); },
-    askForLand: () => {},
+    askForLand: (what) => noted.askedLand.push(what),
     planToBlueprint: ({ wide, deep = 3 }) => ({ minX: 0, maxX: wide - 1,
       minZ: 0, maxZ: deep - 1 }),
     async buildBlueprint(bp, label, player, onWater, here, plot) {
@@ -222,19 +222,130 @@ test("without a plot nothing is designed, and the failure says why",
   });
 
 test("stairs with a spot are built there or not at all", async () => {
-  const bot = npc(town(area(0, 14, 0, 29, [68, "stone_bricks"])));
-  await assert.rejects(bot.designBuild("oak stairs at 1 15", null),
-    /no free site at its spot for/);
+  const built = npc(town(area(0, 14, 0, 29, [68, "stone_bricks"])));
   plans = [{ name: "Shop", wide: 5 }];
-  await bot.designBuild("a 5x5 shop at 1 15", null);
-  // no spot named: anywhere will do
+  await built.designBuild("a 5x5 shop at 1 15", null);
+  // the plot is the free ground beside the spot it names, not the bot's corner
+  assert.equal(built.built.length, 1);
+  assert.equal(built.built[0].plot.x1, 16);
   plans = [{ name: "Stairs", wide: 5 }];
-  await bot.designBuild("5x5 oak stairs", null);
-  assert.deepEqual(bot.built.map(({ plot }) => plot.x1), [16, 16]);
-  bot.playerPos = async () => ({ x: 1, z: 15 });
-  await assert.rejects(bot.designBuild("oak stairs at 1 15", "p1", true),
-    /no free site at its spot/);
+  await built.designBuild("5x5 oak stairs", null);
+  assert.deepEqual(built.built.map(({ plot }) => plot.x1), [16, 16]);
+  // no free plot anywhere near the spot: it is refused, not built elsewhere
+  const nowhere = npc(town(area(0, 29, 0, 29, [68, "stone_bricks"])));
+  await assert.rejects(nowhere.designBuild("oak stairs at 1 15", null),
+    /no free plot within 12 blocks of 1 15/);
+  await assert.rejects(nowhere.designBuild("oak stairs at 1 15", "p1", true),
+    /no free plot within 12 blocks of 1 15/);
 });
+
+test("a build goes up at the spot its request names, not near the bot",
+  async () => {
+    // free ground only at x 15..29: near the bot there is no plot at all
+    const context = town(area(0, 14, 0, 29, [68, "stone_bricks"]));
+    const bot = npc(context);
+    plans = [{ name: "Shop", wide: 5 }];
+    await bot.designBuild("a 5x5 shop at 25 25", null);
+    assert.equal(bot.built.length, 1);
+    assert.ok(bot.built[0].plot.x1 >= 20, "the plot is near the named spot");
+  });
+
+test("a spot with no free plot near it is refused, not built elsewhere",
+  async () => {
+    const context = town(area(0, 29, 0, 29, [68, "stone_bricks"]));
+    const bot = npc(context);
+    plans = [{ name: "Shop", wide: 5 }];
+    await assert.rejects(bot.designBuild("a 5x5 shop at 20 20", null),
+      { message: "no free plot within 48 blocks of 20 20 "
+        + "for a 5x5 shop at 20 20" });
+    assert.equal(asked.length, 0, "nothing was designed");
+    assert.ok(bot.said.length > 0);
+    assert.match(bot.said.at(-1),
+      /land office has no free plot within 48 blocks of 20 20/);
+    assert.deepEqual(bot.askedLand, [], "more land is not asked for");
+  });
+
+const PLACES = { all: () => ({ "timber bay": { x: 23, y: 69, z: 23 },
+  "old mill": { x: 2, y: 69, z: 2, aliases: ["the hill fort"] },
+  "bad hut": { x: "far", z: 5 }, "--": { x: 5, y: 69, z: 5 } }) };
+
+test("a request that names a known place is built near it, not the bot",
+  async () => {
+    // the whole town is free, so only the place moves the plot from 1 1
+    for (const want of ["a shop at the Timber Bay",
+      "a shop at the Timber Bay, facing north",
+      "a shop by Qwen at the Timber Bay with oak trim"]) {
+      const context = town();
+      context.places = PLACES;
+      const bot = npc(context);
+      plans = [{ name: "Shop", wide: 5 }];
+      await bot.designBuild(want.replace("a shop", "a 5x5 shop"), null);
+      assert.equal(bot.built.length, 1, want);
+      assert.ok(bot.built[0].plot.x1 >= 15, `${want}: near the place`);
+    }
+  });
+
+test("coordinates after the words, with no \"at\", name the spot too",
+  async () => {
+    const bot = npc(town());
+    plans = [{ name: "Shop", wide: 5 }];
+    await bot.designBuild("a 5x5 shop 25 25", null);
+    assert.equal(bot.built.length, 1);
+    assert.ok(bot.built[0].plot.x1 >= 15, "the plot is near 25 25");
+  });
+
+test("a place is named exactly, by its alias too, never fuzzily", async () => {
+    // free ground only from x 60: 58 blocks from the "old mill" at 2 2
+    const context = town(area(0, 59, 0, 29, [68, "water"]));
+    context.behaviors.land.city = [{ x1: 0, x2: 99, z1: 0, z2: 29 }];
+    context.places = PLACES;
+    const bot = npc(context);
+    plans = [{ name: "Shop", wide: 5 }];
+    for (const at of ["by the old mill", "near the hill fort",
+      "by Qwen at the old mill", "at the old mill near the gate",
+      "next to the hill fort"]) {
+      await assert.rejects(bot.designBuild(`a shop ${at}`, null),
+        /no free plot within 48 blocks of 2 2/, at);
+    }
+    // a word shared with a place's name (timber), a place with no usable
+    // coordinates and a phrase with no words name no spot
+    for (const want of ["a timber shop", "a shop at the bad hut",
+      "a shop at ---"]) {
+      plans = [{ name: "Shop", wide: 5 }];
+      await bot.designBuild(want, null);
+    }
+    assert.equal(bot.built.length, 3);
+    assert.ok(bot.built.every(({ plot }) => plot.x1 >= 60));
+  });
+
+test("a spot-named build gets a plot up to 48 blocks off, stairs 12",
+  async () => {
+    // water to x 39, free ground from 40: 30 blocks from the spot at 10 10
+    const context = town(area(0, 39, 0, 29, [68, "water"]));
+    context.behaviors.land.city = [{ x1: 0, x2: 99, z1: 0, z2: 29 }];
+    const bot = npc(context);
+    plans = [{ name: "Shop", wide: 5 }];
+    await bot.designBuild("a 5x5 shop at 10 10", null);
+    assert.equal(bot.built.length, 1);
+    assert.ok(bot.built[0].plot.x1 >= 40, "a plot at the free ground");
+    plans = [{ name: "Stairs", wide: 5 }];
+    // asked "here" too, a spot is never given up for the nearest free plot
+    for (const here of [false, true]) {
+      await assert.rejects(bot.designBuild("5x5 oak stairs at 10 10", "p1",
+        here), /no free plot within 12 blocks of 10 10/);
+    }
+    assert.equal(bot.built.length, 1, "the stairs were not built");
+  });
+
+test("a request that names no place keeps today's behaviour", async () => {
+    const context = town();
+    context.places = { all: () => ({ market: { x: 25, y: 69, z: 25 } }) };
+    const bot = npc(context);
+    plans = [{ name: "Stall", wide: 15 }];
+    await bot.designBuild("a market", null);
+    assert.equal(bot.built.length, 1);
+    assert.deepEqual([bot.built[0].plot.x1, bot.built[0].plot.z1], [1, 1]);
+  });
 
 test("asked for here, a build may go farther when there is no room",
   async () => {
