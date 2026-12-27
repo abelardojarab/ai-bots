@@ -88,3 +88,84 @@ test("PlacesManager - summary lists entries", () => {
   assert.ok(summary.includes("port (47 70 23)"));
   assert.ok(summary.includes("titanic (86 68 32)"));
 });
+
+// The ground a two-integer place stands on: the walking grid's cell, else
+// the bots' eyes, else null.
+function placesWithGround(groundAt = () => 69) {
+  const places = new PlacesManager({ groundAt });
+  places.places = { plaza: { x: 13, y: 69, z: 26 } };
+  return places;
+}
+
+test("PlacesManager - two plain integers name the spot on the surveyed "
+  + "ground", () => {
+  const places = placesWithGround();
+  const [name, { x, y, z }] = places.find("-45 202");
+  assert.deepEqual([name, x, y, z], ["-45 69 202", -45, 69, 202]);
+  assert.equal(places.find("-45, 202")[1].y, 69, "commas read the same");
+});
+
+test("PlacesManager - three plain integers name the spot as given, "
+  + "no ground needed", () => {
+  const places = placesWithGround(() => null);
+  const [name, { x, y, z }] = places.find("-33 72 42");
+  assert.deepEqual([name, x, y, z], ["-33 72 42", -33, 72, 42]);
+  assert.deepEqual(places.find("12, 64, -8")[1],
+    { x: 12, y: 64, z: -8, desc: "plain coordinates",
+      source: "coords" });
+});
+
+test("PlacesManager - a two-integer spot with no ground known keeps y "
+  + "null, never a fuzzy name match", () => {
+  let asked = 0;
+  const places = placesWithGround(() => { asked++; return null; });
+  places.places.hall = { x: 1, y: 69, z: 1, desc: "-80 75 hall" };
+  const [name, spot] = places.find("-80 75");
+  assert.deepEqual([name, spot.x, spot.y, spot.z], ["-80 75", -80, null, 75]);
+  assert.equal(asked, 1, "groundAt is asked once");
+});
+
+test("PlacesManager - coordinates are whole tokens, not digits inside "
+  + "other text", () => {
+  const places = placesWithGround();
+  assert.equal(places.find("-45.5 70 202"), null, "a decimal x");
+  assert.equal(places.find("-45.5, 70, 202"), null);
+  assert.equal(places.find("at -45.5 70 202"), null);
+  assert.equal(places.find("1 2 3 4"), null, "four integers");
+  assert.equal(places.find("-45.5 202"), null);
+  assert.equal(places.find("tower2 3"), null);
+  assert.equal(places.find("2 3x"), null);
+});
+
+test("PlacesManager - at/near and closing punctuation still read as "
+  + "only coordinates", () => {
+  const places = placesWithGround(() => null);
+  places.places.hall = { x: 1, y: 69, z: 1, desc: "-45 202 hall" };
+  for (const query of ["at -45 202.", "near -45, 202!", "-45 202?",
+    "-45 202,", "at, -45 202", "-45 202 !"]) {
+    assert.equal(places.find(query)[0], "-45 202", query);
+  }
+});
+
+test("PlacesManager - trailing coordinates are a place when no name "
+  + "matches them", () => {
+  const places = placesWithGround();
+  const [name, { x, y, z }] = places.find("the seawall at -45 202");
+  assert.deepEqual([name, x, y, z], ["-45 69 202", -45, 69, 202]);
+  assert.deepEqual(places.find("at -45 202")[1].y, 69,
+    "a leading at/near reads the same");
+});
+
+test("PlacesManager - a known place name wins over the coordinates it "
+  + "ends in", () => {
+  const places = placesWithGround();
+  assert.equal(places.find("the plaza at -45 202")[0], "plaza");
+  assert.equal(places.find("plaza")[0], "plaza");
+});
+
+test("PlacesManager - a query that is only coordinates beats a fuzzy match "
+  + "on the digits in a place's description", () => {
+  const places = placesWithGround();
+  places.places.volcano = { x: 0, y: 69, z: 0, desc: "12 64 -8 floors" };
+  assert.equal(places.find("12, 64, -8")[0], "12 64 -8");
+});

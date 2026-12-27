@@ -90,3 +90,70 @@ test("Routes - a flower is walked through; a flower pot, a fence and a "
     assert.equal(cellWith(name).cost, 0, name);
   }
 });
+
+test("Routes - groundAt takes the surveyed grid cell when the grid "
+  + "covers x, z", () => {
+  const routes = gridWithRoof();   // 5x5 grid, ground y 69, roof y 74 at x 1-2
+  routes.team = { blockAt: () => ({ name: "air", boundingBox: "empty" }) };
+  assert.equal(routes.groundAt(2, 2), 74, "the cell's own level, a roof over "
+    + "the doorway columns");
+  assert.equal(routes.groundAt(3, 2), 69, "a cell at ground level");
+  assert.equal(routes.groundAt(99, 99), null, "outside the grid, and no "
+    + "solid ground is visible");
+});
+
+test("Routes - groundAt outside the grid falls to the highest standable "
+  + "block the team sees", () => {
+  const routes = Object.create(Routes.prototype);
+  routes.team = { blockAt: (x, y) => (y === 70 ? { name: "grass_block",
+    boundingBox: "block" }
+    : y === 71 || y === 72 ? { name: "air", boundingBox: "empty" }
+      : { name: "stone", boundingBox: "block" }) };
+  assert.equal(routes.groundAt(999, 999), 71, "the top standable level, not "
+    + "the ground under it");
+});
+
+test("Routes - groundAt is null when no bot has the column loaded", () => {
+  const routes = Object.create(Routes.prototype);
+  routes.team = { blockAt: () => null };
+  assert.equal(routes.groundAt(10, 10), null);
+});
+
+test("Routes - topStandable stands in grass, a snow layer or a flower, "
+  + "like cellAt", () => {
+  for (const cover of ["short_grass", "snow", "poppy"]) {
+    const routes = Object.create(Routes.prototype);
+    routes.team = { blockAt: (x, y) => (y >= 72
+      ? { name: "air", boundingBox: "empty" }
+      : y === 71 ? { name: cover, boundingBox: "empty" }
+        : { name: "grass_block", boundingBox: "block" }) };
+    assert.equal(routes.topStandable(0, 0), 71, cover);
+  }
+});
+
+test("Routes - topStandable takes the surface, not a cave under it", () => {
+  const routes = Object.create(Routes.prototype);
+  routes.team = { blockAt: (x, y) => (y === 70 || y === 40 || y === 41
+    ? { name: y === 70 ? "grass_block" : "cave_air",
+      boundingBox: y === 70 ? "block" : "empty" }
+    : y > 70 ? { name: "air", boundingBox: "empty" }
+      : { name: "stone", boundingBox: "block" }) };
+  assert.equal(routes.topStandable(0, 0), 71);
+});
+
+test("Routes - topStandable refuses a harmful surface (magma)", () => {
+  const routes = Object.create(Routes.prototype);
+  routes.team = { blockAt: (x, y) => (y >= 70
+    ? { name: "air", boundingBox: "empty" }
+    : { name: "magma_block", boundingBox: "block" }) };
+  assert.equal(routes.topStandable(0, 0), null);
+});
+
+test("Routes - groundAt falls to topStandable for an unsurveyed cell", () => {
+  const routes = gridWithRoof();
+  routes.grid.y[2 * routes.grid.w + 3] = -999;
+  routes.team = { blockAt: (x, y) => (y >= 80
+    ? { name: "air", boundingBox: "empty" }
+    : { name: "stone", boundingBox: "block" }) };
+  assert.equal(routes.groundAt(3, 2), 80);
+});

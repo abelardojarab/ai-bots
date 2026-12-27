@@ -60,6 +60,8 @@ const placesMgr = new PlacesManager({
   filePath: path.join(__dirname, "places.json"),
   state,
   houseEntrance,
+  // the ground level at x, z for a place asked as plain coordinates
+  groundAt: (x, z) => routes.groundAt(x, z),
 });
 fs.watchFile(placesMgr.filePath, { interval: 5000 }, () => placesMgr.load());
 
