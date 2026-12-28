@@ -478,6 +478,7 @@ async function baseRunTask(t) {
 // Mix in construction methods & npc subsystem methods onto AiBot
 Object.assign(AiBot.prototype, constructionMethods);
 const npcLib = require("./lib/npc");
+const guardian = require("./lib/npc/guardian");
 const { setWalkingRules } = require("./lib/npc/movement");
 Object.assign(AiBot.prototype, npcLib.methods);
 
@@ -723,7 +724,7 @@ setInterval(async () => {
 
 // Guardian loop
 const guardCooldown = new Map();
-setInterval(async () => {
+setInterval(guardian.skipWhileRunning(async () => {
   const online = aiBots.filter((b) => b.bot?.entity);
   if (!online.length) return;
   const humans = Object.keys(online[0].bot.players).filter((p) => !BOT_NAMES.has(p.toLowerCase()) && !HUMAN_EXCLUDE.has(p.toLowerCase()));
@@ -737,45 +738,11 @@ setInterval(async () => {
     if (!found.length) continue;
     log("guard", `${player}: ${found.join(", ")}`);
     guardCooldown.set(player, Date.now());
-    const busyBuilding = (b) => /build|design|planting|undo/.test(b.busy?.label ?? "");
-    const hero = online.find((b) => !busyBuilding(b) && b.busy?.label !== "sleeping") ?? online.find((b) => !busyBuilding(b)) ?? online[0];
-    if (!busyBuilding(hero)) {
-      await rcon(`execute at ${player} run tp ${hero.name} ~1.5 ~ ~1.5`);
-      await rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:iron_sword`);
-      const hostile = hero.bot.nearestEntity ? hero.bot.nearestEntity((e) => e.type === "mob" && (e.name?.includes("zombie") || e.name?.includes("skeleton") || e.name?.includes("spider") || e.name?.includes("creeper"))) : null;
-      if (hostile && hero.bot?.pvp) {
-        hero.attackTarget(hostile);
-      } else {
-        for (let i = 0; i < 3; i++) {
-          hero.bot.swingArm();
-          await rcon(`execute at ${player} as @e[type=${found[0]},distance=..14,sort=nearest,limit=1] at @s run particle minecraft:sweep_attack ~ ~1 ~ 0.3 0.3 0.3 0 1`);
-          await sleep(250);
-        }
-      }
-      setTimeout(() => {
-        hero.stopAttack();
-        rcon(`item replace entity ${hero.name} weapon.mainhand with minecraft:air`).catch(() => {});
-      }, 4000);
-    }
-    for (const g of found) {
-      const out = (await rcon(`execute at ${player} run kill @e[type=${g},distance=..14]`)) ?? "(no reply)";
-      log("guard", "kill", g, out);
-      // a witch with a name was one of our villagers, struck by lightning: tell the mayor (it reads recent work)
-      const who = g === "minecraft:witch" && out.match(/Killed (?!Witch\b)([A-Z][\w ]+)/)?.[1];
-      if (who) {
-        team.addWork({ by: "guard", type: "witch", label: `villager ${who} had been turned into a witch by lightning (killed near ${player}) - check the lightning rods`, status: "done" });
-        villagersReg.respawn(who, "turned into a witch by lightning").then((r) => { if (r) rcon(`tellraw @a {"text":"${who} the ${r.profession} is back at work - the witch is gone.","color":"green"}`).catch(() => {}); }).catch((e) => log("villagers", "respawn failed:", e.message));
-      }
-    }
-    await rcon(`execute at ${player} run playsound minecraft:entity.player.attack.sweep player @a ~ ~ ~ 1 1`);
-    if (Date.now() - (hero.lastGuardSay ?? 0) > 60000) {
-      hero.lastGuardSay = Date.now();
-      const what = found.map((g) => g.replace(/^#?minecraft:/, "").replace("undead", "undead monster").replace(/_/g, " ")).join(" and ");
-      hero.say(`Watch out, ${player}! I took care of the ${what} near you.`,
-        { routine: false }).catch(() => {});
-    }
+    const present = aiBots.filter((npc) => npc.bot?.entity);
+    await guardian.defendPlayer({ online: present, player, found, rcon })
+      .catch((error) => log("guard", player, "failed:", error.message));
   }
-}, 6000);
+}), 6000);
 
 module.exports = {
   AiBot,
