@@ -135,7 +135,7 @@
     "newsMinutes": 60,
     "adviceHours": 6,
     "reviewMinutes": 60,
-    "farmMinutes": 20,
+    "farmMinutes": 45,
     "dailyBedCheckMinutes": 20,
     "restaurantMinutes": 45,
     "restaurantMayorMinutes": 1440,
