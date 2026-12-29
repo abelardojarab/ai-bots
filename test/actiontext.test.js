@@ -30,6 +30,9 @@ test("a build goes up at the spot of its job, unless the job names its style",
       "Build desert_temple_1 at 9 9"), "build desert_temple_1");
   });
 
+test("fishing is read as fish", () => assert.equal(
+  labelOf(readAction([null, "Fishing", "3"])), "fish 3"));
+
 test("a label names the friend and is cut for the work log", () => {
   assert.equal(labelOf({ type: "bake" }), "bake");
   assert.equal(labelOf({ type: "gift", text: "cake", friend: "Al" }),

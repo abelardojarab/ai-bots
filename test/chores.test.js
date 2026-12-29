@@ -241,7 +241,7 @@ test("fish are caught with the rod and stored, enchanted finds not, and "
     const before = Date.now();
     assert.equal(await npc.goFishing(9), text);
     assert.ok(getContext().state.fishedAt >= before);
-    assert.deepEqual(work, [{ by: "Qwen", type: "fishing", label: text,
+    assert.deepEqual(work, [{ by: "Qwen", type: "fish", label: text,
       status: "done", x: 0, z: 0 }]);
     assert.deepEqual(stock, { cod: 2, tropical_fish: 1 });
     assert.deepEqual(sent, ["clear Qwen minecraft:cod 2",
@@ -267,6 +267,17 @@ test("an NPC that cannot reach the jetty does not fish", async () => {
   did.length = 0;
   await npc.fishByHand(1);   // cancelled on the way
   assert.deepEqual(did, ["walk 0.5 0.5"]);
+});
+
+test("a fish task logs one entry for its trip", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"] });
+  const { npc, work } = town(), { team } = getContext(npc);
+  Object.assign(team, { snapshot: { players: {} },
+    updateWork: (_, end) => work.push(end) });
+  npc.cast = async () => t.mock.timers.tick(60000);
+  await npc.runTask({ type: "fish" });
+  assert.deepEqual(work.map((one) => one.type ?? one),
+    ["fish", { status: "done", result: "Nothing was biting today." }]);
 });
 
 test("fishing takes one to four minutes, and leaves no rod", async (t) => {
