@@ -321,6 +321,17 @@ test("a trip for what is short mines the ore around its end", async () => {
     /Haul: 1 raw iron/);
 });
 
+test("a mining run clamps its first positive number to 8-64", async () => {
+  const { npc } = keeper({}), said = [], say = async (text) => said.push(text);
+  Object.assign(npc, { say, tryGoto: say, bot: { entity: {}, swingArm() {},
+    findBlocks: () => [], blockAt: () => null, waitForChunksToLoad: say } });
+  for (const [arg, blocks] of [["mine 64 coal, diamonds", 64], ["48, coal", 48],
+    ["20", 20], ["-5 coal", 32], ["iron64", 32], ["64iron", 32], ["200", 64],
+    ["3", 8], ["0, 48 coal", 48]])
+    assert.match((said.length = 0, await npc.mineTrip({ arg }), said.join()),
+      RegExp(`\\(${blocks} blocks`));
+});
+
 test("a mining run with no number takes the settings' length", async () => {
   const { npc } = keeper({}), said = [];
   const say = async (text) => said.push(text);
