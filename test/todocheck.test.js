@@ -31,7 +31,7 @@ const CHECK = "Check the auto smelter for jams";
 // last work in ended, whether the model was called in asked, with what in
 // prompts, and the tasks that ran for the to-do in ran.
 async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
-  cancel, paid, land, asked: first } = {}) {
+  cancel, paid, land, asked: first, label } = {}) {
   replies = [answer].flat();
   asked = false;
   prompts = [];
@@ -48,7 +48,7 @@ async function outcome(text, answer, { drop = false, logs, by = "Qwen", did,
     enqueueHuman: (task) => queue.push(task) };
   const addWork = (entry) =>
     entries.push({ started: Date.now(), status: "in_progress", ...entry });
-  EXTRA.strays = async () => addWork({ by, type: logs,
+  EXTRA.strays = async () => addWork({ by, type: logs, label,
     status: "done" });
   setGlobalContext(new TownContext({ todo, state: {},
     land: { answerTo: () => land },
@@ -175,6 +175,8 @@ EXTRA.goto = async () => {};
 EXTRA.farm = async () => "9 wheat harvested";
 EXTRA.bake = async () => "baked 4 bread";
 EXTRA.mine = async () => "4 coal";
+EXTRA.fish = async () => "3 cod";
+EXTRA.gate = async ({ text }) => `the gate is ${text}`;
 EXTRA.harvest = async () => { throw new Error("nothing ripe"); };
 
 test("a written job goes on, from what each step did, until it is done",
@@ -229,10 +231,11 @@ test("a job is done when the model says so, though its last step failed",
   });
 
 test("a job has five steps at most", async () => {
-  assert.equal(await outcome(TEND, [1, 2, 3, 4, 5, 6].map((blocks) =>
-    `ACTION: mine ${blocks}`)), "blocked");
+  const sides = ["north", "east", "west"];
+  assert.equal(await outcome("Work the gates.", ["open", "shut"].flatMap(
+    (move) => sides.map((side) => `ACTION: gate ${move} ${side}`))), "blocked");
   assert.equal(ran.length, 5);
-  assert.match(note, /after mine 1, mine 2, .*, mine 5; next: mine 6/);
+  assert.match(note, /after gate open north, .*; next: gate shut west/);
 });
 
 test("after a walk, only the model can say that the job is done", async () => {
@@ -369,6 +372,51 @@ test("a to-do reopened during a long step goes on", async () => {
   assert.deepEqual(ran, ["farm", "bake"]);
 });
 
+test("a build and a design are one job of a to-do", async () => {
+  const [cabin, barn] = ["build small_cabin", "design a barn"];
+  for (const [first, then] of [[cabin, barn], [barn, cabin]]) {
+    assert.equal(await outcome("Our shed: build it.",
+      [`ACTION: ${first}`, `ACTION: ${then}`]), "done");
+    assert.deepEqual(ran, [first]);
+  }
+});
+
+test("a mine or fish step runs again only when it asks for more", async () => {
+  for (const [first, then, again] of [
+    ["mine 64", "mine coal, diamonds", false], ["mine 32", "mine coal", false],
+    ["mine 64", "mine 200", false], ["mine", "mine 64 coal", true],
+    ["fish 3", "fish for 2 minutes", false], ["fish 4", "fish 9", false],
+    ["fish", "fish 3", true]]) {
+    await outcome("Coal and cod are short.",
+      [`ACTION: ${first}`, `ACTION: ${then}`, "DONE"]);
+    assert.deepEqual(ran, again ? [first, then] : [first], then);
+  }
+});
+
+test("a mining run that failed is tried in other words", async (context) => {
+  context.mock.method(EXTRA, "mine", async () => {
+    throw new Error("no pickaxe");
+  });
+  await outcome("Coal is short.",
+    ["ACTION: mine 64", "ACTION: mine coal", "DONE"]);
+  assert.deepEqual(ran, ["mine 64", "mine coal"]);
+});
+
+test("a pen patrol and animal care are one job of a to-do", async () => {
+  for (const [logs, then] of [["animals", "penpatrol"],
+    ["penpatrol", "animals"]]) {
+    await outcome("Pens need care.",
+      ["ACTION: strays", `ACTION: ${then}`, "DONE"], { logs });
+    assert.deepEqual(ran, ["strays"], then);
+  }
+});
+
+test("a catch that another job logged counts as one minute", async () => {
+  await outcome("Cod is short.", ["ACTION: strays", "ACTION: fish 2", "DONE"],
+    { logs: "fish", label: "Caught 3 cod." });
+  assert.deepEqual(ran, ["strays", "fish 2"]);
+});
+
 test("a to-do that names a spot gets a design for it, once", async () => {
   const short = "tall houses, with a stair, at -80 20";
   const long = `terraced rowhouses, with a cobblestone stair-street and ${
@@ -378,8 +426,9 @@ test("a to-do that names a spot gets a design for it, once", async () => {
     assert.equal(await outcome(`Build ${wish}.`, [build, build]), "done");
     assert.deepEqual(ran, [`design ${wish}`]);
   }
+  // the re-worded design after the to-do's own is not built again
   await outcome(`Build ${short}`, [build, "ACTION: design a shed", "DONE"]);
-  assert.deepEqual(ran, [`design ${short}`, "design a shed at -80 20"]);
+  assert.deepEqual(ran, [`design ${short}`]);
   // what a player asks for in the chat stays what the model chose
   await npc.dispatchAction([null, "build", "tower"], "Al", `Build ${short}`);
   assert.deepEqual(npc.queue.map(({ type }) => type), ["build"]);
