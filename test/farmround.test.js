@@ -41,6 +41,13 @@ test("each kind of farm work is announced, and logged once", async () => {
   }
 });
 
+test("an empty round says and logs nothing", async () => {
+  const { npc, said, work } = farm("none");
+  assert.equal(await npc.farmCare(), "nothing to do (0 harvested, "
+    + "0 fertilized, 0 planted, 0 re-tilled)");
+  assert.deepEqual([said, work], [[], []]);
+});
+
 test("a farm duty that finds nothing to do rests an extra hour", async () => {
   const nothing = async () => {};
   const team = { schedule: {}, snapshot: { players: {} }, persist() {},
