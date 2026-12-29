@@ -89,7 +89,8 @@ test("a build task's blueprint: a house style, the best match, the medieval "
   assert.equal(buildStyle("sugar", "sugar cane piston farm"), null);
 });
 
-setGlobalContext({ state: {}, behaviors: { walls: {
+const land = { city: [] };
+setGlobalContext({ state: {}, behaviors: { land, walls: {
   outer: [[-20, -20], [20, -20], [20, 20], [-20, 20]] } } });
 // Returns the site (or null) for a 3x3 build centred on at over ground name.
 const siteAt = (name, at) => constructionMethods.findSiteNear.call(
@@ -101,4 +102,21 @@ test("inside the outer wall no build takes a street or reaches past", () => {
   assert.ok(siteAt("polished_andesite", { x: 30, z: 0 }));
   assert.ok(siteAt("grass_block", { x: 18, z: 0 }));
   assert.equal(siteAt("grass_block", { x: 19, z: 0 }), null);
+});
+
+const box = { x1: -9, x2: 9, z1: -9, z2: 9 };
+
+test("an area's named ground is buildable inside that area only", () => {
+  land.city = [{ x1: -30, x2: 30, z1: -30, z2: 30 },
+    { ...box, ground: ["light_gray_concrete"] }];
+  for (const [x, z] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+    assert.ok(siteAt("light_gray_concrete", { x: 7 * x, z: 7 * z }));
+    assert.equal(siteAt("light_gray_concrete", { x: 8 * x, z: 8 * z }), null);
+  }
+  assert.equal(siteAt("polished_andesite", { x: 0, z: 0 }), null);
+});
+
+test("an area's named ground wins over the inside-wall street rule", () => {
+  land.city = [{ ...box, ground: ["polished_andesite"] }];
+  assert.ok(siteAt("polished_andesite", { x: 0, z: 0 }));
 });
