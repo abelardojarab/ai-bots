@@ -321,6 +321,16 @@ test("a trip for what is short mines the ore around its end", async () => {
     /Haul: 1 raw iron/);
 });
 
+test("a mining run with no number takes the settings' length", async () => {
+  const { npc } = keeper({}), said = [];
+  const say = async (text) => said.push(text);
+  getContext().behaviors.mining = { blocksPerTrip: 48 };
+  Object.assign(npc, { say, tryGoto: say, bot: { entity: {}, swingArm() {},
+    findBlocks: () => [], blockAt: () => null, waitForChunksToLoad: say } });
+  await npc.mineTrip({ arg: "coal" });
+  assert.match(said.join(), /\(48 blocks/);
+});
+
 test("the settings name a keeper, ores and chores", () => {
   assert.ok(roles.stockKeeper);
   const { oreDrop } = require("../lib/npc/stewardship");
