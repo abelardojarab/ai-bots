@@ -424,8 +424,8 @@ test("a host eats the dinner it carries, and its guest's stays", async () => {
     [["walk 0"], {}, { cooked_beef: 1 }]);
 });
 
-test("a villager comes to dinner, eats, and goes back", async () => {
-  const { npc, state } = town({ cooked_beef: 1 });
+test("a villager is invited, fed and thanked, and goes back", async () => {
+  const { npc, state, did } = town({ cooked_beef: 1 });
   const invite = () => {
     state.dinners = { Qwen: { name: "Bob", uuid: "v-1" } };
   };
@@ -433,6 +433,8 @@ test("a villager comes to dinner, eats, and goes back", async () => {
   invite();
   assert.equal(await npc.hostVillager(always),
     "had Bob over for cooked beef");
+  assert.deepEqual(did, ["Bob, would you like to have dinner with me?",
+    "cook", "Thank you for coming, Bob!"]);
   assert.deepEqual(world.sent.filter((line) => line.startsWith("tp")),
     ["tp v-1 0.5 70 0.5", "tp v-1 9.5 69.0 -8.5"]);
   assert.deepEqual([await npc.pantryFood(), state.dinners], [{}, {}]);
