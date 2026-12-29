@@ -3,7 +3,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { TownContext, setGlobalContext } = require("../lib/context");
 const { activitiesMethods } = require("../lib/npc/activities");
-const { EXTRA } = require("../lib/npc/actions");
+const { EXTRA, actionMethods } = require("../lib/npc/actions");
 
 test("a farm round adds a work-log entry, but not for a farm task, which "
   + "has its own", async () => {
@@ -19,4 +19,19 @@ test("a farm round adds a work-log entry, but not for a farm task, which "
   const summary = await npc.farmCare();
   assert.deepEqual(work.map(({ by, type, label, status }) =>
     [by, type, label, status]), [["Mistral", "farm", summary, "done"]]);
+});
+
+test("a farm duty that finds nothing to do rests an extra hour", async () => {
+  const nothing = async () => {};
+  const team = { schedule: {}, snapshot: { players: {} }, persist() {},
+    addWork: () => 1, updateWork() {},
+    blockAt: () => ({ name: "water" }) }; // every bed is left alone
+  setGlobalContext(new TownContext({ findPlace: () => null,
+    inventory: { refresh: nothing }, team }));
+  const npc = { ...activitiesMethods, ...actionMethods, name: "Mistral",
+    bot: {}, walkRoute: nothing, settle: nothing, hold: nothing,
+    say: nothing };
+  const before = Date.now();
+  await npc.runTask({ type: "farm", dutyKey: "farm" });
+  assert.ok(team.schedule.farm >= before + 60 * 60000);
 });
