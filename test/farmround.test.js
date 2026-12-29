@@ -1,24 +1,44 @@
-// Who writes the work-log entry of a farm round (farmCare()).
+// What a farm round says, logs and rests.
 const test = require("node:test");
 const assert = require("node:assert/strict");
+// stubbed before the requires: activities.js binds rcon when it loads
+require("../lib/core").rcon = async () => "";
 const { TownContext, setGlobalContext } = require("../lib/context");
 const { activitiesMethods } = require("../lib/npc/activities");
 const { EXTRA, actionMethods } = require("../lib/npc/actions");
 
-test("a farm round adds a work-log entry, but not for a farm task, which "
-  + "has its own", async () => {
-  const work = [], nothing = async () => {};
+// Returns a stub npc with what it says and logs, and installs its global
+// context. kind names the work every bed needs, as the summary words it;
+// any other kind leaves the beds with nothing to do.
+const farm = (kind) => {
+  const said = [], work = [], nothing = async () => {};
+  const block = (name, age) => ({ name, getProperties: () => ({ age }) });
+  const crop = { planted: block("air"), fertilized: block("wheat", 0),
+    harvested: block("wheat", 7) }[kind] ?? block("stone");
+  const soil = block(kind === "re-tilled" ? "dirt" : "farmland");
   setGlobalContext(new TownContext({ findPlace: () => null,
     inventory: { refresh: nothing },
-    team: { addWork: (entry) => work.push(entry) } }));
-  // cancel: the beds are left alone, so the round needs no server
-  const npc = { ...activitiesMethods, name: "Mistral", cancel: true,
-    walkRoute: nothing, settle: nothing, hold: nothing, say: nothing };
-  assert.match(await EXTRA.farm.call(npc), /^Farm care complete: 0 crops/);
-  assert.equal(work.length, 0);
-  const summary = await npc.farmCare();
-  assert.deepEqual(work.map(({ by, type, label, status }) =>
-    [by, type, label, status]), [["Mistral", "farm", summary, "done"]]);
+    team: { addWork: (entry) => work.push(entry),
+      blockAt: (x, y) => y === 68 ? soil : crop } }));
+  const npc = { ...activitiesMethods, name: "Mistral", bot: { swingArm() {} },
+    walkRoute: nothing, settle: nothing, hold: nothing,
+    say: (message) => said.push(message) };
+  return { npc, said, work };
+};
+
+test("each kind of farm work is announced, and logged once", async () => {
+  for (const kind of ["harvested", "fertilized", "planted", "re-tilled"]) {
+    const { npc, said, work } = farm(kind);
+    const summary = await npc.farmCare();
+    assert.match(summary, /^Farm care complete: /);
+    assert.match(summary, new RegExp(`\\b[1-9]\\d* [a-z ]*${kind}`));
+    assert.deepEqual([said, work.map(({ by, type, label, status }) =>
+      [by, type, label, status])],
+      [[summary], [["Mistral", "farm", summary, "done"]]], kind);
+    // a farm task has its own work-log entry
+    assert.equal(await EXTRA.farm.call(npc), summary);
+    assert.deepEqual([said, work.length], [[summary, summary], 1], kind);
+  }
 });
 
 test("a farm duty that finds nothing to do rests an extra hour", async () => {
