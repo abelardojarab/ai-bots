@@ -2,6 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("fs"), path = require("path");
 const { constructionMethods, buildStyle } = require("../lib/construction");
+const { setGlobalContext } = require("../lib/context");
 
 // a builder whose moves are recorded; scaffold and walk say how the
 // climb and the walk end: true, false or "throw"
@@ -86,4 +87,18 @@ test("a build task's blueprint: a house style, the best match, the medieval "
     "desert_temple_2");
   assert.equal(buildStyle(undefined, undefined), "medieval_house");
   assert.equal(buildStyle("sugar", "sugar cane piston farm"), null);
+});
+
+setGlobalContext({ state: {}, behaviors: { walls: {
+  outer: [[-20, -20], [20, -20], [20, 20], [-20, 20]] } } });
+// Returns the site (or null) for a 3x3 build centred on at over ground name.
+const siteAt = (name, at) => constructionMethods.findSiteNear.call(
+  { bot: { blockAt: ({ y }) => ({ name: y > 68 ? "air" : name }) } },
+  { minX: 0, maxX: 2, minZ: 0, maxZ: 2, maxY: 2 }, at, false, 0);
+
+test("inside the outer wall no build takes a street or reaches past", () => {
+  assert.equal(siteAt("polished_andesite", { x: 15, z: 0 }), null);
+  assert.ok(siteAt("polished_andesite", { x: 30, z: 0 }));
+  assert.ok(siteAt("grass_block", { x: 18, z: 0 }));
+  assert.equal(siteAt("grass_block", { x: 19, z: 0 }), null);
 });
