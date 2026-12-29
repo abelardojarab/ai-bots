@@ -342,6 +342,20 @@ test("a mining run with no number takes the settings' length", async () => {
   assert.match(said.join(), /\(48 blocks/);
 });
 
+test("a fishing trip takes the first number asked for, 1 to 4", async () => {
+  setGlobalContext(new TownContext({ state: {}, team: { addWork() {} },
+    behaviors: { fishing: { at: [0, 0, 0] } } }));
+  const fished = [], npc = { ...methods, say: async () => {},
+    fishByHand: async (minutes) => (fished.push(minutes), {}),
+    current: { type: "fish" } };
+  for (const text of ["12 minutes", "3 minutes, 2 rods", undefined]) {
+    await EXTRA.fish.call(npc, { text });
+  }
+  await npc.goFishing(-2);
+  await npc.goFishing("soon");
+  assert.deepEqual(fished, [4, 3, 1, 1, 1]);
+});
+
 test("the settings name a keeper, ores and chores", () => {
   assert.ok(roles.stockKeeper);
   const { oreDrop } = require("../lib/npc/stewardship");
