@@ -79,6 +79,17 @@ test("a plot is the largest near the bot, with a free block around it",
     assert.deepEqual(state.claims, []);
   });
 
+test("a block an area names as ground counts in that area only",
+  async () => {
+    const concrete = [68, "light_gray_concrete"];
+    const { land } = town(area(0, 69, 0, 29, concrete), { behaviors: {
+      land: { districts: [], city: [
+        { x1: 0, x2: 29, z1: 0, z2: 29, ground: ["light_gray_concrete"] },
+        { x1: 40, x2: 69, z1: 0, z2: 29 }] } } });
+    const { plot } = await land.reserve({ ...request, near: { x: 69, z: 0 } });
+    assert.ok(plot.x2 <= 29);
+  });
+
 test("bots that ask at the same time get different plots", async () => {
   const { land } = town();
   const [one, two, three] = (await Promise.all([1, 2, 3].map(() =>
