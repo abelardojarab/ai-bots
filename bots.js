@@ -386,19 +386,6 @@ class AiBot {
     this.job = null;
   }
 
-  async attackTarget(targetEntity) {
-    if (!this.bot?.pvp || !targetEntity) return false;
-    await rcon(`item replace entity ${this.name} weapon.mainhand with minecraft:iron_sword`);
-    this.bot.pvp.attack(targetEntity);
-    return true;
-  }
-
-  stopAttack() {
-    if (this.bot?.pvp) {
-      try { this.bot.pvp.stop(); } catch {}
-    }
-  }
-
   async undoLast() {
     let job;
     try { job = JSON.parse(fs.readFileSync(path.join(UNDO_DIR, `undo_${this.name}.json`), "utf8")); } catch {}
