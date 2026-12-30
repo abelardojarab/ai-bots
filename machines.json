@@ -1,0 +1,966 @@
+[
+  {
+    "name": "north gate",
+    "kind": "gate",
+    "box": [
+      -44,
+      69,
+      -10,
+      -36,
+      70,
+      -8
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -44,
+          69,
+          -10
+        ],
+        "how": "press to send one pulse into the bulb (facing north)"
+      },
+      {
+        "block": "stone_button",
+        "at": [
+          -44,
+          69,
+          -8
+        ],
+        "how": "press to send one pulse into the bulb (facing south)"
+      },
+      {
+        "block": "waxed_copper_bulb",
+        "at": [
+          -44,
+          69,
+          -9
+        ],
+        "how": "memory: toggles on each pulse; lit = open"
+      }
+    ],
+    "howItWorks": "A button press sends one pulse into the waxed copper bulb, which toggles (it is the memory); a comparator reads the lit bulb and through a repeater and wire powers the block under the redstone torch, turning the torch off, so the sticky pistons retract and pull the copper doors apart = open. Next press: bulb off, torch on, pistons extend = shut. Bulb lit = open.",
+    "howToUse": "Press either button to toggle the gate open or shut. Bulb lit = open.",
+    "test": {
+      "steps": [
+        "setblock -44 69 -10 stone_button powered=true, wait 1.5 s, setblock -44 69 -10 stone_button powered=false",
+        "wait 2 s",
+        "execute if block -37 70 -9 minecraft:air",
+        "execute if block -44 69 -9 minecraft:waxed_copper_bulb[lit=true]",
+        "press the button again (powered=true, wait 1.5 s, powered=false), wait 2 s",
+        "execute if block -37 70 -9 minecraft:waxed_cut_copper"
+      ],
+      "expect": "First press opens (air at opening y70, bulb lit); second press shuts (waxed_cut_copper at opening y70).",
+      "check": "execute if block -44 69 -9 minecraft:waxed_copper_bulb and execute if block -39 70 -9 minecraft:sticky_piston"
+    }
+  },
+  {
+    "name": "east gate",
+    "kind": "gate",
+    "box": [
+      44,
+      69,
+      19,
+      46,
+      70,
+      27
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          46,
+          69,
+          19
+        ],
+        "how": "press to send one pulse into the bulb (facing east)"
+      },
+      {
+        "block": "stone_button",
+        "at": [
+          44,
+          69,
+          19
+        ],
+        "how": "press to send one pulse into the bulb (facing west)"
+      },
+      {
+        "block": "waxed_copper_bulb",
+        "at": [
+          45,
+          69,
+          19
+        ],
+        "how": "memory: toggles on each pulse; lit = open"
+      }
+    ],
+    "howItWorks": "A button press sends one pulse into the waxed copper bulb, which toggles (it is the memory); a comparator reads the lit bulb and through a repeater and wire powers the block under the redstone torch, turning the torch off, so the sticky pistons retract and pull the copper doors apart = open. Next press: bulb off, torch on, pistons extend = shut. Bulb lit = open.",
+    "howToUse": "Press either button to toggle the gate open or shut. Bulb lit = open.",
+    "test": {
+      "steps": [
+        "setblock 46 69 19 stone_button powered=true, wait 1.5 s, setblock 46 69 19 stone_button powered=false",
+        "wait 2 s",
+        "execute if block 45 70 26 minecraft:air",
+        "execute if block 45 69 19 minecraft:waxed_copper_bulb[lit=true]",
+        "press the button again (powered=true, wait 1.5 s, powered=false), wait 2 s",
+        "execute if block 45 70 26 minecraft:waxed_cut_copper"
+      ],
+      "expect": "First press opens (air at opening y70, bulb lit); second press shuts (waxed_cut_copper at opening y70).",
+      "check": "execute if block 45 69 19 minecraft:waxed_copper_bulb and execute if block 45 70 24 minecraft:sticky_piston"
+    }
+  },
+  {
+    "name": "west gate",
+    "kind": "gate",
+    "box": [
+      -153,
+      69,
+      138,
+      -151,
+      70,
+      146
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -153,
+          69,
+          138
+        ],
+        "how": "press to send one pulse into the bulb (facing west)"
+      },
+      {
+        "block": "stone_button",
+        "at": [
+          -151,
+          69,
+          138
+        ],
+        "how": "press to send one pulse into the bulb (facing east)"
+      },
+      {
+        "block": "waxed_copper_bulb",
+        "at": [
+          -152,
+          69,
+          138
+        ],
+        "how": "memory: toggles on each pulse; lit = open"
+      }
+    ],
+    "howItWorks": "A button press sends one pulse into the waxed copper bulb, which toggles (it is the memory); a comparator reads the lit bulb and through a repeater and wire powers the block under the redstone torch, turning the torch off, so the sticky pistons retract and pull the copper doors apart = open. Next press: bulb off, torch on, pistons extend = shut. Bulb lit = open.",
+    "howToUse": "Press either button to toggle the gate open or shut. Bulb lit = open.",
+    "test": {
+      "steps": [
+        "setblock -153 69 138 stone_button powered=true, wait 1.5 s, setblock -153 69 138 stone_button powered=false",
+        "wait 2 s",
+        "execute if block -152 70 145 minecraft:air",
+        "execute if block -152 69 138 minecraft:waxed_copper_bulb[lit=true]",
+        "press the button again (powered=true, wait 1.5 s, powered=false), wait 2 s",
+        "execute if block -152 70 145 minecraft:waxed_cut_copper"
+      ],
+      "expect": "First press opens (air at opening y70, bulb lit); second press shuts (waxed_cut_copper at opening y70).",
+      "check": "execute if block -152 69 138 minecraft:waxed_copper_bulb and execute if block -152 70 143 minecraft:sticky_piston"
+    }
+  },
+  {
+    "name": "far west gate",
+    "kind": "gate",
+    "box": [
+      -238,
+      69,
+      138,
+      -236,
+      70,
+      146
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -238,
+          69,
+          138
+        ],
+        "how": "press to send one pulse into the bulb (facing west)"
+      },
+      {
+        "block": "stone_button",
+        "at": [
+          -236,
+          69,
+          138
+        ],
+        "how": "press to send one pulse into the bulb (facing east)"
+      },
+      {
+        "block": "waxed_copper_bulb",
+        "at": [
+          -237,
+          69,
+          138
+        ],
+        "how": "memory: toggles on each pulse; lit = open"
+      }
+    ],
+    "howItWorks": "A button press sends one pulse into the waxed copper bulb, which toggles (it is the memory); a comparator reads the lit bulb and through a repeater and wire powers the block under the redstone torch, turning the torch off, so the sticky pistons retract and pull the copper doors apart = open. Next press: bulb off, torch on, pistons extend = shut. Bulb lit = open.",
+    "howToUse": "Press either button to toggle the gate open or shut. Bulb lit = open.",
+    "test": {
+      "steps": [
+        "setblock -238 69 138 stone_button powered=true, wait 1.5 s, setblock -238 69 138 stone_button powered=false",
+        "wait 2 s",
+        "execute if block -237 70 145 minecraft:air",
+        "execute if block -237 69 138 minecraft:waxed_copper_bulb[lit=true]",
+        "press the button again (powered=true, wait 1.5 s, powered=false), wait 2 s",
+        "execute if block -237 70 145 minecraft:waxed_cut_copper"
+      ],
+      "expect": "First press opens (air at opening y70, bulb lit); second press shuts (waxed_cut_copper at opening y70).",
+      "check": "execute if block -237 69 138 minecraft:waxed_copper_bulb and execute if block -237 70 143 minecraft:sticky_piston"
+    }
+  },
+  {
+    "name": "north station",
+    "kind": "minecart_station",
+    "box": [
+      -39,
+      74,
+      -9,
+      -35,
+      74,
+      -7
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -36,
+          74,
+          -8
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -38,
+          74,
+          -8
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -39,
+          74,
+          -7
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -38 74 -8 minecraft:dispenser",
+        "data get block -38 74 -8 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -38 74 -8 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "west station",
+    "kind": "minecart_station",
+    "box": [
+      -71,
+      74,
+      16,
+      -70,
+      74,
+      21
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -70,
+          74,
+          18
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -70,
+          74,
+          16
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -70,
+          74,
+          21
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -70 74 16 minecraft:dispenser",
+        "data get block -70 74 16 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -70 74 16 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "east station",
+    "kind": "minecart_station",
+    "box": [
+      44,
+      74,
+      36,
+      45,
+      74,
+      41
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          44,
+          74,
+          38
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          44,
+          74,
+          36
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          44,
+          74,
+          41
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block 44 74 36 minecraft:dispenser",
+        "data get block 44 74 36 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block 44 74 36 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "south station",
+    "kind": "minecart_station",
+    "box": [
+      -13,
+      74,
+      191,
+      -9,
+      74,
+      193
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -10,
+          74,
+          192
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -12,
+          74,
+          192
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -13,
+          74,
+          191
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -12 74 192 minecraft:dispenser",
+        "data get block -12 74 192 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -12 74 192 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "mansion station",
+    "kind": "minecart_station",
+    "box": [
+      -115,
+      74,
+      97,
+      -111,
+      74,
+      99
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -112,
+          74,
+          98
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -114,
+          74,
+          98
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -115,
+          74,
+          99
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -114 74 98 minecraft:dispenser",
+        "data get block -114 74 98 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -114 74 98 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "stadium station",
+    "kind": "minecart_station",
+    "box": [
+      43,
+      74,
+      162,
+      45,
+      74,
+      166
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          44,
+          74,
+          165
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          44,
+          74,
+          163
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          43,
+          74,
+          162
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block 44 74 163 minecraft:dispenser",
+        "data get block 44 74 163 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block 44 74 163 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "deck north station",
+    "kind": "minecart_station",
+    "box": [
+      -237,
+      74,
+      118,
+      -236,
+      74,
+      123
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -236,
+          74,
+          120
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -236,
+          74,
+          118
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -236,
+          74,
+          123
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -236 74 118 minecraft:dispenser",
+        "data get block -236 74 118 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -236 74 118 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "deck south station",
+    "kind": "minecart_station",
+    "box": [
+      -237,
+      74,
+      168,
+      -236,
+      74,
+      173
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -236,
+          74,
+          170
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -236,
+          74,
+          168
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -236,
+          74,
+          173
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -236 74 168 minecraft:dispenser",
+        "data get block -236 74 168 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -236 74 168 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "deck wall station",
+    "kind": "minecart_station",
+    "box": [
+      -203,
+      74,
+      191,
+      -199,
+      74,
+      193
+    ],
+    "inputs": [
+      {
+        "block": "stone_button",
+        "at": [
+          -200,
+          74,
+          192
+        ],
+        "how": "the one button: drives the dispenser and pushes the cart along the rail; press it from the cart to push"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -202,
+          74,
+          192
+        ],
+        "how": "holds minecarts; dispenses one onto the rail when the button is pressed"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -203,
+          74,
+          191
+        ],
+        "how": "spare minecarts; return the cart here after the ride"
+      }
+    ],
+    "howItWorks": "Pressing the one button drives the dispenser, which drops a minecart onto the rail, and pushes the cart along the rail.",
+    "howToUse": "Stand on the platform and press the button: it drops a minecart onto the rail and pushes it; sit in the cart, press the button to push along the rail, then put the cart back in the chest after the ride.",
+    "test": {
+      "steps": [
+        "execute if block -202 74 192 minecraft:dispenser",
+        "data get block -202 74 192 Items"
+      ],
+      "expect": "Dispenser present and contains minecarts.",
+      "check": "execute if block -202 74 192 minecraft:dispenser"
+    }
+  },
+  {
+    "name": "sugar cane piston farm",
+    "kind": "auto_farm",
+    "box": [
+      -193,
+      68,
+      104,
+      -181,
+      75,
+      116
+    ],
+    "inputs": [
+      {
+        "block": "observer",
+        "at": [
+          -183,
+          70,
+          106
+        ],
+        "how": "facing south at (-183,70,z-1); watches the cane column x=-183 (y69 on sand)"
+      },
+      {
+        "block": "sticky_piston",
+        "at": [
+          -182,
+          70,
+          107
+        ],
+        "how": "facing west at (-182,70,z); breaks the top piece of cane"
+      },
+      {
+        "block": "hopper",
+        "at": [
+          -184,
+          69,
+          107
+        ],
+        "how": "hoppers (-184..-186,69,z) funnel cane into the chest"
+      },
+      {
+        "block": "chest",
+        "at": [
+          -187,
+          69,
+          107
+        ],
+        "how": "collection chest at (-187,69,z)"
+      }
+    ],
+    "howItWorks": "When cane grows to 2 tall the observer sees it and pulses the piston, which breaks the top piece; it drops into the hoppers and chest. Redstone dust path: (-182,70,z-1) -> (-181,70,z-1) -> (-181,70,z-2) -> (-182,70,z-2). Water at x=-184, y68. Harvest rows z=107, 110, 113.",
+    "howToUse": "Automatic; no input needed. Collect cane from the chests at (-187,69,z).",
+    "test": {
+      "steps": [
+        "data get block -187 69 110 Items",
+        "wait and re-check: cane count grows over time"
+      ],
+      "expect": "Collection chest present at -187 69 110; cane count in it grows over time as rows are harvested.",
+      "check": "execute if block -187 69 110 minecraft:chest"
+    }
+  },
+  {
+    "name": "auto crop farm",
+    "kind": "crop_farm",
+    "box": [
+      -217,
+      68,
+      104,
+      -213,
+      72,
+      110
+    ],
+    "inputs": [
+      {
+        "block": "water",
+        "at": [
+          -215,
+          68,
+          107
+        ],
+        "how": "water source hydrating 14 surrounding farmland"
+      }
+    ],
+    "howItWorks": "Not redstone. 14 farmland plots around a water source (-215,68,107), planted with wheat; harvest by hand when age 7 and replant.",
+    "howToUse": "Harvest wheat by hand when age 7 and replant.",
+    "test": {
+      "steps": [
+        "execute if block -215 68 107 minecraft:water"
+      ],
+      "expect": "Water source present.",
+      "check": "execute if block -215 68 107 minecraft:water"
+    }
+  },
+  {
+    "name": "deck lamp grid",
+    "kind": "lamp_grid",
+    "box": [
+      -238,
+      71,
+      97,
+      -152,
+      72,
+      193
+    ],
+    "inputs": [
+      {
+        "block": "redstone_lamp",
+        "at": [
+          -238,
+          71,
+          97
+        ],
+        "how": "lamp layer y71, x-238..-152 (50 lamps)"
+      },
+      {
+        "block": "daylight_detector",
+        "at": [
+          -238,
+          72,
+          97
+        ],
+        "how": "inverted daylight sensor y72 above each lamp"
+      }
+    ],
+    "howItWorks": "An inverted daylight sensor (y72) powers the redstone lamp (y71) when it gets dark.",
+    "howToUse": "Automatic; lamps light at night and stay off in daylight.",
+    "test": {
+      "steps": [
+        "at night: execute if block -238 71 97 minecraft:redstone_lamp[lit=true]"
+      ],
+      "expect": "Lamp lit at night.",
+      "check": "execute if block -238 71 145 minecraft:redstone_lamp and execute if block -238 72 145 minecraft:daylight_detector[inverted=true]"
+    }
+  },
+  {
+    "name": "roof lamps (project 196)",
+    "kind": "lamp_grid",
+    "box": [
+      -169,
+      79,
+      175,
+      -164,
+      80,
+      180
+    ],
+    "inputs": [
+      {
+        "block": "redstone_lamp",
+        "at": [
+          -169,
+          79,
+          175
+        ],
+        "how": "8 lamps, x-169..-164, y79, z175..180"
+      }
+    ],
+    "howItWorks": "An inverted daylight sensor (y80) powers the lamp when it gets dark.",
+    "howToUse": "Automatic; lamps light at night.",
+    "test": {
+      "steps": [
+        "at night: execute if block -169 79 175 minecraft:redstone_lamp[lit=true]"
+      ],
+      "expect": "Lamp lit at night.",
+      "check": "execute if block -169 79 177 minecraft:redstone_lamp and execute if block -169 80 177 minecraft:daylight_detector[inverted=true]"
+    }
+  },
+  {
+    "name": "portland market lamps (project 207)",
+    "kind": "lamp_grid",
+    "box": [
+      -225,
+      68,
+      115,
+      -223,
+      73,
+      121
+    ],
+    "inputs": [
+      {
+        "block": "redstone_lamp",
+        "at": [
+          -225,
+          70,
+          115
+        ],
+        "how": "lamps x-225..-223, z115..121"
+      }
+    ],
+    "howItWorks": "An inverted daylight sensor powers the lamp when it gets dark.",
+    "howToUse": "Automatic; lamps light at night.",
+    "test": {
+      "steps": [
+        "at night: execute if block -225 70 115 minecraft:redstone_lamp[lit=true]"
+      ],
+      "expect": "Lamp lit at night.",
+      "check": "execute if block -224 68 115 minecraft:redstone_lamp and execute if block -224 69 115 minecraft:daylight_detector[inverted=true]"
+    }
+  },
+  {
+    "name": "greenhouse",
+    "kind": "crop_beds",
+    "box": [
+      -47,
+      68,
+      91,
+      -43,
+      71,
+      92
+    ],
+    "inputs": [],
+    "howItWorks": "Plain sugar cane beds (observers removed); no machine.",
+    "howToUse": "Harvest cane by hand; no redstone involved.",
+    "test": {
+      "steps": [
+        "inspect x-47..-43, z91..92 by hand"
+      ],
+      "expect": "Plain cane beds, no observers or pistons.",
+      "check": null
+    }
+  },
+  {
+    "name": "egg hatchery",
+    "kind": "hopper_dispenser",
+    "box": [
+      -66,
+      74,
+      93,
+      -64,
+      75,
+      93
+    ],
+    "inputs": [
+      {
+        "block": "hopper",
+        "at": [
+          -65,
+          75,
+          93
+        ],
+        "how": "feeds the dispenser below; no input currently connected"
+      },
+      {
+        "block": "dispenser",
+        "at": [
+          -65,
+          74,
+          93
+        ],
+        "how": "hopper -> dispenser chain"
+      }
+    ],
+    "howItWorks": "Hopper -> dispenser chain with no input connected. Status unknown, untested.",
+    "howToUse": "Unknown; do not rely on it until tested.",
+    "test": {
+      "steps": [
+        "connect an input and check the dispenser fires"
+      ],
+      "expect": "Dispenser fires on input.",
+      "check": null
+    }
+  },
+  {
+    "name": "compact iron golem farm",
+    "kind": "mob_farm",
+    "box": [
+      -185,
+      68,
+      149,
+      -176,
+      87,
+      158
+    ],
+    "inputs": [],
+    "howItWorks": "10x10 tower y69-81. Spawn floor y77 solid smooth_stone across x-185..-176 z149..158 except the hole at (-181,77,153). y78 is a flowing-water sheet fed only by water[level=0] sources on the outermost ring (x-184/-177, z150/157); the interior is flowing water reaching the centre (flow 7). A y79 smooth_stone_slab ceiling covers the whole interior (2 blocks above the y77 floor); golems spawn on the y77 floor under the slab ceiling with 2 blocks of headroom (y78 water, y79 slab) - spawnable because the y78 cell under the slab is water only at the ring/interior flow; golems spawn on y77 solid with air/water above. Kill: a single contained lava source at (-181,80,153) sits on the y79 slab ceiling, walled in by smooth_stone at y80; a golem pushed into the y78 water cell over the hole has its head in y80 lava and burns. Drops fall through the hole column (-181,77..78,153 air/water) down the hopper chain y70-76 (facing down) into the hopper at (-181,69,153, facing north) into the chest at (-181,69,152), reached through the oak door at (-181,69,158). Villager pod raised to floor y84 (interior y85-86, glass roof y87), x-184..-180 z150..153, sealed glass, 3 white beds (feet -183,85,151; -181,85,151; -183,85,152, all facing east) + 3 composters (-184,85,151/152/153); zombie 'Golem Scare' (NoAI, PersistenceRequired in the summon record) in a glass cell at (-179,85,152), floor y84, opaque smooth_stone roof y87, visible through the shared glass wall at x-180. Villagers are ~8 blocks above the floor, within 16. Pod is 3+ blocks above the y79 slab ceiling, so lava/water never reach beds or villagers.",
+    "howToUse": "Enter through the oak door at -181,69,158 (south wall) to collect iron ingots from the chest at -181,69,152. Golems spawn on the y77 floor and are pushed by the y78 water sheet into the hole at -181,153, where the head-height lava at -181,80,153 burns them. Zombie is NoAI with a roof so it does not burn; villagers are Persistent. Do not open the pod or zombie cell.",
+    "test": {
+      "steps": [
+        "execute if entity @e[type=villager,x=-185,y=68,z=149,dx=9,dy=30,dz=9] (expect count 3, in pod y85-86)",
+        "execute if entity @e[type=zombie,x=-185,y=68,z=149,dx=9,dy=30,dz=9] (expect count 1, \"Golem Scare\" at -179,85,152, NoAI=1b)",
+        "execute if block -181 80 153 minecraft:lava (single contained lava; -181,79,153 smooth_stone_slab; -181,77,153 air/water hole; -181,69,153 hopper[facing=north] into chest -181,69,152)",
+        "execute if block -181 78 150 minecraft:water[level=0] (ring sources only)"
+      ],
+      "expect": "3 villagers and 1 zombie present; lava only at -181,80,153; y77 solid except hole; y78 water sheet; y79 slab ceiling; hopper into chest.",
+      "check": "execute if block -181 80 153 minecraft:lava and execute if entity @e[type=villager,x=-185,y=68,z=149,dx=9,dy=30,dz=9] and execute if entity @e[type=zombie,x=-185,y=68,z=149,dx=9,dy=30,dz=9]"
+    }
+  }
+]
