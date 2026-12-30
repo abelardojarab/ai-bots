@@ -53,6 +53,7 @@ backups/
 
 # Output of one-off scan and probe scripts.
 /coast.json
+/mapping-move.json
 /dark2.json
 /mansion_scan.json
 /probe.json

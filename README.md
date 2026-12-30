@@ -125,6 +125,7 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
   - Their last tracked state is commit f031ec7. To restore one file, stop the bots, then `git show f031ec7:places.json > places.json.tmp && mv places.json.tmp places.json`.
   - A fresh clone starts with none of them, and the modules that read them start with no data.
   - `config/` stays tracked, but the bots can edit it (`SET:`/`WRITE:`). Commit their changes or revert them before pushing.
+  - `floorplans/` is tracked too, and an NPC that maps a building rewrites its plan. Commit or revert that as well.
 - **Stuck NPCs** (`lib/pathfix.js`, `lib/npc/pathrepair.js`): a stuck NPC is put near where it was going, and sent home when that did not help twice or no street is near. The spots an NPC could not walk to are kept in `pathfixes.json` (the 200 that failed last). The adviser looks at one every `pathFixMinutes` (20): why, and which place beside it can be reached; all NPCs then use that. A spot that can be reached after all keeps the place the adviser walked from, and NPCs that cannot find the way go by it. What it cannot solve the mayor tries at its review; after that, or after two fixes that did not last, NPCs hop past the spot for three days and the mayor names it to the players. By hand: a `pathfix` job in `admin.json`.
 - **To-dos in several steps** (`lib/npc/todosteps.js`): after each step of a
   to-do that is written as a sentence, the NPC's own model sees what the steps
