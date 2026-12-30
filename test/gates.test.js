@@ -160,6 +160,34 @@ test("a button is pressed by hand; anything else is left alone, and an "
   assert.deepEqual(pressed, ["stone_button", "stone_button"]);
 });
 
+// named() with synthetic gates: the longest match wins, by key or by
+// name, regardless of list order; word boundaries keep "northwest"
+// from naming the west gate.
+const WEST = { name: "west gate", key: "west" };
+const FAR_WEST = { name: "far west gate", key: "farwest" };
+const SHORT_KEY = { name: "far west gate", key: "fw" };
+test("named() takes the longest match, by key or by name", () => {
+  for (const known of [[WEST, FAR_WEST], [FAR_WEST, WEST]]) {
+    assert.equal(gates.named(known, "open the far west"), FAR_WEST);
+    assert.equal(gates.named(known, "open the farwest gate"), FAR_WEST);
+    assert.equal(gates.named(known, "open the far west gate"), FAR_WEST);
+    assert.equal(gates.named(known, "open the west gate"), WEST);
+    assert.equal(gates.named(known, "shut west"), WEST);
+    assert.equal(gates.named(known, "Open the Far West Gate"), FAR_WEST);
+  }
+  // the gate whose both patterns match beats a middle-length rival
+  assert.equal(gates.named([WEST, SHORT_KEY], "fw, the far west gate"),
+    SHORT_KEY);
+  assert.equal(gates.named([WEST, FAR_WEST], "open the northwest gate"),
+    undefined);
+  assert.equal(gates.named([WEST, FAR_WEST], "open the far western gate"),
+    undefined);
+  assert.equal(gates.named([WEST, FAR_WEST], "open the least used"),
+    undefined);
+  assert.equal(gates.named([], "open the west gate"), undefined);
+  assert.equal(gates.named([WEST], ""), undefined);
+});
+
 test("a survey's shut gate becomes walkable; cells off the grid are left",
   () => {
     const grid = () => ({ x1: 1, x2: 2, z1: 1, z2: 2, w: 2,
