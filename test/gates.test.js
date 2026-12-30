@@ -130,7 +130,8 @@ test("ACTION: gate works the gate that is named by a whole word", async () => {
     ["-43.5 -7.5", "north", true, "The north gate is now open."]);
   for (const text of ["open the least used", "open the eastern"]) {
     assert.deepEqual(await ask(text),
-      ["Which gate? We have the north gate, east gate, west gate."]);
+      ["Which gate? We have the north gate, east gate, west gate, "
+        + "far west gate."]);
   }
 });
 
@@ -218,7 +219,7 @@ test("marking tells whether any cell changed, in height or in cost", () => {
 
 test("each configured gate has a button on both sides, beside its bulb",
   () => {
-    assert.equal(configured.length, 3);
+    assert.equal(configured.length, 4);
     for (const gate of configured) {
       const along = gate.axis === "z" ? 2 : 0;
       const [out, inside] = gate.buttons.map((button) =>
@@ -231,6 +232,24 @@ test("each configured gate has a button on both sides, beside its bulb",
       }
     }
   });
+
+// Each configured gate resolves by its key alone and by its full name:
+// a shared, shadowed, or unmatched key or name leaves ACTION: gate
+// guessing. It does not check in-world coordinates (only verifiable
+// in-world, beyond the button/bulb check above) or mainPlaces parity
+// (mainPlaces also lists non-gate places and unconfigured gates).
+// At head: 4 configured gates, 0 violations.
+test("each configured gate resolves by its key and by its name", () => {
+  assert.ok(configured.length > 0);
+  for (const gate of configured) {
+    assert.equal(gates.named(configured, `open ${gate.key}`), gate,
+      `${gate.name}: key "${gate.key}" did not resolve uniquely; `
+        + "give each gate in config/behaviors.json a distinct key");
+    assert.equal(gates.named(configured, `open the ${gate.name}`), gate,
+      `${gate.name}: name "${gate.name}" did not resolve uniquely; `
+        + "ensure no other gate shadows it in config/behaviors.json");
+  }
+});
 
 // Walks an NPC at from toward target past the north gate; returns what it
 // did there.

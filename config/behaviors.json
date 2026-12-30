@@ -127,6 +127,7 @@
     "north gate",
     "east gate",
     "west gate",
+    "far west gate",
     "south gate",
     "french cuisine",
     "french greenhouse"
@@ -835,6 +836,40 @@
         ],
         [
           -152,
+          69,
+          146
+        ]
+      ]
+    },
+    {
+      "name": "far west gate",
+      "key": "farwest",
+      "axis": "x",
+      "bulb": [
+        -237,
+        69,
+        138
+      ],
+      "buttons": [
+        [
+          -238,
+          69,
+          138
+        ],
+        [
+          -236,
+          69,
+          138
+        ]
+      ],
+      "opening": [
+        [
+          -237,
+          69,
+          145
+        ],
+        [
+          -237,
           69,
           146
         ]
