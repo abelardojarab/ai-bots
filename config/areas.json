@@ -2406,6 +2406,51 @@
       }
     }
   },
+  "deck north station": {
+    "aliases": [],
+    "areas": {
+      "entrance": {
+        "x": -228,
+        "y": 69,
+        "z": 120
+      },
+      "platform": {
+        "x": -235,
+        "y": 74,
+        "z": 120
+      }
+    }
+  },
+  "deck south station": {
+    "aliases": [],
+    "areas": {
+      "entrance": {
+        "x": -228,
+        "y": 69,
+        "z": 170
+      },
+      "platform": {
+        "x": -235,
+        "y": 74,
+        "z": 170
+      }
+    }
+  },
+  "deck wall station": {
+    "aliases": [],
+    "areas": {
+      "entrance": {
+        "x": -191,
+        "y": 69,
+        "z": 191
+      },
+      "platform": {
+        "x": -200,
+        "y": 74,
+        "z": 191
+      }
+    }
+  },
   "east station": {
     "aliases": [],
     "areas": {

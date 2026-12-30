@@ -93,7 +93,10 @@
       "east station",
       "south station",
       "mansion station",
-      "stadium station"
+      "stadium station",
+      "deck north station",
+      "deck south station",
+      "deck wall station"
     ]
   },
   "mainPlaces": [
@@ -124,6 +127,9 @@
     "south station",
     "mansion station",
     "stadium station",
+    "deck north station",
+    "deck south station",
+    "deck wall station",
     "north gate",
     "east gate",
     "west gate",
@@ -1509,6 +1515,99 @@
         163
       ],
       "facing": "east"
+    },
+    {
+      "name": "deck north station",
+      "stop": [
+        [
+          -237,
+          74,
+          119
+        ],
+        [
+          -237,
+          74,
+          121
+        ]
+      ],
+      "button": [
+        -236,
+        74,
+        120
+      ],
+      "chest": [
+        -236,
+        74,
+        123
+      ],
+      "dispenser": [
+        -236,
+        74,
+        118
+      ],
+      "facing": "west"
+    },
+    {
+      "name": "deck south station",
+      "stop": [
+        [
+          -237,
+          74,
+          169
+        ],
+        [
+          -237,
+          74,
+          171
+        ]
+      ],
+      "button": [
+        -236,
+        74,
+        170
+      ],
+      "chest": [
+        -236,
+        74,
+        173
+      ],
+      "dispenser": [
+        -236,
+        74,
+        168
+      ],
+      "facing": "west"
+    },
+    {
+      "name": "deck wall station",
+      "stop": [
+        [
+          -201,
+          74,
+          193
+        ],
+        [
+          -199,
+          74,
+          193
+        ]
+      ],
+      "button": [
+        -200,
+        74,
+        192
+      ],
+      "chest": [
+        -203,
+        74,
+        191
+      ],
+      "dispenser": [
+        -202,
+        74,
+        192
+      ],
+      "facing": "south"
     }
   ],
   "houseOwners": [
@@ -1575,7 +1674,10 @@
     "east station": "Charing Cross",
     "south station": "Victoria",
     "mansion station": "King's Cross",
-    "stadium station": "Waterloo"
+    "stadium station": "Waterloo",
+    "deck north station": "Deck North",
+    "deck south station": "Deck South",
+    "deck wall station": "Deck Wall"
   },
   "advice": {
     "from": "Glimmer",
