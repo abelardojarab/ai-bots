@@ -142,6 +142,28 @@ test("bedSpot - a bed goes inside the house, against a wall, never outside or in
   assert.equal(fp.bedSpot(getter(yard), { x: 6, y: 1, z: 6 }), null, "no bed in the open");
 });
 
+// house() floors at y = 0, 6, 12; above y = 1, the y = 6 ceiling is y + 5.
+test("bedSpot - ceiling in y+2..y+5, not y+6, not leaves-only", () => {
+  const at = (roof, block = "minecraft:oak_planks") => {
+    const cells = new Map([...house()].filter(([key]) =>
+      key.split(",")[1] !== "6"));
+    for (let x = 0; x <= 11; x++) for (let z = 0; z <= 11; z++) {
+      cells.set(`${x},${roof},${z}`, block);
+    }
+    return fp.bedSpot(getter(cells), { x: 6, y: 1, z: 6 });
+  };
+  assert.ok(at(6), "roof at y + 5 counts");
+  assert.ok(at(3), "roof at y + 2 counts");
+  assert.equal(at(7), null, "roof at y + 6 does not");
+  assert.equal(at(4, "minecraft:oak_leaves"), null, "leaves do not count");
+  const canopy = new Map(house());
+  for (let x = 1; x <= 10; x++) for (let z = 1; z <= 10; z++) {
+    canopy.set(`${x},3,${z}`, "minecraft:oak_leaves");
+  }
+  assert.ok(fp.bedSpot(getter(canopy), { x: 6, y: 1, z: 6 }),
+    "leaves under a solid roof still count");
+});
+
 test("groundDesign - lowers a lifted design, drops loose blocks and props up a ramp in mid-air", () => {
   const cells = new Map();
   const set = (x, y, z, b) => cells.set(`${x},${y},${z}`, b);
