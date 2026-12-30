@@ -71,7 +71,8 @@ Humans: DaddyAbe79 (Abe, sleeps in Abe's House) and TardyBridge28 (Aiden, Bedroc
 - `lib/automation.js`: which machines, golems and villagers already work for
   the town, and the chores done by hand that a machine could take over.
 - `lib/machines.js` (`machines.json`): reads the redstone machine records
-  and refuses any check that is not a read-only `execute`.
+  and refuses any check that is not a read-only `execute`. `checkAll()` runs
+  the checks through RCON and writes the results to `machine_tests.json`.
 - `lib/events.js` also has `startStadiumFireworks` (ACTION: event fireworks) and `goalFireworks`; soccer launches rockets on every goal and a show at full time.
 - `lib/lessons.js` (`lessons.json`): **learning from failure.** Every failed/blocked/stopped task and every stuck-rescue becomes a one-line lesson written by the NPC's LLM ("When <situation>, <do this instead>"), shared by all NPCs, deduplicated (repeats raise the count), with a success/failure track record per task type. Relevant lessons go into every NPC's prompt before it decides what to do; lessons seen 3+ times are distilled hourly into the shared skill library as `lessons <type>`. Players can ask "what did you learn from your mistakes" or use `ACTION: lessons`.
 - `lib/playerbuilds.js` (`player_builds.json`): **learning from the

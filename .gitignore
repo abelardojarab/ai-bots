@@ -24,6 +24,7 @@ backups/
 /knowledge_room.json
 /labels.json
 /lessons.json
+/machine_tests.json
 /mapview.json
 /mining.json
 /news.json
