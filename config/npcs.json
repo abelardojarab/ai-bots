@@ -1,5 +1,5 @@
 {
-  "_about": "One entry per AI NPC. To add a new NPC, copy an entry, give it a unique name, an LLM endpoint and a personality, then restart the ai-bots container. Everything they share (walls, main places, routes, schedules, manners) lives in behaviors.json. authSecret names a key in /secrets/secrets.js that is sent as a Bearer token. llm.extraBody is added to each request and wins over what the bots set, max_tokens too. llm.thinkingTokens is added to the reply limit of each call, for a model that thinks before it answers.",
+  "_about": "One entry per AI NPC. To add a new NPC, copy an entry, give it a unique name, a model and a personality, then restart the ai-bots container. Everything they share (walls, main places, routes, schedules, manners) lives in behaviors.json. llm.model is a model name of litellm (~/containers/litellm/config.yaml), the router all of them use; to change an NPC's model, change only that. authSecret names a key in /secrets/secrets.js that is sent as a Bearer token. llm.extraBody is added to each request and wins over what the bots set, max_tokens too. llm.thinkingTokens is added to the reply limit of each call, for a model that thinks before it answers.",
   "npcs": [
     {
       "name": "Qwen",
@@ -13,8 +13,9 @@
         "z": 40
       },
       "llm": {
-        "url": "http://vllm:8000/v1/chat/completions",
+        "url": "http://litellm-claude-proxy:4000/v1/chat/completions",
         "model": "qwen3.8-27b",
+        "authSecret": "LITELLM_KEY",
         "extraBody": {
           "chat_template_kwargs": {
             "enable_thinking": false
@@ -44,8 +45,9 @@
         "z": 44
       },
       "llm": {
-        "url": "http://192.168.3.13:8000/v1/chat/completions",
+        "url": "http://litellm-claude-proxy:4000/v1/chat/completions",
         "model": "mistral-5-nano",
+        "authSecret": "LITELLM_KEY",
         "extraBody": {
           "reasoning_effort": "low"
         },
@@ -70,8 +72,9 @@
         "z": 46
       },
       "llm": {
-        "url": "http://192.168.3.6:18090/v1/chat/completions",
-        "model": "muse-glimmer-1.5",
+        "url": "http://litellm-claude-proxy:4000/v1/chat/completions",
+        "model": "muse-glimmer-1.5-ubuntu06",
+        "authSecret": "LITELLM_KEY",
         "extraBody": {
           "reasoning_effort": "low"
         },
