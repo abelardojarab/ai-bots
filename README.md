@@ -12,7 +12,7 @@ mineflayer player driven by its own LLM. They share one "team brain": shared rec
 | Qwen | `qwen3.8-27b` (vLLM; thinking disabled via `extraBody`) | Town reporter and financial advisor: status reports every 30 min and the Wolf Ridge Gazette every hour. Gives the boss advice at each review. |
 | Mistral | `mistral-5-nano` (vLLM on ubuntu03; `reasoning_effort` low, `thinkingTokens`) | Gardener and farmer. Takes most chores and to-do jobs. |
 | Glimmer | `muse-glimmer-1.5-ubuntu06` (llama.cpp on ubuntu06's RTX 3090; `reasoning_effort` low, `thinkingTokens`) | Builder and repairer: lights, paths, repairs, mining. Advises the mayor every 6 hours (`behaviors.advice`). Shares Gemini's house. |
-| Gemini | `gemini-4-neon-xhigh`, which falls back to other models (`thinkingTokens`; `paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen, Mistral and Glimmer for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
+| Gemini | `gemini-3.1-pro-preview`, which falls back to other models (`thinkingTokens`; `paid: true`; `behaviors.boss.model`) | Boss and mayor, main brain, setup/tuning engineer. Paid, so it runs one review per hour while humans are online (`review` task: asks Qwen, Mistral and Glimmer for advice, assigns to-do jobs, adjusts their agendas; takes a job itself only when a helper failed), plus whatever a player asks it directly. |
 
 The models are litellm names (`~/containers/litellm/config.yaml`): every NPC reaches its model through litellm.
 

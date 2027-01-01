@@ -1956,10 +1956,9 @@
   },
   "boss": {
     "npc": "Gemini",
-    "model": "gemini-4-neon-xhigh",
+    "model": "gemini-3.1-pro-preview",
     "reviewMinutes": 60,
-    "helpPerDay": 8,
-    "_note": "the family asked for 'Gemini 3.1' - set model to that name once it is available on litellm-claude-proxy"
+    "helpPerDay": 8
   },
   "restaurant": {
     "_about": "La Cuisine Française (built 2026-09-17 for DaddyAbe79). NPC duty 'kitchen' (lib/npc/activities.js kitchenDuty) every restaurantMinutes: tend the greenhouse, feed the milk-bar cows and hatchery chickens, fish at Le Vivier, and drop the food into the copper chest so the copper golems sort it into the labeled chests.",
